@@ -24,7 +24,8 @@ use work.MEMOIRE_XSPI_PKG.all;
         --      attributs -> cache -> matrice -> xSPI A), arret HALT_REQUEST au PC du bloc
         --      (DPC = 0x1000), GPIO7 = HALTED ;
         --   3. registres par le debogueur (DBG_* -> attributs -> R_* -> SOC_REGISTRES) :
-        --      ID, etat du coeur, CFG du port A au RESET ;
+        --      ID, etat du coeur, CFG du port A au RESET ; RWDS des plots DQS A et B lu
+        --      dans ETAT (bit 4) des deux ports ;
         --   4. memoire par le debogueur : mot de 64 bits et octet de la flash (par le cache
         --      de donnees), fautes (ecriture en flash, au-dela de 16 Mio, selection absente,
         --      bloc de registres inexistant) ;
@@ -64,6 +65,8 @@ architecture BANC of T_S13_TAHX_SOC_tb is
 
    -- carte
    signal a_sclk, a_cs0, a_dqs : std_logic;
+   signal a_dqs_frc : std_logic := 'Z';                         -- banc : force RWDS du port A
+   signal b_dqs     : std_logic := '0';                         -- RWDS du port B (rien sur le bus)
    signal a_dq       : std_logic_vector( 7 downto 0 );
    signal mem_lect, mem_ecr, mem_err : natural;
    signal n_cs0      : natural := 0;                             -- transactions sur CS0 du port A
@@ -85,10 +88,10 @@ begin
          CLK_i => clk, RESET_i => reset,
          XA_SCLK_o => xa_sclk, XA_SCLK_OE_o => xa_sclk_oe, XA_CS_N_o => xa_cs_n, XA_CS_OE_o => xa_cs_oe,
          XA_DQ_o => xa_dq_o, XA_DQ_OE_o => xa_dq_oe, XA_DQ_i => to_x01( a_dq ),
-         XA_DQS_o => xa_dqs, XA_DQS_OE_o => xa_dqs_oe,
+         XA_DQS_o => xa_dqs, XA_DQS_OE_o => xa_dqs_oe, XA_DQS_i => to_x01( a_dqs ),
          XB_SCLK_o => xb_sclk, XB_SCLK_OE_o => xb_sclk_oe, XB_CS_N_o => xb_cs_n, XB_CS_OE_o => xb_cs_oe,
          XB_DQ_o => xb_dq_o, XB_DQ_OE_o => xb_dq_oe, XB_DQ_i => x"00",
-         XB_DQS_o => xb_dqs, XB_DQS_OE_o => xb_dqs_oe,
+         XB_DQS_o => xb_dqs, XB_DQS_OE_o => xb_dqs_oe, XB_DQS_i => b_dqs,
          MEM_RESET_A_N_o => mr_a, MEM_RESET_B_N_o => mr_b, MEM_RESET_OE_o => mr_oe,
          UART_TX_o => tx, UART_RX_i => '1',
          SCL_o => scl_o, SCL_OE_o => scl_oe, SCL_i => '1',
@@ -99,7 +102,9 @@ begin
    -- carte : rappels (CS# et MEM_RESET# au niveau haut, SCLK au niveau bas)
    a_sclk <= xa_sclk when xa_sclk_oe = '1' else '0';
    a_cs0  <= xa_cs_n( 0 ) when xa_cs_oe = '1' else '1';
-   a_dqs  <= xa_dqs when xa_dqs_oe = '1' else '0';
+   a_dqs  <= xa_dqs when xa_dqs_oe = '1' else 'Z';
+   a_dqs  <= 'L';                                                -- rappel au niveau bas
+   a_dqs  <= a_dqs_frc;
    pin_mr_a <= mr_a when mr_oe = '1' else '1';
    PILOTES_DQ : for i in 0 to 7 generate
       a_dq( i ) <= xa_dq_o( i ) when xa_dq_oe( i ) = '1' else 'Z';
@@ -109,7 +114,7 @@ begin
    FLASH : entity work.MEMOIRE_XSPI_OCTALE
       generic map ( PSRAM_G => false, TAILLE_LOG2_G => 16, GRAINE_G => 0, NOM_G => "flash A0",
                     IMAGE_G => "boot_s13.txt", IMAGE_BASE_G => 0 )
-      port map ( SCLK_i => a_sclk, CS_N_i => a_cs0, DQ_io => a_dq, RWDS_i => a_dqs,
+      port map ( SCLK_i => a_sclk, CS_N_i => a_cs0, DQ_io => a_dq, RWDS_io => a_dqs,
                  MODE_8D_i => '0', T_AR_i => 10 ns,
                  ERREURS_o => mem_err, LECTURES_o => mem_lect, ECRITURES_o => mem_ecr );
 
@@ -323,6 +328,18 @@ begin
              and lu( 15 downto 8 ) = x"03" and lu( 0 ) = '0',
              "3 : xSPI A, CFG_CS0 au RESET", "flash, 24, 03", HEX( lu( 31 downto 0 ) ) );
       LIRE32( x"F0005004", x"00000000", "3 : xSPI B, CFG_CS0 absente" );
+      -- RWDS des plots DQS : ETAT (registre 3) bit 4, resynchronise
+      a_dqs_frc <= '1'; b_dqs <= '0';                           -- A a 1, B a 0, puis l'inverse
+      MEM( x"F000400C", T32, false );
+      CHECK( c, st( 3 ) = '0' and lu( 4 ) = '1', "3 : xSPI A, RWDS du plot A a 1", "1", HEX( lu( 31 downto 0 ) ) );
+      MEM( x"F000500C", T32, false );
+      CHECK( c, st( 3 ) = '0' and lu( 4 ) = '0', "3 : xSPI B, RWDS du plot B a 0", "0", HEX( lu( 31 downto 0 ) ) );
+      a_dqs_frc <= 'Z'; b_dqs <= '1';
+      MEM( x"F000400C", T32, false );
+      CHECK( c, st( 3 ) = '0' and lu( 4 ) = '0', "3 : xSPI A, RWDS du plot A a 0", "0", HEX( lu( 31 downto 0 ) ) );
+      MEM( x"F000500C", T32, false );
+      CHECK( c, st( 3 ) = '0' and lu( 4 ) = '1', "3 : xSPI B, RWDS du plot B a 1", "1", HEX( lu( 31 downto 0 ) ) );
+      b_dqs <= '0';
       ECRIRE32( x"F0000044", x"C0FFEE00", "3 : SYSTEME.SCRATCH" );
       LIRE32( x"F0000044", x"C0FFEE00", "3 : SYSTEME.SCRATCH relu" );
 

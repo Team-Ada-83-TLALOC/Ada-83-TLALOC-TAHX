@@ -22,6 +22,14 @@ use ieee.numeric_std.all;
         -- (f' : front suivant) ; il passe a 'X' de f' + T_AR_i - 2 ns a f' + T_AR_i.
         -- T_AR_i represente tout l'aller-retour (plot SCLK, carte, memoire, plot DQ) ; un
         -- signal pour que le banc le balaye.
+        -- RWDS d'une PSRAM (RWDS_CA_G, 21 novembre) : pendant la commande et l'adresse, la
+        -- PSRAM pilote RWDS (a T_AR_i de la chute de CS#, relache a T_AR_i du deuxieme
+        -- front d'attente) : 1 si COLLISION_i = 1 a la chute de CS# (rafraichissement en
+        -- cours) ou toujours si LAT_FIXE_G, et alors l'attente est doublee (4 x LATENCE_G
+        -- fronts), en lecture comme en ecriture. En lecture, RWDS bascule ensuite avec les
+        -- donnees (1 sur les octets pairs), comme le DQS d'une vraie PSRAM ; le contrôleur
+        -- ne doit pas le piloter. Une valeur differente de la sienne sur RWDS au dernier
+        -- octet d'adresse (conflit) est une erreur.
         -- Contenu initial : MOTIF( GRAINE_G, adresse ) ; taille 2 ** TAILLE_LOG2_G octets,
         -- adresses repliees. IMAGE_G (si non vide) : fichier texte de mots de 64 bits en
         -- hexadecimal, un par ligne, petit-boutistes, charges a partir de IMAGE_BASE_G.
@@ -72,13 +80,16 @@ entity MEMOIRE_XSPI_OCTALE is
       IMAGE_G        : string  := "";                            -- mots de 64 bits en hexadecimal, un par ligne
       IMAGE_BASE_G   : natural := 0;                             -- adresse du premier mot
       CMD_INV_G      : boolean := true;                          -- octal : 2e octet = complement (sinon repetition)                             -- lectures d'etat avec WIP = 1
+      RWDS_CA_G      : boolean := false;                         -- PSRAM : RWDS pilote pendant l'adresse
+      LAT_FIXE_G     : boolean := false;                         -- PSRAM : latence toujours doublee
       NOM_G          : string  := "memoire"
    );
    port (
       SCLK_i     : in    std_logic;
       CS_N_i     : in    std_logic;
       DQ_io      : inout std_logic_vector( 7 downto 0 ) := ( others => 'Z' );
-      RWDS_i     : in    std_logic;
+      RWDS_io    : inout std_logic := 'Z';
+      COLLISION_i : in   std_logic := '0';                       -- PSRAM : rafraichissement en cours
       MODE_8D_i  : in    std_logic;                              -- flash : octal DTR active
       T_AR_i     : in    time;
       ERREURS_o  : out   natural := 0;                           -- erreurs de protocole
@@ -116,6 +127,8 @@ begin
       variable wip     : natural := 0;
       variable nerr, nl, ne : natural := 0;
       variable th      : time;
+      variable coll    : boolean;                                -- PSRAM : latence doublee
+      variable rw_ca   : std_logic;                              -- RWDS pilote pendant l'adresse
 
       procedure SORTIE( v : std_logic_vector( 7 downto 0 ) ) is     -- bits 'Z' : non pilotes
          variable x : std_logic_vector( 7 downto 0 );
@@ -125,6 +138,12 @@ begin
          end loop;
          if T_AR_i > 2 ns then th := T_AR_i - 2 ns; else th := 0 ns; end if;
          DQ_io <= transport x after th, v after T_AR_i;
+      end procedure;
+
+      procedure SORTIE_RWDS( v : std_logic ) is
+      begin
+         if T_AR_i > 2 ns then th := T_AR_i - 2 ns; else th := 0 ns; end if;
+         RWDS_io <= transport 'X' after th, v after T_AR_i;
       end procedure;
 
       procedure ERREUR( m : string ) is
@@ -210,6 +229,11 @@ begin
          wait until falling_edge( CS_N_i );
          f := 0; nd := 0; adr := ( others => '0' ); genre := INVALIDE; cr2_n := cr2;
          octal := PSRAM_G or MODE_8D_i = '1' or cr2( 1 ) = '1';
+         coll := PSRAM_G and RWDS_CA_G and ( LAT_FIXE_G or COLLISION_i = '1' );
+         if PSRAM_G and RWDS_CA_G then
+            if coll then rw_ca := '1'; else rw_ca := '0'; end if;
+            RWDS_io <= transport rw_ca after T_AR_i;
+         end if;
          if SCLK_i /= '0' then
             ERREUR( "SCLK non au repos a la chute de CS#" );
          end if;
@@ -235,6 +259,7 @@ begin
                      deb := 2 + na;
                      if PSRAM_G then deb := deb + 2 * LATENCE_G; ne := ne + 1; ECRITURES_o <= ne; end if;
                   end if;
+                  if coll then deb := deb + 2 * LATENCE_G; end if;
                elsif f = 1 then
                   if ( CMD_INV_G and b /= not cmd ) or ( not CMD_INV_G and b /= cmd ) then
                      ERREUR( "second octet de commande " & to_hstring( b ) );
@@ -242,6 +267,9 @@ begin
                   end if;
                elsif f < 2 + na then
                   adr := adr( 23 downto 0 ) & unsigned( b );
+                  if f = 1 + na and PSRAM_G and RWDS_CA_G and to_X01( RWDS_io ) /= rw_ca then
+                     ERREUR( "conflit sur RWDS pendant l'adresse : " & std_logic'image( RWDS_io ) );
+                  end if;
                elsif genre = AUCUNE or genre = INVALIDE then
                   if genre = AUCUNE then
                      ERREUR( "fronts en trop apres la commande " & to_hstring( cmd ) );
@@ -251,7 +279,7 @@ begin
                   d := f - deb;
                   if genre = ENTREE then
                      if PSRAM_G then
-                        if RWDS_i = '0' then
+                        if to_X01( RWDS_io ) = '0' then
                            if is_x( b ) then ERREUR( "donnee ecrite indefinie" ); end if;
                            mem( ( to_integer( adr( TAILLE_LOG2_G - 1 downto 0 ) ) + d ) mod TAILLE ) := b;
                         end if;
@@ -270,7 +298,13 @@ begin
                         ERREUR( "lecture pendant une operation (WIP)" );
                      end if;
                      SORTIE( OCTET( d ) );
+                     if PSRAM_G and RWDS_CA_G then
+                        if d mod 2 = 0 then SORTIE_RWDS( '1' ); else SORTIE_RWDS( '0' ); end if;
+                     end if;
                   end if;
+               end if;
+               if PSRAM_G and RWDS_CA_G and f = 2 + na + 1 then
+                  RWDS_io <= transport 'Z' after T_AR_i;               -- fin de la phase d'adresse
                end if;
                f := f + 1;
 
@@ -320,6 +354,9 @@ begin
             ERREUR( "nombre impair de fronts de SCLK" );
          end if;
          DQ_io <= transport ( others => 'Z' ) after T_AR_i;
+         if PSRAM_G and RWDS_CA_G then
+            RWDS_io <= transport 'Z' after T_AR_i;
+         end if;
 
          -- effets a la remontee de CS#
          if not PSRAM_G and genre /= INVALIDE then

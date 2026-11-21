@@ -1,0 +1,307 @@
+# Puce TAHX (TAHX_SOC dans sa couronne de plots) : genere par pnr_InO/puce/generer_puce.py,
+# plan 'v11h'. Ne pas modifier a la main.
+meta:
+  version: 2
+  flow: Chip
+  substituting_steps:
+    Magic.SpiceExtraction: null
+    Checker.IllegalOverlap: null
+    Netgen.LVS: null
+    Checker.LVS: null
+    KLayout.Antenna: null
+    Checker.KLayoutAntenna: null
+    OpenROAD.RepairAntennas: null
+PDK: ihp-sg13cmos5l
+DESIGN_NAME: tahx_puce
+VERILOG_FILES:
+  - dir::src/tahx_puce.v
+  - dir::src/tahx_soc_sommet.v
+PRIMARY_GDSII_STREAMOUT_TOOL: klayout
+CLOCK_PORT: CLK
+CLOCK_NET: p_clk/p2c
+CLOCK_PERIOD: 27.5
+PNR_SDC_FILE: dir::tahx_puce.sdc
+SIGNOFF_SDC_FILE: dir::tahx_puce.sdc
+FALLBACK_SDC: dir::tahx_puce.sdc
+SYNTH_STRATEGY: "DELAY 1"
+SYNTH_CORNER: nom_slow_1p08V_125C
+PNR_CORNERS: [nom_slow_1p08V_125C, nom_fast_1p32V_m40C]
+PL_TIMING_DRIVEN: true
+PL_ROUTABILITY_DRIVEN: true
+PL_TARGET_DENSITY_PCT: 60
+PL_SOFT_OBSTRUCTIONS:
+  - [3730, 1609, 5231, 1897]
+  - [5055, 1897, 5231, 2369]
+GRT_ALLOW_CONGESTION: true
+LAYERS_RC:
+  "*":
+    Metal1: { res: 8.54576E-03, cap: 1.0E-10 }
+    Metal2: { res: 2.53519E-03, cap: 1.69121E-04 }
+    Metal3: { res: 1.54329E-03, cap: 1.82832E-04 }
+    Metal4: { res: 6.31424E-04, cap: 1.66454E-04 }
+DESIGN_REPAIR_MAX_WIRE_LENGTH: 500
+GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH: 500
+DESIGN_REPAIR_MAX_SLEW_PCT: 25
+GRT_DESIGN_REPAIR_MAX_SLEW_PCT: 25
+CTS_CLK_MAX_WIRE_LENGTH: 300
+CTS_DISTANCE_BETWEEN_BUFFERS: 300
+DIODE_CELL: sg13cmos5l_antennanp/A
+DRT_ANTENNA_REPAIR_ITERS: 0
+# coeur = puce de l'assemblage (7079.52 x 4238.64, marges 149.76 / 149.94 / haut 550.2), decale de (380.16, 380.1)
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 7840, 4999]
+CORE_AREA: [380.16, 380.1, 7459.68, 4618.74]
+FP_MACRO_HORIZONTAL_HALO: 10
+FP_MACRO_VERTICAL_HALO: 10
+# plots (pnr_InO/puce/plots.py) : ordre de place_pad, gauche -> droite (S, N), bas -> haut (E, O)
+PAD_WEST:
+  - p_mem_reset_a_n
+  - p_xa_cs1_n
+  - p_xa_cs0_n
+  - p_xa_dq0
+  - p_xa_dq1
+  - p_xa_dq2
+  - p_xa_dq3
+  - p_iovss_1
+  - p_iovdd_1
+  - p_xa_sclk
+  - p_xa_dqs
+  - p_xa_dq4
+  - p_xa_dq5
+  - p_xa_dq6
+  - p_xa_dq7
+  - p_vdd_1
+PAD_SOUTH:
+  - p_vss_1
+  - p_xb_dq7
+  - p_xb_dq6
+  - p_xb_dq5
+  - p_xb_dq4
+  - p_xb_dqs
+  - p_xb_sclk
+  - p_iovdd_2
+  - p_iovss_2
+  - p_xb_dq3
+  - p_xb_dq2
+  - p_xb_dq1
+  - p_xb_dq0
+  - p_xb_cs0_n
+  - p_xb_cs1_n
+  - p_mem_reset_b_n
+PAD_EAST:
+  - p_uart_tx
+  - p_uart_rx
+  - p_scl
+  - p_sda
+  - p_vdd_2
+  - p_vss_2
+  - p_gpio4
+  - p_gpio5
+  - p_iovdd_3
+  - p_iovss_3
+  - p_gpio6
+  - p_gpio7
+  - p_tck
+  - p_tms
+  - p_tdi
+  - p_tdo
+PAD_NORTH:
+  - p_vdd_3
+  - p_vss_3
+  - p_gpio0
+  - p_gpio1
+  - p_iovdd_4
+  - p_iovss_4
+  - p_vdd_4
+  - p_vss_4
+  - p_clk
+  - p_reset
+  - p_iovdd_5
+  - p_iovss_5
+  - p_gpio2
+  - p_gpio3
+  - p_vdd_5
+  - p_vss_5
+PAD_BONDPAD_NAME: bondpad_70x70_5L
+EXTRA_LEFS:
+  - dir::ip/bondpad_70x70/lef/bondpad_70x70_5L.lef
+EXTRA_GDS:
+  - dir::ip/bondpad_70x70/gds/bondpad_70x70_5L.gds
+IGNORE_DISCONNECTED_MODULES:
+  - bondpad_70x70_5L
+# plusieurs plots par domaine d'alimentation
+MAGIC_EXT_UNIQUE: notopports
+VDD_NETS: [VDD]
+GND_NETS: [VSS]
+# grille du PDK + anneau du coeur relie aux plots + peignes des macros (assemblage)
+PDN_CFG: dir::../assemblage/pdn_peigne.tcl
+PDN_HORIZONTAL_HALO: 10
+PDN_VERTICAL_HALO: 10
+PDN_CORE_RING: true
+PDN_CORE_RING_CONNECT_TO_PADS: true
+PDN_ENABLE_PINS: false
+# 30 um au plus sans fentes (gabarit d'IHP)
+PDN_CORE_RING_VWIDTH: 15
+PDN_CORE_RING_HWIDTH: 15
+PDN_CORE_RING_VSPACING: 5
+PDN_CORE_RING_HSPACING: 5
+PDN_MACRO_CONNECTIONS:
+  - "u_soc.u_tahx_1.u_instruction.u_fetch VDD VSS VPWR VGND"
+  - "u_soc.u_tahx_1.u_instruction.u_decode_predict VDD VSS VPWR VGND"
+  - "u_soc.u_tahx_1.u_decode_queue VDD VSS VPWR VGND"
+  - "u_soc.u_tahx_1.u_core.u_stack VDD VSS VPWR VGND"
+  - "u_soc.u_tahx_1.u_data_cache VDD VSS VPWR VGND"
+  - "u_soc.u_tahx_1.u_core.u_backend.u_arith VDD VSS VPWR VGND"
+  - "u_soc.u_tahx_1.u_core.u_backend.u_entier VDD VSS VPWR VGND"
+  - "u_soc.u_tahx_1.u_core.u_system VDD VSS VPWR VGND"
+MACROS:
+  ino_fetch:
+    lef:          # OBS peigne (177 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/ino_fetch.lef
+    gds:          # RUN_2026-11-09_16-46-17 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/ino_fetch/runs/RUN_2026-11-09_16-46-17/final/klayout_gds/ino_fetch.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/ino_fetch.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/ino_fetch/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/ino_fetch/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/ino_fetch/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_instruction.u_fetch":
+        location: [529.92, 1868.16]
+        orientation: N
+  ino_decode_predict:
+    lef:          # OBS peigne (88 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/ino_decode_predict.lef
+    gds:          # RUN_2026-11-09_07-59-00 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/ino_decode_predict/runs/RUN_2026-11-09_07-59-00/final/klayout_gds/ino_decode_predict.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/ino_decode_predict.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/ino_decode_predict/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/ino_decode_predict/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/ino_decode_predict/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_instruction.u_decode_predict":
+        location: [2780.16, 2968.56]
+        orientation: N
+  ino_decode_queue:
+    lef:          # OBS peigne (88 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/ino_decode_queue.lef
+    gds:          # RUN_2026-11-16_00-29-22 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/ino_decode_queue/runs/RUN_2026-11-16_00-29-22/final/klayout_gds/ino_decode_queue.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/ino_decode_queue.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/ino_decode_queue/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/ino_decode_queue/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/ino_decode_queue/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_decode_queue":
+        location: [3980.16, 2968.56]
+        orientation: N
+  stack_unit_16_8:
+    lef:          # OBS peigne (120 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/stack_unit_16_8.lef
+    gds:          # RUN_2026-11-14_05-14-00 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/stack_unit_16_8/runs/RUN_2026-11-14_05-14-00/final/klayout_gds/stack_unit_16_8.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/stack_unit_16_8.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/stack_unit_16_8/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/stack_unit_16_8/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/stack_unit_16_8/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_core.u_stack":
+        location: [5230.08, 2368.8]
+        orientation: N
+  ino_data_cache:
+    lef:          # OBS peigne (84 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/ino_data_cache.lef
+    gds:          # RUN_2026-11-09_16-54-59 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/ino_data_cache/runs/RUN_2026-11-09_16-54-59/final/klayout_gds/ino_data_cache.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/ino_data_cache.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/ino_data_cache/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/ino_data_cache/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/ino_data_cache/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_data_cache":
+        location: [2780.16, 1896.72]
+        orientation: N
+  ino_exec_arith:
+    lef:          # OBS peigne (92 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/ino_exec_arith.lef
+    gds:          # RUN_2026-11-12_23-08-30 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/ino_exec_arith/runs/RUN_2026-11-12_23-08-30/final/klayout_gds/ino_exec_arith.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/ino_exec_arith.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/ino_exec_arith/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/ino_exec_arith/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/ino_exec_arith/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_core.u_backend.u_arith":
+        location: [3730.08, 459.48]
+        orientation: N
+  ino_exec_entier:
+    lef:          # OBS peigne (96 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/ino_exec_entier.lef
+    gds:          # RUN_2026-11-17_08-49-23 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/ino_exec_entier/runs/RUN_2026-11-17_08-49-23/final/klayout_gds/ino_exec_entier.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/ino_exec_entier.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/ino_exec_entier/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/ino_exec_entier/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/ino_exec_entier/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_core.u_backend.u_entier":
+        location: [5209.92, 530.04]
+        orientation: N
+  ino_system:
+    lef:          # OBS peigne (140 couloirs TopMetal1)
+      - dir::../assemblage/lef_obs/ino_system.lef
+    gds:          # RUN_2026-11-10_23-40-44 (vues/PROVENANCE_VUES.txt)
+      - dir::../macros/ino_system/runs/RUN_2026-11-10_23-40-44/final/klayout_gds/ino_system.klayout.gds
+    vh:
+      - dir::../assemblage/src/bb/ino_system.v
+    lib:
+      "*_slow_*":
+        - dir::../macros/ino_system/vues/lib/nom_slow_1p08V_125C.lib
+      "*_typ_*":
+        - dir::../macros/ino_system/vues/lib/nom_typ_1p20V_25C.lib
+      "*_fast_*":
+        - dir::../macros/ino_system/vues/lib/nom_fast_1p32V_m40C.lib
+    instances:
+      "u_soc.u_tahx_1.u_core.u_system":
+        location: [6610.08, 530.04]
+        orientation: N
+RUN_LVS: false
+RUN_KLAYOUT_DRC: false
+RUN_MAGIC_STREAMOUT: false
+RUN_MAGIC_DRC: false
+RUN_KLAYOUT_XOR: false
+RUN_MAGIC_WRITE_LEF: false

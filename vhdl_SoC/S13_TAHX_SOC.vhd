@@ -65,6 +65,7 @@ entity TAHX_SOC is
       XA_DQ_i        : in  std_logic_vector( 7 downto 0 );
       XA_DQS_o       : out std_logic;
       XA_DQS_OE_o    : out std_logic;
+      XA_DQS_i       : in  std_logic := '0';                    -- RWDS (latence variable des PSRAM)
       XB_SCLK_o      : out std_logic;
       XB_SCLK_OE_o   : out std_logic;
       XB_CS_N_o      : out std_logic_vector( 1 downto 0 );
@@ -74,6 +75,7 @@ entity TAHX_SOC is
       XB_DQ_i        : in  std_logic_vector( 7 downto 0 );
       XB_DQS_o       : out std_logic;
       XB_DQS_OE_o    : out std_logic;
+      XB_DQS_i       : in  std_logic := '0';
       MEM_RESET_A_N_o : out std_logic;
       MEM_RESET_B_N_o : out std_logic;
       MEM_RESET_OE_o : out std_logic;
@@ -242,7 +244,7 @@ begin
          REG_RDATA_o => rdata( 4 * 32 + 31 downto 4 * 32 ),
          CS_TYPE_o => xa_cs_type, CS_SIZE_o => xa_cs_size,
          SCLK_o => XA_SCLK_o, CS_N_o => XA_CS_N_o, DQ_o => XA_DQ_o, DQ_OE_o => xa_dq_oe,
-         DQ_i => XA_DQ_i, RWDS_o => XA_DQS_o, RWDS_OE_o => xa_dqs_oe );
+         DQ_i => XA_DQ_i, RWDS_o => XA_DQS_o, RWDS_OE_o => xa_dqs_oe, RWDS_i => XA_DQS_i );
 
    U_XSPI_B : entity work.XSPI_PORT
       generic map ( BOOT_G => false )
@@ -255,7 +257,7 @@ begin
          REG_RDATA_o => rdata( 5 * 32 + 31 downto 5 * 32 ),
          CS_TYPE_o => xb_cs_type, CS_SIZE_o => xb_cs_size,
          SCLK_o => XB_SCLK_o, CS_N_o => XB_CS_N_o, DQ_o => XB_DQ_o, DQ_OE_o => xb_dq_oe,
-         DQ_i => XB_DQ_i, RWDS_o => XB_DQS_o, RWDS_OE_o => xb_dqs_oe );
+         DQ_i => XB_DQ_i, RWDS_o => XB_DQS_o, RWDS_OE_o => xb_dqs_oe, RWDS_i => XB_DQS_i );
 
    -- haute impedance pendant le RESET (programmation en circuit)
    XA_SCLK_OE_o <= not rst_sys;

@@ -1,7 +1,8 @@
-# Passation TAHX_SOC : assemblage v11h clos à 27,5 ns, SoC complet au RTL (18 novembre 2026)
+# Passation TAHX_SOC : assemblage v11h clos à 27,5 ns, SoC complet au RTL, puce routée (21 novembre 2026)
 
 Document pour reprendre dans une nouvelle conversation. Il remplace la passation du
-16 novembre. Références :
+16 novembre ; le soir du 18, § 5.3 (la puce : `pnr_InO/puce`) ; le 21, § 5.4 (essais de
+la puce chez Vincent) et § 5.5 (RWDS, latence variable des PSRAM). Références :
 - architecture : `ARCHI_SOC_TAHX.md` (§ 3-6 SoC, § 8 plan et STA d'assemblage) ;
 - budget de timing à deux niveaux : `synth_InO/sta/assemblage/BUDGET_TIMING.md`
   (aussi `claude/BUDGET_TIMING_TAHX.md` dans le Project) ;
@@ -15,14 +16,17 @@ Document pour reprendre dans une nouvelle conversation. Il remplace la passation
   Metal4, TopMetal1), LibreLane Classic. Échanges en français avec Vincent.
 - **Dépôt `Team-Ada-83-TLALOC/Ada-83-TLALOC-TAHX`.** Claude ne peut pas pousser : il
   envoie des `git format-patch` numérotés, Vincent les applique (`git apply`) et commite.
-  Série du 16-18 novembre : 0001 à 0005 (§ 7). Ne jamais ajouter de `__pycache__/*.pyc`.
+  Séries du 16-21 novembre : § 7. Ne jamais ajouter de `__pycache__/*.pyc`.
 - **Environnement de Vincent.** `nix-shell` avec LibreLane 3 et OpenROAD ; numpy / scipy
   dans `~/venv_tahx` ; outils ODB par `openroad -python -exit outil.py -- args`. Locale
-  française : `LC_ALL=C sort -g`.
+  française : `LC_ALL=C sort -g`. **L'extraction (`extraire_soc.sh`) se fait sous bash**
+  (Yosys 0.33 + greffon GHDL), pas dans le `nix-shell` : son Yosys plus récent nomme les
+  champs d'enregistrement `x[champ]` au lieu de `x.champ`, les ports ne correspondent
+  plus à ceux des macros (le script le diagnostique).
 - **Environnement de Claude (cloud).** Pas de LibreLane ni d'OpenROAD, mais on peut y
   installer en quelques minutes (fait le 16-17 novembre) :
   - **GHDL 4.1** (`apt-get install ghdl`) : la suite `tests_InO/lancer_tests.sh -j 2`
-    (52 tests, ≈ 15 min) tourne ; `tests_InO/MESURES/BILAN.txt` suivi par git sert de
+    (60 tests, ≈ 20 min) tourne ; `tests_InO/MESURES/BILAN.txt` suivi par git sert de
     contrôle des cycles (seule la date d'en-tête doit changer) ;
   - **Yosys 0.33 + greffon GHDL** (`apt-get install yosys yosys-plugin-ghdl`), les mêmes
     versions que chez Vincent : `pnr_InO/etat_macros.sh [--extraire M]` marche
@@ -33,7 +37,8 @@ Document pour reprendre dans une nouvelle conversation. Il remplace la passation
     `ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib`) : STA de la liaison synthétisée
     (`tahx_1_sommet.v` + boîtes noires `src/bb/`, Yosys + ABC comme `synth_colle.sh`).
     Pas de `all_fanout` ni de `set_annotated_delay` dans cette version ; `-reference_pin`
-    y plante (`Sim::isDisabledCond`).
+    y plante (`Sim::isDisabledCond`). Le 21 novembre, la compilation d'OpenSTA a été
+    refusée par l'environnement : pas de STA chez Claude dans cette session.
 
 ## 1. Floorplan v11h (retenu)
 
@@ -283,6 +288,108 @@ octale dans N3 et mesure des cycles sur les B_*. Placement : bloc SoC sud-ouest
 (matrice, xSPI) et bloc sud-est (UART, I2C, registres, débogage) d'ARCHI § 8, à revoir
 avec la taille de cavité.
 
+Points 1 et 2 repris par la puce (§ 5.3) : le sommet n'est plus `TAHX_1` mais
+`tahx_puce`, et `extraire_soc.sh` remplace la ré-extraction de `TAHX_1`.
+
+### 5.3 La puce : `pnr_InO/puce` (18 novembre, soir ; `pnr_InO/puce/LISEZMOI.md`)
+
+Sur l'étiquette `RTL_SoC_complet` (commit `43bef65`). Flux **Chip** de LibreLane 3
+(couronne de plots, anneau de garde, remplissage, densité), d'après le gabarit de puce
+d'IHP pour sg13cmos5l.
+
+```
+pnr_InO/puce/extraire_soc.sh        # src/tahx_soc_sommet.v (TAHX_SOC hors macros)
+pnr_InO/puce/plots.py               # src/tahx_puce.v (64 plots autour de TAHX_SOC)
+pnr_InO/puce/generer_puce.py        # config_puce_v11h.yaml
+cd pnr_InO/puce && librelane config_puce_v11h.yaml
+```
+
+- **Extraction** : boîtes noires des 8 macros identiques à celles de l'assemblage
+  (ports inchangés : mêmes vues, GDS, `.lib`) ; 4 182 cellules RTL hors macros.
+  Surface (Yosys + ABC, coin lent) : ≈ 21 800 cellules, 0,33 mm², dont 0,165 mm² pour
+  les deux contrôleurs xSPI, 0,033 temporisateur, 0,028 I2C, 0,022 TAP, 0,022 UART.
+  La place libre du cœur (≈ 15 mm²) suffit largement ; placement global libre.
+- **Plots** (`plots.py`, seule source du brochage) : 16 par côté, xSPI A à l'ouest,
+  xSPI B au sud, UART / I2C / JTAG / GPIO4-7 à l'est, CLK, RESET, GPIO0-3 au nord ;
+  5 VDD, 5 VSS, 5 IOVDD, 5 IOVSS ; 16 mA pour xSPI, 30 mA pour I2C, 4 mA ailleurs.
+  `I2C_RAPPEL_o` sans plot (pas de rappel commandable dans les plots d'IHP).
+- **Géométrie** : cœur = puce de l'assemblage (7 079,52 × 4 238,64) décalé de
+  (380,16 ; 380,10) ; **puce 7 840 × 4 999 µm (7,84 × 5,00 mm)**, à confronter à la
+  réponse d'IHP sur la cavité du QFN64 (§ 1). Les marges de 150 µm et le haut de 550 µm
+  de l'assemblage (`--marge`, `--marge-haut`) pourraient se réduire.
+- **Alimentation** : nets VDD / VSS, IOVDD / IOVSS ; grille du PDK, anneau du cœur
+  (2 × 15 µm) relié aux plots, peignes de `pdn_peigne.tcl` (macros VPWR / VGND sur
+  VDD / VSS par `PDN_MACRO_CONNECTIONS`, instances `u_soc.u_tahx_1.*`).
+- **SDC** `tahx_puce.sdc` : `clk` sur `p_clk/p2c`, `tck` (100 ns) asynchrone, E/S xSPI
+  à 30 % depuis `clk_ext` (latence 5 ns), charge 5 pF, entrées asynchrones en faux
+  chemins, JTAG depuis `tck`.
+- **Contrôles** : synthèse Yosys de `tahx_puce` avec les `.lib` des cellules et des plots
+  (64 plots gardés, `check -assert` propre, noms d'instance des macros conformes). Pas
+  de LibreLane ni de STA chez Claude (compilation d'OpenSTA refusée dans cette session).
+- **Premier essai à lancer chez Vincent** : LVS, DRC Magic / KLayout, antennes et
+  `RepairAntennas` sautés (`--verif` les garde). À lire : `PadRing`, lignes `[PEIGNE]`
+  et `check_power_grid`, STA après routage (le tour EXEC → attributs → cache → READY,
+  § 5.2 point 3), `SealRing`, `Density`.
+
+### 5.4 Essais de la puce chez Vincent (19-21 novembre)
+
+Chaque blocage, sa cause et son remède (patchs 0004-0011, § 7) :
+
+| étape | symptôme | cause | remède |
+|---|---|---|---|
+| extraction | 8 macros « DIFFÉRENTE » | texte des boîtes noires comparé, différent selon l'installation | comparaison des ports (nom, sens, largeur) (0004) ; sous bash, pas `nix-shell` (0006, § 0) |
+| GeneratePDN | 16 rails du peigne sans attache | `pdngen` arrête une bande TopMetal1 à son dernier via Metal4, pas au halo ; le décalage du cœur a changé la phase de la grille | fenêtre `PEIGNE_PORTEE_GRILLE` = pas de la grille + 5 µm, une attache par bande (0005) |
+| GeneratePDN | 2 erreurs restantes, canal de 80 µm decode_predict \| decode_queue | VDD n'y a qu'un via : `pdngen` retire le bout de bande | rail sans attache d'un côté = avertissement si l'autre côté en a (0007) |
+| routage global | débordement 25 742, puis 6 943 | périphériques du SoC entassés à la jonction ; puis 204 nets sur 401 de la zone = branche du bus d'issue stack → entier vers arith | obstructions molles (0008) ; `hierarchie_zone.py --nets` ; **arith descendue de 120 µm** (`--decale`, 0009) : **débordement 0** |
+| routage détaillé | 0 violation en ≈ 40 min, puis 35 h de boucle d'antennes (1 317 diodes) et 4 à 9 violations au nord d'entier | `DRT_ANTENNA_REPAIR_ITERS` = 3 : réparation puis routage complet à chaque tour | `--drt-antennes N`, `--diodes` (0010) ; essai en cours avec `--drt-antennes 0` |
+| contrôles | « 2 critical disconnected pins » | `p2c` des plots DQS sans charge (instance critique si aucune sortie reliée) | fil gardé (0011), remplacé par la vraie entrée RWDS (0012, § 5.5) |
+
+Commande de la puce au 21 novembre :
+```
+./extraire_soc.sh            # sous bash
+python3 plots.py
+python3 generer_puce.py --decale ino_exec_arith=0,-120 \
+   --molle 3730,1609,5231,1897 --molle 5055,1897,5231,2369 --drt-antennes 0
+librelane config_puce_v11h.yaml
+```
+
+À retenir :
+- le canal data_cache | arith porte la branche des bus `issue_a/b/c` vers arith en plus
+  du trafic du SoC : voir les nets par blocs (`hierarchie_zone.py --nets`, qui traverse
+  les tampons) avant de jouer sur la densité ;
+- après 0 violation au premier routage, la boucle d'antennes peut coûter des dizaines
+  d'heures : régler les antennes à part (`--avec-antennes --drt-antennes 1` ou
+  `--diodes`), une fois le reste propre ;
+- RSZ-0062 / RSZ-0064 (réparations de timing incomplètes) : à juger sur la STA après
+  routage ; GRT-0183 : relever la ligne du journal s'il revient.
+
+### 5.5 RWDS en entrée : latence variable des PSRAM (21 novembre, patch 0012)
+
+Avant fabrication, pour ne pas restreindre les mémoires branchables sur les ports xSPI
+(PSRAM octales HyperBus / xSPI à latence variable, mise en route du silicium) :
+1. **entrée DQS** : `XA_DQS_i`, `XB_DQS_i` de `TAHX_SOC`, sur le `p2c` des plots DQS
+   bidirectionnels ;
+2. **RWDS échantillonné par le PHY** comme un neuvième bit de DQ (mêmes bascules, même
+   instant SAMPLE 0/1/2) ; sonde au dernier octet d'adresse, valeur trois cycles plus
+   tard, pendant l'attente ;
+3. **latence variable** : `LAT_VAR` (CFG bit 7, IND_CMD bit 28) ; RWDS = 1 pendant la
+   commande double l'attente, en lecture et en écriture ; LATENCE ≥ 2 exigée ;
+4. **état** : ETAT bit 3 = RWDS lu à la dernière commande (même sans LAT_VAR), bit 4 =
+   niveau de RWDS resynchronisé.
+
+Coût : ≈ 110 cellules (4 292 cellules RTL hors macros, contre 4 182). Bancs :
+`S2_XSPI` scénario 10 (163 vérifications ; modèle `MEMOIRE_XSPI_OCTALE` avec RWDS
+bidirectionnel, `RWDS_CA_G`, `LAT_FIXE_G`, `COLLISION_i`), `S13_TAHX_SOC` (115, ports A
+et B variés séparément) ; 8 fautes injectées, toutes vues ; suite complète 60 tests OK,
+cycles des B_* inchangés. **Carte** : tirage au niveau bas sur DQS (une flash ne le
+pilote pas). Non fait : capture des données sur DQS (seulement utile à SCLK = CLK).
+
+Reste pour achever la puce : relancer la puce avec 0012 (extraction sous bash, plots,
+config, LibreLane) ; STA après routage ; antennes ; budget d'E/S xSPI (horloge générée
+sur SCLK, temps des mémoires, plots) ; délai de garde xSPI ; cellules BSR et BSDL
+(liste des plots : `plots.py --md`) ; `RESUME_PC_i` sur 32 bits ; signoff complet (DRC,
+LVS).
+
 ## 6. Plus tard : au-delà de 36 MHz (option 2)
 
 Couper par des registres : donnée chargée (entier ou sortie de data_cache, +1 cycle de
@@ -296,6 +403,18 @@ relances de l'option A (§ 4).
 0001 RTL d'exec_entier sans reset combinatoire ; 0002 `tahx_1.sdc`, `generer_config.py
 --sdc` / `--periode 27.5` ; 0003 extraction de `ino_exec_entier.v`, correction
 d'`extraire_units.sh` ; 0004 `pnr_InO/outils/comparer_lib.py` ; 0005 cette passation.
+
+Série du 18 novembre au soir (sur `43bef65`, `RTL_SoC_complet`) : 0001 `extraire_soc.sh`
+et `src/tahx_soc_sommet.v` ; 0002 `plots.py`, `generer_puce.py`, `tahx_puce.sdc`,
+`ip/bondpad_70x70`, `LISEZMOI.md` (`git apply` : patch binaire pour le GDS du plot de
+soudure) ; 0003 cette passation.
+
+Série du 19-21 novembre (suite de la précédente) : 0004 `extraire_soc.sh` compare les
+ports ; 0005 `pdn_peigne.tcl`, fenêtre `PEIGNE_PORTEE_GRILLE` ; 0006 diagnostic
+`x[champ]` ; 0007 rail sans attache d'un côté = avertissement ; 0008
+`hierarchie_zone.py`, `--molle`, `--densite`, `--padding` ; 0009 `--nets`, `--decale` ;
+0010 `--drt-antennes`, `--diodes` ; 0011 fil gardé sur `p2c` des DQS ; 0012 RWDS en
+entrée, latence variable ; 0013 cette passation.
 
 ## 8. Outils
 
@@ -314,6 +433,10 @@ d'`extraire_units.sh` ; 0004 `pnr_InO/outils/comparer_lib.py` ; 0005 cette passa
 | `pnr_InO/assemblage/generer_config.py` | `--lef vues`, GDS de `PROVENANCE_VUES.txt`, `--sans ETAPE`, `--sdc`, `--periode` ; `--avec-alim` : `--obs peigne` et `PDN_CFG: pdn_peigne.tcl` (§ 4) |
 | `pnr_InO/assemblage/pdn_peigne.tcl` | grille du PDK + peignes de raccord des macros par les bords (option B, § 4) |
 | `pnr_InO/outils/essai_peigne/` | essai du peigne sans LibreLane (`PDK_ROOT=... ./lancer.sh`) |
+| `pnr_InO/puce/extraire_soc.sh` | sommet `TAHX_SOC` hors macros, contrôle des boîtes noires (§ 5.3) |
+| `pnr_InO/puce/plots.py [--md]` | brochage, `src/tahx_puce.v` (§ 5.3) |
+| `pnr_InO/puce/generer_puce.py` | configuration de la puce, flux Chip : `--anneau`, `--marge`, `--verif`, `--avec-antennes`, `--molle x1,y1,x2,y2`, `--decale M=dx,dy`, `--densite`, `--padding`, `--drt-antennes N`, `--diodes` |
+| `pnr_InO/outils/hierarchie_zone.py -- odb [--zone x1,y1,x2,y2] [--nets]` (OpenROAD) | marqueurs et surface par bloc RTL dans une zone ; `--nets` : nets par extrémités réelles (tampons traversés) |
 
 ## 9. À retenir du flux LibreLane
 
@@ -322,6 +445,10 @@ d'`extraire_units.sh` ; 0004 `pnr_InO/outils/comparer_lib.py` ; 0005 cette passa
 - `metrics.json` intermédiaires : seul le coin rapide y est recalculé ; `STAPostPNR` fait
   foi. Un `summary.rpt` de macro mesure les écarts aux budgets du SDC de la macro.
 - Assemblage : `--sans OpenROAD.RepairAntennas` (GRT-0183) ; GDS réels exigés.
+- `Checker.DisconnectedPins` : une instance est critique si aucune de ses sorties n'est
+  reliée (un `p2c` de plot inutilisé suffit à arrêter le flux).
+- `DRT_ANTENNA_REPAIR_ITERS` (3 par défaut) relance un routage détaillé complet à
+  chaque tour.
 - Ne pas reprendre (`--from`) un run d'un dossier de macro renommé (chemins absolus).
 - Marge de hold après le routage global : 0,05 (0,2 seulement pour data_cache).
 - Avant de changer les vues d'une macro : étiquette git, puis `vues_macros.sh`,

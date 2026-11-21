@@ -15,8 +15,8 @@ Les bancs sont dans `tests_InO/` (même lanceur, `sources` en `../vhdl_SoC/...`)
 | `S0_SOC_TYPES.vhd` | `SOC_TYPES` : carte d'adresses, `SOC_DECODE`, types des ports | fait |
 | `S1_SOC_MATRICE.vhd` | `SOC_MATRICE` : matrice 2 × 2 (I, D → xSPI A, B) | fait, banc `S1_SOC_MATRICE` (60 vérifications) |
 | `S2_XSPI_CONTROLLER.vhd` | `XSPI_CONTROLLER` : automate xSPI, ligne de 32 octets, registres | fait (1re version), banc `S2_XSPI` |
-| `S3_XSPI_PHY.vhd` | `XSPI_PHY` : SCLK = CLK / 2, DQ en DTR, échantillonnage par CLK, CS# ; SPI 1S | fait, banc `S2_XSPI` |
-| `S4_XSPI_PORT.vhd` | `XSPI_PORT` : contrôleur + PHY, un port | fait, banc `S2_XSPI` (136 vérifications) |
+| `S3_XSPI_PHY.vhd` | `XSPI_PHY` : SCLK = CLK / 2, DQ en DTR, échantillonnage par CLK, CS# ; SPI 1S ; RWDS lu comme un 9e bit de DQ | fait, banc `S2_XSPI` |
+| `S4_XSPI_PORT.vhd` | `XSPI_PORT` : contrôleur + PHY, un port | fait, banc `S2_XSPI` (163 vérifications) |
 | `tests/commun/MEMOIRE_XSPI_OCTALE.vhd` | modèle de flash (SPI 1S / octal DTR, identifiant, état, WREN, CR2, effacement, programmation) et de PSRAM octale, aller-retour réglable | fait |
 | `vhdl_InO/V1_INO_ATTRIBUTS.vhd` | `INO_ATTRIBUTS` : attributs mémoire, port `R_*`, accès du débogueur, devant le port EXEC du cache de données (dans `TAHX_1`) | fait, banc `M4_INO_ATTRIBUTS` (156 vérifications) |
 | `S5_UART.vhd` | `UART` : 8N1, diviseur 16 bits, FIFO de 8 octets, boucle interne | fait, banc `S5_UART` (51 vérifications) |
@@ -27,7 +27,7 @@ Les bancs sont dans `tests_InO/` (même lanceur, `sources` en `../vhdl_SoC/...`)
 | `S10_SOC_REGISTRES.vhd` | `SOC_REGISTRES` : décodeur du port `R_*` vers le bus de registres (un `SEL` par bloc) | fait, banc `S10_REGISTRES` |
 | `S11_TEMPORISATEUR.vhd` | `TEMPORISATEUR` : compteur de 64 bits, prédiviseur, deux comparateurs | fait, banc `S10_REGISTRES` |
 | `S12_SYSTEME.vhd` | `SYSTEME` : identifiant, démarrage (`MEM_RESET#`, `BOOT_SEL`, `CORE_HOLD`), `NULL_GUARD`, masque des IRQ, invalidation du cache d'instructions, GPIO, état du cœur | fait, banc `S10_REGISTRES` (172 vérifications avec les deux précédents) |
-| `S13_TAHX_SOC.vhd` | `TAHX_SOC` : sommet, toutes les pièces reliées, plots en triplets | fait, banc d'intégration `S13_TAHX_SOC` (103 vérifications) |
+| `S13_TAHX_SOC.vhd` | `TAHX_SOC` : sommet, toutes les pièces reliées, plots en triplets | fait, banc d'intégration `S13_TAHX_SOC` (115 vérifications) |
 | BSR (cellules de plots), BSDL | | à faire, avec la liste des plots |
 
 ## Bus de registres des périphériques
@@ -224,9 +224,9 @@ Registres (`REG_ADDR` : mot de 32 bits) :
 | | registre | champs |
 |---|---|---|
 | 0 | CTRL | 3..0 DIV (SPI 1S : SCLK = CLK / (2 (DIV + 1))), 5..4 SAMPLE |
-| 1, 2 | CFG_CS0, CFG_CS1 | 0 MODE_8D, 6..1 LATENCE (cycles de SCLK), 15..8 CMD_LECTURE, 23..16 CMD_ECRITURE, 25..24 TYPE (00 absente, 01 flash, 10 PSRAM), 30..26 SIZE (log2), 31 CMD_INV |
-| 3 | ETAT (lecture) | 0 port occupé, 1 transaction indirecte demandée ou en cours (jusqu'à la remontée de CS#), 2 dernier GO refusé |
-| 4 | IND_CMD | 7..0 CODE, 8 CS, 9 MODE_8D, 12..10 NADR (0 à 4 octets d'adresse), 18..13 ATTENTE (octal : cycles de SCLK ; SPI : octets), 19 ECRITURE, 25..20 NDATA (0 à 32), 26 INV, 27 RWDS, 31 GO |
+| 1, 2 | CFG_CS0, CFG_CS1 | 0 MODE_8D, 6..1 LATENCE (cycles de SCLK), 7 LAT_VAR (octal : RWDS à 1 pendant l'adresse double l'attente), 15..8 CMD_LECTURE, 23..16 CMD_ECRITURE, 25..24 TYPE (00 absente, 01 flash, 10 PSRAM), 30..26 SIZE (log2), 31 CMD_INV |
+| 3 | ETAT (lecture) | 0 port occupé, 1 transaction indirecte demandée ou en cours (jusqu'à la remontée de CS#), 2 dernier GO refusé, 3 RWDS lu au dernier octet d'adresse de la dernière transaction octale, 4 niveau de RWDS (resynchronisé) |
+| 4 | IND_CMD | 7..0 CODE, 8 CS, 9 MODE_8D, 12..10 NADR (0 à 4 octets d'adresse), 18..13 ATTENTE (octal : cycles de SCLK ; SPI : octets), 19 ECRITURE, 25..20 NDATA (0 à 32), 26 INV, 27 RWDS, 28 LAT_VAR, 31 GO |
 | 5 | IND_ADR | adresse (ses NADR octets de poids faible, fort d'abord) |
 | 8..15 | IND_DONNEES | tampon de 32 octets (octet 0 dans les bits 7..0 de IND_DONNEES0) |
 
@@ -264,8 +264,26 @@ ligne, 256 pour le tampon indirect, 64 de configuration, 63 de commande indirect
 multiplexeurs (choix d'un octet parmi 32 dans les deux tampons, lecture des 16
 registres) : piste d'économie, des tampons en registres à décalage.
 
-A venir : délai de garde, MEM_RESET#, latence variable des PSRAM (RWDS haut pendant la
-commande), adresse en mots de 16 bits de certaines PSRAM, mot critique en premier.
+**Latence variable des PSRAM (21 novembre).** Une PSRAM qui se rafraîchit pendant un
+accès met RWDS à 1 pendant la commande et l'adresse : la latence est alors doublée. Le
+plot DQS est bidirectionnel ; son entrée (`XA_DQS_i`, `XB_DQS_i` de `TAHX_SOC`) est
+échantillonnée par le PHY comme un neuvième bit de DQ, mêmes bascules et même instant
+(SAMPLE). En octal, le contrôleur lit RWDS au dernier octet d'adresse ; la valeur
+revient trois cycles plus tard, pendant l'attente. Avec LAT_VAR (CFG bit 7, IND_CMD bit
+28) et RWDS = 1, l'attente est doublée, en lecture comme en écriture ; il faut pour
+cela LATENCE ≥ 2 (en dessous, le doublement n'est pas appliqué). Sans LAT_VAR : PSRAM
+configurée en latence fixe et LATENCE = sa latence doublée. ETAT bit 3 garde la valeur
+lue, même sans LAT_VAR, et ETAT bit 4 donne le niveau de RWDS (mise en route du premier
+silicium : mémoire présente, mode de latence). Une PSRAM en latence fixe met RWDS à 1 à
+chaque accès : avec LAT_VAR, l'attente est toujours doublée, ce qui revient au même. Le
+banc `S2_XSPI` (scénario 10, modèle `MEMOIRE_XSPI_OCTALE` avec `RWDS_CA_G` et
+`COLLISION_i`) vérifie : lecture fausse sans LAT_VAR en cas de collision, juste avec
+(attente + 2 × 6 cycles), écriture avec collision relue sans, aller-retour 30 ns avec
+SAMPLE = 2, mode indirect, niveau de RWDS ; chaque vérification nouvelle est éprouvée
+par une faute injectée (6 fautes, toutes vues).
+
+A venir : délai de garde, adresse en mots de 16 bits de certaines PSRAM, mot critique en
+premier, capture sur DQS (SCLK = CLK).
 
 ## Décision prise (18 novembre) : horloge du PHY xSPI
 

@@ -41,12 +41,14 @@ entity XSPI_PORT is
       DQ_OE_o       : out std_logic_vector( 7 downto 0 );
       DQ_i          : in  std_logic_vector( 7 downto 0 );
       RWDS_o        : out std_logic;
-      RWDS_OE_o     : out std_logic
+      RWDS_OE_o     : out std_logic;
+      RWDS_i        : in  std_logic := '0'
    );
 end entity XSPI_PORT;
 
 architecture STRUCTURE of XSPI_PORT is
    signal mode_8d, cs_sel, s_valid, s_mask, s_rwds, s_last, s_take, rx_valid, busy : std_logic;
+   signal s_probe, pr_valid, pr_rwds, rwds_lvl : std_logic;
    signal div  : unsigned( 3 downto 0 );
    signal smp  : unsigned( 1 downto 0 );
    signal kind : std_logic_vector( 1 downto 0 );
@@ -65,7 +67,9 @@ begin
          MODE_8D_o => mode_8d, DIV_o => div, SAMPLE_o => smp, CS_SEL_o => cs_sel,
          SLOT_VALID_o => s_valid, SLOT_KIND_o => kind, SLOT_BYTE_o => byte,
          SLOT_MASK_o => s_mask, SLOT_RWDS_o => s_rwds, SLOT_LAST_o => s_last,
-         SLOT_TAKE_i => s_take, RX_VALID_i => rx_valid, RX_BYTE_i => rx_byte, PHY_BUSY_i => busy );
+         SLOT_PROBE_o => s_probe,
+         SLOT_TAKE_i => s_take, RX_VALID_i => rx_valid, RX_BYTE_i => rx_byte, PHY_BUSY_i => busy,
+         PROBE_VALID_i => pr_valid, PROBE_RWDS_i => pr_rwds, RWDS_LEVEL_i => rwds_lvl );
 
    PHY : entity work.XSPI_PHY
       port map (
@@ -73,8 +77,10 @@ begin
          MODE_8D_i => mode_8d, DIV_i => div, SAMPLE_i => smp,
          CS_SEL_i => cs_sel, SLOT_VALID_i => s_valid, SLOT_KIND_i => kind, SLOT_BYTE_i => byte,
          SLOT_MASK_i => s_mask, SLOT_RWDS_i => s_rwds, SLOT_LAST_i => s_last,
+         SLOT_PROBE_i => s_probe,
          SLOT_TAKE_o => s_take, RX_VALID_o => rx_valid, RX_BYTE_o => rx_byte, BUSY_o => busy,
+         PROBE_VALID_o => pr_valid, PROBE_RWDS_o => pr_rwds, RWDS_LEVEL_o => rwds_lvl,
          SCLK_o => SCLK_o, CS_N_o => CS_N_o, DQ_o => DQ_o, DQ_OE_o => DQ_OE_o, DQ_i => DQ_i,
-         RWDS_o => RWDS_o, RWDS_OE_o => RWDS_OE_o );
+         RWDS_o => RWDS_o, RWDS_OE_o => RWDS_OE_o, RWDS_i => RWDS_i );
 
 end architecture STRUCTURE;

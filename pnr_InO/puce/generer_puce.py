@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 VINCENT MORIN, UBO
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Configuration LibreLane de la puce TAHX : TAHX_SOC (8 macros + logique du SoC) dans
+sa couronne de plots, flux Chip de LibreLane 3.
+
+Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 27.5] [--anneau 380]
+                                     [--marge 150] [--marge-haut M] [--lef vues]
+                                     [--gds auto|vues|fantome] [--sans ETAPE ...]
+                                     [--avec-antennes] [--verif] [--densite 60]
+                                     [--padding 0] [--molle x1,y1,x2,y2 ...]
+                                     [--decale MACRO=dx,dy ...] [--drt-antennes 3]
+                                     [--diodes]
+Ecrit pnr_InO/puce/config_puce_<plan>.yaml (plan v11h par defaut). Avant :
+  pnr_InO/puce/extraire_soc.sh     # src/tahx_soc_sommet.v (TAHX_SOC hors macros)
+  pnr_InO/puce/plots.py            # src/tahx_puce.v (plots), listes PAD_*
+Puis : cd pnr_InO/puce && librelane config_puce_v11h.yaml
+
+Geometrie :
+  - coeur (CORE_AREA) : la puce de l'assemblage, telle que generer_config.py la calcule
+    (boite des macros du plan, marges --marge, --marge-haut), decalee de --anneau um
+    (arrondi a 0,48 en x et 0,42 en y : les macros restent sur les pistes) ;
+  - DIE_AREA : coeur + anneau de chaque cote, arrondi au micron et ajuste pour que
+    pad_cfg.tcl de LibreLane tombe juste (reste de chaque cote multiple du site de
+    plot de 1 um) ;
+  - anneau : PAD_EDGE_SPACING (140 um, PDK, anneau de garde), plots 180 um, puis
+    l'anneau d'alimentation du coeur (PDN_CORE_RING, 2 x (15 + 5) um) et ~20 um ;
+  - plots : COTES de plots.py, repartis a pas constant par LibreLane, plots de soudure
+    bondpad_70x70_5L du gabarit d'IHP (ip/bondpad_70x70, Apache-2.0).
+Alimentation : nets VDD / VSS (coeur), IOVDD / IOVSS (plots) ; grille du PDK, anneau du
+  coeur relie aux plots VDD / VSS (PDN_CORE_RING_CONNECT_TO_PADS), peignes de
+  assemblage/pdn_peigne.tcl pour les macros (VPWR / VGND des macros sur VDD / VSS,
+  PDN_MACRO_CONNECTIONS), OBS peigne des LEF (generer_config.py).
+Macros : memes vues, GDS et .lib que l'assemblage (generer_config.py), instances
+  u_soc.u_tahx_1.<...>.
+Antennes (21 novembre, RUN_2026-11-19_11-35-08) : le premier routage detaille finit a 0
+  violation en 5 iterations (40 min) ; puis la boucle d'antennes de LibreLane
+  (DRT_ANTENNA_REPAIR_ITERS, 3 par defaut) insere 1 317 diodes apres coup
+  (repair_antennas -allow_congestion) et RELANCE tout le routage : 35 h et 4 violations
+  restantes, au pied des broches d'emission d'entier, puis un deuxieme tour (144
+  diodes). Corriger les antennes AVANT le routage detaille (--avec-antennes, ou
+  --diodes) et limiter --drt-antennes ; --drt-antennes 0 donne en 40 min une puce
+  routee sans DRC pour lire la STA, antennes non corrigees.
+Etapes sautees : celles de l'assemblage (sans LVS, sans DRC Magic / KLayout pour un
+  premier essai ; --verif les garde), OpenROAD.RepairAntennas (GRT-0183, comme
+  l'assemblage ; --avec-antennes le garde), Checker.IllegalOverlap (gabarit d'IHP).
+"""
+import argparse
+import math
+import os
+import sys
+
+ICI = os.path.dirname(os.path.abspath(__file__))
+ASSEMBLAGE = os.path.join(ICI, "..", "assemblage")
+sys.path.insert(0, ASSEMBLAGE)
+sys.path.insert(0, ICI)
+import generer_config as G          # noqa: E402  (assemblage : vues, OBS, GDS)
+import plots as P                   # noqa: E402
+
+C = G.C
+PREFIXE_INST = "u_soc.u_tahx_1."
+BORD = 140.0          # PAD_EDGE_SPACING du PDK
+COIN = 180.0          # sg13cmos5l_Corner
+PLOT_L, SITE = 80.0, 1.0
+BONDPAD = "bondpad_70x70_5L"
+
+
+def cote_ok(longueur, n):
+    """Reproduit pad_cfg.tcl : True si le reste de chaque bout est un multiple du site."""
+    side = longueur - 2 * BORD - 2 * COIN
+    fill = side - n * PLOT_L
+    if fill < 0:
+        return False
+    sp = round(math.floor(fill / (n + 1) / SITE) * SITE * 1000) / 1000
+    space_side = round((fill - sp * (n - 1)) / 2 * 1000) / 1000
+    return space_side == round(math.floor(space_side / SITE) * SITE * 1000) / 1000
+
+
+def dimension(minimum, cotes):
+    """Plus petite longueur entiere >= minimum qui convient a chaque cote (nombres de plots)."""
+    v = math.ceil(minimum)
+    while not all(cote_ok(v, n) for n in cotes):
+        v += 1
+    return v
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("plan", nargs="?", default="v11h")
+    ap.add_argument("--periode", type=float, default=27.5)
+    ap.add_argument("--anneau", type=float, default=380.0,
+                    help="um du bord de la puce au coeur, de chaque cote")
+    ap.add_argument("--marge", type=float, default=150.0)
+    ap.add_argument("--marge-haut", type=float, default=None)
+    ap.add_argument("--lef", default="vues")
+    ap.add_argument("--gds", default="auto", choices=["auto", "fantome", "vues"])
+    ap.add_argument("--sans", action="append", default=[], metavar="ETAPE")
+    ap.add_argument("--avec-antennes", action="store_true",
+                    help="garder OpenROAD.RepairAntennas (saute par defaut, GRT-0183)")
+    ap.add_argument("--densite", type=int, default=60,
+                    help="PL_TARGET_DENSITY_PCT (densite locale maximale du placement global)")
+    ap.add_argument("--padding", type=int, default=0,
+                    help="GPL_CELL_PADDING et DPL_CELL_PADDING (sites de 0,48 um de chaque cote)")
+    ap.add_argument("--molle", action="append", default=[], metavar="x1,y1,x2,y2",
+                    help="zone ou le placement global ne met pas de cellules (PL_SOFT_OBSTRUCTIONS, "
+                         "um) ; les tampons des reparations peuvent y aller")
+    ap.add_argument("--decale", action="append", default=[], metavar="MACRO=dx,dy",
+                    help="deplace une macro du plan (um, arrondi a 0,48 / 0,42), ex. "
+                         "ino_exec_arith=0,-120 ; verifie halos et coeur")
+    ap.add_argument("--drt-antennes", type=int, default=3, metavar="N",
+                    help="DRT_ANTENNA_REPAIR_ITERS : tours de reparation d'antennes apres le routage "
+                         "detaille (chacun insere des diodes puis RELANCE tout le routage detaille) ; "
+                         "0 : aucun")
+    ap.add_argument("--diodes", action="store_true",
+                    help="RUN_HEURISTIC_DIODE_INSERTION : diodes placees avant le routage "
+                         "(Odb.HeuristicDiodeInsertion)")
+    ap.add_argument("--verif", action="store_true",
+                    help="garder DRC KLayout / Magic, LVS (sautes par defaut au premier essai)")
+    a = ap.parse_args()
+
+    for f in ("tahx_puce.v", "tahx_soc_sommet.v"):
+        if not os.path.isfile(os.path.join(ICI, "src", f)):
+            sys.exit(f"src/{f} absent : lancer extraire_soc.sh et plots.py")
+
+    # coeur : la puce de l'assemblage (meme calcul que generer_config.py)
+    plan = C.PLANS[a.plan]
+    vlef = C.version_lef(a.plan, a.lef)
+    tailles = {m: C.lire_lef(C.lef_macro(m, vlef))[:2] for m in plan["R"]}
+    X0 = min(x for x, y in plan["R"].values())
+    Y0 = min(y for x, y in plan["R"].values())
+    W = max(x + tailles[m][0] for m, (x, y) in plan["R"].items()) - X0
+    H = max(y + tailles[m][1] for m, (x, y) in plan["R"].items()) - Y0
+    MX, MY = G.grille(a.marge, G.PAS), G.grille(a.marge, G.PAS_Y)
+    MH = a.marge_haut if a.marge_haut is not None else plan.get("MARGE_HAUT", a.marge)
+    MH = G.grille(MH, G.PAS_Y)
+    CW, CH = G.grille(W + 2 * MX, G.PAS), G.grille(H + MY + MH, G.PAS_Y)
+    OX, OY = G.grille(a.anneau, G.PAS), G.grille(a.anneau, G.PAS_Y)
+    n = {c: len(v) for c, v in P.COTES.items()}
+    DW = dimension(OX + CW + a.anneau, (n["SOUTH"], n["NORTH"]))
+    DH = dimension(OY + CH + a.anneau, (n["EAST"], n["WEST"]))
+    for c, nb in n.items():
+        if nb * PLOT_L > (DW if c in ("SOUTH", "NORTH") else DH) - 2 * (BORD + COIN):
+            sys.exit(f"trop de plots au cote {c}")
+
+    decale = {}
+    for d in a.decale:
+        m, _, v = d.partition("=")
+        if m not in plan["R"]:
+            sys.exit(f"--decale {d} : macro inconnue ({', '.join(plan['R'])})")
+        dx, dy = (float(t) for t in v.split(","))
+        decale[m] = (G.grille(dx, G.PAS), G.grille(dy, G.PAS_Y))
+
+    def position(m):
+        x, y = plan["R"][m]
+        dx, dy = decale.get(m, (0.0, 0.0))
+        return (round(OX + MX + x - X0 + dx, 2),
+                round(OY + MY + (H - (y - Y0 + tailles[m][1])) + dy, 2))
+
+    # macros deplacees : dans le coeur, sans chevauchement des halos (10 um)
+    boites = {m: (position(m)[0], position(m)[1], position(m)[0] + tailles[m][0],
+                  position(m)[1] + tailles[m][1]) for m in plan["R"]}
+    for m in decale:
+        x1, y1, x2, y2 = boites[m]
+        if x1 < OX + 10 or y1 < OY + 10 or x2 > OX + CW - 10 or y2 > OY + CH - 10:
+            sys.exit(f"--decale : {m} sort du coeur ({x1}, {y1}, {x2}, {y2})")
+        for autre, (a1, b1, a2, b2) in boites.items():
+            if autre != m and x1 < a2 + 20 and a1 < x2 + 20 and y1 < b2 + 20 and b1 < y2 + 20:
+                sys.exit(f"--decale : {m} trop pres de {autre} (halos de 10 um)")
+
+    hors = [m for m in plan["R"]
+            if not (G.sur_grille(position(m)[0], G.PAS) and G.sur_grille(position(m)[1], G.PAS_Y))]
+    sans = list(a.sans)
+    if not a.avec_antennes and "OpenROAD.RepairAntennas" not in sans:
+        sans.append("OpenROAD.RepairAntennas")
+
+    L = []
+    w = L.append
+    w("# Puce TAHX (TAHX_SOC dans sa couronne de plots) : genere par pnr_InO/puce/generer_puce.py,")
+    w(f"# plan '{a.plan}'. Ne pas modifier a la main.")
+    w("meta:\n  version: 2\n  flow: Chip\n  substituting_steps:")
+    etapes = ["Magic.SpiceExtraction", "Checker.IllegalOverlap", "Netgen.LVS", "Checker.LVS",
+              "KLayout.Antenna", "Checker.KLayoutAntenna"]
+    if a.verif:
+        etapes = ["Checker.IllegalOverlap", "KLayout.Antenna", "Checker.KLayoutAntenna"]
+    for s in etapes + [x for x in sans if x not in etapes]:
+        w(f"    {s}: null")
+    w("PDK: ihp-sg13cmos5l")
+    w("DESIGN_NAME: tahx_puce")
+    w("VERILOG_FILES:\n  - dir::src/tahx_puce.v\n  - dir::src/tahx_soc_sommet.v")
+    w("PRIMARY_GDSII_STREAMOUT_TOOL: klayout")
+    w(f"CLOCK_PORT: CLK\nCLOCK_NET: p_clk/p2c\nCLOCK_PERIOD: {a.periode:g}")
+    w("PNR_SDC_FILE: dir::tahx_puce.sdc\nSIGNOFF_SDC_FILE: dir::tahx_puce.sdc\n"
+      "FALLBACK_SDC: dir::tahx_puce.sdc")
+    w("SYNTH_STRATEGY: \"DELAY 1\"\nSYNTH_CORNER: nom_slow_1p08V_125C")
+    w("PNR_CORNERS: [nom_slow_1p08V_125C, nom_fast_1p32V_m40C]")
+    w(f"PL_TIMING_DRIVEN: true\nPL_ROUTABILITY_DRIVEN: true\nPL_TARGET_DENSITY_PCT: {a.densite}")
+    if a.padding:
+        w(f"GPL_CELL_PADDING: {a.padding}\nDPL_CELL_PADDING: {a.padding}")
+    if a.molle:
+        w("PL_SOFT_OBSTRUCTIONS:")
+        for z in a.molle:
+            v = [float(t) for t in z.split(",")]
+            if len(v) != 4 or v[0] >= v[2] or v[1] >= v[3]:
+                sys.exit(f"--molle {z} : x1,y1,x2,y2 attendus")
+            w(f"  - [{v[0]:g}, {v[1]:g}, {v[2]:g}, {v[3]:g}]")
+    w("GRT_ALLOW_CONGESTION: true")
+    w("LAYERS_RC:\n  \"*\":\n"
+      "    Metal1: { res: 8.54576E-03, cap: 1.0E-10 }\n"
+      "    Metal2: { res: 2.53519E-03, cap: 1.69121E-04 }\n"
+      "    Metal3: { res: 1.54329E-03, cap: 1.82832E-04 }\n"
+      "    Metal4: { res: 6.31424E-04, cap: 1.66454E-04 }")
+    w("DESIGN_REPAIR_MAX_WIRE_LENGTH: 500\nGRT_DESIGN_REPAIR_MAX_WIRE_LENGTH: 500")
+    w("DESIGN_REPAIR_MAX_SLEW_PCT: 25\nGRT_DESIGN_REPAIR_MAX_SLEW_PCT: 25")
+    w("CTS_CLK_MAX_WIRE_LENGTH: 300\nCTS_DISTANCE_BETWEEN_BUFFERS: 300")
+    w("DIODE_CELL: sg13cmos5l_antennanp/A")
+    w(f"DRT_ANTENNA_REPAIR_ITERS: {a.drt_antennes}")
+    if a.diodes:
+        w("RUN_HEURISTIC_DIODE_INSERTION: true")
+    w(f"# coeur = puce de l'assemblage ({CW} x {CH}, marges {MX} / {MY} / haut {MH}), "
+      f"decale de ({OX}, {OY})")
+    w(f"FP_SIZING: absolute\nDIE_AREA: [0, 0, {DW}, {DH}]")
+    w(f"CORE_AREA: [{OX}, {OY}, {round(OX + CW, 2)}, {round(OY + CH, 2)}]")
+    w("FP_MACRO_HORIZONTAL_HALO: 10\nFP_MACRO_VERTICAL_HALO: 10")
+    w("# plots (pnr_InO/puce/plots.py) : ordre de place_pad, gauche -> droite (S, N), "
+      "bas -> haut (E, O)")
+    for cle, insts in P.pad_lists().items():
+        w(f"{cle}:")
+        for i in insts:
+            w(f"  - {i}")
+    w(f"PAD_BONDPAD_NAME: {BONDPAD}")
+    w(f"EXTRA_LEFS:\n  - dir::ip/bondpad_70x70/lef/{BONDPAD}.lef")
+    w(f"EXTRA_GDS:\n  - dir::ip/bondpad_70x70/gds/{BONDPAD}.gds")
+    w(f"IGNORE_DISCONNECTED_MODULES:\n  - {BONDPAD}")
+    w("# plusieurs plots par domaine d'alimentation")
+    w("MAGIC_EXT_UNIQUE: notopports")
+    w("VDD_NETS: [VDD]\nGND_NETS: [VSS]")
+    w("# grille du PDK + anneau du coeur relie aux plots + peignes des macros (assemblage)")
+    w("PDN_CFG: dir::../assemblage/pdn_peigne.tcl\nPDN_HORIZONTAL_HALO: 10\nPDN_VERTICAL_HALO: 10")
+    w("PDN_CORE_RING: true\nPDN_CORE_RING_CONNECT_TO_PADS: true\nPDN_ENABLE_PINS: false")
+    w("# 30 um au plus sans fentes (gabarit d'IHP)")
+    w("PDN_CORE_RING_VWIDTH: 15\nPDN_CORE_RING_HWIDTH: 15\n"
+      "PDN_CORE_RING_VSPACING: 5\nPDN_CORE_RING_HSPACING: 5")
+    w("PDN_MACRO_CONNECTIONS:")
+    for m in plan["R"]:
+        w(f"  - \"{PREFIXE_INST}{G.INST[m]} VDD VSS VPWR VGND\"")
+    w("MACROS:")
+    origines = {}
+    for m in plan["R"]:
+        d = C.DOSSIER.get(m, m)
+        gds, origines[m] = G.gds_macro(m, d, vlef, a.gds)
+        if gds.startswith("dir::"):        # chemins relatifs au dossier de l'assemblage
+            gds = "dir::" + os.path.normpath(os.path.join("../assemblage", gds[len("dir::"):]))
+        lef = C.lef_macro(m, vlef)
+        chemin, nc = G.lef_obs_peigne(m, lef)
+        lx, ly = position(m)
+        w(f"  {m}:")
+        w(f"    lef:          # OBS peigne ({nc} couloirs TopMetal1)\n"
+          f"      - dir::../assemblage/{chemin}")
+        w(f"    gds:          # {origines[m]}\n      - {gds}")
+        w(f"    vh:\n      - dir::../assemblage/src/bb/{m}.v")
+        w("    lib:")
+        for coin, nom in (("slow", "nom_slow_1p08V_125C"), ("typ", "nom_typ_1p20V_25C"),
+                          ("fast", "nom_fast_1p32V_m40C")):
+            w(f"      \"*_{coin}_*\":\n        - dir::../macros/{d}/vues/lib/{nom}.lib")
+        w("    instances:")
+        w(f"      \"{PREFIXE_INST}{G.INST[m]}\":\n        location: [{lx}, {ly}]\n        orientation: N")
+    if not a.verif:
+        w("RUN_LVS: false\nRUN_KLAYOUT_DRC: false\nRUN_MAGIC_STREAMOUT: false")
+        w("RUN_MAGIC_DRC: false\nRUN_KLAYOUT_XOR: false")
+    w("RUN_MAGIC_WRITE_LEF: false")
+
+    sortie = os.path.join(ICI, f"config_puce_{a.plan}.yaml")
+    open(sortie, "w").write("\n".join(L) + "\n")
+    print(f"{sortie} : puce {DW} x {DH} um ({DW / 1000:.2f} x {DH / 1000:.2f} mm), "
+          f"coeur [{OX}, {OY}] + {CW} x {CH}, periode {a.periode:g} ns")
+    print(f"   antennes : RepairAntennas {'oui' if a.avec_antennes else 'non'}, diodes heuristiques "
+          f"{'oui' if a.diodes else 'non'}, tours apres DRT {a.drt_antennes}")
+    print(f"   placement : densite {a.densite} %, padding {a.padding}, zones molles {len(a.molle)}"
+          + (" ; deplacees : " + ", ".join(f"{m} {d}" for m, d in decale.items()) if decale else ""))
+    print(f"   plots : " + ", ".join(f"{c} {nb}" for c, nb in n.items())
+          + f" ; sautees : {', '.join(etapes + sans)}")
+    for m in plan["R"]:
+        print(f"   {PREFIXE_INST + G.INST[m]:42s} {str(list(position(m))):22s} GDS : {origines[m]}")
+    for m in hors:
+        print(f"   ATTENTION, hors des pistes : {m} {position(m)}")
+
+
+if __name__ == "__main__":
+    main()

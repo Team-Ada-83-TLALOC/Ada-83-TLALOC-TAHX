@@ -28,24 +28,36 @@ use work.SOC_TYPES.all;
         --            (4 octets), attente (2 x LATENCE creneaux : LATENCE cycles de SCLK),
         --            donnees (32 creneaux) ; en ecriture, RWDS pilote a 0 (masque) sur les
         --            octets de donnees.
+        -- Latence variable des PSRAM (21 novembre) : en octal, RWDS est lu au dernier octet
+        -- d'adresse (XSPI_PHY, SLOT_PROBE). Si LAT_VAR (CFG bit 7, IND_CMD bit 28) et RWDS
+        -- = 1 (rafraichissement en cours, ou PSRAM en latence fixe), l'attente est doublee
+        -- (2 x ATTENTE cycles de SCLK). La valeur lue est gardee dans ETAT bit 3, meme sans
+        -- LAT_VAR. Le doublement exige une attente d'au moins 2 cycles de SCLK (la valeur
+        -- de RWDS arrive trois cycles du coeur apres l'octet d'adresse) : en dessous, il
+        -- n'est pas applique. Latence fixe sans RWDS : LAT_VAR = 0 et LATENCE = latence
+        -- doublee de la PSRAM.
         -- Adresse envoyee : decalage dans la fenetre de 256 Mio (bits 27..0 de l'adresse
         -- physique).
         -- Selection absente (TYPE = 00) : lecture rendue en faute, ecriture ignoree.
         --
         -- Registres (REG_ADDR : indice de mot de 32 bits) :
         --   0  CTRL     3..0 DIV (SPI 1S : SCLK = CLK / (2 (DIV + 1))), 5..4 SAMPLE (PHY)
-        --   1  CFG_CS0  0 MODE_8D, 6..1 LATENCE (cycles de SCLK), 15..8 CMD_LECTURE,
+        --   1  CFG_CS0  0 MODE_8D, 6..1 LATENCE (cycles de SCLK), 7 LAT_VAR (octal : RWDS
+        --               a 1 pendant l'adresse double l'attente), 15..8 CMD_LECTURE,
         --   2  CFG_CS1  23..16 CMD_ECRITURE, 25..24 TYPE (00 absente, 01 flash, 10 PSRAM),
         --               30..26 SIZE (log2 de la taille), 31 CMD_INV (octal : second octet
         --               de commande = complement du premier)
         --   3  ETAT     (lecture seule) 0 port occupe, 1 transaction indirecte demandee
-        --               ou en cours, 2 erreur : dernier GO refuse
+        --               ou en cours, 2 erreur : dernier GO refuse, 3 RWDS lu au dernier
+        --               octet d'adresse de la derniere transaction octale, 4 niveau de
+        --               RWDS (resynchronise)
         --   4  IND_CMD  7..0 CODE, 8 CS, 9 MODE_8D (1 octal DTR, 0 SPI 1S), 12..10 NADR
         --               (octets d'adresse, 0 a 4), 18..13 ATTENTE (octal : cycles de SCLK ;
         --               SPI : octets de 8 coups d'horloge), 19 ECRITURE (donnees envoyees
         --               depuis le tampon ; 0 : recues dans le tampon), 25..20 NDATA (0 a
         --               32 octets), 26 INV (octal : second octet de commande = complement),
         --               27 RWDS (octal, ecriture : RWDS pilote a 0, masque des PSRAM),
+        --               28 LAT_VAR (octal : RWDS a 1 pendant l'adresse double ATTENTE),
         --               31 GO (ecrire 1 lance la transaction)
         --   5  IND_ADR  adresse envoyee (ses NADR octets de poids faible, fort d'abord)
         --   8..15       IND_DONNEES : tampon de 32 octets, l'octet 0 dans les bits 7..0 de
@@ -61,8 +73,7 @@ use work.SOC_TYPES.all;
         -- code qui les pilote ne s'execute pas depuis cette flash.
         -- Au RESET, port de demarrage (BOOT_G) : CS0 flash de 16 Mio, SPI 1S, 0x03 ;
         -- CS1 absente. Autre port : les deux selections absentes. DIV = 1, SAMPLE = 1.
-        -- A venir : delai de garde, MEM_RESET#, latence variable des PSRAM, adresse en
-        -- mots de 16 bits de certaines PSRAM.
+        -- A venir : delai de garde, adresse en mots de 16 bits de certaines PSRAM.
         --------------------------------------------------------------------------------
 
 entity XSPI_CONTROLLER is
@@ -105,10 +116,14 @@ entity XSPI_CONTROLLER is
       SLOT_MASK_o   : out std_logic;
       SLOT_RWDS_o   : out std_logic;
       SLOT_LAST_o   : out std_logic;
+      SLOT_PROBE_o  : out std_logic;                             -- lire RWDS a ce creneau
       SLOT_TAKE_i   : in  std_logic;
       RX_VALID_i    : in  std_logic;
       RX_BYTE_i     : in  std_logic_vector( 7 downto 0 );
-      PHY_BUSY_i    : in  std_logic
+      PHY_BUSY_i    : in  std_logic;
+      PROBE_VALID_i : in  std_logic := '0';
+      PROBE_RWDS_i  : in  std_logic := '0';
+      RWDS_LEVEL_i  : in  std_logic := '0'
    );
 end entity XSPI_CONTROLLER;
 
@@ -144,7 +159,7 @@ architecture RTL of XSPI_CONTROLLER is
    signal ligne   : soc_word_array_t( 0 to SOC_LINE_WORDS - 1 );
    signal nrx     : natural range 0 to 32;                       -- octets recus
    signal rendus  : natural range 0 to SOC_LINE_WORDS;           -- mots rendus
-   signal slot    : natural range 0 to 255;                      -- creneau courant
+   signal slot    : natural range 0 to 511;                      -- creneau courant
    signal faute_r : std_logic;
 
    -- mode indirect
@@ -168,10 +183,16 @@ architecture RTL of XSPI_CONTROLLER is
    signal t_ndon  : natural range 0 to 63;
    signal t_ecr   : std_logic;                                   -- donnees envoyees
    signal t_rwds  : std_logic;
+   signal t_lvar  : std_logic;                                   -- latence variable (RWDS)
    signal t_adr   : std_logic_vector( 31 downto 0 );
 
+   -- latence variable : attente ajoutee (0 ou t_att), sonde en cours, RWDS lu
+   signal t_ext   : natural range 0 to 127;
+   signal sonde   : std_logic;
+   signal rwds_ca : std_logic;
+
    -- decoupage de la transaction
-   signal n_cmd, n_adr, n_att, n_tot : natural range 0 to 255;
+   signal n_cmd, n_adr, n_att, n_tot : natural range 0 to 511;
 
    signal pret    : std_logic;
    signal occupe, mot_pret, rvalid : std_logic;
@@ -203,7 +224,8 @@ begin
          when 0      => REG_RDATA_o( 5 downto 0 ) <= ctrl;
          when 1      => REG_RDATA_o <= cfg( 0 );
          when 2      => REG_RDATA_o <= cfg( 1 );
-         when 3      => REG_RDATA_o( 2 downto 0 ) <= ind_err & ind_act & ( PHY_BUSY_i or occupe );
+         when 3      => REG_RDATA_o( 4 downto 0 ) <= RWDS_LEVEL_i & rwds_ca & ind_err & ind_act
+                                                    & ( PHY_BUSY_i or occupe );
          when 4      => REG_RDATA_o( 30 downto 0 ) <= ind_cmd;
          when 5      => REG_RDATA_o <= ind_adr;
          when 8 to 15 => REG_RDATA_o <= tampon( j - 8 );
@@ -239,6 +261,7 @@ begin
          t_ndon <= to_integer( unsigned( ind_cmd( 25 downto 20 ) ) );
          t_ecr  <= ind_cmd( 19 );
          t_rwds <= ind_cmd( 27 ) and m8d;
+         t_lvar <= ind_cmd( 28 ) and m8d;
          t_adr  <= ind_adr;
       else
          m8d    := cfg( CS_IDX( cs_l ) )( 0 );
@@ -256,6 +279,7 @@ begin
          t_ndon <= 32;
          t_ecr  <= ecr;
          t_rwds <= m8d;
+         t_lvar <= cfg( CS_IDX( cs_l ) )( 7 ) and m8d;
          t_adr  <= "0000" & std_logic_vector( base ) & "00000";
       end if;
       c_8d <= m8d;
@@ -263,7 +287,7 @@ begin
 
    n_cmd  <= 2 when c_8d = '1' else 1;
    n_adr  <= n_cmd + t_nadr;
-   n_att  <= n_adr + t_att;
+   n_att  <= n_adr + t_att + t_ext;
    n_tot  <= n_att + t_ndon;
 
    -- acceptation des mots (une transaction indirecte demandee passe d'abord)
@@ -284,10 +308,12 @@ begin
       SLOT_MASK_o  <= '1';
       SLOT_RWDS_o  <= '0';
       SLOT_LAST_o  <= '0';
+      SLOT_PROBE_o <= '0';
       if etat = TRANSFERT and slot < n_tot then
          SLOT_VALID_o <= '1';
          k := slot;
          if k = n_tot - 1 then SLOT_LAST_o <= '1'; end if;
+         if c_8d = '1' and t_nadr > 0 and k = n_adr - 1 then SLOT_PROBE_o <= '1'; end if;
          if k < n_cmd then
             SLOT_BYTE_o <= t_cmd;
             if k = 1 and t_inv = '1' then SLOT_BYTE_o <= not t_cmd; end if;
@@ -342,9 +368,26 @@ begin
             etat <= LIBRE; acc <= 0; nrx <= 0; rendus <= 0; slot <= 0;
             ecr <= '0'; cs_l <= '0'; faute_r <= '0';
             ind <= '0'; ind_dem <= '0'; ind_err <= '0';
+            t_ext <= 0; sonde <= '0'; rwds_ca <= '0';
             ind_cmd <= ( others => '0' ); ind_adr <= ( others => '0' );
          else
             faute_r <= '0';
+            -- latence variable : la sonde part avec le dernier octet d'adresse ; sa valeur
+            -- revient trois cycles plus tard, pendant l'attente
+            if etat /= TRANSFERT then
+               t_ext <= 0; sonde <= '0';
+            else
+               if SLOT_TAKE_i = '1' and c_8d = '1' and t_nadr > 0 and slot = n_adr - 1 then
+                  sonde <= '1';
+               end if;
+               if PROBE_VALID_i = '1' and sonde = '1' then
+                  sonde <= '0';
+                  rwds_ca <= PROBE_RWDS_i;
+                  if PROBE_RWDS_i = '1' and t_lvar = '1' and t_att >= 4 then
+                     t_ext <= t_att;
+                  end if;
+               end if;
+            end if;
             if REG_WE_i = '1' then
                j := to_integer( REG_ADDR_i );
                case j is

@@ -1,0 +1,357 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `
+read_rtlil /tmp/tmp.ImS3pgd69A/brut.il
+hierarchy -check -top TAHX_SOC
+blackbox stack_unit_16_8 ino_decode_queue ino_decode_predict ino_exec_entier ino_exec_arith ino_system ino_data_cache ino_fetch
+hierarchy -top TAHX_SOC
+chformal -remove
+proc
+flatten
+opt_clean
+tee -q -o /tmp/tmp.ImS3pgd69A/sommet.stat stat
+write_verilog -noattr /home/vmo/Documents/ada83_git/Ada-83-TLALOC-TAHX/pnr_InO/puce/src/tahx_soc_sommet.v
+write_verilog -noattr -blackboxes /tmp/tmp.ImS3pgd69A/macros_bb.v
+' --
+
+1. Executing RTLIL frontend.
+Input filename: /tmp/tmp.ImS3pgd69A/brut.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \TAHX_SOC
+Used module:     \xspi_port_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:         \xspi_phy
+Used module:         \xspi_controller_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:     \xspi_port_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \xspi_controller_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:     \uart_8_311
+Used module:     \temporisateur
+Used module:     \jtag_tap_e4f9799aa879960cc7fc144eae7021b819f0b983
+Used module:     \tahx_1_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \instruction_unit
+Used module:             \ino_fetch
+Used module:                 \ino_fetch_line
+Used module:                     \ino_fetch_ram32_2r_512
+Used module:                     \ino_fetch_ram_1r_32_512
+Used module:                     \ino_fetch_ram_1r_64_512
+Used module:                 \ino_byte_queue
+Used module:             \ino_decode_predict
+Used module:                 \branch_predict
+Used module:                     \ino_pred_table2_2r_512
+Used module:                 \ino_decode_pipe
+Used module:         \ino_frontend_control
+Used module:         \ino_decode_queue
+Used module:             \ino_decode_queue_ram207_2_143
+Used module:         \ino_data_cache
+Used module:             \ino_dcache_core_2_32768_4_99020781522388a2744aeffa2fdefc2fd405cad6
+Used module:                 \ino_cache_ram1p_48_256
+Used module:                 \ino_cache_ram1p_64_1024
+Used module:         \ino_core_system_16_8
+Used module:             \ino_system
+Used module:                 \ino_system_unit
+Used module:             \stack_unit_16_8
+Used module:             \ino_execute
+Used module:                 \ino_exec_entier
+Used module:                     \ino_backend_excm_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                         \ino_excm_unit
+Used module:                         \ino_backend_block_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                             \ino_block_unit
+Used module:                             \ino_backend_complex_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                 \ino_complex_unit_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                 \ino_backend_float_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                     \ino_backend_memory_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                         \ino_memory_unit
+Used module:                                         \ino_backend_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                             \ino_integer_unit
+Used module:                                             \ino_branch_unit
+Used module:                                         \ino_address_unit
+Used module:                 \ino_exec_arith
+Used module:                     \ino_arith_unit
+Used module:         \ino_attributs
+Used module:     \systeme_36_3600_5e0c4f241dc85f9224e5d579cf55b21f2571befb
+Used module:     \soc_registres_6
+Used module:     \soc_matrice
+Used module:     \i2c_8
+Used module:         \i2c_bits
+Used module:     \debug_module_1
+
+2.2. Analyzing design hierarchy..
+Top module:  \TAHX_SOC
+Used module:     \xspi_port_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:         \xspi_phy
+Used module:         \xspi_controller_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:     \xspi_port_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \xspi_controller_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:     \uart_8_311
+Used module:     \temporisateur
+Used module:     \jtag_tap_e4f9799aa879960cc7fc144eae7021b819f0b983
+Used module:     \tahx_1_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \instruction_unit
+Used module:             \ino_fetch
+Used module:                 \ino_fetch_line
+Used module:                     \ino_fetch_ram32_2r_512
+Used module:                     \ino_fetch_ram_1r_32_512
+Used module:                     \ino_fetch_ram_1r_64_512
+Used module:                 \ino_byte_queue
+Used module:             \ino_decode_predict
+Used module:                 \branch_predict
+Used module:                     \ino_pred_table2_2r_512
+Used module:                 \ino_decode_pipe
+Used module:         \ino_frontend_control
+Used module:         \ino_decode_queue
+Used module:             \ino_decode_queue_ram207_2_143
+Used module:         \ino_data_cache
+Used module:             \ino_dcache_core_2_32768_4_99020781522388a2744aeffa2fdefc2fd405cad6
+Used module:                 \ino_cache_ram1p_48_256
+Used module:                 \ino_cache_ram1p_64_1024
+Used module:         \ino_core_system_16_8
+Used module:             \ino_system
+Used module:                 \ino_system_unit
+Used module:             \stack_unit_16_8
+Used module:             \ino_execute
+Used module:                 \ino_exec_entier
+Used module:                     \ino_backend_excm_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                         \ino_excm_unit
+Used module:                         \ino_backend_block_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                             \ino_block_unit
+Used module:                             \ino_backend_complex_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                 \ino_complex_unit_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                 \ino_backend_float_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                     \ino_backend_memory_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                         \ino_memory_unit
+Used module:                                         \ino_backend_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:                                             \ino_integer_unit
+Used module:                                             \ino_branch_unit
+Used module:                                         \ino_address_unit
+Used module:                 \ino_exec_arith
+Used module:                     \ino_arith_unit
+Used module:         \ino_attributs
+Used module:     \systeme_36_3600_5e0c4f241dc85f9224e5d579cf55b21f2571befb
+Used module:     \soc_registres_6
+Used module:     \soc_matrice
+Used module:     \i2c_8
+Used module:         \i2c_bits
+Used module:     \debug_module_1
+Removed 0 unused modules.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \TAHX_SOC
+Used module:     \xspi_port_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:         \xspi_phy
+Used module:         \xspi_controller_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:     \xspi_port_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \xspi_controller_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:     \uart_8_311
+Used module:     \temporisateur
+Used module:     \jtag_tap_e4f9799aa879960cc7fc144eae7021b819f0b983
+Used module:     \tahx_1_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \instruction_unit
+Used module:         \ino_frontend_control
+Used module:         \ino_core_system_16_8
+Used module:             \ino_execute
+Used module:         \ino_attributs
+Used module:     \systeme_36_3600_5e0c4f241dc85f9224e5d579cf55b21f2571befb
+Used module:     \soc_registres_6
+Used module:     \soc_matrice
+Used module:     \i2c_8
+Used module:         \i2c_bits
+Used module:     \debug_module_1
+
+3.2. Analyzing design hierarchy..
+Top module:  \TAHX_SOC
+Used module:     \xspi_port_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:         \xspi_phy
+Used module:         \xspi_controller_5ba93c9db0cff93f52b521d7420e43f6eda2784f
+Used module:     \xspi_port_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \xspi_controller_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:     \uart_8_311
+Used module:     \temporisateur
+Used module:     \jtag_tap_e4f9799aa879960cc7fc144eae7021b819f0b983
+Used module:     \tahx_1_bf8b4530d8d246dd74ac53a13471bba17941dff7
+Used module:         \instruction_unit
+Used module:         \ino_frontend_control
+Used module:         \ino_core_system_16_8
+Used module:             \ino_execute
+Used module:         \ino_attributs
+Used module:     \systeme_36_3600_5e0c4f241dc85f9224e5d579cf55b21f2571befb
+Used module:     \soc_registres_6
+Used module:     \soc_matrice
+Used module:     \i2c_8
+Used module:         \i2c_bits
+Used module:     \debug_module_1
+Removing unused module `\ino_system_unit'.
+Removing unused module `\ino_pred_table2_2r_512'.
+Removing unused module `\ino_memory_unit'.
+Removing unused module `\ino_integer_unit'.
+Removing unused module `\ino_fetch_ram_1r_64_512'.
+Removing unused module `\ino_fetch_ram_1r_32_512'.
+Removing unused module `\ino_fetch_ram32_2r_512'.
+Removing unused module `\ino_fetch_line'.
+Removing unused module `\ino_excm_unit'.
+Removing unused module `\ino_decode_queue_ram207_2_143'.
+Removing unused module `\ino_decode_pipe'.
+Removing unused module `\ino_dcache_core_2_32768_4_99020781522388a2744aeffa2fdefc2fd405cad6'.
+Removing unused module `\ino_complex_unit_5ba93c9db0cff93f52b521d7420e43f6eda2784f'.
+Removing unused module `\ino_cache_ram1p_64_1024'.
+Removing unused module `\ino_cache_ram1p_48_256'.
+Removing unused module `\ino_byte_queue'.
+Removing unused module `\ino_branch_unit'.
+Removing unused module `\ino_block_unit'.
+Removing unused module `\ino_backend_memory_5ba93c9db0cff93f52b521d7420e43f6eda2784f'.
+Removing unused module `\ino_backend_float_5ba93c9db0cff93f52b521d7420e43f6eda2784f'.
+Removing unused module `\ino_backend_excm_5ba93c9db0cff93f52b521d7420e43f6eda2784f'.
+Removing unused module `\ino_backend_complex_5ba93c9db0cff93f52b521d7420e43f6eda2784f'.
+Removing unused module `\ino_backend_block_5ba93c9db0cff93f52b521d7420e43f6eda2784f'.
+Removing unused module `\ino_backend_5ba93c9db0cff93f52b521d7420e43f6eda2784f'.
+Removing unused module `\ino_arith_unit'.
+Removing unused module `\ino_address_unit'.
+Removing unused module `\branch_predict'.
+Removed 27 unused modules.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.4. Executing PROC_INIT pass (extract init attributes).
+
+4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module systeme_36_3600_5e0c4f241dc85f9224e5d579cf55b21f2571befb.
+<suppressed ~4 debug messages>
+Optimizing module soc_registres_6.
+<suppressed ~6 debug messages>
+Optimizing module soc_matrice.
+<suppressed ~14 debug messages>
+Optimizing module ino_core_system_16_8.
+<suppressed ~6 debug messages>
+Optimizing module jtag_tap_e4f9799aa879960cc7fc144eae7021b819f0b983.
+<suppressed ~6 debug messages>
+Optimizing module instruction_unit.
+Optimizing module xspi_port_bf8b4530d8d246dd74ac53a13471bba17941dff7.
+Optimizing module xspi_port_5ba93c9db0cff93f52b521d7420e43f6eda2784f.
+Optimizing module xspi_phy.
+<suppressed ~23 debug messages>
+Optimizing module xspi_controller_bf8b4530d8d246dd74ac53a13471bba17941dff7.
+<suppressed ~14 debug messages>
+Optimizing module ino_frontend_control.
+<suppressed ~5 debug messages>
+Optimizing module xspi_controller_5ba93c9db0cff93f52b521d7420e43f6eda2784f.
+<suppressed ~14 debug messages>
+Optimizing module uart_8_311.
+<suppressed ~26 debug messages>
+Optimizing module temporisateur.
+<suppressed ~3 debug messages>
+Optimizing module tahx_1_bf8b4530d8d246dd74ac53a13471bba17941dff7.
+<suppressed ~1 debug messages>
+Optimizing module ino_attributs.
+<suppressed ~9 debug messages>
+Optimizing module ino_execute.
+Optimizing module i2c_bits.
+<suppressed ~13 debug messages>
+Optimizing module i2c_8.
+<suppressed ~14 debug messages>
+Optimizing module debug_module_1.
+<suppressed ~7 debug messages>
+Optimizing module TAHX_SOC.
+<suppressed ~2 debug messages>
+
+5. Executing FLATTEN pass (flatten design).
+Deleting now unused module systeme_36_3600_5e0c4f241dc85f9224e5d579cf55b21f2571befb.
+Deleting now unused module soc_registres_6.
+Deleting now unused module soc_matrice.
+Deleting now unused module ino_core_system_16_8.
+Deleting now unused module jtag_tap_e4f9799aa879960cc7fc144eae7021b819f0b983.
+Deleting now unused module instruction_unit.
+Deleting now unused module xspi_port_bf8b4530d8d246dd74ac53a13471bba17941dff7.
+Deleting now unused module xspi_port_5ba93c9db0cff93f52b521d7420e43f6eda2784f.
+Deleting now unused module xspi_phy.
+Deleting now unused module xspi_controller_bf8b4530d8d246dd74ac53a13471bba17941dff7.
+Deleting now unused module ino_frontend_control.
+Deleting now unused module xspi_controller_5ba93c9db0cff93f52b521d7420e43f6eda2784f.
+Deleting now unused module uart_8_311.
+Deleting now unused module temporisateur.
+Deleting now unused module tahx_1_bf8b4530d8d246dd74ac53a13471bba17941dff7.
+Deleting now unused module ino_attributs.
+Deleting now unused module ino_execute.
+Deleting now unused module i2c_bits.
+Deleting now unused module i2c_8.
+Deleting now unused module debug_module_1.
+<suppressed ~21 debug messages>
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TAHX_SOC..
+Removed 497 unused cells and 1396 unused wires.
+<suppressed ~502 debug messages>
+8. Executing Verilog backend.
+
+8.1. Executing BMUXMAP pass.
+
+8.2. Executing DEMUXMAP pass.
+Dumping module `\TAHX_SOC'.
+
+9. Executing Verilog backend.
+
+9.1. Executing BMUXMAP pass.
+
+9.2. Executing DEMUXMAP pass.
+Dumping module `\ino_data_cache'.
+Dumping module `\ino_decode_predict'.
+Dumping module `\ino_decode_queue'.
+Dumping module `\ino_exec_arith'.
+Dumping module `\ino_exec_entier'.
+Dumping module `\ino_fetch'.
+Dumping module `\ino_system'.
+Dumping module `\stack_unit_16_8'.
+
+End of script. Logfile hash: 115c2151e2, CPU: user 1.00s system 0.05s, MEM: 128.72 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 51% 2x read_rtlil (0 sec), 13% 1x opt_clean (0 sec), ...

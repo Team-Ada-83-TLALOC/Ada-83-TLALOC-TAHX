@@ -1,0 +1,103 @@
+# pnr_InO/puce — la puce TAHX : TAHX_SOC dans sa couronne de plots
+
+Suite de l'assemblage (`pnr_InO/assemblage`, 8 macros, clos à 27,5 ns) : le sommet
+devient `tahx_puce`, les 64 plots d'IHP autour de `TAHX_SOC` (cœur, attributs, matrice,
+deux ports xSPI, UART, I2C, temporisateur, registres système, TAP JTAG et débogage),
+avec le flux **Chip** de LibreLane 3 (couronne de plots, anneau de garde, remplissage,
+densité). Les macros ne changent pas : mêmes vues, GDS et `.lib` que l'assemblage.
+
+```
+pnr_InO/puce/extraire_soc.sh        # src/tahx_soc_sommet.v (GHDL + Yosys, ~5 s)
+pnr_InO/puce/plots.py               # src/tahx_puce.v (plots), brochage
+pnr_InO/puce/generer_puce.py        # config_puce_v11h.yaml (27,5 ns)
+cd pnr_InO/puce
+librelane config_puce_v11h.yaml
+```
+
+## Fichiers
+
+| fichier | rôle |
+|---|---|
+| `extraire_soc.sh` | analyse GHDL de `vhdl_InO` puis de `vhdl_SoC`, élaboration de `TAHX_SOC`, extraction du sommet (tout hors macros, à plat, cellules génériques Yosys) ; vérifie que les boîtes noires des macros sont celles de `assemblage/src/bb` (ports inchangés) |
+| `plots.py` | **seule source du brochage** (`COTES`, `SIG`) ; écrit `src/tahx_puce.v` ; `--md` affiche le tableau |
+| `generer_puce.py` | configuration LibreLane (flux Chip) ; reprend de `assemblage/generer_config.py` les positions des macros, les LEF à OBS peigne, les GDS et les `.lib` |
+| `tahx_puce.sdc` | SDC de la puce (horloges `clk`, `tck`, E/S) |
+| `ip/bondpad_70x70/` | plot de soudure 70 × 70 µm à 5 couches, du gabarit de puce d'IHP (`PROVENANCE.txt`) |
+
+## Géométrie
+
+- **Cœur** (`CORE_AREA`) = la puce de l'assemblage v11h, 7 079,52 × 4 238,64 µm, macros
+  aux mêmes positions relatives, décalé de (380,16 ; 380,10) : x au pas de 0,48, y au pas
+  de 0,42, les macros restent sur les pistes.
+- **Puce** (`DIE_AREA`) : 7 840 × 4 999 µm (7,84 × 5,00 mm). Anneau de 380 µm : 140 µm
+  de bord (`PAD_EDGE_SPACING` du PDK, anneau de garde ; les plots de soudure y
+  débordent de 70 µm), plots de 180 µm, anneau d'alimentation du cœur (2 × (15 + 5) µm)
+  et ≈ 20 µm. `generer_puce.py` arrondit la puce au micron et l'ajuste pour que
+  `pad_cfg.tcl` de LibreLane tombe juste (reste de chaque bout de côté multiple du site
+  de 1 µm).
+- **Logique du SoC** : ≈ 21 800 cellules (Yosys + ABC, coin lent : 0,33 mm², dont
+  0,165 mm² pour les deux contrôleurs xSPI), placée librement par le placement global
+  (place libre : ≈ 15 mm² hors macros). Les régions sud-ouest / sud-est d'ARCHI § 8
+  viendront si le placement les demande.
+
+## Brochage (proposition, `plots.py`)
+
+16 plots par côté, comme les contacts d'un côté du QFN64 ; LibreLane les répartit à
+pas constant. Ordre : de gauche à droite au sud et au nord, de bas en haut à l'est et à
+l'ouest.
+
+| côté | plots |
+|---|---|
+| ouest | MEM_RESET_A# CS1# CS0# DQ0-3 IOVSS IOVDD SCLK DQS DQ4-7 VDD (xSPI A) |
+| sud | VSS DQ7-4 DQS SCLK IOVDD IOVSS DQ3-0 CS0# CS1# MEM_RESET_B# (xSPI B) |
+| est | UART_TX UART_RX SCL SDA VDD VSS GPIO4 GPIO5 IOVDD IOVSS GPIO6 GPIO7 TCK TMS TDI TDO |
+| nord | VDD VSS GPIO0 GPIO1 IOVDD IOVSS VDD VSS CLK RESET IOVDD IOVSS GPIO2 GPIO3 VDD VSS |
+
+44 signaux, 5 VDD, 5 VSS, 5 IOVDD, 5 IOVSS, réserve 0. Cellules : xSPI en 16 mA
+(`IOPadInOut16mA` pour DQ et DQS, `IOPadTriOut16mA` pour SCLK et CS#), I2C en 30 mA
+(Fast-mode Plus), signaux lents en 4 mA, entrées en `IOPadIn`. Validations actives à 1
+(`c2p_en`), comme les sorties `*_OE_o` de `TAHX_SOC`. Sans plot : `I2C_RAPPEL_o` (les
+plots d'IHP n'ont pas de rappel commandable ; rappels I2C sur la carte, à revoir pour
+I3C). DQS est bidirectionnel : masque d'écriture en sortie, RWDS en entrée
+(`XA_DQS_i`, `XB_DQS_i` : latence variable des PSRAM, 21 novembre). La carte doit
+tirer DQS au niveau bas (flash qui ne le pilote pas).
+
+## Alimentation
+
+Nets `VDD` / `VSS` (cœur 1,2 V) et `IOVDD` / `IOVSS` (plots 3,3 V, reliés par aboutement
+dans la couronne). Grille du PDK, anneau du cœur relié aux plots VDD / VSS
+(`PDN_CORE_RING_CONNECT_TO_PADS`), puis les peignes de `assemblage/pdn_peigne.tcl` pour
+les macros (option B du 18 novembre), leurs broches `VPWR` / `VGND` sur `VDD` / `VSS`
+(`PDN_MACRO_CONNECTIONS`, instances `u_soc.u_tahx_1.*`).
+
+## SDC (`tahx_puce.sdc`)
+
+- `clk` sur `p_clk/p2c` (27,5 ns), `tck` sur `p_tck/p2c` (100 ns), asynchrones
+  (traversée par `CMD_BASCULE` resynchronisée, données stables) ; incertitude 0,5 / 0,1,
+  sans derate, rien sur la propagation (voir `assemblage/LISEZMOI.md`).
+- xSPI : E/S à 30 % de la période depuis une horloge virtuelle `clk_ext` de latence 5 ns
+  (comme `LAT_SOMMET`), charge 5 pF. Le vrai budget xSPI (horloge générée sur SCLK,
+  temps des mémoires, plots : 3,7 à 4,2 ns de `c2p` à `pad` à 5 pF au coin lent en 16 mA)
+  reste à faire.
+- RESET, UART_RX, GPIO, SCL, SDA : faux chemins depuis le plot (deux bascules de
+  resynchronisation derrière chaque entrée).
+- JTAG : TMS, TDI, TDO à 30 % de la période de TCK.
+
+## Contrôles faits sans LibreLane (18 novembre)
+
+- `extraire_soc.sh` : boîtes noires identiques à celles de l'assemblage (8 macros).
+- Synthèse Yosys de `tahx_puce` avec les `.lib` des cellules et des plots : 64 plots
+  gardés (6 `IOPadIn`, 18 `InOut16mA`, 2 `InOut30mA`, 8 `InOut4mA`, 1 `Out4mA`,
+  6 `TriOut16mA`, 3 `TriOut4mA`, 20 alimentations), `check -assert` sans erreur, macros
+  nommées `u_soc.u_tahx_1.u_core.u_stack`, etc. (noms de `MACROS` et de
+  `PDN_MACRO_CONNECTIONS`).
+- Pas de STA : à lire dans le run (pire chemin attendu : celui de l'assemblage, +0,108 ns
+  au coin lent, et le tour EXEC → attributs → cache → READY de la passation, § 5.2).
+
+## Premier essai proposé
+
+`generer_puce.py` saute LVS, DRC Magic / KLayout, antennes KLayout et
+`OpenROAD.RepairAntennas` (comme l'assemblage) ; `--verif` garde les vérifications.
+À lire : `PadRing` (plots placés, coins, remplissage), `GeneratePDN` (lignes `[PEIGNE]`,
+`check_power_grid`), STA après routage (coins lent et rapide), `KLayout.SealRing`,
+`KLayout.Density`.

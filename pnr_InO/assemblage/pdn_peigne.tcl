@@ -44,7 +44,23 @@
 #
 # Variables : PEIGNE_RAIL_LARGEUR (2,8 um), PEIGNE_RAIL_ECART (2,0), PEIGNE_RAIL_BORD
 # (0,5 : du rail interieur au bord de la macro), PEIGNE_PORTEE (30 um : distance au
-# bord jusqu'a laquelle une bande de macro est raccordee).
+# bord jusqu'a laquelle une bande de macro est raccordee), PEIGNE_PORTEE_GRILLE
+# (PDN_VPITCH + 5 um : distance au halo jusqu'a laquelle on va chercher le bout d'une
+# bande TopMetal1 de la grille du sommet).
+#
+# Bout des bandes de la grille (19 novembre, puce) : pdngen n'arrete pas une bande
+# TopMetal1 au halo mais a son dernier via sur une bande Metal4 du meme net, donc
+# entre 0 et un pas vertical (50 um) avant le halo selon la phase de la grille par
+# rapport au bord de la macro. Dans l'assemblage, la phase mettait une bande Metal4 de
+# chaque net a moins de 3 um du halo de chaque cote (par chance) ; dans la puce (coeur
+# decale de 380,16 um), il n'en restait qu'une a droite : 16 rails sans attache. Les
+# attaches vont maintenant chercher le bout le plus proche jusqu'a
+# PEIGNE_PORTEE_GRILLE et le prolongent jusqu'au rail.
+# Un troncon de bande qui ne porte qu'un via est supprime par pdngen : dans un canal
+# etroit (80 um entre halos, decode_predict | decode_queue), un net peut n'avoir aucun
+# troncon a attacher. Le rail de ce cote reste relie par les bandes de la macro, qui
+# vont d'un bord a l'autre, au rail de l'autre cote : simple avertissement ; erreur si
+# un net n'a d'attache d'aucun cote de la macro.
 
 source $::env(SCRIPTS_DIR)/openroad/common/pdn_cfg.tcl
 
@@ -187,6 +203,7 @@ proc ::tahx_peigne::construire {} {
     set re [expr {round([param PEIGNE_RAIL_ECART 2.0] * $u)}]
     set rb [expr {round([param PEIGNE_RAIL_BORD 0.5] * $u)}]
     set portee [expr {round([param PEIGNE_PORTEE 30] * $u)}]
+    set portee_g [expr {round([param PEIGNE_PORTEE_GRILLE [expr {[param PDN_VPITCH 50] + 5}]] * $u)}]
     set ext_max [expr {$rb + 2 * $rl + $re}]
     if { $ext_max + $esp_tm1 > $halo } {
         error "peigne : [expr {($ext_max + $esp_tm1) / double($u)}] um ne tiennent pas dans le halo de [expr {$halo / double($u)}] um"
@@ -227,6 +244,8 @@ proc ::tahx_peigne::construire {} {
         }
         # bandes TopMetal1 des broches d'alimentation, par cote : {net y1 y2 x_bout}
         set bandes(G) {}; set bandes(D) {}
+        # attaches de la macro par net, tous cotes confondus
+        set att_macro [dict create]
         foreach mt [[$inst getMaster] getMTerms] {
             set st [$mt getSigType]
             if { $st ne "POWER" && $st ne "GROUND" } { continue }
@@ -268,9 +287,9 @@ proc ::tahx_peigne::construire {} {
             }
             # formes voisines du cote (le reste ne peut pas gener)
             if { $cote eq "G" } {
-                set zx1 [expr {$X1 - $halo - 5 * $u}]; set zx2 [expr {$X1 + $portee + $u}]
+                set zx1 [expr {$X1 - $halo - $portee_g - $u}]; set zx2 [expr {$X1 + $portee + $u}]
             } else {
-                set zx1 [expr {$X2 - $portee - $u}]; set zx2 [expr {$X2 + $halo + 5 * $u}]
+                set zx1 [expr {$X2 - $portee - $u}]; set zx2 [expr {$X2 + $halo + $portee_g + $u}]
             }
             set zy1 [expr {$ry1 - 5 * $u}]; set zy2 [expr {$ry2 + 5 * $u}]
             set proches {}
@@ -279,19 +298,32 @@ proc ::tahx_peigne::construire {} {
                 if { $x2 < $zx1 || $x1 > $zx2 || $y2 < $zy1 || $y1 > $zy2 } { continue }
                 lappend proches $f
             }
-            # attaches candidates : bandes TopMetal1 de la grille arretees au halo
+            # attaches candidates : bandes TopMetal1 de la grille arretees avant le halo
+            # (au plus PEIGNE_PORTEE_GRILLE, voir l'en-tete)
             set cand {}
             foreach f $proches {
                 lassign $f c n r
                 if { $c ne "TopMetal1" || [lsearch -exact $nets $n] < 0 } { continue }
                 lassign $r x1 y1 x2 y2
                 if { $y1 < $ry1 || $y2 > $ry2 || $x2 - $x1 < $y2 - $y1 } { continue }
-                if { $cote eq "G" && $x2 <= $X1 - $halo + $u && $x2 >= $X1 - $halo - 3 * $u } {
+                if { $cote eq "G" && $x2 <= $X1 - $halo + $u && $x2 >= $X1 - $halo - $portee_g } {
                     lappend cand [list $n $y1 $y2 $x2]
-                } elseif { $cote eq "D" && $x1 >= $X2 + $halo - $u && $x1 <= $X2 + $halo + 3 * $u } {
+                } elseif { $cote eq "D" && $x1 >= $X2 + $halo - $u && $x1 <= $X2 + $halo + $portee_g } {
                     lappend cand [list $n $y1 $y2 $x1]
                 }
             }
+            # une attache par bande de la grille : le bout le plus proche du halo
+            set plus_proche [dict create]
+            foreach b $cand {
+                lassign $b n y1 y2 xb
+                set k "$n $y1 $y2"
+                if { ![dict exists $plus_proche $k] ||
+                     ($cote eq "G" && $xb > [lindex [dict get $plus_proche $k] 3]) ||
+                     ($cote eq "D" && $xb < [lindex [dict get $plus_proche $k] 3]) } {
+                    dict set plus_proche $k $b
+                }
+            }
+            set cand [dict values $plus_proche]
             # les deux ordres des rails ; le meilleur : aucun stub en conflit, puis le
             # plus d'attaches pour le net le moins attache
             set essais {}
@@ -355,13 +387,21 @@ proc ::tahx_peigne::construire {} {
                 incr erreurs
                 continue
             }
+            foreach n $ordre { dict incr att_macro $n $natt($n) }
             if { $mini == 0 } {
-                puts "\[PEIGNE\]    ERREUR : un rail sans attache a la grille du sommet"
-                incr erreurs
+                # les bandes de la macro la traversent d'un bord a l'autre : le rail est
+                # alimente par l'autre cote ; erreur seulement si aucun cote n'a d'attache
+                puts "\[PEIGNE\]    ATTENTION : un rail sans attache de ce cote, alimente par les bandes de la macro depuis l'autre cote"
             }
             foreach f $neuf { lappend ajouts [concat $f [list $rail([lindex $f 1])]] }
             # les rectangles ajoutes comptent pour les cotes suivants
             foreach f $neuf { lappend formes [lrange $f 0 2] }
+        }
+        dict for {n k} $att_macro {
+            if { $k == 0 } {
+                puts "\[PEIGNE\] ERREUR [$inst getName] : aucune attache a la grille pour $n (aucun cote)"
+                incr erreurs
+            }
         }
     }
 

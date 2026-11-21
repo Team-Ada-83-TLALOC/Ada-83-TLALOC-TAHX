@@ -38,6 +38,11 @@ use work.MEMOIRE_XSPI_PKG.all;
         --      transaction indirecte, ecriture indirecte dans la PSRAM (RWDS) ;
         --   9. requetes espacees (octal, ecriture, SPI 1S) : aucune reponse avant sa
         --      requete ; retour de la flash en SPI 1S par CR2, PSRAM toujours octale ;
+        --  10. latence variable de la PSRAM (RWDS pilote pendant l'adresse par le modele,
+        --      COLLISION) : sans LAT_VAR, RWDS a 1 lu dans ETAT mais lecture fausse ; avec
+        --      LAT_VAR, ecriture et lecture justes, 2 x 6 cycles de plus seulement en cas de
+        --      collision ; aller-retour 30 ns et SAMPLE 2 ; mode indirect (IND_CMD bit 28) ;
+        --      niveau de RWDS dans ETAT ;
         --   enfin, aucune erreur de protocole vue par les modeles.
         --------------------------------------------------------------------------------
 
@@ -68,6 +73,8 @@ architecture BANC of T_S2_XSPI_tb is
    signal dq_o, dq_oe : std_logic_vector( 7 downto 0 );
    signal dq_bus   : std_logic_vector( 7 downto 0 );
    signal rwds_bus : std_logic;
+   signal coll_p   : std_logic := '0';                          -- PSRAM : rafraichissement en cours
+   signal rwds_frc : std_logic := 'Z';                          -- banc : force RWDS (niveau dans ETAT)
    signal flash_8d : std_logic := '0';                          -- forcage du mode octal du modele (inutilise)
    signal t_ar     : time := 7 ns;
    signal err_f, err_p, lec_f, lec_p, ecr_f, ecr_p : natural;
@@ -127,24 +134,27 @@ begin
          REG_WE_i => reg_we, REG_ADDR_i => reg_addr, REG_WDATA_i => reg_wdata,
          REG_RDATA_o => reg_rdata, CS_TYPE_o => cs_type, CS_SIZE_o => cs_size,
          SCLK_o => sclk, CS_N_o => cs_n, DQ_o => dq_o, DQ_OE_o => dq_oe, DQ_i => dq_bus,
-         RWDS_o => rwds, RWDS_OE_o => rwds_oe );
+         RWDS_o => rwds, RWDS_OE_o => rwds_oe, RWDS_i => rwds_bus );
 
    PLOTS : for i in 0 to 7 generate
       dq_bus( i ) <= dq_o( i ) when dq_oe( i ) = '1' else 'Z';
    end generate;
    rwds_bus <= rwds when rwds_oe = '1' else 'Z';
+   rwds_bus <= 'L';                                              -- rappel au niveau bas de la carte
+   rwds_bus <= rwds_frc;
 
    FLASH : entity work.MEMOIRE_XSPI_OCTALE
       generic map ( PSRAM_G => false, CMD_LECTURE_G => x"EE", LATENCE_G => 8,
                     GRAINE_G => G_FLASH, NOM_G => "flash" )
-      port map ( SCLK_i => sclk, CS_N_i => cs_n( 0 ), DQ_io => dq_bus, RWDS_i => rwds_bus,
+      port map ( SCLK_i => sclk, CS_N_i => cs_n( 0 ), DQ_io => dq_bus, RWDS_io => rwds_bus,
                  MODE_8D_i => flash_8d, T_AR_i => t_ar,
                  ERREURS_o => err_f, LECTURES_o => lec_f, ECRITURES_o => ecr_f );
 
    PSRAM : entity work.MEMOIRE_XSPI_OCTALE
       generic map ( PSRAM_G => true, CMD_LECTURE_G => x"20", CMD_ECRITURE_G => x"A0", CMD_INV_G => false,
-                    LATENCE_G => 6, GRAINE_G => G_PSRAM, NOM_G => "psram" )
-      port map ( SCLK_i => sclk, CS_N_i => cs_n( 1 ), DQ_io => dq_bus, RWDS_i => rwds_bus,
+                    LATENCE_G => 6, GRAINE_G => G_PSRAM, RWDS_CA_G => true, NOM_G => "psram" )
+      port map ( SCLK_i => sclk, CS_N_i => cs_n( 1 ), DQ_io => dq_bus, RWDS_io => rwds_bus,
+                 COLLISION_i => coll_p,
                  MODE_8D_i => '1', T_AR_i => t_ar,
                  ERREURS_o => err_p, LECTURES_o => lec_p, ECRITURES_o => ecr_p );
 
@@ -479,6 +489,72 @@ begin
       VERIFIER( "9 : SPI 1S, requetes espacees", G_FLASH, 16#7C0# );
       LIGNE( '1', 16#7A0#, false, pause => 3 );
       CHECK( c, mots( 2 ) = wr( 2 ), "9 : PSRAM octale apres flash SPI" );
+
+      ----------------------------------------------------------------- 10
+      ATTENDRE_REPOS;
+      ECRIRE_REG( 0, x"00000011" );
+      ECRIRE_REG( 2, CFG( '1', 6, x"20", x"A0", "10", 23, '0' ) );          -- LAT_VAR = 0
+      LIGNE( '1', 16#5000#, false );
+      VERIFIER( "10 : PSRAM sans collision", G_PSRAM, 16#5000# );
+      n := ncyc;
+      LIRE_REG( 3, r );
+      CHECK( c, to_X01( r( 3 ) ) = '0', "10 : RWDS a 0 pendant l'adresse (ETAT 3)", "0", to_string( r( 3 ) ) );
+      coll_p <= '1';
+      LIGNE( '1', 16#5000#, false );
+      CHECK( c, not JUSTE( G_PSRAM, 16#5000# ), "10 : collision sans LAT_VAR : lecture fausse" );
+      LIRE_REG( 3, r );
+      CHECK( c, to_X01( r( 3 ) ) = '1', "10 : RWDS a 1 pendant l'adresse (ETAT 3)", "1", to_string( r( 3 ) ) );
+      r := CFG( '1', 6, x"20", x"A0", "10", 23, '0' );
+      r( 7 ) := '1';                                                         -- LAT_VAR = 1
+      ECRIRE_REG( 2, r );
+      LIGNE( '1', 16#5000#, false );
+      VERIFIER( "10 : collision avec LAT_VAR", G_PSRAM, 16#5000# );
+      CHECK( c, ncyc = n + 12, "10 : collision, attente doublee (+ 2 x 6 cycles)",
+             to_string( n + 12 ), to_string( ncyc ) );
+      wr := ( x"0011223344556677", x"8899AABBCCDDEEFF", x"F0E1D2C3B4A59687", x"1122334455667788" );
+      LIGNE( '1', 16#5020#, true, wr );
+      for i in 1 to 200 loop                                                 -- fin de l'ecriture
+         LIRE_REG( 3, r );
+         exit when r( 0 ) = '0';
+      end loop;
+      coll_p <= '0';
+      LIGNE( '1', 16#5020#, false );
+      for k in 0 to 3 loop
+         CHECK( c, fautes( k ) = '0' and mots( k ) = wr( k ),
+                "10 : ecrit avec collision, relu sans, mot " & to_string( k ),
+                to_hstring( wr( k ) ), to_hstring( mots( k ) ) );
+      end loop;
+      CHECK( c, ncyc = n, "10 : LAT_VAR sans collision, attente simple", to_string( n ), to_string( ncyc ) );
+      -- aller-retour 30 ns, SAMPLE 2 : RWDS echantillonne comme les donnees
+      ATTENDRE_REPOS;
+      t_ar <= 30 ns;
+      ECRIRE_REG( 0, x"00000021" );
+      coll_p <= '1';
+      LIGNE( '1', 16#5040#, false );
+      VERIFIER( "10 : collision, aller-retour 30 ns, SAMPLE 2", G_PSRAM, 16#5040# );
+      ATTENDRE_REPOS;
+      t_ar <= 7 ns;
+      ECRIRE_REG( 0, x"00000011" );
+      -- mode indirect : lecture de 8 octets, avec puis sans LAT_VAR (bit 28)
+      r := IND_MOT( x"20", '1', '1', 4, 6, '0', 8 );
+      r( 28 ) := '1';
+      INDIRECT( r, 16#5060# );
+      LIRE_REG( 8, r );
+      CHECK( c, r = ATTENDU( G_PSRAM, 16#5060# )( 31 downto 0 ), "10 : indirect, collision, LAT_VAR",
+             to_hstring( ATTENDU( G_PSRAM, 16#5060# )( 31 downto 0 ) ), to_hstring( r ) );
+      INDIRECT( IND_MOT( x"20", '1', '1', 4, 6, '0', 8 ), 16#5060# );
+      LIRE_REG( 8, r );
+      CHECK( c, r /= ATTENDU( G_PSRAM, 16#5060# )( 31 downto 0 ), "10 : indirect, collision, sans LAT_VAR : faux" );
+      coll_p <= '0';
+      -- niveau de RWDS (ETAT 4), hors transaction
+      rwds_frc <= '1';
+      for i in 1 to 3 loop wait until rising_edge( clk ); end loop;
+      LIRE_REG( 3, r );
+      CHECK( c, to_X01( r( 4 ) ) = '1', "10 : niveau de RWDS a 1 (ETAT 4)", "1", to_string( r( 4 ) ) );
+      rwds_frc <= 'Z';
+      for i in 1 to 3 loop wait until rising_edge( clk ); end loop;
+      LIRE_REG( 3, r );
+      CHECK( c, to_X01( r( 4 ) ) = '0', "10 : niveau de RWDS a 0 (ETAT 4)", "0", to_string( r( 4 ) ) );
 
       -----------------------------------------------------------------
       ATTENDRE_REPOS;
