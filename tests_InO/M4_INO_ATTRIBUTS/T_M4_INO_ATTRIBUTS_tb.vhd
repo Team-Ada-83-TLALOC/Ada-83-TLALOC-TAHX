@@ -26,6 +26,11 @@ use work.TB_UTILS.all;
         --   5. debogueur : ignore coeur en marche ; prioritaire coeur arrete ;
         --   6. une requete a la fois, reponse rendue a sa source ; cache lent ;
         --   7. sondage, taille et donnee transmis.
+        -- Une requete vers R_* est aussi presentee au cache, avec outside = 1 (timing de
+        -- la puce, 21 novembre) : sa reponse (faute) est ignoree, avant ou apres celle
+        -- des registres.
+        -- La configuration (TYPE, SIZE, BOOT_SEL, NULL_GUARD) agit un cycle apres son
+        -- changement (masques en bascules) : CYCLES( 1 ) apres chaque changement.
         --------------------------------------------------------------------------------
 
 entity T_M4_INO_ATTRIBUTS_tb is
@@ -62,7 +67,9 @@ architecture BANC of T_M4_INO_ATTRIBUTS_tb is
 
    -- modele du cache
    signal lat        : natural := 1;
+   signal r_lat      : natural := 2;                             -- latence des registres
    signal dc_occupe  : std_logic := '0';
+   signal dc_bloque  : std_logic := '0';                         -- port EXEC non choisi (port STACK)
    signal dc_cpt     : natural := 0;
    signal dc_der     : exec_mem_request_pa_t;                    -- derniere requete acceptee
    signal dc_n       : natural := 0;
@@ -94,7 +101,7 @@ begin
                  R_RDATA_i => r_rdata, R_FAULT_i => r_fault );
 
    -- cache : READY combinatoire au repos (comme INO_DCACHE_CORE en LIBRE)
-   dc_ready <= dc_req.valid and not dc_occupe;
+   dc_ready <= dc_req.valid and not dc_occupe and not dc_bloque;
    dc_rsp   <= ( valid => '1', rdata => not ( x"00000000" & std_logic_vector( dc_der.address ) ),
                  fault => dc_der.outside ) when dc_occupe = '1' and dc_cpt = lat else NO_MEM_RESPONSE;
    CACHE : process( clk )
@@ -103,7 +110,7 @@ begin
          if reset = '1' then
             dc_occupe <= '0';
          elsif dc_occupe = '0' then
-            if dc_req.valid = '1' then
+            if dc_req.valid = '1' and dc_bloque = '0' then
                dc_occupe <= '1'; dc_cpt <= 1; dc_der <= dc_req; dc_n <= dc_n + 1;
             end if;
          elsif dc_cpt = lat then
@@ -116,7 +123,7 @@ begin
 
    -- registres : READY au repos, reponse 2 cycles apres
    r_ready  <= not r_occupe;
-   r_rvalid <= '1' when r_occupe = '1' and r_cpt = 2 else '0';
+   r_rvalid <= '1' when r_occupe = '1' and r_cpt = r_lat else '0';
    r_rdata  <= x"BBBBBBBBBBB" & std_logic_vector( r_der_addr ) when r_rvalid = '1' else ( others => '0' );
    r_fault  <= r_der_addr( 0 ) when r_rvalid = '1' else '0';
    REGISTRES : process( clk )
@@ -129,7 +136,7 @@ begin
                r_occupe <= '1'; r_cpt <= 1; r_der_addr <= r_addr; r_der_w <= r_write;
                r_der_size <= r_size; r_der_wd <= r_wdata; r_n <= r_n + 1;
             end if;
-         elsif r_cpt = 2 then
+         elsif r_cpt = r_lat then
             r_occupe <= '0';
          else
             r_cpt <= r_cpt + 1;
@@ -253,7 +260,9 @@ begin
       -- registres
       dn := dc_n; rn := r_n;
       COEUR( A64( x"F0012344" ), '1', "10", x"55555555AAAAAAAA" );
-      CHECK( c, r_n = rn + 1 and dc_n = dn, "2 : ecriture de registre vers R_*" );
+      CHECK( c, r_n = rn + 1, "2 : ecriture de registre vers R_*" );
+      CHECK( c, dc_n = dn + 1 and dc_der.outside = '1' and dc_der.address = x"F0012344",
+             "2 : le cache voit la requete de registre, outside = 1" );
       CHECK( c, r_der_addr = x"12344" and r_der_w = '1' and r_der_size = "10" and r_der_wd = x"55555555AAAAAAAA",
              "2 : R_* : decalage, sens, taille, donnee", "12344", HEX( r_der_addr ) );
       CHECK( c, rsp.fault = '0', "2 : ecriture de registre sans faute" );
@@ -261,10 +270,11 @@ begin
       CHECK( c, rsp.rdata = x"BBBBBBBBBBBFFFFC" and rsp.fault = '0', "2 : lecture de registre", "BBBBBBBBBBBFFFFC", HEX( rsp.rdata ) );
       COEUR( A64( x"F0000001" ), '0', "00" );
       CHECK( c, rsp.fault = '1' and r_n = rn + 3, "2 : faute rendue par les registres" );
-      CHECK( c, dc_n = dn, "2 : aucun acces au cache pour les registres" );
+      CHECK( c, dc_n = dn + 3 and dc_der.outside = '1', "2 : registres vus du cache en outside seulement" );
 
       ----------------------------------------------------------------- 3
       boot_sel <= '1';
+      CYCLES( 1 );                                       -- masques : un cycle
       VERS_CACHE( A64( x"00001000" ), '1', '0', "3 : fenetre 0 = A1 (RAM) en ecriture" );
       VERS_CACHE( A64( x"10001000" ), '1', '1', "3 : fenetre 1 = A0 (flash) en ecriture" );
       VERS_CACHE( A64( x"10001000" ), '0', '0', "3 : fenetre 1 = A0 en lecture" );
@@ -273,9 +283,11 @@ begin
       VERS_CACHE( A64( x"20000000" ), '1', '0', "3 : port B non echange" );
       VERS_CACHE( A64( x"30000000" ), '1', '1', "3 : B1 toujours absente" );
       boot_sel <= '0';
+      CYCLES( 1 );                                       -- masques : un cycle
 
       ----------------------------------------------------------------- 4
       ng <= to_unsigned( 12, 5 );
+      CYCLES( 1 );                                       -- masques : un cycle
       VERS_CACHE( A64( x"00000000" ), '0', '1', "4 : garde, adresse 0" );
       VERS_CACHE( A64( x"00000FF8" ), '0', '1', "4 : garde, 0xFF8" );
       VERS_CACHE( A64( x"00001000" ), '0', '0', "4 : garde, 2 ** 12 permis" );
@@ -288,9 +300,11 @@ begin
       CHECK( c, rsp.rdata = not x"0000000000000008", "4 : donnee du debogueur" );
       halted <= '0';
       ng <= to_unsigned( 24, 5 );
+      CYCLES( 1 );                                       -- masques : un cycle
       VERS_CACHE( A64( x"00FFFFF8" ), '0', '1', "4 : garde 2 ** 24" );
       VERS_CACHE( A64( x"10000000" ), '0', '0', "4 : garde 2 ** 24, fenetre 1 permise" );
       ng <= to_unsigned( 0, 5 );
+      CYCLES( 1 );                                       -- masques : un cycle
       VERS_CACHE( A64( x"00000000" ), '0', '0', "4 : sans garde, adresse 0" );
 
       ----------------------------------------------------------------- 5
@@ -359,6 +373,12 @@ begin
              "BBBBBBBBBBB00010 " & integer'image( rn + 1 ), HEX( c_rsp.rdata ) & " " & integer'image( r_n ) );
       CYCLES( 1 ); wait for 1 ns;
       CHECK( c, n_c = nc + 2, "6 : deux reponses au coeur" );
+      -- la faute du cache pour la requete de registre arrive apres la reponse des
+      -- registres (cache lent) : ignoree
+      CHECK( c, dc_occupe = '1', "6 : reponse du cache encore attendue" );
+      loop wait until falling_edge( clk ); exit when dc_occupe = '0'; end loop;
+      CYCLES( 1 ); wait for 1 ns;
+      CHECK( c, n_c = nc + 2, "6 : faute du cache (requete de registre) ignoree" );
       -- registre puis cache : la reponse du cache n'est pas prise pour celle des registres
       lat <= 1;
       COEUR( A64( x"F0000020" ), '0', "10" );
@@ -366,7 +386,9 @@ begin
       COEUR( A64( x"00006000" ) );
       CHECK( c, rsp.rdata = not x"0000000000006000", "6 : cache apres registre" );
 
-      -- registre en attente, requete suivante vers le cache : le cache ne la voit pas
+      -- registre en attente (registres lents : la faute du cache arrive avant),
+      -- requete suivante vers le cache : le cache ne la voit pas
+      r_lat <= 4;
       c_req <= ( valid => '1', write => '0', probe => '0', address => A64( x"F0000030" ),
                  size => "10", wdata => ( others => '0' ) );
       loop wait until rising_edge( clk ); exit when c_ready = '1'; end loop;
@@ -378,12 +400,32 @@ begin
          CHECK( c, dc_req.valid = '0' and c_ready = '0', "6 : cache masque pendant l'attente des registres" );
          exit when c_rsp.valid = '1';
       end loop;
-      CHECK( c, c_rsp.rdata = x"BBBBBBBBBBB00030" and dc_n = dn, "6 : reponse des registres, cache intact" );
+      CHECK( c, c_rsp.rdata = x"BBBBBBBBBBB00030" and dc_n = dn + 1 and dc_der.address = x"F0000030"
+             and dc_der.outside = '1', "6 : reponse des registres, requete suivante pas encore au cache" );
       loop wait until rising_edge( clk ); exit when c_ready = '1'; end loop;
       c_req <= NO_MEM_REQUEST;
       loop wait until falling_edge( clk ); exit when c_rsp.valid = '1'; end loop;
       CHECK( c, c_rsp.rdata = not x"0000000000007000", "6 : puis le cache" );
       CYCLES( 1 );
+      r_lat <= 2;                                                -- registres au repos
+
+      -- cache pris par l'autre port : la requete de registre attend, puis est prise
+      -- une seule fois par les deux
+      dc_bloque <= '1';
+      rn := r_n; dn := dc_n;
+      c_req <= ( valid => '1', write => '1', probe => '0', address => A64( x"F0000040" ),
+                 size => "10", wdata => ( others => '0' ) );
+      for i in 1 to 3 loop
+         wait until falling_edge( clk );
+         CHECK( c, r_req = '0' and c_ready = '0', "6 : registre retenu tant que le cache n'est pas pret" );
+      end loop;
+      dc_bloque <= '0';
+      loop wait until rising_edge( clk ); exit when c_ready = '1'; end loop;
+      c_req <= NO_MEM_REQUEST;
+      loop wait until falling_edge( clk ); exit when c_rsp.valid = '1'; end loop;
+      CYCLES( 2 ); wait for 1 ns;
+      CHECK( c, r_n = rn + 1 and dc_n = dn + 1, "6 : registre pris une seule fois",
+             "1 1", integer'image( r_n - rn ) & " " & integer'image( dc_n - dn ) );
 
       ----------------------------------------------------------------- 7
       dn := dc_n;

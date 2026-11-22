@@ -102,19 +102,22 @@ begin
          else
             case etat is
                when REPOS =>
+                  -- requete prise a chaque cycle de repos, sans condition (R_REQ_i, qui
+                  -- depend tard de l'adresse, ne commande que l'etat : timing de la puce) ;
+                  -- SEL_o reste a 0 hors ACCES
+                  b := to_integer( R_ADDR_i( 19 downto 12 ) );
+                  ok := R_SIZE_i = "10" and R_ADDR_i( 1 downto 0 ) = "00" and b < NB_BLOCS_G;
+                  if ok then
+                     for k in 0 to NB_BLOCS_G - 1 loop
+                        if b = k and R_ADDR_i( 11 downto 2 ) >= unsigned( NB_i( 11 * k + 10 downto 11 * k ) ) then
+                           ok := false;
+                        end if;
+                     end loop;
+                  end if;
+                  bloc <= b; num <= R_ADDR_i( 11 downto 2 );
+                  ecr <= R_WRITE_i; donnee <= R_WDATA_i( 31 downto 0 );
+                  valide <= '1' when ok else '0';
                   if R_REQ_i = '1' then
-                     b := to_integer( R_ADDR_i( 19 downto 12 ) );
-                     ok := R_SIZE_i = "10" and R_ADDR_i( 1 downto 0 ) = "00" and b < NB_BLOCS_G;
-                     if ok then
-                        for k in 0 to NB_BLOCS_G - 1 loop
-                           if b = k and R_ADDR_i( 11 downto 2 ) >= unsigned( NB_i( 11 * k + 10 downto 11 * k ) ) then
-                              ok := false;
-                           end if;
-                        end loop;
-                     end if;
-                     bloc <= b; num <= R_ADDR_i( 11 downto 2 );
-                     ecr <= R_WRITE_i; donnee <= R_WDATA_i( 31 downto 0 );
-                     valide <= '1' when ok else '0';
                      etat <= ACCES;
                   end if;
                when ACCES =>

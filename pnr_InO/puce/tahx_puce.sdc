@@ -27,8 +27,17 @@
 #    a 5 pF) reste a faire avec les modeles des plots (ARCHI § 4.4) ;
 #  - entrees asynchrones resynchronisees par deux bascules : RESET, UART_RX, GPIO, SCL,
 #    SDA -> faux chemins depuis le plot ;
-#  - sorties lentes (UART_TX, GPIO, SCL, SDA, MEM_RESET#) : IO_FRAC depuis clk_ext,
-#    sans enjeu ;
+#  - SCLK : horloge des memoires, sortie d'une bascule du front DESCENDANT de CLK
+#    (centree sur les donnees, qui changent au front montant) : pas une donnee pour
+#    clk_ext, faux chemin ; ce qui compte, DQ / CS# par rapport a SCLK, est le budget
+#    d'E/S xSPI a faire (horloge generee) ;
+#  - maintien des sorties xSPI : DQ / CS# changent une demi-periode de CLK (13,75 ns)
+#    avant ou apres chaque front de SCLK ; le maintien compte depuis clk_ext (5 ns)
+#    n'a pas de sens au coin rapide (STA du 21 novembre : -0,05 a -0,22 ns) : faux
+#    chemin de maintien, en attendant le budget d'E/S ;
+#  - sorties lentes (UART_TX, GPIO, SCL, SDA, MEM_RESET#) : IO_FRAC depuis clk_ext
+#    en setup, sans maintien (rien ne les echantillonne avec CLK ; -0,4 a -1,2 ns au
+#    coin rapide le 21 novembre) ;
 #  - JTAG : TMS, TDI a IO_FRAC de PERIODE_TCK depuis tck ; TDO (change au front
 #    descendant de TCK) a IO_FRAC depuis tck.
 #  - charge des plots : CHARGE_PLOT pF (5, une ou deux memoires et la carte).
@@ -77,11 +86,18 @@ set_input_delay  -max $IO         -clock clk_ext $xspi
 set_input_delay  -min $ENTREE_MIN -clock clk_ext $xspi
 set_output_delay -max $IO         -clock clk_ext $xspi
 set_output_delay -min 0           -clock clk_ext $xspi
+set_false_path -to [ports {XA_SCLK XB_SCLK}]
+set xspi_s [list]
+foreach p [all_outputs] {
+   if { [string match {X[AB]_*} [get_full_name $p]] } { lappend xspi_s $p }
+}
+set_false_path -hold -to $xspi_s
 
 # sorties lentes
 set lentes [ports {UART_TX GPIO* SCL SDA MEM_RESET_A_N MEM_RESET_B_N}]
 set_output_delay -max $IO -clock clk_ext $lentes
 set_output_delay -min 0   -clock clk_ext $lentes
+set_false_path -hold -to $lentes
 
 # entrees asynchrones (deux bascules de resynchronisation derriere chaque plot)
 set async [ports {RESET UART_RX GPIO* SCL SDA}]

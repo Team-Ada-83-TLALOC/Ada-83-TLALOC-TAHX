@@ -78,7 +78,17 @@ les macros (option B du 18 novembre), leurs broches `VPWR` / `VGND` sur `VDD` / 
 - xSPI : E/S à 30 % de la période depuis une horloge virtuelle `clk_ext` de latence 5 ns
   (comme `LAT_SOMMET`), charge 5 pF. Le vrai budget xSPI (horloge générée sur SCLK,
   temps des mémoires, plots : 3,7 à 4,2 ns de `c2p` à `pad` à 5 pF au coin lent en 16 mA)
-  reste à faire.
+  reste à faire. En attendant (STA du 21 novembre) : SCLK, horloge des mémoires sortie
+  d'une bascule du front descendant (centrée sur les données), en faux chemin ; pas de
+  maintien sur les sorties xSPI (DQ et CS# changent à 13,75 ns des fronts de SCLK).
+- Sorties lentes (UART_TX, GPIO, SCL, SDA, MEM_RESET#) : 30 % en setup, sans maintien.
+
+## Réparations après le routage global
+
+`generer_puce.py` met `RUN_POST_GRT_DESIGN_REPAIR` et `RUN_POST_GRT_RESIZER_TIMING` à
+vrai, comme les configurations des macros (faux par défaut dans LibreLane : sans eux,
+ni slew ni hold ne sont réparés sur les fils du routage global, et `--marge-hold` est
+sans effet). `--sans-reparations-grt` les laisse à faux.
 - RESET, UART_RX, GPIO, SCL, SDA : faux chemins depuis le plot (deux bascules de
   resynchronisation derrière chaque entrée).
 - JTAG : TMS, TDI, TDO à 30 % de la période de TCK.

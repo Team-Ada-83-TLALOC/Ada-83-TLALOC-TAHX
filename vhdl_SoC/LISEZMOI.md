@@ -18,7 +18,7 @@ Les bancs sont dans `tests_InO/` (même lanceur, `sources` en `../vhdl_SoC/...`)
 | `S3_XSPI_PHY.vhd` | `XSPI_PHY` : SCLK = CLK / 2, DQ en DTR, échantillonnage par CLK, CS# ; SPI 1S ; RWDS lu comme un 9e bit de DQ | fait, banc `S2_XSPI` |
 | `S4_XSPI_PORT.vhd` | `XSPI_PORT` : contrôleur + PHY, un port | fait, banc `S2_XSPI` (163 vérifications) |
 | `tests/commun/MEMOIRE_XSPI_OCTALE.vhd` | modèle de flash (SPI 1S / octal DTR, identifiant, état, WREN, CR2, effacement, programmation) et de PSRAM octale, aller-retour réglable | fait |
-| `vhdl_InO/V1_INO_ATTRIBUTS.vhd` | `INO_ATTRIBUTS` : attributs mémoire, port `R_*`, accès du débogueur, devant le port EXEC du cache de données (dans `TAHX_1`) | fait, banc `M4_INO_ATTRIBUTS` (156 vérifications) |
+| `vhdl_InO/V1_INO_ATTRIBUTS.vhd` | `INO_ATTRIBUTS` : attributs mémoire, port `R_*`, accès du débogueur, devant le port EXEC du cache de données (dans `TAHX_1`) | fait, banc `M4_INO_ATTRIBUTS` (165 vérifications) |
 | `S5_UART.vhd` | `UART` : 8N1, diviseur 16 bits, FIFO de 8 octets, boucle interne | fait, banc `S5_UART` (51 vérifications) |
 | `S6_I2C_BITS.vhd` | `I2C_BITS` : couche de bits (START, STOP, bits, étirement, arbitrage, bus occupé) | fait, banc `S7_I2C` |
 | `S7_I2C.vhd` | `I2C` : maître I2C (100 kHz à 1 MHz), FIFO de commandes et de réception, registres | fait, banc `S7_I2C` (48 vérifications) |
@@ -103,7 +103,9 @@ comparateurs ; PRE et son diviseur sur 32 bits pourraient passer à 16).
 Entre le port EXEC du cœur et le cache de données (logique de liaison, aucune macro ne
 change). `ATTR_EN_i` = 0 : comportement d'origine (bancs, plateforme N3). `ATTR_EN_i` = 1
 (`TAHX_SOC`) :
-- `0xF000_0000` – `0xF00F_FFFF` → port `R_*` (décalage sur 20 bits), jamais au cache ;
+- `0xF000_0000` – `0xF00F_FFFF` → port `R_*` (décalage sur 20 bits) ; le cache voit
+  aussi la requête, avec `outside` = 1 (faute sans accès, réponse ignorée ; timing,
+  plus bas) ;
 - fenêtres 0 à 3 → cache, avec `outside` = 1 (faute 132 sans accès externe) si la sélection
   est absente (TYPE 00), si le décalage dépasse 2 ** SIZE, pour une écriture vers une
   flash (TYPE 01), ou, pour le cœur seulement, sous 2 ** NULL_GUARD ;
@@ -112,10 +114,46 @@ TYPE et SIZE viennent des registres CFG des ports xSPI ; fenêtres 0 et 1 échan
 BOOT_SEL. Deux sources : le cœur et, cœur arrêté seulement, le débogueur (`DBG_*`, ARCHI
 § 6). Une requête à la fois : la suivante n'est acceptée qu'après la réponse (sans coût :
 le cache ne répond jamais dans le cycle où il accepte ; cycles des B_* inchangés).
-Synthèse Yosys : 823 cellules, 3 bascules. **Chemin à surveiller** : `READY` du cache
-dépend combinatoirement de la validité de la requête, qui dépend maintenant du décodage
-de `0xF00` (12 bits + bits 63..32 nuls) ; le tour EXEC → décodage → cache → READY →
-EXEC est à vérifier à la STA d'assemblage.
+Synthèse Yosys : 823 cellules, 3 bascules (157 depuis le 21 novembre : masques, plus
+bas).
+
+**Timing (STA de la puce, 21 novembre).** `READY` du cache dépend combinatoirement de la
+validité de la requête ; elle dépendait du décodage de `0xF00`, donc de l'adresse, qui
+sort tard (l'adresse d'`ino_system` à 22,2 ns sur 27,5 au coin lent) : −8,29 ns sur le
+tour adresse → décodage → cache → READY → `ino_exec_entier` → `issue_ready` de
+`stack_unit`, et des chemins voisins vers `decode_queue`, le cache, entier et les
+bascules du port `R_*`. Depuis : ni la validité vue par le cache ni `READY` ne
+dépendent de l'adresse. Toute requête est présentée au cache ; vers `R_*`, elle l'est
+avec `outside` = 1 (le cache répond faute au cycle suivant, sans accès, réponse
+ignorée) et part aussi vers `R_*` (`R_REQ` attend le READY du cache : prise par les deux
+ou aucun). `READY` = READY du cache et de `R_*` (prêt au repos ; toujours prêt sans
+`ATTR_EN_i`, `R_READY_i` valant 0 par défaut dans `TAHX_1`). La requête suivante attend
+les deux réponses (deux gardes : réponse de `R_*` attendue, `R_READY`). `rdata` passe vers
+le cœur et le débogueur sans masque (valid et fault seuls sont masqués). Côté
+`SOC_REGISTRES`, adresse et donnée sont prises à chaque cycle de repos, `R_REQ` ne
+commande que l'état. Contrôle sur la netlist extraite (cône combinatoire bit à bit) :
+l'adresse d'`ino_system` et d'entier n'atteint plus la validité du cache ni `mem_ready`
+d'entier ; validité du cœur → validité du cache : 4 portes au lieu de 10 ; `rdata` :
+1 au lieu de 2. Banc `M4_INO_ATTRIBUTS` : 165 vérifications (registres vus du cache en
+`outside`, faute du cache avant ou après celle des registres, cache pris par l'autre
+port) ; fautes injectées : 7 vues ; les deux gardes, redondantes l'une de l'autre, ne
+sont vues qu'ensemble.
+
+**`outside` (deuxième STA, 21 novembre).** −3,90 ns : adresse d'`ino_system` (23,7 ns)
+→ décodage (13 étages, dont deux portes faibles à 1,3 ns chacune, et 5,4 ns de fils
+entre les macros et les registres de configuration des ports xSPI) → `outside` du
+cache (setup 1,39 ns). La configuration (TYPE, SIZE, BOOT_SEL, NULL_GUARD) est
+maintenant mise en masques dans 153 bascules d'`INO_ATTRIBUTS`, un cycle après ses
+registres : bits qui doivent être nuls pour chaque fenêtre (k ≥ SIZE), sélection
+absente, flash, bits au-dessus de NULL_GUARD. Par requête : ET / OU de l'adresse avec
+les masques, les quatre fenêtres en parallèle, choix par les bits 29..28. Profondeur
+adresse → `outside` (portes génériques après ABC) : 11 au lieu de 18. Une
+configuration agit un cycle après son écriture, sans effet en pratique (elle passe
+par `R_*`, dont la réponse prend plus longtemps). Contrôles : `M4_INO_ATTRIBUTS`
+(un cycle d'attente après chaque changement de configuration), et banc d'équivalence
+aléatoire ancienne / nouvelle version (≈ 392 000 cycles comparés, configuration
+stable depuis un cycle au moins : sorties identiques ; une faute injectée dans les
+masques y est vue).
 
 ## Sommet (`TAHX_SOC`)
 

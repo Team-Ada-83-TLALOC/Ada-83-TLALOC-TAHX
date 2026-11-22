@@ -10,7 +10,8 @@ Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 27.5] [--anneau 380]
                                      [--avec-antennes] [--verif] [--densite 60]
                                      [--padding 0] [--molle x1,y1,x2,y2 ...]
                                      [--decale MACRO=dx,dy ...] [--drt-antennes 3]
-                                     [--diodes]
+                                     [--diodes] [--marge-hold 0.15]
+                                     [--sans-reparations-grt] [--var CLE=VALEUR ...]
 Ecrit pnr_InO/puce/config_puce_<plan>.yaml (plan v11h par defaut). Avant :
   pnr_InO/puce/extraire_soc.sh     # src/tahx_soc_sommet.v (TAHX_SOC hors macros)
   pnr_InO/puce/plots.py            # src/tahx_puce.v (plots), listes PAD_*
@@ -114,6 +115,18 @@ def main():
     ap.add_argument("--diodes", action="store_true",
                     help="RUN_HEURISTIC_DIODE_INSERTION : diodes placees avant le routage "
                          "(Odb.HeuristicDiodeInsertion)")
+    ap.add_argument("--marge-hold", type=float, default=None, metavar="NS",
+                    help="GRT_RESIZER_HOLD_SLACK_MARGIN (defaut de LibreLane : 0,05 ns), marge de "
+                         "la reparation du hold apres le routage global")
+    ap.add_argument("--sans-reparations-grt", action="store_true",
+                    help="ne pas activer RUN_POST_GRT_DESIGN_REPAIR et RUN_POST_GRT_RESIZER_TIMING "
+                         "(faux par defaut dans LibreLane, vrais dans les configurations des "
+                         "macros) : sans eux, ni slew ni hold ne sont repares apres la CTS "
+                         "avec les fils du routage global")
+    ap.add_argument("--var", action="append", default=[], metavar="CLE=VALEUR",
+                    help="variable LibreLane ajoutee telle quelle a la fin de la configuration "
+                         "(essais : CTS_DELAY_BUFFER_DERATE_PCT=..., CTS_CLK_MAX_WIRE_LENGTH=...) ; "
+                         "remplace une variable deja ecrite")
     ap.add_argument("--verif", action="store_true",
                     help="garder DRC KLayout / Magic, LVS (sautes par defaut au premier essai)")
     a = ap.parse_args()
@@ -214,6 +227,18 @@ def main():
     w("CTS_CLK_MAX_WIRE_LENGTH: 300\nCTS_DISTANCE_BETWEEN_BUFFERS: 300")
     w("DIODE_CELL: sg13cmos5l_antennanp/A")
     w(f"DRT_ANTENNA_REPAIR_ITERS: {a.drt_antennes}")
+    if not a.sans_reparations_grt:
+        # comme les macros : reparations (slew, cap, puis setup et hold) apres le routage
+        # global ; sans elles, GRT_DESIGN_REPAIR_* et GRT_RESIZER_* sont sans effet
+        w("RUN_POST_GRT_DESIGN_REPAIR: true\nRUN_POST_GRT_RESIZER_TIMING: true")
+    if a.marge_hold is not None:
+        w(f"GRT_RESIZER_HOLD_SLACK_MARGIN: {a.marge_hold:g}")
+    for kv in a.var:
+        if "=" not in kv:
+            sys.exit(f"--var {kv} : CLE=VALEUR attendu")
+        cle, val = kv.split("=", 1)
+        L[:] = [x for l in L for x in l.split("\n") if not x.startswith(cle + ":")]   # la derniere gagne
+        w(f"{cle}: {val}")
     if a.diodes:
         w("RUN_HEURISTIC_DIODE_INSERTION: true")
     w(f"# coeur = puce de l'assemblage ({CW} x {CH}, marges {MX} / {MY} / haut {MH}), "
@@ -276,7 +301,10 @@ def main():
     print(f"   antennes : RepairAntennas {'oui' if a.avec_antennes else 'non'}, diodes heuristiques "
           f"{'oui' if a.diodes else 'non'}, tours apres DRT {a.drt_antennes}")
     print(f"   placement : densite {a.densite} %, padding {a.padding}, zones molles {len(a.molle)}"
-          + (" ; deplacees : " + ", ".join(f"{m} {d}" for m, d in decale.items()) if decale else ""))
+          + (" ; deplacees : " + ", ".join(f"{m} {d}" for m, d in decale.items()) if decale else "")
+          + (f" ; marge de hold {a.marge_hold:g} ns" if a.marge_hold is not None else "")
+          + (" ; SANS reparations apres le routage global" if a.sans_reparations_grt else
+             " ; reparations apres le routage global"))
     print(f"   plots : " + ", ".join(f"{c} {nb}" for c, nb in n.items())
           + f" ; sautees : {', '.join(etapes + sans)}")
     for m in plan["R"]:

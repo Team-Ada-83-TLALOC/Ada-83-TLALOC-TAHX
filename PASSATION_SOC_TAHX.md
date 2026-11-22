@@ -2,7 +2,8 @@
 
 Document pour reprendre dans une nouvelle conversation. Il remplace la passation du
 16 novembre ; le soir du 18, § 5.3 (la puce : `pnr_InO/puce`) ; le 21, § 5.4 (essais de
-la puce chez Vincent) et § 5.5 (RWDS, latence variable des PSRAM). Références :
+la puce chez Vincent), § 5.5 (RWDS, latence variable des PSRAM), § 5.6 à § 5.8 (STA
+de la puce routée). Références :
 - architecture : `ARCHI_SOC_TAHX.md` (§ 3-6 SoC, § 8 plan et STA d'assemblage) ;
 - budget de timing à deux niveaux : `synth_InO/sta/assemblage/BUDGET_TIMING.md`
   (aussi `claude/BUDGET_TIMING_TAHX.md` dans le Project) ;
@@ -349,7 +350,8 @@ Commande de la puce au 21 novembre :
 ./extraire_soc.sh            # sous bash
 python3 plots.py
 python3 generer_puce.py --decale ino_exec_arith=0,-120 \
-   --molle 3730,1609,5231,1897 --molle 5055,1897,5231,2369 --drt-antennes 0
+   --molle 3730,1609,5231,1897 --molle 5055,1897,5231,2369 --drt-antennes 0 \
+   --marge-hold 0.15                                   # depuis 0014
 librelane config_puce_v11h.yaml
 ```
 
@@ -384,8 +386,127 @@ et B variés séparément) ; 8 fautes injectées, toutes vues ; suite complète 
 cycles des B_* inchangés. **Carte** : tirage au niveau bas sur DQS (une flash ne le
 pilote pas). Non fait : capture des données sur DQS (seulement utile à SCLK = CLK).
 
-Reste pour achever la puce : relancer la puce avec 0012 (extraction sous bash, plots,
-config, LibreLane) ; STA après routage ; antennes ; budget d'E/S xSPI (horloge générée
+### 5.6 Première STA de la puce routée (21 novembre, patch 0014)
+
+RUN_2026-11-21_15-06-00 (avant 0012, `--drt-antennes 0`, ≈ 1 h jusqu'à `STAPostPNR`) :
+
+| coin | setup | hold |
+|---|---|---|
+| lent | **−8,29 ns**, TNS −57,8, 78 violations (76 entre bascules) | −0,10 (1) |
+| typique | +1,82 | −0,13 (7) |
+| rapide | +1,22 | −1,16, TNS −8,4, 36 (22 vers des sorties) |
+
+plus 82 max slew (coin lent) et 4 max cap.
+
+- **Setup** : un seul mécanisme. Pire chemin (`cellules_chemin.py`) : system
+  `disp_sel_o` (6,95 ns) → stack → system `disp_i` → `mem_req_o.address[29]` à
+  22,2 ns → décodage `0xF00` d'`INO_ATTRIBUTS` → validité du cache → `exec_ready_o` →
+  `mem_ready_i` d'entier → `issue_ready_o` → stack (setup de bibliothèque 7,2 ns).
+  `ATTR_EN_i` = 1 dans la puce rend READY dépendant de l'adresse (§ 5.2 point 3,
+  prévu). Mêmes causes : decode_queue −4,61, cache −2,45 / −2,12 (validité, setup
+  5,74 ns), entier −1,86, ≈ 60 bascules du port `R_*` de `SOC_REGISTRES` (−0,4 à
+  −1,2, validation par `R_REQ`). Reste à part : donnée chargée cache → stack −0,76 à
+  −0,39 (+0,108 dans l'assemblage : deux multiplexeurs de réponse en plus et
+  l'horloge de system 0,68 ns après celle de stack).
+- **Correction (0014)** : ni la validité vue par le cache ni READY ne dépendent plus de
+  l'adresse (requêtes vers `R_*` présentées aussi au cache avec `outside` = 1, réponse
+  ignorée ; READY = cache et `R_*` ; détail : `vhdl_SoC/LISEZMOI.md`) ; `rdata` sans
+  masque (un multiplexeur de moins) ; `SOC_REGISTRES` prend adresse et donnée à chaque
+  cycle de repos. Vérifié par cône bit à bit sur la netlist extraite (l'adresse
+  atteignait la validité et `mem_ready` avant, plus maintenant) ; `M4_INO_ATTRIBUTS`
+  165 vérifications, fautes injectées vues ; suite complète 60 tests OK, cycles des
+  B_* inchangés. Pas de STA chez Claude : le gain se lit au prochain run.
+- **Hold** : sorties lentes (GPIO, MEM_RESET#, −0,4 à −1,16) et sorties xSPI (−0,05 à
+  −0,22) au coin rapide, comptées depuis `clk_ext` (5 ns) : sans objet → faux chemins
+  de maintien dans `tahx_puce.sdc` ; SCLK (setup −0,98 / −0,43 : bascule du front
+  descendant, demi-période) en faux chemin, la vraie contrainte étant DQ / CS# contre
+  SCLK (budget d'E/S). Petites violations entre bascules du SoC (−0,12 au plus) :
+  `generer_puce.py --marge-hold 0.15` (`GRT_RESIZER_HOLD_SLACK_MARGIN`).
+- À regarder au prochain run : la donnée chargée et l'écart d'horloge system / stack
+  (l'arbre de la puce : 14 tampons jusqu'aux macros, system 3,74 ns, stack 3,06 ns au
+  coin lent) ; les 82 max slew et 4 max cap (`checks.rpt`).
+
+### 5.7 Deuxième STA (21 novembre au soir, avec 0014 ; patch 0015)
+
+| coin | setup | hold |
+|---|---|---|
+| lent | **−3,90 ns**, TNS −5,9, 5 violations | −0,77 (23) |
+| typique | +2,56 | −1,13 (45) |
+| rapide | +1,81 | **−1,28**, TNS −17,2, 82 |
+
+197 max slew (lent), 243 max fanout (feuilles d'horloge, 9 à 15 pour 8), 5 max cap.
+
+- **Setup.** READY ne dépend plus de l'adresse (le −8,29 a disparu). Pire chemin :
+  adresse d'`ino_system` à 23,7 ns → décodage d'`outside` (13 étages, deux portes
+  `nand3_1` / `o21ai_1` à 1,3 ns chacune, transitions de 1,4 à 1,7 ns ; 5,4 ns de fils
+  vers les registres de configuration des ports xSPI) → `outside` du cache (setup
+  1,39 ns) : −3,90. Puis system → stack −0,89, une bascule du SoC → stack −0,83
+  (chemins à lire), donnée chargée cache → stack −0,15 / −0,13.
+- **Correction d'`outside` (0015)** : configuration mise en masques dans des bascules
+  d'`INO_ATTRIBUTS` (153), un cycle plus tard ; par requête, ET / OU avec les masques,
+  quatre fenêtres en parallèle ; profondeur 11 au lieu de 18 (portes génériques) ;
+  équivalence vérifiée par banc aléatoire (≈ 392 000 cycles) ; détail :
+  `vhdl_SoC/LISEZMOI.md`.
+- **Hold et slew : les réparations après le routage global ne tournaient pas.** Dans
+  LibreLane, `RUN_POST_GRT_DESIGN_REPAIR` et `RUN_POST_GRT_RESIZER_TIMING` sont faux
+  par défaut ; les configurations des macros les mettent à vrai, pas celles de
+  l'assemblage ni de la puce : `GRT_DESIGN_REPAIR_*` et `--marge-hold` restaient sans
+  effet, le hold n'était réparé qu'après la CTS, sur des fils estimés. `generer_puce.py`
+  les active désormais (`--sans-reparations-grt` pour revenir en arrière).
+- **Horloge** : l'arbre des registres du SoC (`clkbuf_regs_*`, ≈ 25 niveaux sur toute
+  la puce) arrive à ≈ 7,6 ns au coin lent, celui des macros entre 2,9 et 4,1 ns
+  (system 1,2 ns après data_cache). La CTS équilibre les registres sur les bascules
+  internes des macros (`max_clock_tree_path` de leurs `.lib` : 0,7 à 2,8 ns) et
+  n'insère que 4 `delaybuf` côté macros : les registres restent 3 ns et plus en
+  retard. D'où le hold macro → bascule du SoC (−1,28) et le setup bascule → stack
+  (−0,83). Leviers possibles : `CTS_DELAY_BUFFER_DERATE_PCT`, réparations du hold
+  après routage global (ci-dessus).
+- Max slew : 12 sorties lentes à 4 mA sous 5 pF (7,7 ns pour 3,5 de limite de
+  caractérisation des plots) et des nets internes jusqu'à 5,6 ns (réparation après
+  routage global absente, ci-dessus).
+
+### 5.8 Troisième STA (21 novembre, avec 0015 ; patch 0016)
+
+| coin | setup | hold |
+|---|---|---|
+| lent | **−1,87 ns**, TNS −2,48, 8 violations | +0,43 |
+| typique | +2,01 | +0,23 |
+| rapide | +1,73 | +0,09 |
+
+Hold propre, max cap 0, max slew 17 (197 avant). Pire chemin : à lire.
+- Chemin 2 (−0,26) : le tour de READY de l'assemblage (+0,283 alors) : system
+  `limits_o` (9,17 ns) → entier `mem_req_o.valid` (4,17) → validité du cache →
+  `exec_ready_o` → READY → entier `issue_ready_o` (2,62) → stack (setup 7,2) ;
+  horloge de system 0,68 ns après celle de stack.
+- Chemin 3 (−0,14) : system → READY du cache → **≈ 16 cellules de retard de hold
+  (`dlygate4sd3`, ≈ 0,6 ns chacune au coin lent)** → bascule du SoC. La réparation du
+  hold (au coin rapide) compense l'arbre des registres, en retard sur les macros, et
+  coûte ≈ 10 ns au coin lent.
+- **Arbre d'horloge** : registres à ≈ 8,4 ns au coin lent (≈ 4,9 au rapide), macros
+  à 3,3 – 4 ns. Entre le dernier tampon `wire*` du tronc et `clkbuf_regs_0_clk`, un net
+  de 0,75 pF sans tampon : 1,3 ns et 2,5 ns de transition. Outil
+  `pnr_InO/outils/arbre_horloge.py` (positions, étages, longueurs, nets longs de
+  l'arbre) pour comprendre ; `generer_puce.py --var CLE=VALEUR` pour essayer des
+  réglages de CTS (`CTS_DELAY_BUFFER_DERATE_PCT`, `CTS_CLK_MAX_WIRE_LENGTH`…).
+
+**Pire chemin (−1,87) et cause de l'écart d'horloge.** stack `commit_o.slot` →
+bascules de `u_frontend_control` (`committed_ghist_s`, `committed_ras_s`, logique de
+liaison de `TAHX_1`) : 85 étages, dont **46 cellules de retard de hold (29,7 ns au
+coin lent)**, 7 de logique. Les autres violations : même famille (stack →
+`_3634x_`), le tour de READY (−0,26), system → bascule du SoC (−0,14), et des écarts
+de quelques centièmes. Journal de la CTS : la CTS équilibre (arbre des registres de
+17 – 18 tampons, macros 6 + 4 `delaybuf`), **puis** `repair_clock_nets` coupe les
+fils d'horloge longs tous les `CTS_CLK_MAX_WIRE_LENGTH` = 300 µm : « Inserted 318
+buffers in 124 nets », presque tous dans l'arbre des registres qui couvre la puce
+(un tampon `wire*` entre chaque niveau `clkbuf_*`), avec l'avertissement RSZ-0065
+(longueur optimale ≈ 2 278 µm : en deçà, le retard des fils augmente). L'équilibre
+est perdu après coup (registres ≈ 3 ns en retard), et la réparation du hold paie
+l'écart sur tous les chemins macro → registre. Les 300 µm venaient de la
+configuration d'assemblage, où l'arbre était petit. Essai :
+`generer_puce.py ... --var CTS_CLK_MAX_WIRE_LENGTH=2000`.
+
+Reste pour achever la puce : arbre d'horloge et derniers chemins de setup (§ 5.8) ;
+antennes ; budget d'E/S xSPI (horloge générée
 sur SCLK, temps des mémoires, plots) ; délai de garde xSPI ; cellules BSR et BSDL
 (liste des plots : `plots.py --md`) ; `RESUME_PC_i` sur 32 bits ; signoff complet (DRC,
 LVS).
@@ -414,7 +535,12 @@ ports ; 0005 `pdn_peigne.tcl`, fenêtre `PEIGNE_PORTEE_GRILLE` ; 0006 diagnostic
 `x[champ]` ; 0007 rail sans attache d'un côté = avertissement ; 0008
 `hierarchie_zone.py`, `--molle`, `--densite`, `--padding` ; 0009 `--nets`, `--decale` ;
 0010 `--drt-antennes`, `--diodes` ; 0011 fil gardé sur `p2c` des DQS ; 0012 RWDS en
-entrée, latence variable ; 0013 cette passation.
+entrée, latence variable ; 0013 cette passation ; 0014 READY indépendant de l'adresse
+(`INO_ATTRIBUTS`, `SOC_REGISTRES`), SDC (faux chemins de maintien, SCLK),
+`--marge-hold`, passation § 5.6 ; 0015 `outside` par masques en bascules,
+réparations après routage global activées, passation § 5.7 ; 0016
+`arbre_horloge.py`, `generer_puce.py --var`, passation § 5.8 ; 0017 contrôle du
+fichier dans `arbre_horloge.py`, passation (cause de l'écart d'horloge).
 
 ## 8. Outils
 
@@ -425,7 +551,7 @@ entrée, latence variable ; 0013 cette passation.
 | `pnr_InO/etat_macros.sh [--extraire M]` | macros périmées par rapport au RTL ; réécrit `src/<m>.v` |
 | `pnr_InO/vues_macros.sh M RUN` | vues d'une macro routée (LEF, netlist, SPEF, `.lib`, provenance) |
 | `pnr_InO/outils/config_run.py RUN [--contre RUN2] [--yaml f]` | config d'un run (`resolved.json`), comparaison de deux runs |
-| `pnr_InO/outils/cellules_chemin.py rpt [odb] [--chemin N] [--svg f]` | retard d'un chemin par famille de cellules (hold, rebuffer, wire…), positions, dessin ; marche sur l'assemblage |
+| `pnr_InO/outils/cellules_chemin.py rpt [odb] [--chemin N] [--svg f]` | retard d'un chemin par famille de cellules (hold, rebuffer, wire…), positions, dessin ; marche sur l'assemblage et la puce |
 | `synth_InO/sta/assemblage/latences_macros.sh slow` | latences internes L des 8 macros (`LAT`, `LATSRAM`) |
 | `releve_chemins.tcl` + `texte_vers_chemins.py` | relevé des traversées sans `arrivals()` |
 | `rebudgeter.py` | `--lat`, `--ecart`, `--gmin M=G`, `--critiques N`, `--exclure MOTIF`, `--macros` |
@@ -435,7 +561,8 @@ entrée, latence variable ; 0013 cette passation.
 | `pnr_InO/outils/essai_peigne/` | essai du peigne sans LibreLane (`PDK_ROOT=... ./lancer.sh`) |
 | `pnr_InO/puce/extraire_soc.sh` | sommet `TAHX_SOC` hors macros, contrôle des boîtes noires (§ 5.3) |
 | `pnr_InO/puce/plots.py [--md]` | brochage, `src/tahx_puce.v` (§ 5.3) |
-| `pnr_InO/puce/generer_puce.py` | configuration de la puce, flux Chip : `--anneau`, `--marge`, `--verif`, `--avec-antennes`, `--molle x1,y1,x2,y2`, `--decale M=dx,dy`, `--densite`, `--padding`, `--drt-antennes N`, `--diodes` |
+| `pnr_InO/puce/generer_puce.py` | configuration de la puce, flux Chip : `--anneau`, `--marge`, `--verif`, `--avec-antennes`, `--molle x1,y1,x2,y2`, `--decale M=dx,dy`, `--densite`, `--padding`, `--drt-antennes N`, `--diodes`, `--marge-hold NS`, `--sans-reparations-grt`, `--var CLE=VALEUR` |
+| `pnr_InO/outils/arbre_horloge.py -- odb [--racine p_clk/p2c] [--long 800]` (OpenROAD) | arbre d'horloge : étages et longueur vers chaque macro, registres (répartition, plus loin), nets longs de l'arbre |
 | `pnr_InO/outils/hierarchie_zone.py -- odb [--zone x1,y1,x2,y2] [--nets]` (OpenROAD) | marqueurs et surface par bloc RTL dans une zone ; `--nets` : nets par extrémités réelles (tampons traversés) |
 
 ## 9. À retenir du flux LibreLane
@@ -449,6 +576,8 @@ entrée, latence variable ; 0013 cette passation.
   reliée (un `p2c` de plot inutilisé suffit à arrêter le flux).
 - `DRT_ANTENNA_REPAIR_ITERS` (3 par défaut) relance un routage détaillé complet à
   chaque tour.
+- `RUN_POST_GRT_DESIGN_REPAIR` et `RUN_POST_GRT_RESIZER_TIMING` sont faux par défaut :
+  sans eux, les variables `GRT_DESIGN_REPAIR_*` et `GRT_RESIZER_*` n'ont aucun effet.
 - Ne pas reprendre (`--from`) un run d'un dossier de macro renommé (chemins absolus).
 - Marge de hold après le routage global : 0,05 (0,2 seulement pour data_cache).
 - Avant de changer les vues d'une macro : étiquette git, puis `vues_macros.sh`,

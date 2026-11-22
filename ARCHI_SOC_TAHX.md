@@ -46,7 +46,7 @@ Chaque contrôleur xSPI regroupe ces quatre requêtes en **une transaction de 32
 
 ### 2.2 Attributs mémoire et registres, avant le cache de données
 
-Le cœur sort ses requêtes EXEC en clair (`exec_mem_req`, 64 bits) dans `V_TAHX_1_in_order.vhd`, avant `INO_DATA_CACHE`. Un décodeur d'adresse au sommet envoie la plage `0xF000_0000` vers un port de registres `R_*` (`R_REQ`, `R_WRITE`, `R_ADDR`, `R_SIZE`, `R_WDATA`, `R_READY`, `R_RVALID`, `R_RDATA`, `R_FAULT`). Il envoie le reste au cache, puis remultiplexe READY et la réponse vers le cœur.
+Le cœur sort ses requêtes EXEC en clair (`exec_mem_req`, 64 bits) dans `V_TAHX_1_in_order.vhd`, avant `INO_DATA_CACHE`. Un décodeur d'adresse au sommet envoie la plage `0xF000_0000` vers un port de registres `R_*` (`R_REQ`, `R_WRITE`, `R_ADDR`, `R_SIZE`, `R_WDATA`, `R_READY`, `R_RVALID`, `R_RDATA`, `R_FAULT`). Il envoie le reste au cache, puis remultiplexe READY et la réponse vers le cœur. (RTL, 21 novembre : pour le timing, le cache voit aussi les requêtes vers `R_*`, avec `outside` = 1, et READY ne dépend plus de l'adresse : `vhdl_SoC/LISEZMOI.md`, § « Attributs mémoire ».)
 - **Attributs mémoire au même étage.** Le cache de données est en réécriture différée avec allocation sur écriture (`M3b_INO_DCACHE_CORE`). Un STORE vers la flash serait accepté dans le cache et ne rencontrerait le contrôleur xSPI qu'à l'éviction de la ligne. Or l'état `RECRITURE` n'examine pas `D_FAULT_i` : la faute serait **perdue**, avec les données. Le décodeur vérifie donc aussi, pour chaque requête EXEC :
   - fenêtre non attribuée (`0x4000_0000` – `0xEFFF_FFFF`, reste de `0xF…`) ;
   - décalage dans la fenêtre au-delà de `SIZE` de la sélection (§ 3) ;

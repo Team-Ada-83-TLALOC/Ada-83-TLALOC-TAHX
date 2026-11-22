@@ -765,47 +765,47 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _0758_;
   wire [1:0] _0759_;
   wire _0760_;
-  wire [7:0] _0761_;
-  wire [9:0] _0762_;
-  wire [31:0] _0763_;
+  wire _0761_;
+  wire _0762_;
+  wire _0763_;
   wire _0764_;
-  wire _0765_;
+  wire [31:0] _0765_;
   wire _0766_;
-  wire _0767_;
+  wire [31:0] _0767_;
   wire _0768_;
-  wire _0769_;
-  wire [31:0] _0770_;
-  wire _0771_;
-  wire [31:0] _0772_;
-  wire _0773_;
-  wire [31:0] _0774_;
-  wire _0775_;
+  wire [31:0] _0769_;
+  wire _0770_;
+  wire [31:0] _0771_;
+  wire _0772_;
+  wire [31:0] _0773_;
+  wire _0774_;
+  wire [31:0] _0775_;
   wire [31:0] _0776_;
   wire _0777_;
-  wire [31:0] _0778_;
-  wire _0779_;
-  wire [31:0] _0780_;
-  wire [31:0] _0781_;
-  wire _0782_;
-  wire _0783_;
-  wire [1:0] _0784_;
-  wire _0785_;
-  wire [7:0] _0786_;
-  wire [9:0] _0787_;
-  wire [31:0] _0788_;
-  wire _0789_;
-  wire [31:0] _0790_;
-  wire _0791_;
-  wire [1:0] _0792_;
-  wire _0793_;
-  wire [7:0] _0794_;
-  wire [9:0] _0795_;
-  wire [31:0] _0796_;
+  wire _0778_;
+  wire [1:0] _0779_;
+  wire _0780_;
+  wire [7:0] _0781_;
+  wire [9:0] _0782_;
+  wire [31:0] _0783_;
+  wire _0784_;
+  wire [31:0] _0785_;
+  wire _0786_;
+  wire [1:0] _0787_;
+  wire _0788_;
+  wire [7:0] _0789_;
+  wire [9:0] _0790_;
+  wire [31:0] _0791_;
+  wire _0792_;
+  wire [31:0] _0793_;
+  wire _0794_;
+  wire _0795_;
+  wire [7:0] _0796_;
   wire _0797_;
-  wire [31:0] _0798_;
+  wire _0798_;
   wire _0799_;
   wire _0800_;
-  wire [7:0] _0801_;
+  wire _0801_;
   wire _0802_;
   wire _0803_;
   wire _0804_;
@@ -826,9 +826,9 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _0819_;
   wire _0820_;
   wire _0821_;
-  wire _0822_;
-  wire _0823_;
-  wire _0824_;
+  wire [31:0] _0822_;
+  wire [1:0] _0823_;
+  wire [11:0] _0824_;
   wire _0825_;
   wire _0826_;
   wire [31:0] _0827_;
@@ -836,100 +836,100 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire [11:0] _0829_;
   wire _0830_;
   wire _0831_;
-  wire [31:0] _0832_;
-  wire [1:0] _0833_;
-  wire [11:0] _0834_;
+  wire [1:0] _0832_;
+  wire [11:0] _0833_;
+  wire _0834_;
   wire _0835_;
   wire _0836_;
-  wire [1:0] _0837_;
-  wire [11:0] _0838_;
+  wire [31:0] _0837_;
+  wire _0838_;
   wire _0839_;
-  wire _0840_;
+  wire [5:0] _0840_;
   wire _0841_;
-  wire [31:0] _0842_;
-  wire _0843_;
-  wire _0844_;
-  wire [5:0] _0845_;
-  wire _0846_;
+  wire _0842_;
+  wire [5:0] _0843_;
+  wire [7:0] _0844_;
+  wire [7:0] _0845_;
+  wire [7:0] _0846_;
   wire _0847_;
-  wire [5:0] _0848_;
-  wire [7:0] _0849_;
-  wire [7:0] _0850_;
-  wire [7:0] _0851_;
+  wire _0848_;
+  wire _0849_;
+  wire _0850_;
+  wire _0851_;
   wire _0852_;
   wire _0853_;
   wire _0854_;
   wire _0855_;
-  wire _0856_;
+  wire [5:0] _0856_;
   wire _0857_;
   wire _0858_;
   wire _0859_;
   wire _0860_;
-  wire [5:0] _0861_;
-  wire _0862_;
-  wire _0863_;
-  wire _0864_;
-  wire _0865_;
-  wire [7:0] _0866_;
-  wire [7:0] _0867_;
-  wire [7:0] _0868_;
-  wire [7:0] _0869_;
-  wire [7:0] _0870_;
-  wire _0871_;
-  wire _0872_;
-  wire _0873_;
+  wire [7:0] _0861_;
+  wire [7:0] _0862_;
+  wire [7:0] _0863_;
+  wire [7:0] _0864_;
+  wire [7:0] _0865_;
+  wire _0866_;
+  wire _0867_;
+  wire _0868_;
+  wire _0869_;
+  wire _0870_;
+  wire [5:0] _0871_;
+  wire [4:0] _0872_;
+  wire [31:0] _0873_;
   wire _0874_;
-  wire _0875_;
-  wire [5:0] _0876_;
-  wire [4:0] _0877_;
-  wire [31:0] _0878_;
+  wire [7:0] _0875_;
+  wire [7:0] _0876_;
+  wire [7:0] _0877_;
+  wire [7:0] _0878_;
   wire _0879_;
-  wire [7:0] _0880_;
-  wire [7:0] _0881_;
-  wire [7:0] _0882_;
-  wire [7:0] _0883_;
-  wire _0884_;
+  wire [31:0] _0880_;
+  wire _0881_;
+  wire _0882_;
+  wire [5:0] _0883_;
+  wire [4:0] _0884_;
   wire [31:0] _0885_;
   wire _0886_;
-  wire _0887_;
-  wire [5:0] _0888_;
-  wire [4:0] _0889_;
-  wire [31:0] _0890_;
+  wire [7:0] _0887_;
+  wire [7:0] _0888_;
+  wire [7:0] _0889_;
+  wire [7:0] _0890_;
   wire _0891_;
-  wire [7:0] _0892_;
-  wire [7:0] _0893_;
-  wire [7:0] _0894_;
-  wire [7:0] _0895_;
+  wire [31:0] _0892_;
+  wire [1:0] _0893_;
+  wire [11:0] _0894_;
+  wire _0895_;
   wire _0896_;
-  wire [31:0] _0897_;
-  wire [1:0] _0898_;
-  wire [11:0] _0899_;
-  wire _0900_;
+  wire [5:0] _0897_;
+  wire _0898_;
+  wire [4:0] _0899_;
+  wire [31:0] _0900_;
   wire _0901_;
-  wire [5:0] _0902_;
-  wire _0903_;
-  wire [4:0] _0904_;
-  wire [31:0] _0905_;
+  wire [7:0] _0902_;
+  wire [7:0] _0903_;
+  wire [7:0] _0904_;
+  wire [7:0] _0905_;
   wire _0906_;
-  wire [7:0] _0907_;
-  wire [7:0] _0908_;
-  wire [7:0] _0909_;
-  wire [7:0] _0910_;
+  wire [31:0] _0907_;
+  wire _0908_;
+  wire [1:0] _0909_;
+  wire _0910_;
   wire _0911_;
-  wire [31:0] _0912_;
-  wire _0913_;
-  wire _0914_;
+  wire _0912_;
+  wire [1:0] _0913_;
+  wire [4:0] _0914_;
   wire _0915_;
   wire _0916_;
   wire _0917_;
   wire _0918_;
-  wire [31:0] _0919_;
-  wire [1:0] _0920_;
+  wire _0919_;
+  wire _0920_;
   wire _0921_;
   wire _0922_;
   wire _0923_;
-  wire [1:0] _0924_;
-  wire [4:0] _0925_;
+  wire _0924_;
+  wire _0925_;
   wire _0926_;
   wire _0927_;
   wire _0928_;
@@ -979,12 +979,12 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _0972_;
   wire _0973_;
   wire _0974_;
-  wire _0975_;
+  wire [1:0] _0975_;
   wire _0976_;
   wire _0977_;
   wire _0978_;
-  wire _0979_;
-  wire _0980_;
+  wire [1:0] _0979_;
+  wire [4:0] _0980_;
   wire _0981_;
   wire _0982_;
   wire _0983_;
@@ -1045,8 +1045,8 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1038_;
   wire _1039_;
   wire _1040_;
-  wire _1041_;
-  wire _1042_;
+  wire [1:0] _1041_;
+  wire [4:0] _1042_;
   wire _1043_;
   wire _1044_;
   wire _1045_;
@@ -1107,8 +1107,8 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1100_;
   wire _1101_;
   wire _1102_;
-  wire _1103_;
-  wire _1104_;
+  wire [1:0] _1103_;
+  wire [4:0] _1104_;
   wire _1105_;
   wire _1106_;
   wire _1107_;
@@ -1168,9 +1168,9 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1161_;
   wire _1162_;
   wire _1163_;
-  wire [63:0] _1164_;
+  wire _1164_;
   wire _1165_;
-  wire [63:0] _1166_;
+  wire _1166_;
   wire _1167_;
   wire _1168_;
   wire _1169_;
@@ -1180,7 +1180,7 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1173_;
   wire _1174_;
   wire _1175_;
-  wire [7:0] _1176_;
+  wire _1176_;
   wire _1177_;
   wire _1178_;
   wire _1179_;
@@ -1197,22 +1197,22 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1190_;
   wire _1191_;
   wire _1192_;
-  wire [15:0] _1193_;
+  wire _1193_;
   wire _1194_;
   wire _1195_;
   wire _1196_;
-  wire [4:0] _1197_;
+  wire _1197_;
   wire _1198_;
   wire _1199_;
   wire _1200_;
-  wire [4:0] _1201_;
-  wire [4:0] _1202_;
-  wire [4:0] _1203_;
-  wire [1:0] _1204_;
-  wire [84:0] _1205_;
+  wire _1201_;
+  wire _1202_;
+  wire _1203_;
+  wire _1204_;
+  wire _1205_;
   wire _1206_;
   wire _1207_;
-  wire [7:0] _1208_;
+  wire _1208_;
   wire _1209_;
   wire _1210_;
   wire _1211_;
@@ -1222,35 +1222,35 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1215_;
   wire _1216_;
   wire _1217_;
-  wire [7:0] _1218_;
+  wire _1218_;
   wire _1219_;
   wire _1220_;
   wire _1221_;
-  wire [15:0] _1222_;
+  wire _1222_;
   wire _1223_;
   wire _1224_;
   wire _1225_;
-  wire [4:0] _1226_;
+  wire _1226_;
   wire _1227_;
   wire _1228_;
   wire _1229_;
-  wire [4:0] _1230_;
-  wire [4:0] _1231_;
-  wire [4:0] _1232_;
-  wire [15:0] _1233_;
-  wire [4:0] _1234_;
+  wire _1230_;
+  wire _1231_;
+  wire _1232_;
+  wire _1233_;
+  wire _1234_;
   wire _1235_;
   wire _1236_;
   wire _1237_;
-  wire [15:0] _1238_;
-  wire [4:0] _1239_;
+  wire _1238_;
+  wire _1239_;
   wire _1240_;
-  wire [15:0] _1241_;
-  wire [4:0] _1242_;
+  wire _1241_;
+  wire _1242_;
   wire _1243_;
-  wire [26:0] _1244_;
-  wire [26:0] _1245_;
-  wire [26:0] _1246_;
+  wire _1244_;
+  wire _1245_;
+  wire _1246_;
   wire _1247_;
   wire _1248_;
   wire _1249_;
@@ -1262,39 +1262,39 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1255_;
   wire _1256_;
   wire _1257_;
-  wire [3:0] _1258_;
+  wire _1258_;
   wire _1259_;
-  wire [3:0] _1260_;
+  wire _1260_;
   wire _1261_;
-  wire [3:0] _1262_;
+  wire _1262_;
   wire _1263_;
-  wire [3:0] _1264_;
+  wire _1264_;
   wire _1265_;
-  wire [3:0] _1266_;
+  wire _1266_;
   wire _1267_;
-  wire [3:0] _1268_;
+  wire _1268_;
   wire _1269_;
-  wire [3:0] _1270_;
+  wire _1270_;
   wire _1271_;
-  wire [3:0] _1272_;
+  wire _1272_;
   wire _1273_;
-  wire [3:0] _1274_;
+  wire _1274_;
   wire _1275_;
-  wire [3:0] _1276_;
+  wire _1276_;
   wire _1277_;
-  wire [3:0] _1278_;
+  wire _1278_;
   wire _1279_;
-  wire [3:0] _1280_;
+  wire _1280_;
   wire _1281_;
-  wire [3:0] _1282_;
+  wire _1282_;
   wire _1283_;
-  wire [3:0] _1284_;
+  wire _1284_;
   wire _1285_;
-  wire [3:0] _1286_;
+  wire _1286_;
   wire _1287_;
-  wire [3:0] _1288_;
+  wire _1288_;
   wire _1289_;
-  wire [3:0] _1290_;
+  wire _1290_;
   wire _1291_;
   wire _1292_;
   wire _1293_;
@@ -1305,427 +1305,427 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1298_;
   wire _1299_;
   wire _1300_;
-  wire [30:0] _1301_;
-  wire [31:0] _1302_;
+  wire _1301_;
+  wire _1302_;
   wire _1303_;
-  wire [31:0] _1304_;
+  wire _1304_;
   wire _1305_;
   wire _1306_;
-  wire [31:0] _1307_;
+  wire _1307_;
   wire _1308_;
   wire _1309_;
-  wire [31:0] _1310_;
+  wire _1310_;
   wire _1311_;
   wire _1312_;
-  wire [31:0] _1313_;
+  wire _1313_;
   wire _1314_;
   wire _1315_;
-  wire [31:0] _1316_;
+  wire _1316_;
   wire _1317_;
   wire _1318_;
-  wire [31:0] _1319_;
+  wire _1319_;
   wire _1320_;
   wire _1321_;
-  wire [31:0] _1322_;
+  wire _1322_;
   wire _1323_;
   wire _1324_;
-  wire [31:0] _1325_;
+  wire _1325_;
   wire _1326_;
   wire _1327_;
-  wire [31:0] _1328_;
+  wire _1328_;
   wire _1329_;
   wire _1330_;
-  wire [31:0] _1331_;
+  wire _1331_;
   wire _1332_;
   wire _1333_;
-  wire [31:0] _1334_;
+  wire _1334_;
   wire _1335_;
   wire _1336_;
-  wire [31:0] _1337_;
+  wire _1337_;
   wire _1338_;
   wire _1339_;
-  wire [31:0] _1340_;
+  wire _1340_;
   wire _1341_;
   wire _1342_;
-  wire [31:0] _1343_;
+  wire _1343_;
   wire _1344_;
   wire _1345_;
-  wire [31:0] _1346_;
+  wire _1346_;
   wire _1347_;
   wire _1348_;
-  wire [31:0] _1349_;
+  wire _1349_;
   wire _1350_;
   wire _1351_;
-  wire [31:0] _1352_;
+  wire _1352_;
   wire _1353_;
   wire _1354_;
-  wire [31:0] _1355_;
+  wire _1355_;
   wire _1356_;
   wire _1357_;
-  wire [31:0] _1358_;
+  wire _1358_;
   wire _1359_;
   wire _1360_;
-  wire [31:0] _1361_;
+  wire _1361_;
   wire _1362_;
   wire _1363_;
-  wire [31:0] _1364_;
+  wire _1364_;
   wire _1365_;
   wire _1366_;
-  wire [31:0] _1367_;
+  wire _1367_;
   wire _1368_;
   wire _1369_;
-  wire [31:0] _1370_;
+  wire _1370_;
   wire _1371_;
   wire _1372_;
-  wire [31:0] _1373_;
+  wire _1373_;
   wire _1374_;
   wire _1375_;
-  wire [31:0] _1376_;
+  wire _1376_;
   wire _1377_;
   wire _1378_;
-  wire [31:0] _1379_;
+  wire _1379_;
   wire _1380_;
   wire _1381_;
-  wire [31:0] _1382_;
+  wire _1382_;
   wire _1383_;
   wire _1384_;
-  wire [31:0] _1385_;
+  wire _1385_;
   wire _1386_;
   wire _1387_;
-  wire [31:0] _1388_;
+  wire _1388_;
   wire _1389_;
   wire _1390_;
-  wire [31:0] _1391_;
+  wire _1391_;
   wire _1392_;
   wire _1393_;
-  wire [31:0] _1394_;
+  wire _1394_;
   wire _1395_;
   wire _1396_;
-  wire [31:0] _1397_;
+  wire _1397_;
   wire _1398_;
   wire _1399_;
-  wire [31:0] _1400_;
+  wire _1400_;
   wire _1401_;
   wire _1402_;
-  wire [31:0] _1403_;
+  wire _1403_;
   wire _1404_;
   wire _1405_;
-  wire [31:0] _1406_;
+  wire _1406_;
   wire _1407_;
   wire _1408_;
-  wire [31:0] _1409_;
+  wire _1409_;
   wire _1410_;
   wire _1411_;
-  wire [31:0] _1412_;
+  wire _1412_;
   wire _1413_;
   wire _1414_;
-  wire [31:0] _1415_;
+  wire _1415_;
   wire _1416_;
   wire _1417_;
-  wire [31:0] _1418_;
+  wire _1418_;
   wire _1419_;
   wire _1420_;
-  wire [31:0] _1421_;
+  wire _1421_;
   wire _1422_;
   wire _1423_;
-  wire [31:0] _1424_;
+  wire _1424_;
   wire _1425_;
   wire _1426_;
-  wire [31:0] _1427_;
+  wire _1427_;
   wire _1428_;
   wire _1429_;
-  wire [31:0] _1430_;
+  wire _1430_;
   wire _1431_;
   wire _1432_;
-  wire [31:0] _1433_;
+  wire _1433_;
   wire _1434_;
   wire _1435_;
-  wire [31:0] _1436_;
+  wire _1436_;
   wire _1437_;
   wire _1438_;
-  wire [31:0] _1439_;
+  wire _1439_;
   wire _1440_;
   wire _1441_;
-  wire [31:0] _1442_;
+  wire _1442_;
   wire _1443_;
   wire _1444_;
-  wire [31:0] _1445_;
+  wire _1445_;
   wire _1446_;
   wire _1447_;
-  wire [31:0] _1448_;
+  wire _1448_;
   wire _1449_;
   wire _1450_;
-  wire [31:0] _1451_;
+  wire _1451_;
   wire _1452_;
   wire _1453_;
-  wire [31:0] _1454_;
+  wire _1454_;
   wire _1455_;
   wire _1456_;
-  wire [31:0] _1457_;
+  wire _1457_;
   wire _1458_;
   wire _1459_;
-  wire [31:0] _1460_;
+  wire _1460_;
   wire _1461_;
   wire _1462_;
-  wire [31:0] _1463_;
+  wire _1463_;
   wire _1464_;
   wire _1465_;
-  wire [31:0] _1466_;
+  wire _1466_;
   wire _1467_;
   wire _1468_;
-  wire [31:0] _1469_;
+  wire _1469_;
   wire _1470_;
   wire _1471_;
-  wire [31:0] _1472_;
+  wire _1472_;
   wire _1473_;
   wire _1474_;
-  wire [31:0] _1475_;
+  wire _1475_;
   wire _1476_;
   wire _1477_;
-  wire [31:0] _1478_;
+  wire _1478_;
   wire _1479_;
   wire _1480_;
-  wire [31:0] _1481_;
+  wire _1481_;
   wire _1482_;
   wire _1483_;
-  wire [31:0] _1484_;
+  wire _1484_;
   wire _1485_;
   wire _1486_;
-  wire [31:0] _1487_;
+  wire _1487_;
   wire _1488_;
   wire _1489_;
-  wire [31:0] _1490_;
+  wire _1490_;
   wire _1491_;
   wire _1492_;
-  wire [31:0] _1493_;
+  wire _1493_;
   wire _1494_;
   wire _1495_;
-  wire [31:0] _1496_;
+  wire _1496_;
   wire _1497_;
   wire _1498_;
-  wire [31:0] _1499_;
+  wire _1499_;
   wire _1500_;
   wire _1501_;
-  wire [31:0] _1502_;
+  wire _1502_;
   wire _1503_;
   wire _1504_;
-  wire [31:0] _1505_;
+  wire _1505_;
   wire _1506_;
   wire _1507_;
-  wire [31:0] _1508_;
+  wire _1508_;
   wire _1509_;
   wire _1510_;
-  wire [31:0] _1511_;
+  wire _1511_;
   wire _1512_;
   wire _1513_;
-  wire [31:0] _1514_;
+  wire _1514_;
   wire _1515_;
   wire _1516_;
-  wire [31:0] _1517_;
+  wire _1517_;
   wire _1518_;
   wire _1519_;
-  wire [31:0] _1520_;
+  wire _1520_;
   wire _1521_;
   wire _1522_;
-  wire [31:0] _1523_;
+  wire _1523_;
   wire _1524_;
   wire _1525_;
-  wire [31:0] _1526_;
+  wire _1526_;
   wire _1527_;
   wire _1528_;
-  wire [31:0] _1529_;
+  wire _1529_;
   wire _1530_;
   wire _1531_;
-  wire [31:0] _1532_;
+  wire _1532_;
   wire _1533_;
   wire _1534_;
-  wire [31:0] _1535_;
+  wire _1535_;
   wire _1536_;
   wire _1537_;
-  wire [31:0] _1538_;
+  wire _1538_;
   wire _1539_;
   wire _1540_;
-  wire [31:0] _1541_;
+  wire _1541_;
   wire _1542_;
   wire _1543_;
-  wire [31:0] _1544_;
+  wire _1544_;
   wire _1545_;
   wire _1546_;
-  wire [31:0] _1547_;
+  wire _1547_;
   wire _1548_;
   wire _1549_;
-  wire [31:0] _1550_;
+  wire _1550_;
   wire _1551_;
   wire _1552_;
-  wire [31:0] _1553_;
+  wire _1553_;
   wire _1554_;
   wire _1555_;
-  wire [31:0] _1556_;
+  wire _1556_;
   wire _1557_;
   wire _1558_;
-  wire [31:0] _1559_;
+  wire _1559_;
   wire _1560_;
   wire _1561_;
-  wire [31:0] _1562_;
+  wire _1562_;
   wire _1563_;
   wire _1564_;
-  wire [31:0] _1565_;
+  wire _1565_;
   wire _1566_;
   wire _1567_;
-  wire [31:0] _1568_;
+  wire _1568_;
   wire _1569_;
   wire _1570_;
-  wire [31:0] _1571_;
+  wire _1571_;
   wire _1572_;
   wire _1573_;
-  wire [31:0] _1574_;
+  wire _1574_;
   wire _1575_;
   wire _1576_;
-  wire [31:0] _1577_;
+  wire _1577_;
   wire _1578_;
   wire _1579_;
-  wire [31:0] _1580_;
+  wire _1580_;
   wire _1581_;
   wire _1582_;
-  wire [31:0] _1583_;
+  wire _1583_;
   wire _1584_;
   wire _1585_;
-  wire [31:0] _1586_;
+  wire _1586_;
   wire _1587_;
   wire _1588_;
-  wire [31:0] _1589_;
+  wire _1589_;
   wire _1590_;
   wire _1591_;
-  wire [31:0] _1592_;
+  wire _1592_;
   wire _1593_;
   wire _1594_;
-  wire [31:0] _1595_;
+  wire [63:0] _1595_;
   wire _1596_;
-  wire _1597_;
-  wire [31:0] _1598_;
+  wire [63:0] _1597_;
+  wire _1598_;
   wire _1599_;
   wire _1600_;
-  wire [31:0] _1601_;
+  wire _1601_;
   wire _1602_;
   wire _1603_;
-  wire [31:0] _1604_;
+  wire _1604_;
   wire _1605_;
   wire _1606_;
-  wire [31:0] _1607_;
+  wire [7:0] _1607_;
   wire _1608_;
   wire _1609_;
-  wire [31:0] _1610_;
+  wire _1610_;
   wire _1611_;
   wire _1612_;
-  wire [31:0] _1613_;
+  wire _1613_;
   wire _1614_;
   wire _1615_;
-  wire [31:0] _1616_;
+  wire _1616_;
   wire _1617_;
   wire _1618_;
-  wire [31:0] _1619_;
+  wire _1619_;
   wire _1620_;
   wire _1621_;
-  wire [31:0] _1622_;
+  wire _1622_;
   wire _1623_;
-  wire _1624_;
-  wire [31:0] _1625_;
+  wire [15:0] _1624_;
+  wire _1625_;
   wire _1626_;
   wire _1627_;
-  wire [31:0] _1628_;
+  wire [4:0] _1628_;
   wire _1629_;
   wire _1630_;
-  wire [31:0] _1631_;
-  wire _1632_;
-  wire _1633_;
-  wire [31:0] _1634_;
-  wire _1635_;
-  wire _1636_;
-  wire [31:0] _1637_;
+  wire _1631_;
+  wire [4:0] _1632_;
+  wire [4:0] _1633_;
+  wire [4:0] _1634_;
+  wire [1:0] _1635_;
+  wire [84:0] _1636_;
+  wire _1637_;
   wire _1638_;
-  wire _1639_;
-  wire [31:0] _1640_;
+  wire [7:0] _1639_;
+  wire _1640_;
   wire _1641_;
   wire _1642_;
-  wire [31:0] _1643_;
+  wire _1643_;
   wire _1644_;
   wire _1645_;
-  wire [31:0] _1646_;
+  wire _1646_;
   wire _1647_;
   wire _1648_;
-  wire [31:0] _1649_;
+  wire [7:0] _1649_;
   wire _1650_;
   wire _1651_;
-  wire [31:0] _1652_;
-  wire _1653_;
+  wire _1652_;
+  wire [15:0] _1653_;
   wire _1654_;
-  wire [31:0] _1655_;
+  wire _1655_;
   wire _1656_;
-  wire _1657_;
-  wire [31:0] _1658_;
+  wire [4:0] _1657_;
+  wire _1658_;
   wire _1659_;
   wire _1660_;
-  wire [31:0] _1661_;
-  wire _1662_;
-  wire _1663_;
-  wire [31:0] _1664_;
-  wire _1665_;
+  wire [4:0] _1661_;
+  wire [4:0] _1662_;
+  wire [4:0] _1663_;
+  wire [15:0] _1664_;
+  wire [4:0] _1665_;
   wire _1666_;
-  wire [31:0] _1667_;
+  wire _1667_;
   wire _1668_;
-  wire _1669_;
-  wire [31:0] _1670_;
+  wire [15:0] _1669_;
+  wire [4:0] _1670_;
   wire _1671_;
-  wire _1672_;
-  wire [31:0] _1673_;
+  wire [15:0] _1672_;
+  wire [4:0] _1673_;
   wire _1674_;
-  wire _1675_;
-  wire [31:0] _1676_;
-  wire _1677_;
+  wire [26:0] _1675_;
+  wire [26:0] _1676_;
+  wire [26:0] _1677_;
   wire _1678_;
-  wire [31:0] _1679_;
+  wire _1679_;
   wire _1680_;
   wire _1681_;
-  wire [31:0] _1682_;
+  wire _1682_;
   wire _1683_;
   wire _1684_;
   wire _1685_;
   wire _1686_;
   wire _1687_;
   wire _1688_;
-  wire _1689_;
-  wire [31:0] _1690_;
-  wire [31:0] _1691_;
-  wire [63:0] _1692_;
-  wire _1693_;
+  wire [3:0] _1689_;
+  wire _1690_;
+  wire [3:0] _1691_;
+  wire _1692_;
+  wire [3:0] _1693_;
   wire _1694_;
   wire [3:0] _1695_;
-  wire [3:0] _1696_;
-  wire _1697_;
+  wire _1696_;
+  wire [3:0] _1697_;
   wire _1698_;
-  wire _1699_;
+  wire [3:0] _1699_;
   wire _1700_;
-  wire _1701_;
+  wire [3:0] _1701_;
   wire _1702_;
-  wire _1703_;
+  wire [3:0] _1703_;
   wire _1704_;
-  wire _1705_;
+  wire [3:0] _1705_;
   wire _1706_;
-  wire _1707_;
+  wire [3:0] _1707_;
   wire _1708_;
-  wire _1709_;
+  wire [3:0] _1709_;
   wire _1710_;
-  wire _1711_;
+  wire [3:0] _1711_;
   wire _1712_;
-  wire _1713_;
+  wire [3:0] _1713_;
   wire _1714_;
-  wire _1715_;
+  wire [3:0] _1715_;
   wire _1716_;
-  wire _1717_;
+  wire [3:0] _1717_;
   wire _1718_;
-  wire _1719_;
+  wire [3:0] _1719_;
   wire _1720_;
-  wire _1721_;
+  wire [3:0] _1721_;
   wire _1722_;
   wire _1723_;
   wire _1724_;
@@ -1736,409 +1736,409 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _1729_;
   wire _1730_;
   wire _1731_;
-  wire _1732_;
-  wire _1733_;
+  wire [30:0] _1732_;
+  wire [31:0] _1733_;
   wire _1734_;
-  wire _1735_;
+  wire [31:0] _1735_;
   wire _1736_;
   wire _1737_;
-  wire _1738_;
+  wire [31:0] _1738_;
   wire _1739_;
   wire _1740_;
-  wire _1741_;
+  wire [31:0] _1741_;
   wire _1742_;
   wire _1743_;
-  wire _1744_;
+  wire [31:0] _1744_;
   wire _1745_;
   wire _1746_;
-  wire _1747_;
+  wire [31:0] _1747_;
   wire _1748_;
   wire _1749_;
-  wire _1750_;
+  wire [31:0] _1750_;
   wire _1751_;
   wire _1752_;
-  wire _1753_;
+  wire [31:0] _1753_;
   wire _1754_;
   wire _1755_;
-  wire _1756_;
+  wire [31:0] _1756_;
   wire _1757_;
   wire _1758_;
-  wire _1759_;
+  wire [31:0] _1759_;
   wire _1760_;
-  wire [31:0] _1761_;
+  wire _1761_;
   wire [31:0] _1762_;
-  wire [63:0] _1763_;
+  wire _1763_;
   wire _1764_;
-  wire _1765_;
+  wire [31:0] _1765_;
   wire _1766_;
   wire _1767_;
-  wire _1768_;
+  wire [31:0] _1768_;
   wire _1769_;
   wire _1770_;
-  wire _1771_;
-  wire [63:0] _1772_;
+  wire [31:0] _1771_;
+  wire _1772_;
   wire _1773_;
-  wire _1774_;
+  wire [31:0] _1774_;
   wire _1775_;
   wire _1776_;
-  wire _1777_;
+  wire [31:0] _1777_;
   wire _1778_;
   wire _1779_;
-  wire _1780_;
+  wire [31:0] _1780_;
   wire _1781_;
   wire _1782_;
-  wire _1783_;
+  wire [31:0] _1783_;
   wire _1784_;
-  wire [63:0] _1785_;
+  wire _1785_;
   wire [31:0] _1786_;
-  wire [63:0] _1787_;
-  wire [31:0] _1788_;
-  wire _1789_;
-  wire [31:0] _1790_;
+  wire _1787_;
+  wire _1788_;
+  wire [31:0] _1789_;
+  wire _1790_;
   wire _1791_;
-  wire _1792_;
+  wire [31:0] _1792_;
   wire _1793_;
   wire _1794_;
   wire [31:0] _1795_;
   wire _1796_;
   wire _1797_;
-  wire _1798_;
+  wire [31:0] _1798_;
   wire _1799_;
   wire _1800_;
-  wire _1801_;
+  wire [31:0] _1801_;
   wire _1802_;
   wire _1803_;
-  wire _1804_;
-  wire [31:0] _1805_;
-  wire [31:0] _1806_;
+  wire [31:0] _1804_;
+  wire _1805_;
+  wire _1806_;
   wire [31:0] _1807_;
-  wire [31:0] _1808_;
-  wire [31:0] _1809_;
+  wire _1808_;
+  wire _1809_;
   wire [31:0] _1810_;
-  wire [31:0] _1811_;
-  wire [31:0] _1812_;
+  wire _1811_;
+  wire _1812_;
   wire [31:0] _1813_;
-  wire [31:0] _1814_;
+  wire _1814_;
   wire _1815_;
-  wire _1816_;
+  wire [31:0] _1816_;
   wire _1817_;
-  wire [63:0] _1818_;
-  wire [63:0] _1819_;
-  wire [63:0] _1820_;
-  wire [31:0] _1821_;
+  wire _1818_;
+  wire [31:0] _1819_;
+  wire _1820_;
+  wire _1821_;
   wire [31:0] _1822_;
   wire _1823_;
   wire _1824_;
-  wire _1825_;
-  wire [63:0] _1826_;
-  wire [63:0] _1827_;
-  wire [63:0] _1828_;
-  wire [31:0] _1829_;
-  wire [31:0] _1830_;
+  wire [31:0] _1825_;
+  wire _1826_;
+  wire _1827_;
+  wire [31:0] _1828_;
+  wire _1829_;
+  wire _1830_;
   wire [31:0] _1831_;
   wire _1832_;
   wire _1833_;
-  wire _1834_;
-  wire [7:0] _1835_;
-  wire [7:0] _1836_;
-  wire _1837_;
+  wire [31:0] _1834_;
+  wire _1835_;
+  wire _1836_;
+  wire [31:0] _1837_;
   wire _1838_;
   wire _1839_;
-  wire _1840_;
-  wire [7:0] _1841_;
-  wire [7:0] _1842_;
-  wire _1843_;
+  wire [31:0] _1840_;
+  wire _1841_;
+  wire _1842_;
+  wire [31:0] _1843_;
   wire _1844_;
   wire _1845_;
-  wire _1846_;
+  wire [31:0] _1846_;
   wire _1847_;
-  wire [2:0] _1848_;
-  wire [2:0] _1849_;
-  wire [3:0] _1850_;
+  wire _1848_;
+  wire [31:0] _1849_;
+  wire _1850_;
   wire _1851_;
-  wire [9:0] _1852_;
-  wire [3:0] _1853_;
-  wire [15:0] _1854_;
-  wire _1855_;
-  wire [71:0] _1856_;
-  wire [2:0] _1857_;
-  wire [2:0] _1858_;
-  wire [3:0] _1859_;
+  wire [31:0] _1852_;
+  wire _1853_;
+  wire _1854_;
+  wire [31:0] _1855_;
+  wire _1856_;
+  wire _1857_;
+  wire [31:0] _1858_;
+  wire _1859_;
   wire _1860_;
-  wire _1861_;
-  wire [2:0] _1862_;
-  wire [15:0] _1863_;
-  wire [2:0] _1864_;
-  wire [7:0] _1865_;
+  wire [31:0] _1861_;
+  wire _1862_;
+  wire _1863_;
+  wire [31:0] _1864_;
+  wire _1865_;
   wire _1866_;
-  wire _1867_;
+  wire [31:0] _1867_;
   wire _1868_;
   wire _1869_;
-  wire [7:0] _1870_;
-  wire [7:0] _1871_;
-  wire [7:0] _1872_;
-  wire [7:0] _1873_;
+  wire [31:0] _1870_;
+  wire _1871_;
+  wire _1872_;
+  wire [31:0] _1873_;
   wire _1874_;
   wire _1875_;
-  wire _1876_;
+  wire [31:0] _1876_;
   wire _1877_;
   wire _1878_;
-  wire _1879_;
+  wire [31:0] _1879_;
   wire _1880_;
   wire _1881_;
-  wire _1882_;
+  wire [31:0] _1882_;
   wire _1883_;
   wire _1884_;
-  wire _1885_;
+  wire [31:0] _1885_;
   wire _1886_;
   wire _1887_;
-  wire _1888_;
+  wire [31:0] _1888_;
   wire _1889_;
   wire _1890_;
-  wire _1891_;
+  wire [31:0] _1891_;
   wire _1892_;
   wire _1893_;
-  wire _1894_;
+  wire [31:0] _1894_;
   wire _1895_;
   wire _1896_;
-  wire [8:0] _1897_;
-  wire [8:0] _1898_;
-  wire [8:0] _1899_;
-  wire [8:0] _1900_;
-  wire [8:0] _1901_;
-  wire [8:0] _1902_;
-  wire [8:0] _1903_;
-  wire [8:0] _1904_;
+  wire [31:0] _1897_;
+  wire _1898_;
+  wire _1899_;
+  wire [31:0] _1900_;
+  wire _1901_;
+  wire _1902_;
+  wire [31:0] _1903_;
+  wire _1904_;
   wire _1905_;
-  wire _1906_;
+  wire [31:0] _1906_;
   wire _1907_;
   wire _1908_;
-  wire _1909_;
+  wire [31:0] _1909_;
   wire _1910_;
   wire _1911_;
-  wire _1912_;
+  wire [31:0] _1912_;
   wire _1913_;
   wire _1914_;
-  wire _1915_;
+  wire [31:0] _1915_;
   wire _1916_;
   wire _1917_;
-  wire _1918_;
-  wire [2:0] _1919_;
-  wire [2:0] _1920_;
-  wire [9:0] _1921_;
+  wire [31:0] _1918_;
+  wire _1919_;
+  wire _1920_;
+  wire [31:0] _1921_;
   wire _1922_;
   wire _1923_;
-  wire _1924_;
+  wire [31:0] _1924_;
   wire _1925_;
   wire _1926_;
-  wire _1927_;
+  wire [31:0] _1927_;
   wire _1928_;
   wire _1929_;
-  wire _1930_;
+  wire [31:0] _1930_;
   wire _1931_;
   wire _1932_;
-  wire _1933_;
+  wire [31:0] _1933_;
   wire _1934_;
   wire _1935_;
-  wire _1936_;
-  wire [15:0] _1937_;
+  wire [31:0] _1936_;
+  wire _1937_;
   wire _1938_;
-  wire _1939_;
+  wire [31:0] _1939_;
   wire _1940_;
   wire _1941_;
-  wire _1942_;
+  wire [31:0] _1942_;
   wire _1943_;
-  wire [15:0] _1944_;
-  wire _1945_;
+  wire _1944_;
+  wire [31:0] _1945_;
   wire _1946_;
   wire _1947_;
-  wire _1948_;
+  wire [31:0] _1948_;
   wire _1949_;
   wire _1950_;
-  wire _1951_;
+  wire [31:0] _1951_;
   wire _1952_;
   wire _1953_;
-  wire _1954_;
+  wire [31:0] _1954_;
   wire _1955_;
   wire _1956_;
-  wire _1957_;
+  wire [31:0] _1957_;
   wire _1958_;
   wire _1959_;
-  wire _1960_;
+  wire [31:0] _1960_;
   wire _1961_;
-  wire [9:0] _1962_;
-  wire [3:0] _1963_;
-  wire [15:0] _1964_;
+  wire _1962_;
+  wire [31:0] _1963_;
+  wire _1964_;
   wire _1965_;
-  wire _1966_;
+  wire [31:0] _1966_;
   wire _1967_;
-  wire [15:0] _1968_;
-  wire _1969_;
-  wire [31:0] _1970_;
-  wire [31:0] _1971_;
-  wire _1972_;
-  wire [3:0] _1973_;
-  wire [15:0] _1974_;
-  wire _1975_;
+  wire _1968_;
+  wire [31:0] _1969_;
+  wire _1970_;
+  wire _1971_;
+  wire [31:0] _1972_;
+  wire _1973_;
+  wire _1974_;
+  wire [31:0] _1975_;
   wire _1976_;
-  wire [3:0] _1977_;
-  wire [15:0] _1978_;
+  wire _1977_;
+  wire [31:0] _1978_;
   wire _1979_;
   wire _1980_;
-  wire _1981_;
-  wire [3:0] _1982_;
-  wire [15:0] _1983_;
-  wire _1984_;
+  wire [31:0] _1981_;
+  wire _1982_;
+  wire _1983_;
+  wire [31:0] _1984_;
   wire _1985_;
-  wire [2:0] _1986_;
-  wire [15:0] _1987_;
+  wire _1986_;
+  wire [31:0] _1987_;
   wire _1988_;
   wire _1989_;
-  wire [15:0] _1990_;
-  wire [2:0] _1991_;
-  wire [15:0] _1992_;
-  wire [2:0] _1993_;
-  wire [2:0] _1994_;
-  wire [15:0] _1995_;
-  wire [2:0] _1996_;
+  wire [31:0] _1990_;
+  wire _1991_;
+  wire _1992_;
+  wire [31:0] _1993_;
+  wire _1994_;
+  wire _1995_;
+  wire [31:0] _1996_;
   wire _1997_;
   wire _1998_;
-  wire [15:0] _1999_;
+  wire [31:0] _1999_;
   wire _2000_;
-  wire [31:0] _2001_;
-  wire [2:0] _2002_;
-  wire [2:0] _2003_;
-  wire [2:0] _2004_;
-  wire [15:0] _2005_;
-  wire [2:0] _2006_;
-  wire [7:0] _2007_;
-  wire _2008_;
+  wire _2001_;
+  wire [31:0] _2002_;
+  wire _2003_;
+  wire _2004_;
+  wire [31:0] _2005_;
+  wire _2006_;
+  wire _2007_;
+  wire [31:0] _2008_;
   wire _2009_;
-  wire [15:0] _2010_;
-  wire _2011_;
+  wire _2010_;
+  wire [31:0] _2011_;
   wire _2012_;
-  wire [2:0] _2013_;
-  wire _2014_;
+  wire _2013_;
+  wire [31:0] _2014_;
   wire _2015_;
   wire _2016_;
-  wire [2:0] _2017_;
+  wire [31:0] _2017_;
   wire _2018_;
-  wire [71:0] _2019_;
-  wire _2020_;
+  wire _2019_;
+  wire [31:0] _2020_;
   wire _2021_;
   wire _2022_;
-  wire [71:0] _2023_;
-  wire [2:0] _2024_;
-  wire [15:0] _2025_;
-  wire _2026_;
+  wire [31:0] _2023_;
+  wire _2024_;
+  wire _2025_;
+  wire [31:0] _2026_;
   wire _2027_;
-  wire [2:0] _2028_;
-  wire _2029_;
+  wire _2028_;
+  wire [31:0] _2029_;
   wire _2030_;
   wire _2031_;
-  wire [71:0] _2032_;
-  wire [2:0] _2033_;
-  wire [15:0] _2034_;
-  wire [2:0] _2035_;
-  wire [7:0] _2036_;
+  wire [31:0] _2032_;
+  wire _2033_;
+  wire _2034_;
+  wire [31:0] _2035_;
+  wire _2036_;
   wire _2037_;
-  wire _2038_;
-  wire [31:0] _2039_;
-  wire [2:0] _2040_;
-  wire [2:0] _2041_;
+  wire [31:0] _2038_;
+  wire _2039_;
+  wire _2040_;
+  wire [31:0] _2041_;
   wire _2042_;
-  wire [31:0] _2043_;
-  wire [2:0] _2044_;
-  wire [2:0] _2045_;
+  wire _2043_;
+  wire [31:0] _2044_;
+  wire _2045_;
   wire _2046_;
-  wire _2047_;
-  wire [31:0] _2048_;
+  wire [31:0] _2047_;
+  wire _2048_;
   wire _2049_;
-  wire _2050_;
-  wire [31:0] _2051_;
-  wire [3:0] _2052_;
-  wire [3:0] _2053_;
+  wire [31:0] _2050_;
+  wire _2051_;
+  wire _2052_;
+  wire [31:0] _2053_;
   wire _2054_;
-  wire [31:0] _2055_;
-  wire [2:0] _2056_;
-  wire [2:0] _2057_;
+  wire _2055_;
+  wire [31:0] _2056_;
+  wire _2057_;
   wire _2058_;
   wire [31:0] _2059_;
-  wire [2:0] _2060_;
-  wire [2:0] _2061_;
-  wire _2062_;
+  wire _2060_;
+  wire _2061_;
+  wire [31:0] _2062_;
   wire _2063_;
-  wire [31:0] _2064_;
-  wire _2065_;
+  wire _2064_;
+  wire [31:0] _2065_;
   wire _2066_;
-  wire [31:0] _2067_;
-  wire [3:0] _2068_;
-  wire [3:0] _2069_;
-  wire [15:0] _2070_;
-  wire _2071_;
+  wire _2067_;
+  wire [31:0] _2068_;
+  wire _2069_;
+  wire _2070_;
+  wire [31:0] _2071_;
   wire _2072_;
   wire _2073_;
-  wire _2074_;
+  wire [31:0] _2074_;
   wire _2075_;
-  wire [31:0] _2076_;
+  wire _2076_;
   wire [31:0] _2077_;
-  wire [63:0] _2078_;
-  wire [31:0] _2079_;
+  wire _2078_;
+  wire _2079_;
   wire [31:0] _2080_;
-  wire [63:0] _2081_;
+  wire _2081_;
   wire _2082_;
-  wire _2083_;
+  wire [31:0] _2083_;
   wire _2084_;
   wire _2085_;
-  wire _2086_;
+  wire [31:0] _2086_;
   wire _2087_;
   wire _2088_;
-  wire _2089_;
+  wire [31:0] _2089_;
   wire _2090_;
-  wire [31:0] _2091_;
-  wire [2:0] _2092_;
+  wire _2091_;
+  wire [31:0] _2092_;
   wire _2093_;
   wire _2094_;
-  wire _2095_;
+  wire [31:0] _2095_;
   wire _2096_;
   wire _2097_;
-  wire _2098_;
+  wire [31:0] _2098_;
   wire _2099_;
   wire _2100_;
-  wire _2101_;
+  wire [31:0] _2101_;
   wire _2102_;
   wire _2103_;
-  wire _2104_;
-  wire [30:0] _2105_;
+  wire [31:0] _2104_;
+  wire _2105_;
   wire _2106_;
-  wire _2107_;
-  wire [30:0] _2108_;
+  wire [31:0] _2107_;
+  wire _2108_;
   wire _2109_;
-  wire [30:0] _2110_;
+  wire [31:0] _2110_;
   wire _2111_;
-  wire [31:0] _2112_;
-  wire [6:0] _2113_;
+  wire _2112_;
+  wire [31:0] _2113_;
   wire _2114_;
   wire _2115_;
-  wire [30:0] _2116_;
+  wire _2116_;
   wire _2117_;
-  wire [30:0] _2118_;
+  wire _2118_;
   wire _2119_;
-  wire [30:0] _2120_;
-  wire _2121_;
-  wire [7:0] _2122_;
-  wire [30:0] _2123_;
+  wire _2120_;
+  wire [31:0] _2121_;
+  wire [31:0] _2122_;
+  wire [63:0] _2123_;
   wire _2124_;
-  wire [31:0] _2125_;
-  wire [2:0] _2126_;
-  wire [6:0] _2127_;
-  wire [30:0] _2128_;
+  wire _2125_;
+  wire [3:0] _2126_;
+  wire [3:0] _2127_;
+  wire _2128_;
   wire _2129_;
   wire _2130_;
-  wire [31:0] _2131_;
-  wire [31:0] _2132_;
-  wire [31:0] _2133_;
-  wire [31:0] _2134_;
+  wire _2131_;
+  wire _2132_;
+  wire _2133_;
+  wire _2134_;
   wire _2135_;
   wire _2136_;
   wire _2137_;
@@ -2163,158 +2163,158 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _2156_;
   wire _2157_;
   wire _2158_;
-  wire [31:0] _2159_;
+  wire _2159_;
   wire _2160_;
   wire _2161_;
   wire _2162_;
   wire _2163_;
-  wire [31:0] _2164_;
+  wire _2164_;
   wire _2165_;
   wire _2166_;
   wire _2167_;
   wire _2168_;
   wire _2169_;
   wire _2170_;
-  wire [7:0] _2171_;
-  wire [7:0] _2172_;
+  wire _2171_;
+  wire _2172_;
   wire _2173_;
-  wire [31:0] _2174_;
-  wire [31:0] _2175_;
+  wire _2174_;
+  wire _2175_;
   wire _2176_;
-  wire [7:0] _2177_;
+  wire _2177_;
   wire _2178_;
-  wire [7:0] _2179_;
+  wire _2179_;
   wire _2180_;
-  wire [7:0] _2181_;
+  wire _2181_;
   wire _2182_;
-  wire [7:0] _2183_;
+  wire _2183_;
   wire _2184_;
-  wire [31:0] _2185_;
+  wire _2185_;
   wire _2186_;
-  wire [7:0] _2187_;
-  wire [7:0] _2188_;
+  wire _2187_;
+  wire _2188_;
   wire _2189_;
-  wire [7:0] _2190_;
-  wire [7:0] _2191_;
-  wire _2192_;
-  wire [7:0] _2193_;
-  wire [7:0] _2194_;
+  wire _2190_;
+  wire _2191_;
+  wire [31:0] _2192_;
+  wire [31:0] _2193_;
+  wire [63:0] _2194_;
   wire _2195_;
-  wire [7:0] _2196_;
-  wire [7:0] _2197_;
+  wire _2196_;
+  wire _2197_;
   wire _2198_;
-  wire [7:0] _2199_;
-  wire [7:0] _2200_;
+  wire _2199_;
+  wire _2200_;
   wire _2201_;
-  wire [7:0] _2202_;
-  wire [7:0] _2203_;
+  wire _2202_;
+  wire [63:0] _2203_;
   wire _2204_;
-  wire [7:0] _2205_;
-  wire [7:0] _2206_;
+  wire _2205_;
+  wire _2206_;
   wire _2207_;
-  wire [7:0] _2208_;
-  wire [7:0] _2209_;
+  wire _2208_;
+  wire _2209_;
   wire _2210_;
-  wire [7:0] _2211_;
-  wire [7:0] _2212_;
+  wire _2211_;
+  wire _2212_;
   wire _2213_;
-  wire [7:0] _2214_;
-  wire [7:0] _2215_;
-  wire _2216_;
-  wire [7:0] _2217_;
-  wire [7:0] _2218_;
-  wire _2219_;
-  wire [7:0] _2220_;
-  wire [7:0] _2221_;
+  wire _2214_;
+  wire _2215_;
+  wire [63:0] _2216_;
+  wire [31:0] _2217_;
+  wire [63:0] _2218_;
+  wire [31:0] _2219_;
+  wire _2220_;
+  wire [31:0] _2221_;
   wire _2222_;
-  wire [7:0] _2223_;
-  wire [7:0] _2224_;
+  wire _2223_;
+  wire _2224_;
   wire _2225_;
-  wire [7:0] _2226_;
-  wire [7:0] _2227_;
+  wire [31:0] _2226_;
+  wire _2227_;
   wire _2228_;
-  wire [7:0] _2229_;
-  wire [7:0] _2230_;
+  wire _2229_;
+  wire _2230_;
   wire _2231_;
-  wire [7:0] _2232_;
-  wire [7:0] _2233_;
+  wire _2232_;
+  wire _2233_;
   wire _2234_;
-  wire [7:0] _2235_;
-  wire [7:0] _2236_;
-  wire _2237_;
-  wire [7:0] _2238_;
-  wire [7:0] _2239_;
-  wire _2240_;
-  wire [7:0] _2241_;
-  wire [7:0] _2242_;
-  wire _2243_;
-  wire [7:0] _2244_;
-  wire [7:0] _2245_;
+  wire _2235_;
+  wire [31:0] _2236_;
+  wire [31:0] _2237_;
+  wire [31:0] _2238_;
+  wire [31:0] _2239_;
+  wire [31:0] _2240_;
+  wire [31:0] _2241_;
+  wire [31:0] _2242_;
+  wire [31:0] _2243_;
+  wire [31:0] _2244_;
+  wire [31:0] _2245_;
   wire _2246_;
-  wire [7:0] _2247_;
-  wire [7:0] _2248_;
-  wire _2249_;
-  wire [7:0] _2250_;
-  wire [7:0] _2251_;
-  wire _2252_;
-  wire [7:0] _2253_;
-  wire [7:0] _2254_;
+  wire _2247_;
+  wire _2248_;
+  wire [63:0] _2249_;
+  wire [63:0] _2250_;
+  wire [63:0] _2251_;
+  wire [31:0] _2252_;
+  wire [31:0] _2253_;
+  wire _2254_;
   wire _2255_;
-  wire [7:0] _2256_;
-  wire [7:0] _2257_;
-  wire _2258_;
-  wire [7:0] _2259_;
-  wire [7:0] _2260_;
-  wire _2261_;
-  wire [7:0] _2262_;
-  wire [7:0] _2263_;
+  wire _2256_;
+  wire [63:0] _2257_;
+  wire [63:0] _2258_;
+  wire [63:0] _2259_;
+  wire [31:0] _2260_;
+  wire [31:0] _2261_;
+  wire [31:0] _2262_;
+  wire _2263_;
   wire _2264_;
-  wire [7:0] _2265_;
+  wire _2265_;
   wire [7:0] _2266_;
-  wire _2267_;
-  wire [7:0] _2268_;
-  wire [7:0] _2269_;
+  wire [7:0] _2267_;
+  wire _2268_;
+  wire _2269_;
   wire _2270_;
-  wire [7:0] _2271_;
+  wire _2271_;
   wire [7:0] _2272_;
-  wire _2273_;
-  wire [7:0] _2274_;
-  wire [7:0] _2275_;
+  wire [7:0] _2273_;
+  wire _2274_;
+  wire _2275_;
   wire _2276_;
-  wire [7:0] _2277_;
-  wire [7:0] _2278_;
-  wire _2279_;
-  wire [7:0] _2280_;
-  wire [7:0] _2281_;
-  wire [1:0] _2282_;
-  wire [7:0] _2283_;
-  wire _2284_;
-  wire _2285_;
-  wire [1:0] _2286_;
-  wire [7:0] _2287_;
-  wire _2288_;
-  wire _2289_;
-  wire [1:0] _2290_;
+  wire _2277_;
+  wire [9:0] _2278_;
+  wire [3:0] _2279_;
+  wire [15:0] _2280_;
+  wire _2281_;
+  wire [71:0] _2282_;
+  wire [2:0] _2283_;
+  wire [2:0] _2284_;
+  wire [3:0] _2285_;
+  wire _2286_;
+  wire _2287_;
+  wire [2:0] _2288_;
+  wire [15:0] _2289_;
+  wire [2:0] _2290_;
   wire [7:0] _2291_;
   wire _2292_;
   wire _2293_;
-  wire [1:0] _2294_;
-  wire [7:0] _2295_;
-  wire _2296_;
-  wire _2297_;
-  wire _2298_;
-  wire _2299_;
+  wire _2294_;
+  wire _2295_;
+  wire [7:0] _2296_;
+  wire [7:0] _2297_;
+  wire [7:0] _2298_;
+  wire [7:0] _2299_;
   wire _2300_;
   wire _2301_;
   wire _2302_;
   wire _2303_;
   wire _2304_;
   wire _2305_;
-  wire [31:0] _2306_;
-  wire [31:0] _2307_;
+  wire _2306_;
+  wire _2307_;
   wire _2308_;
   wire _2309_;
-  wire [1:0] _2310_;
+  wire _2310_;
   wire _2311_;
   wire _2312_;
   wire _2313_;
@@ -2322,415 +2322,415 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _2315_;
   wire _2316_;
   wire _2317_;
-  wire [31:0] _2318_;
+  wire _2318_;
   wire _2319_;
   wire _2320_;
   wire _2321_;
   wire _2322_;
-  wire _2323_;
-  wire _2324_;
-  wire _2325_;
-  wire [6:0] _2326_;
-  wire _2327_;
-  wire _2328_;
-  wire _2329_;
-  wire [6:0] _2330_;
+  wire [8:0] _2323_;
+  wire [8:0] _2324_;
+  wire [8:0] _2325_;
+  wire [8:0] _2326_;
+  wire [8:0] _2327_;
+  wire [8:0] _2328_;
+  wire [8:0] _2329_;
+  wire [8:0] _2330_;
   wire _2331_;
   wire _2332_;
   wire _2333_;
   wire _2334_;
   wire _2335_;
-  wire [30:0] _2336_;
+  wire _2336_;
   wire _2337_;
   wire _2338_;
   wire _2339_;
   wire _2340_;
   wire _2341_;
-  wire [31:0] _2342_;
+  wire _2342_;
   wire _2343_;
-  wire [31:0] _2344_;
+  wire _2344_;
   wire [2:0] _2345_;
-  wire [255:0] _2346_;
-  wire _2347_;
+  wire [2:0] _2346_;
+  wire [9:0] _2347_;
   wire _2348_;
   wire _2349_;
-  wire [5:0] _2350_;
-  wire [31:0] _2351_;
-  wire [31:0] _2352_;
-  wire [30:0] _2353_;
-  wire [31:0] _2354_;
+  wire _2350_;
+  wire _2351_;
+  wire _2352_;
+  wire _2353_;
+  wire _2354_;
   wire _2355_;
   wire _2356_;
-  wire [255:0] _2357_;
-  wire [5:0] _2358_;
-  wire [63:0] _2359_;
-  wire [30:0] _2360_;
-  wire [31:0] _2361_;
+  wire _2357_;
+  wire _2358_;
+  wire _2359_;
+  wire _2360_;
+  wire _2361_;
   wire _2362_;
-  wire _2363_;
-  wire [255:0] _2364_;
+  wire [15:0] _2363_;
+  wire _2364_;
   wire _2365_;
   wire _2366_;
   wire _2367_;
   wire _2368_;
   wire _2369_;
-  wire [1:0] _2370_;
-  wire [1:0] _2371_;
+  wire [15:0] _2370_;
+  wire _2371_;
   wire _2372_;
-  wire [1:0] _2373_;
+  wire _2373_;
   wire _2374_;
   wire _2375_;
-  wire [22:0] _2376_;
-  wire [2:0] _2377_;
-  wire [63:0] _2378_;
-  wire [5:0] _2379_;
-  wire [2:0] _2380_;
-  wire [8:0] _2381_;
+  wire _2376_;
+  wire _2377_;
+  wire _2378_;
+  wire _2379_;
+  wire _2380_;
+  wire _2381_;
   wire _2382_;
   wire _2383_;
-  wire [1:0] _2384_;
+  wire _2384_;
   wire _2385_;
   wire _2386_;
-  wire [22:0] _2387_;
-  wire [2:0] _2388_;
-  wire [63:0] _2389_;
-  wire [5:0] _2390_;
-  wire [2:0] _2391_;
-  wire [8:0] _2392_;
+  wire _2387_;
+  wire [9:0] _2388_;
+  wire [3:0] _2389_;
+  wire [15:0] _2390_;
+  wire _2391_;
+  wire _2392_;
   wire _2393_;
-  wire _2394_;
+  wire [15:0] _2394_;
   wire _2395_;
-  wire _2396_;
-  wire _2397_;
-  wire [1:0] _2398_;
-  wire [31:0] _2399_;
-  wire _2400_;
-  wire [1:0] _2401_;
+  wire [31:0] _2396_;
+  wire [31:0] _2397_;
+  wire _2398_;
+  wire [3:0] _2399_;
+  wire [15:0] _2400_;
+  wire _2401_;
   wire _2402_;
-  wire [2:0] _2403_;
-  wire [255:0] _2404_;
+  wire [3:0] _2403_;
+  wire [15:0] _2404_;
   wire _2405_;
   wire _2406_;
   wire _2407_;
-  wire [31:0] _2408_;
-  wire [2:0] _2409_;
+  wire [3:0] _2408_;
+  wire [15:0] _2409_;
   wire _2410_;
   wire _2411_;
-  wire _2412_;
-  wire _2413_;
-  wire [1:0] _2414_;
+  wire [2:0] _2412_;
+  wire [15:0] _2413_;
+  wire _2414_;
   wire _2415_;
-  wire _2416_;
-  wire _2417_;
-  wire _2418_;
-  wire _2419_;
-  wire _2420_;
-  wire [31:0] _2421_;
+  wire [15:0] _2416_;
+  wire [2:0] _2417_;
+  wire [15:0] _2418_;
+  wire [2:0] _2419_;
+  wire [2:0] _2420_;
+  wire [15:0] _2421_;
   wire [2:0] _2422_;
-  wire [31:0] _2423_;
-  wire [8:0] _2424_;
-  wire _2425_;
+  wire _2423_;
+  wire _2424_;
+  wire [15:0] _2425_;
   wire _2426_;
-  wire _2427_;
-  wire [7:0] _2428_;
-  wire [7:0] _2429_;
-  wire [7:0] _2430_;
-  wire [7:0] _2431_;
-  wire [7:0] _2432_;
+  wire [31:0] _2427_;
+  wire [2:0] _2428_;
+  wire [2:0] _2429_;
+  wire [2:0] _2430_;
+  wire [15:0] _2431_;
+  wire [2:0] _2432_;
   wire [7:0] _2433_;
   wire _2434_;
-  wire [7:0] _2435_;
-  wire [7:0] _2436_;
-  wire [7:0] _2437_;
-  wire [7:0] _2438_;
-  wire [7:0] _2439_;
-  wire [7:0] _2440_;
+  wire _2435_;
+  wire [15:0] _2436_;
+  wire _2437_;
+  wire _2438_;
+  wire [2:0] _2439_;
+  wire _2440_;
   wire _2441_;
-  wire [7:0] _2442_;
-  wire [7:0] _2443_;
-  wire [7:0] _2444_;
-  wire [7:0] _2445_;
-  wire [7:0] _2446_;
-  wire [7:0] _2447_;
+  wire _2442_;
+  wire [2:0] _2443_;
+  wire _2444_;
+  wire [71:0] _2445_;
+  wire _2446_;
+  wire _2447_;
   wire _2448_;
-  wire [7:0] _2449_;
-  wire [7:0] _2450_;
-  wire [7:0] _2451_;
-  wire [7:0] _2452_;
-  wire [7:0] _2453_;
-  wire [7:0] _2454_;
+  wire [71:0] _2449_;
+  wire [2:0] _2450_;
+  wire [15:0] _2451_;
+  wire _2452_;
+  wire _2453_;
+  wire [2:0] _2454_;
   wire _2455_;
-  wire [7:0] _2456_;
-  wire [7:0] _2457_;
-  wire [7:0] _2458_;
-  wire [7:0] _2459_;
-  wire [7:0] _2460_;
-  wire [7:0] _2461_;
-  wire _2462_;
-  wire [7:0] _2463_;
-  wire [7:0] _2464_;
-  wire [7:0] _2465_;
-  wire [7:0] _2466_;
-  wire [7:0] _2467_;
-  wire [7:0] _2468_;
-  wire _2469_;
-  wire [7:0] _2470_;
-  wire [7:0] _2471_;
-  wire [7:0] _2472_;
-  wire [7:0] _2473_;
-  wire [7:0] _2474_;
-  wire [7:0] _2475_;
+  wire _2456_;
+  wire _2457_;
+  wire [71:0] _2458_;
+  wire [2:0] _2459_;
+  wire [15:0] _2460_;
+  wire [2:0] _2461_;
+  wire [7:0] _2462_;
+  wire _2463_;
+  wire _2464_;
+  wire [31:0] _2465_;
+  wire [2:0] _2466_;
+  wire [2:0] _2467_;
+  wire _2468_;
+  wire [31:0] _2469_;
+  wire [2:0] _2470_;
+  wire [2:0] _2471_;
+  wire _2472_;
+  wire _2473_;
+  wire [31:0] _2474_;
+  wire _2475_;
   wire _2476_;
-  wire [7:0] _2477_;
-  wire [7:0] _2478_;
-  wire [7:0] _2479_;
-  wire [7:0] _2480_;
-  wire [7:0] _2481_;
-  wire [7:0] _2482_;
-  wire _2483_;
-  wire [7:0] _2484_;
-  wire [7:0] _2485_;
-  wire [7:0] _2486_;
-  wire [7:0] _2487_;
-  wire [7:0] _2488_;
-  wire [7:0] _2489_;
-  wire _2490_;
-  wire [7:0] _2491_;
-  wire [7:0] _2492_;
-  wire [7:0] _2493_;
-  wire [7:0] _2494_;
-  wire [7:0] _2495_;
-  wire [7:0] _2496_;
+  wire [31:0] _2477_;
+  wire [3:0] _2478_;
+  wire [3:0] _2479_;
+  wire _2480_;
+  wire [31:0] _2481_;
+  wire [2:0] _2482_;
+  wire [2:0] _2483_;
+  wire _2484_;
+  wire [31:0] _2485_;
+  wire [2:0] _2486_;
+  wire [2:0] _2487_;
+  wire _2488_;
+  wire _2489_;
+  wire [31:0] _2490_;
+  wire _2491_;
+  wire _2492_;
+  wire [31:0] _2493_;
+  wire [3:0] _2494_;
+  wire [3:0] _2495_;
+  wire [15:0] _2496_;
   wire _2497_;
-  wire [7:0] _2498_;
-  wire [7:0] _2499_;
-  wire [7:0] _2500_;
-  wire [7:0] _2501_;
-  wire [7:0] _2502_;
-  wire [7:0] _2503_;
-  wire _2504_;
-  wire [7:0] _2505_;
-  wire [7:0] _2506_;
-  wire [7:0] _2507_;
-  wire [7:0] _2508_;
-  wire [7:0] _2509_;
-  wire [7:0] _2510_;
-  wire _2511_;
-  wire [7:0] _2512_;
-  wire [7:0] _2513_;
-  wire [7:0] _2514_;
-  wire [7:0] _2515_;
-  wire [7:0] _2516_;
-  wire [7:0] _2517_;
+  wire _2498_;
+  wire _2499_;
+  wire _2500_;
+  wire _2501_;
+  wire _2502_;
+  wire [2:0] _2503_;
+  wire [2:0] _2504_;
+  wire [3:0] _2505_;
+  wire _2506_;
+  wire [31:0] _2507_;
+  wire [31:0] _2508_;
+  wire [63:0] _2509_;
+  wire [31:0] _2510_;
+  wire [31:0] _2511_;
+  wire [63:0] _2512_;
+  wire _2513_;
+  wire _2514_;
+  wire _2515_;
+  wire _2516_;
+  wire _2517_;
   wire _2518_;
-  wire [7:0] _2519_;
-  wire [7:0] _2520_;
-  wire [7:0] _2521_;
-  wire [7:0] _2522_;
-  wire [7:0] _2523_;
-  wire [7:0] _2524_;
+  wire _2519_;
+  wire _2520_;
+  wire _2521_;
+  wire [31:0] _2522_;
+  wire [2:0] _2523_;
+  wire _2524_;
   wire _2525_;
-  wire [7:0] _2526_;
-  wire [7:0] _2527_;
-  wire [7:0] _2528_;
-  wire [7:0] _2529_;
-  wire [7:0] _2530_;
-  wire [7:0] _2531_;
+  wire _2526_;
+  wire _2527_;
+  wire _2528_;
+  wire _2529_;
+  wire _2530_;
+  wire _2531_;
   wire _2532_;
-  wire [7:0] _2533_;
-  wire [7:0] _2534_;
-  wire [7:0] _2535_;
-  wire [7:0] _2536_;
-  wire [7:0] _2537_;
-  wire [7:0] _2538_;
-  wire _2539_;
-  wire [7:0] _2540_;
-  wire [7:0] _2541_;
-  wire [7:0] _2542_;
-  wire [7:0] _2543_;
-  wire [7:0] _2544_;
-  wire [7:0] _2545_;
+  wire _2533_;
+  wire _2534_;
+  wire _2535_;
+  wire [30:0] _2536_;
+  wire _2537_;
+  wire _2538_;
+  wire [30:0] _2539_;
+  wire _2540_;
+  wire [30:0] _2541_;
+  wire _2542_;
+  wire [31:0] _2543_;
+  wire [6:0] _2544_;
+  wire _2545_;
   wire _2546_;
-  wire [7:0] _2547_;
-  wire [7:0] _2548_;
-  wire [7:0] _2549_;
-  wire [7:0] _2550_;
-  wire [7:0] _2551_;
-  wire [7:0] _2552_;
-  wire _2553_;
-  wire [7:0] _2554_;
-  wire [7:0] _2555_;
-  wire [7:0] _2556_;
-  wire [7:0] _2557_;
-  wire [7:0] _2558_;
-  wire [7:0] _2559_;
+  wire [30:0] _2547_;
+  wire _2548_;
+  wire [30:0] _2549_;
+  wire _2550_;
+  wire [30:0] _2551_;
+  wire _2552_;
+  wire [7:0] _2553_;
+  wire [30:0] _2554_;
+  wire _2555_;
+  wire [31:0] _2556_;
+  wire [2:0] _2557_;
+  wire [6:0] _2558_;
+  wire [30:0] _2559_;
   wire _2560_;
-  wire [7:0] _2561_;
-  wire [7:0] _2562_;
-  wire [7:0] _2563_;
-  wire [7:0] _2564_;
-  wire [7:0] _2565_;
-  wire [7:0] _2566_;
+  wire _2561_;
+  wire [31:0] _2562_;
+  wire [31:0] _2563_;
+  wire [31:0] _2564_;
+  wire [31:0] _2565_;
+  wire _2566_;
   wire _2567_;
-  wire [7:0] _2568_;
-  wire [7:0] _2569_;
-  wire [7:0] _2570_;
-  wire [7:0] _2571_;
-  wire [7:0] _2572_;
-  wire [7:0] _2573_;
+  wire _2568_;
+  wire _2569_;
+  wire _2570_;
+  wire _2571_;
+  wire _2572_;
+  wire _2573_;
   wire _2574_;
-  wire [7:0] _2575_;
-  wire [7:0] _2576_;
-  wire [7:0] _2577_;
-  wire [7:0] _2578_;
-  wire [7:0] _2579_;
-  wire [7:0] _2580_;
+  wire _2575_;
+  wire _2576_;
+  wire _2577_;
+  wire _2578_;
+  wire _2579_;
+  wire _2580_;
   wire _2581_;
-  wire [7:0] _2582_;
-  wire [7:0] _2583_;
-  wire [7:0] _2584_;
-  wire [7:0] _2585_;
-  wire [7:0] _2586_;
-  wire [7:0] _2587_;
+  wire _2582_;
+  wire _2583_;
+  wire _2584_;
+  wire _2585_;
+  wire _2586_;
+  wire _2587_;
   wire _2588_;
-  wire [7:0] _2589_;
-  wire [7:0] _2590_;
-  wire [7:0] _2591_;
-  wire [7:0] _2592_;
-  wire [7:0] _2593_;
-  wire [7:0] _2594_;
-  wire _2595_;
-  wire [7:0] _2596_;
-  wire [7:0] _2597_;
-  wire [7:0] _2598_;
-  wire [7:0] _2599_;
-  wire [7:0] _2600_;
-  wire [7:0] _2601_;
-  wire _2602_;
+  wire _2589_;
+  wire [31:0] _2590_;
+  wire _2591_;
+  wire _2592_;
+  wire _2593_;
+  wire _2594_;
+  wire [31:0] _2595_;
+  wire _2596_;
+  wire _2597_;
+  wire _2598_;
+  wire _2599_;
+  wire _2600_;
+  wire _2601_;
+  wire [7:0] _2602_;
   wire [7:0] _2603_;
-  wire [7:0] _2604_;
-  wire [7:0] _2605_;
-  wire [7:0] _2606_;
-  wire [7:0] _2607_;
+  wire _2604_;
+  wire [31:0] _2605_;
+  wire [31:0] _2606_;
+  wire _2607_;
   wire [7:0] _2608_;
   wire _2609_;
   wire [7:0] _2610_;
-  wire [7:0] _2611_;
+  wire _2611_;
   wire [7:0] _2612_;
-  wire [7:0] _2613_;
+  wire _2613_;
   wire [7:0] _2614_;
-  wire [7:0] _2615_;
-  wire _2616_;
-  wire [7:0] _2617_;
+  wire _2615_;
+  wire [31:0] _2616_;
+  wire _2617_;
   wire [7:0] _2618_;
   wire [7:0] _2619_;
-  wire [7:0] _2620_;
+  wire _2620_;
   wire [7:0] _2621_;
   wire [7:0] _2622_;
   wire _2623_;
   wire [7:0] _2624_;
   wire [7:0] _2625_;
-  wire [7:0] _2626_;
+  wire _2626_;
   wire [7:0] _2627_;
   wire [7:0] _2628_;
-  wire [7:0] _2629_;
-  wire _2630_;
+  wire _2629_;
+  wire [7:0] _2630_;
   wire [7:0] _2631_;
-  wire [7:0] _2632_;
+  wire _2632_;
   wire [7:0] _2633_;
   wire [7:0] _2634_;
-  wire [7:0] _2635_;
+  wire _2635_;
   wire [7:0] _2636_;
-  wire _2637_;
-  wire [7:0] _2638_;
+  wire [7:0] _2637_;
+  wire _2638_;
   wire [7:0] _2639_;
   wire [7:0] _2640_;
-  wire [7:0] _2641_;
+  wire _2641_;
   wire [7:0] _2642_;
   wire [7:0] _2643_;
   wire _2644_;
   wire [7:0] _2645_;
   wire [7:0] _2646_;
-  wire [7:0] _2647_;
+  wire _2647_;
   wire [7:0] _2648_;
   wire [7:0] _2649_;
-  wire [7:0] _2650_;
-  wire [31:0] _2651_;
-  wire [255:0] _2652_;
-  wire [5:0] _2653_;
-  wire [255:0] _2654_;
-  wire [31:0] _2655_;
-  wire [2:0] _2656_;
-  wire _2657_;
-  wire _2658_;
+  wire _2650_;
+  wire [7:0] _2651_;
+  wire [7:0] _2652_;
+  wire _2653_;
+  wire [7:0] _2654_;
+  wire [7:0] _2655_;
+  wire _2656_;
+  wire [7:0] _2657_;
+  wire [7:0] _2658_;
   wire _2659_;
-  wire _2660_;
-  wire _2661_;
+  wire [7:0] _2660_;
+  wire [7:0] _2661_;
   wire _2662_;
-  wire _2663_;
-  wire _2664_;
+  wire [7:0] _2663_;
+  wire [7:0] _2664_;
   wire _2665_;
-  wire _2666_;
-  wire _2667_;
+  wire [7:0] _2666_;
+  wire [7:0] _2667_;
   wire _2668_;
-  wire _2669_;
-  wire _2670_;
+  wire [7:0] _2669_;
+  wire [7:0] _2670_;
   wire _2671_;
-  wire [1:0] _2672_;
-  wire _2673_;
-  wire [1:0] _2674_;
-  wire _2675_;
-  wire _2676_;
-  wire [22:0] _2677_;
-  wire [2:0] _2678_;
-  wire [191:0] _2679_;
-  wire [63:0] _2680_;
-  wire [5:0] _2681_;
-  wire [2:0] _2682_;
-  wire [8:0] _2683_;
-  wire _2684_;
-  wire _2685_;
+  wire [7:0] _2672_;
+  wire [7:0] _2673_;
+  wire _2674_;
+  wire [7:0] _2675_;
+  wire [7:0] _2676_;
+  wire _2677_;
+  wire [7:0] _2678_;
+  wire [7:0] _2679_;
+  wire _2680_;
+  wire [7:0] _2681_;
+  wire [7:0] _2682_;
+  wire _2683_;
+  wire [7:0] _2684_;
+  wire [7:0] _2685_;
   wire _2686_;
-  wire [255:0] _2687_;
-  wire [5:0] _2688_;
-  wire [63:0] _2689_;
-  wire [1:0] _2690_;
-  wire _2691_;
+  wire [7:0] _2687_;
+  wire [7:0] _2688_;
+  wire _2689_;
+  wire [7:0] _2690_;
+  wire [7:0] _2691_;
   wire _2692_;
-  wire [22:0] _2693_;
-  wire [2:0] _2694_;
-  wire [255:0] _2695_;
-  wire [5:0] _2696_;
-  wire [2:0] _2697_;
-  wire [8:0] _2698_;
-  wire _2699_;
-  wire _2700_;
-  wire [30:0] _2701_;
-  wire [31:0] _2702_;
-  wire _2703_;
+  wire [7:0] _2693_;
+  wire [7:0] _2694_;
+  wire _2695_;
+  wire [7:0] _2696_;
+  wire [7:0] _2697_;
+  wire _2698_;
+  wire [7:0] _2699_;
+  wire [7:0] _2700_;
+  wire _2701_;
+  wire [7:0] _2702_;
+  wire [7:0] _2703_;
   wire _2704_;
-  wire [255:0] _2705_;
-  wire [6:0] _2706_;
+  wire [7:0] _2705_;
+  wire [7:0] _2706_;
   wire _2707_;
-  wire _2708_;
-  wire [31:0] _2709_;
-  wire [31:0] _2710_;
-  wire [31:0] _2711_;
-  wire [1:0] _2712_;
+  wire [7:0] _2708_;
+  wire [7:0] _2709_;
+  wire _2710_;
+  wire [7:0] _2711_;
+  wire [7:0] _2712_;
   wire [1:0] _2713_;
-  wire _2714_;
-  wire [7:0] _2715_;
-  wire [7:0] _2716_;
-  wire _2717_;
-  wire _2718_;
-  wire [63:0] _2719_;
+  wire [7:0] _2714_;
+  wire _2715_;
+  wire _2716_;
+  wire [1:0] _2717_;
+  wire [7:0] _2718_;
+  wire _2719_;
   wire _2720_;
-  wire _2721_;
-  wire _2722_;
+  wire [1:0] _2721_;
+  wire [7:0] _2722_;
   wire _2723_;
   wire _2724_;
-  wire _2725_;
-  wire _2726_;
+  wire [1:0] _2725_;
+  wire [7:0] _2726_;
   wire _2727_;
   wire _2728_;
   wire _2729_;
@@ -2739,458 +2739,458 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _2732_;
   wire _2733_;
   wire _2734_;
-  wire [31:0] _2735_;
-  wire [31:0] _2736_;
+  wire _2735_;
+  wire _2736_;
   wire [31:0] _2737_;
   wire [31:0] _2738_;
-  wire [31:0] _2739_;
-  wire [31:0] _2740_;
-  wire [31:0] _2741_;
-  wire [31:0] _2742_;
+  wire _2739_;
+  wire _2740_;
+  wire [1:0] _2741_;
+  wire _2742_;
   wire _2743_;
   wire _2744_;
   wire _2745_;
   wire _2746_;
   wire _2747_;
   wire _2748_;
-  wire [63:0] _2749_;
-  wire [63:0] _2750_;
-  wire [63:0] _2751_;
-  wire [63:0] _2752_;
+  wire [31:0] _2749_;
+  wire _2750_;
+  wire _2751_;
+  wire _2752_;
   wire _2753_;
   wire _2754_;
   wire _2755_;
   wire _2756_;
-  wire _2757_;
+  wire [6:0] _2757_;
   wire _2758_;
   wire _2759_;
   wire _2760_;
-  wire _2761_;
+  wire [6:0] _2761_;
   wire _2762_;
   wire _2763_;
   wire _2764_;
   wire _2765_;
   wire _2766_;
-  wire _2767_;
+  wire [30:0] _2767_;
   wire _2768_;
   wire _2769_;
   wire _2770_;
   wire _2771_;
   wire _2772_;
-  wire _2773_;
+  wire [31:0] _2773_;
   wire _2774_;
-  wire _2775_;
-  wire _2776_;
-  wire [8:0] _2777_;
+  wire [31:0] _2775_;
+  wire [2:0] _2776_;
+  wire [255:0] _2777_;
   wire _2778_;
-  wire [7:0] _2779_;
+  wire _2779_;
   wire _2780_;
-  wire _2781_;
-  wire _2782_;
-  wire _2783_;
-  wire _2784_;
-  wire _2785_;
+  wire [5:0] _2781_;
+  wire [31:0] _2782_;
+  wire [31:0] _2783_;
+  wire [30:0] _2784_;
+  wire [31:0] _2785_;
   wire _2786_;
   wire _2787_;
-  wire _2788_;
-  wire _2789_;
-  wire _2790_;
-  wire [7:0] _2791_;
-  wire [7:0] _2792_;
+  wire [255:0] _2788_;
+  wire [5:0] _2789_;
+  wire [63:0] _2790_;
+  wire [30:0] _2791_;
+  wire [31:0] _2792_;
   wire _2793_;
   wire _2794_;
-  wire _2795_;
+  wire [255:0] _2795_;
   wire _2796_;
-  wire [1:0] _2797_;
-  wire [1:0] _2798_;
-  wire [1:0] _2799_;
-  wire [1:0] _2800_;
+  wire _2797_;
+  wire _2798_;
+  wire _2799_;
+  wire _2800_;
   wire [1:0] _2801_;
-  wire _2802_;
+  wire [1:0] _2802_;
   wire _2803_;
-  wire [7:0] _2804_;
+  wire [1:0] _2804_;
   wire _2805_;
   wire _2806_;
-  wire _2807_;
-  wire _2808_;
-  wire _2809_;
-  wire [1:0] _2810_;
-  wire [1:0] _2811_;
-  wire _2812_;
+  wire [22:0] _2807_;
+  wire [2:0] _2808_;
+  wire [63:0] _2809_;
+  wire [5:0] _2810_;
+  wire [2:0] _2811_;
+  wire [8:0] _2812_;
   wire _2813_;
-  wire [7:0] _2814_;
-  wire [7:0] _2815_;
+  wire _2814_;
+  wire [1:0] _2815_;
   wire _2816_;
   wire _2817_;
-  wire [1:0] _2818_;
-  wire _2819_;
-  wire _2820_;
-  wire [3:0] _2821_;
+  wire [22:0] _2818_;
+  wire [2:0] _2819_;
+  wire [63:0] _2820_;
+  wire [5:0] _2821_;
   wire [2:0] _2822_;
-  wire _2823_;
-  wire [7:0] _2824_;
-  wire [1:0] _2825_;
+  wire [8:0] _2823_;
+  wire _2824_;
+  wire _2825_;
   wire _2826_;
   wire _2827_;
   wire _2828_;
-  wire _2829_;
-  wire _2830_;
-  wire [31:0] _2831_;
+  wire [1:0] _2829_;
+  wire [31:0] _2830_;
+  wire _2831_;
   wire [1:0] _2832_;
-  wire [1:0] _2833_;
-  wire [1:0] _2834_;
-  wire _2835_;
+  wire _2833_;
+  wire [2:0] _2834_;
+  wire [255:0] _2835_;
   wire _2836_;
-  wire [3:0] _2837_;
+  wire _2837_;
   wire _2838_;
-  wire _2839_;
-  wire _2840_;
-  wire [7:0] _2841_;
-  wire [1:0] _2842_;
-  wire [1:0] _2843_;
+  wire [31:0] _2839_;
+  wire [2:0] _2840_;
+  wire _2841_;
+  wire _2842_;
+  wire _2843_;
   wire _2844_;
-  wire [7:0] _2845_;
-  wire [2:0] _2846_;
-  wire [7:0] _2847_;
-  wire [1:0] _2848_;
+  wire [1:0] _2845_;
+  wire _2846_;
+  wire _2847_;
+  wire _2848_;
   wire _2849_;
-  wire [1:0] _2850_;
-  wire [1:0] _2851_;
-  wire _2852_;
-  wire [7:0] _2853_;
-  wire [2:0] _2854_;
-  wire [7:0] _2855_;
-  wire [1:0] _2856_;
+  wire _2850_;
+  wire _2851_;
+  wire [31:0] _2852_;
+  wire [2:0] _2853_;
+  wire [31:0] _2854_;
+  wire [8:0] _2855_;
+  wire _2856_;
   wire _2857_;
-  wire [31:0] _2858_;
-  wire [1:0] _2859_;
-  wire [1:0] _2860_;
-  wire _2861_;
+  wire _2858_;
+  wire [7:0] _2859_;
+  wire [7:0] _2860_;
+  wire [7:0] _2861_;
   wire [7:0] _2862_;
-  wire _2863_;
-  wire _2864_;
-  wire [2:0] _2865_;
+  wire [7:0] _2863_;
+  wire [7:0] _2864_;
+  wire _2865_;
   wire [7:0] _2866_;
-  wire [1:0] _2867_;
-  wire _2868_;
-  wire [1:0] _2869_;
-  wire [1:0] _2870_;
-  wire _2871_;
+  wire [7:0] _2867_;
+  wire [7:0] _2868_;
+  wire [7:0] _2869_;
+  wire [7:0] _2870_;
+  wire [7:0] _2871_;
   wire _2872_;
   wire [7:0] _2873_;
-  wire _2874_;
+  wire [7:0] _2874_;
   wire [7:0] _2875_;
-  wire [2:0] _2876_;
-  wire _2877_;
+  wire [7:0] _2876_;
+  wire [7:0] _2877_;
   wire [7:0] _2878_;
-  wire [7:0] _2879_;
-  wire [1:0] _2880_;
-  wire _2881_;
-  wire [1:0] _2882_;
-  wire [1:0] _2883_;
-  wire _2884_;
-  wire _2885_;
-  wire [7:0] _2886_;
-  wire _2887_;
+  wire _2879_;
+  wire [7:0] _2880_;
+  wire [7:0] _2881_;
+  wire [7:0] _2882_;
+  wire [7:0] _2883_;
+  wire [7:0] _2884_;
+  wire [7:0] _2885_;
+  wire _2886_;
+  wire [7:0] _2887_;
   wire [7:0] _2888_;
-  wire [3:0] _2889_;
-  wire [2:0] _2890_;
-  wire _2891_;
+  wire [7:0] _2889_;
+  wire [7:0] _2890_;
+  wire [7:0] _2891_;
   wire [7:0] _2892_;
-  wire [7:0] _2893_;
-  wire [1:0] _2894_;
-  wire _2895_;
-  wire _2896_;
-  wire [1:0] _2897_;
-  wire [1:0] _2898_;
-  wire _2899_;
+  wire _2893_;
+  wire [7:0] _2894_;
+  wire [7:0] _2895_;
+  wire [7:0] _2896_;
+  wire [7:0] _2897_;
+  wire [7:0] _2898_;
+  wire [7:0] _2899_;
   wire _2900_;
-  wire _2901_;
-  wire [6:0] _2902_;
+  wire [7:0] _2901_;
+  wire [7:0] _2902_;
   wire [7:0] _2903_;
-  wire _2904_;
-  wire _2905_;
-  wire [1:0] _2906_;
+  wire [7:0] _2904_;
+  wire [7:0] _2905_;
+  wire [7:0] _2906_;
   wire _2907_;
-  wire _2908_;
-  wire _2909_;
+  wire [7:0] _2908_;
+  wire [7:0] _2909_;
   wire [7:0] _2910_;
-  wire [3:0] _2911_;
-  wire [2:0] _2912_;
-  wire _2913_;
-  wire [7:0] _2914_;
+  wire [7:0] _2911_;
+  wire [7:0] _2912_;
+  wire [7:0] _2913_;
+  wire _2914_;
   wire [7:0] _2915_;
-  wire [1:0] _2916_;
-  wire _2917_;
-  wire [1:0] _2918_;
-  wire [1:0] _2919_;
-  wire _2920_;
+  wire [7:0] _2916_;
+  wire [7:0] _2917_;
+  wire [7:0] _2918_;
+  wire [7:0] _2919_;
+  wire [7:0] _2920_;
   wire _2921_;
   wire [7:0] _2922_;
   wire [7:0] _2923_;
-  wire _2924_;
-  wire _2925_;
-  wire [1:0] _2926_;
-  wire _2927_;
+  wire [7:0] _2924_;
+  wire [7:0] _2925_;
+  wire [7:0] _2926_;
+  wire [7:0] _2927_;
   wire _2928_;
-  wire _2929_;
-  wire _2930_;
-  wire _2931_;
-  wire _2932_;
-  wire _2933_;
+  wire [7:0] _2929_;
+  wire [7:0] _2930_;
+  wire [7:0] _2931_;
+  wire [7:0] _2932_;
+  wire [7:0] _2933_;
   wire [7:0] _2934_;
   wire _2935_;
-  wire _2936_;
-  wire [3:0] _2937_;
-  wire [2:0] _2938_;
-  wire _2939_;
+  wire [7:0] _2936_;
+  wire [7:0] _2937_;
+  wire [7:0] _2938_;
+  wire [7:0] _2939_;
   wire [7:0] _2940_;
   wire [7:0] _2941_;
-  wire [1:0] _2942_;
-  wire _2943_;
-  wire [31:0] _2944_;
-  wire [31:0] _2945_;
-  wire [63:0] _2946_;
-  wire [31:0] _2947_;
-  wire [31:0] _2948_;
-  wire [63:0] _2949_;
-  wire _2950_;
-  wire _2951_;
-  wire _2952_;
-  wire _2953_;
-  wire _2954_;
-  wire _2955_;
+  wire _2942_;
+  wire [7:0] _2943_;
+  wire [7:0] _2944_;
+  wire [7:0] _2945_;
+  wire [7:0] _2946_;
+  wire [7:0] _2947_;
+  wire [7:0] _2948_;
+  wire _2949_;
+  wire [7:0] _2950_;
+  wire [7:0] _2951_;
+  wire [7:0] _2952_;
+  wire [7:0] _2953_;
+  wire [7:0] _2954_;
+  wire [7:0] _2955_;
   wire _2956_;
-  wire _2957_;
-  wire _2958_;
-  wire [31:0] _2959_;
-  wire [2:0] _2960_;
-  wire _2961_;
-  wire _2962_;
+  wire [7:0] _2957_;
+  wire [7:0] _2958_;
+  wire [7:0] _2959_;
+  wire [7:0] _2960_;
+  wire [7:0] _2961_;
+  wire [7:0] _2962_;
   wire _2963_;
-  wire _2964_;
-  wire _2965_;
-  wire _2966_;
-  wire _2967_;
-  wire _2968_;
-  wire _2969_;
+  wire [7:0] _2964_;
+  wire [7:0] _2965_;
+  wire [7:0] _2966_;
+  wire [7:0] _2967_;
+  wire [7:0] _2968_;
+  wire [7:0] _2969_;
   wire _2970_;
-  wire _2971_;
-  wire _2972_;
-  wire [30:0] _2973_;
-  wire _2974_;
-  wire _2975_;
-  wire [30:0] _2976_;
+  wire [7:0] _2971_;
+  wire [7:0] _2972_;
+  wire [7:0] _2973_;
+  wire [7:0] _2974_;
+  wire [7:0] _2975_;
+  wire [7:0] _2976_;
   wire _2977_;
-  wire [30:0] _2978_;
-  wire _2979_;
-  wire [31:0] _2980_;
-  wire [6:0] _2981_;
-  wire _2982_;
-  wire _2983_;
-  wire [30:0] _2984_;
-  wire _2985_;
-  wire [30:0] _2986_;
-  wire _2987_;
-  wire [30:0] _2988_;
-  wire _2989_;
+  wire [7:0] _2978_;
+  wire [7:0] _2979_;
+  wire [7:0] _2980_;
+  wire [7:0] _2981_;
+  wire [7:0] _2982_;
+  wire [7:0] _2983_;
+  wire _2984_;
+  wire [7:0] _2985_;
+  wire [7:0] _2986_;
+  wire [7:0] _2987_;
+  wire [7:0] _2988_;
+  wire [7:0] _2989_;
   wire [7:0] _2990_;
-  wire [30:0] _2991_;
-  wire _2992_;
-  wire [31:0] _2993_;
-  wire [2:0] _2994_;
-  wire [6:0] _2995_;
-  wire [30:0] _2996_;
-  wire _2997_;
+  wire _2991_;
+  wire [7:0] _2992_;
+  wire [7:0] _2993_;
+  wire [7:0] _2994_;
+  wire [7:0] _2995_;
+  wire [7:0] _2996_;
+  wire [7:0] _2997_;
   wire _2998_;
-  wire [31:0] _2999_;
-  wire [31:0] _3000_;
-  wire [31:0] _3001_;
-  wire [31:0] _3002_;
-  wire _3003_;
-  wire _3004_;
+  wire [7:0] _2999_;
+  wire [7:0] _3000_;
+  wire [7:0] _3001_;
+  wire [7:0] _3002_;
+  wire [7:0] _3003_;
+  wire [7:0] _3004_;
   wire _3005_;
-  wire _3006_;
-  wire _3007_;
-  wire _3008_;
-  wire _3009_;
-  wire _3010_;
-  wire _3011_;
+  wire [7:0] _3006_;
+  wire [7:0] _3007_;
+  wire [7:0] _3008_;
+  wire [7:0] _3009_;
+  wire [7:0] _3010_;
+  wire [7:0] _3011_;
   wire _3012_;
-  wire _3013_;
-  wire _3014_;
-  wire _3015_;
-  wire _3016_;
-  wire _3017_;
-  wire _3018_;
+  wire [7:0] _3013_;
+  wire [7:0] _3014_;
+  wire [7:0] _3015_;
+  wire [7:0] _3016_;
+  wire [7:0] _3017_;
+  wire [7:0] _3018_;
   wire _3019_;
-  wire _3020_;
-  wire _3021_;
-  wire _3022_;
-  wire _3023_;
-  wire _3024_;
-  wire _3025_;
+  wire [7:0] _3020_;
+  wire [7:0] _3021_;
+  wire [7:0] _3022_;
+  wire [7:0] _3023_;
+  wire [7:0] _3024_;
+  wire [7:0] _3025_;
   wire _3026_;
-  wire [31:0] _3027_;
-  wire _3028_;
-  wire _3029_;
-  wire _3030_;
-  wire _3031_;
-  wire [31:0] _3032_;
+  wire [7:0] _3027_;
+  wire [7:0] _3028_;
+  wire [7:0] _3029_;
+  wire [7:0] _3030_;
+  wire [7:0] _3031_;
+  wire [7:0] _3032_;
   wire _3033_;
-  wire _3034_;
-  wire _3035_;
-  wire _3036_;
-  wire _3037_;
-  wire _3038_;
+  wire [7:0] _3034_;
+  wire [7:0] _3035_;
+  wire [7:0] _3036_;
+  wire [7:0] _3037_;
+  wire [7:0] _3038_;
   wire [7:0] _3039_;
-  wire [7:0] _3040_;
-  wire _3041_;
-  wire [31:0] _3042_;
-  wire [31:0] _3043_;
-  wire _3044_;
+  wire _3040_;
+  wire [7:0] _3041_;
+  wire [7:0] _3042_;
+  wire [7:0] _3043_;
+  wire [7:0] _3044_;
   wire [7:0] _3045_;
-  wire _3046_;
-  wire [7:0] _3047_;
-  wire _3048_;
+  wire [7:0] _3046_;
+  wire _3047_;
+  wire [7:0] _3048_;
   wire [7:0] _3049_;
-  wire _3050_;
+  wire [7:0] _3050_;
   wire [7:0] _3051_;
-  wire _3052_;
-  wire [31:0] _3053_;
+  wire [7:0] _3052_;
+  wire [7:0] _3053_;
   wire _3054_;
   wire [7:0] _3055_;
   wire [7:0] _3056_;
-  wire _3057_;
+  wire [7:0] _3057_;
   wire [7:0] _3058_;
   wire [7:0] _3059_;
-  wire _3060_;
-  wire [7:0] _3061_;
+  wire [7:0] _3060_;
+  wire _3061_;
   wire [7:0] _3062_;
-  wire _3063_;
+  wire [7:0] _3063_;
   wire [7:0] _3064_;
   wire [7:0] _3065_;
-  wire _3066_;
+  wire [7:0] _3066_;
   wire [7:0] _3067_;
-  wire [7:0] _3068_;
-  wire _3069_;
+  wire _3068_;
+  wire [7:0] _3069_;
   wire [7:0] _3070_;
   wire [7:0] _3071_;
-  wire _3072_;
+  wire [7:0] _3072_;
   wire [7:0] _3073_;
   wire [7:0] _3074_;
   wire _3075_;
   wire [7:0] _3076_;
   wire [7:0] _3077_;
-  wire _3078_;
+  wire [7:0] _3078_;
   wire [7:0] _3079_;
   wire [7:0] _3080_;
-  wire _3081_;
-  wire [7:0] _3082_;
-  wire [7:0] _3083_;
-  wire _3084_;
-  wire [7:0] _3085_;
-  wire [7:0] _3086_;
-  wire _3087_;
-  wire [7:0] _3088_;
-  wire [7:0] _3089_;
+  wire [7:0] _3081_;
+  wire [31:0] _3082_;
+  wire [255:0] _3083_;
+  wire [5:0] _3084_;
+  wire [255:0] _3085_;
+  wire [31:0] _3086_;
+  wire [2:0] _3087_;
+  wire _3088_;
+  wire _3089_;
   wire _3090_;
-  wire [7:0] _3091_;
-  wire [7:0] _3092_;
+  wire _3091_;
+  wire _3092_;
   wire _3093_;
-  wire [7:0] _3094_;
-  wire [7:0] _3095_;
+  wire _3094_;
+  wire _3095_;
   wire _3096_;
-  wire [7:0] _3097_;
-  wire [7:0] _3098_;
+  wire _3097_;
+  wire _3098_;
   wire _3099_;
-  wire [7:0] _3100_;
-  wire [7:0] _3101_;
+  wire _3100_;
+  wire _3101_;
   wire _3102_;
-  wire [7:0] _3103_;
-  wire [7:0] _3104_;
-  wire _3105_;
-  wire [7:0] _3106_;
-  wire [7:0] _3107_;
-  wire _3108_;
-  wire [7:0] _3109_;
-  wire [7:0] _3110_;
-  wire _3111_;
-  wire [7:0] _3112_;
-  wire [7:0] _3113_;
-  wire _3114_;
-  wire [7:0] _3115_;
-  wire [7:0] _3116_;
+  wire [1:0] _3103_;
+  wire _3104_;
+  wire [1:0] _3105_;
+  wire _3106_;
+  wire _3107_;
+  wire [22:0] _3108_;
+  wire [2:0] _3109_;
+  wire [191:0] _3110_;
+  wire [63:0] _3111_;
+  wire [5:0] _3112_;
+  wire [2:0] _3113_;
+  wire [8:0] _3114_;
+  wire _3115_;
+  wire _3116_;
   wire _3117_;
-  wire [7:0] _3118_;
-  wire [7:0] _3119_;
-  wire _3120_;
-  wire [7:0] _3121_;
-  wire [7:0] _3122_;
+  wire [255:0] _3118_;
+  wire [5:0] _3119_;
+  wire [63:0] _3120_;
+  wire [1:0] _3121_;
+  wire _3122_;
   wire _3123_;
-  wire [7:0] _3124_;
-  wire [7:0] _3125_;
-  wire _3126_;
-  wire [7:0] _3127_;
-  wire [7:0] _3128_;
-  wire _3129_;
-  wire [7:0] _3130_;
-  wire [7:0] _3131_;
-  wire _3132_;
-  wire [7:0] _3133_;
-  wire [7:0] _3134_;
+  wire [22:0] _3124_;
+  wire [2:0] _3125_;
+  wire [255:0] _3126_;
+  wire [5:0] _3127_;
+  wire [2:0] _3128_;
+  wire [8:0] _3129_;
+  wire _3130_;
+  wire _3131_;
+  wire [30:0] _3132_;
+  wire [31:0] _3133_;
+  wire _3134_;
   wire _3135_;
-  wire [7:0] _3136_;
-  wire [7:0] _3137_;
+  wire [255:0] _3136_;
+  wire [6:0] _3137_;
   wire _3138_;
-  wire [7:0] _3139_;
-  wire [7:0] _3140_;
-  wire _3141_;
-  wire [7:0] _3142_;
-  wire [7:0] _3143_;
-  wire _3144_;
-  wire [7:0] _3145_;
+  wire _3139_;
+  wire [31:0] _3140_;
+  wire [31:0] _3141_;
+  wire [31:0] _3142_;
+  wire [1:0] _3143_;
+  wire [1:0] _3144_;
+  wire _3145_;
   wire [7:0] _3146_;
-  wire _3147_;
-  wire [7:0] _3148_;
-  wire [7:0] _3149_;
-  wire [1:0] _3150_;
-  wire [7:0] _3151_;
+  wire [7:0] _3147_;
+  wire _3148_;
+  wire _3149_;
+  wire [63:0] _3150_;
+  wire _3151_;
   wire _3152_;
   wire _3153_;
-  wire [1:0] _3154_;
-  wire [7:0] _3155_;
+  wire _3154_;
+  wire _3155_;
   wire _3156_;
   wire _3157_;
-  wire [1:0] _3158_;
-  wire [7:0] _3159_;
+  wire _3158_;
+  wire _3159_;
   wire _3160_;
   wire _3161_;
-  wire [1:0] _3162_;
-  wire [7:0] _3163_;
+  wire _3162_;
+  wire _3163_;
   wire _3164_;
   wire _3165_;
-  wire _3166_;
-  wire _3167_;
-  wire _3168_;
-  wire _3169_;
-  wire _3170_;
-  wire _3171_;
-  wire _3172_;
-  wire _3173_;
-  wire [31:0] _3174_;
-  wire [31:0] _3175_;
+  wire [31:0] _3166_;
+  wire [31:0] _3167_;
+  wire [31:0] _3168_;
+  wire [31:0] _3169_;
+  wire [31:0] _3170_;
+  wire [31:0] _3171_;
+  wire [31:0] _3172_;
+  wire [31:0] _3173_;
+  wire _3174_;
+  wire _3175_;
   wire _3176_;
   wire _3177_;
-  wire [1:0] _3178_;
+  wire _3178_;
   wire _3179_;
-  wire _3180_;
-  wire _3181_;
-  wire _3182_;
-  wire _3183_;
+  wire [63:0] _3180_;
+  wire [63:0] _3181_;
+  wire [63:0] _3182_;
+  wire [63:0] _3183_;
   wire _3184_;
   wire _3185_;
-  wire [31:0] _3186_;
+  wire _3186_;
   wire _3187_;
   wire _3188_;
   wire _3189_;
@@ -3198,407 +3198,407 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _3191_;
   wire _3192_;
   wire _3193_;
-  wire [6:0] _3194_;
+  wire _3194_;
   wire _3195_;
   wire _3196_;
   wire _3197_;
-  wire [6:0] _3198_;
+  wire _3198_;
   wire _3199_;
   wire _3200_;
   wire _3201_;
   wire _3202_;
   wire _3203_;
-  wire [30:0] _3204_;
+  wire _3204_;
   wire _3205_;
   wire _3206_;
   wire _3207_;
-  wire _3208_;
+  wire [8:0] _3208_;
   wire _3209_;
-  wire [31:0] _3210_;
+  wire [7:0] _3210_;
   wire _3211_;
-  wire [31:0] _3212_;
-  wire [2:0] _3213_;
-  wire [255:0] _3214_;
+  wire _3212_;
+  wire _3213_;
+  wire _3214_;
   wire _3215_;
   wire _3216_;
   wire _3217_;
-  wire [5:0] _3218_;
-  wire [31:0] _3219_;
-  wire [31:0] _3220_;
-  wire [30:0] _3221_;
-  wire [31:0] _3222_;
-  wire _3223_;
+  wire _3218_;
+  wire _3219_;
+  wire _3220_;
+  wire _3221_;
+  wire [7:0] _3222_;
+  wire [7:0] _3223_;
   wire _3224_;
-  wire [255:0] _3225_;
-  wire [5:0] _3226_;
-  wire [63:0] _3227_;
-  wire [30:0] _3228_;
-  wire [31:0] _3229_;
-  wire _3230_;
-  wire _3231_;
-  wire [255:0] _3232_;
+  wire _3225_;
+  wire _3226_;
+  wire _3227_;
+  wire [1:0] _3228_;
+  wire [1:0] _3229_;
+  wire [1:0] _3230_;
+  wire [1:0] _3231_;
+  wire [1:0] _3232_;
   wire _3233_;
   wire _3234_;
-  wire _3235_;
+  wire [7:0] _3235_;
   wire _3236_;
   wire _3237_;
-  wire [1:0] _3238_;
-  wire [1:0] _3239_;
+  wire _3238_;
+  wire _3239_;
   wire _3240_;
   wire [1:0] _3241_;
-  wire _3242_;
+  wire [1:0] _3242_;
   wire _3243_;
-  wire [22:0] _3244_;
-  wire [2:0] _3245_;
-  wire [63:0] _3246_;
-  wire [5:0] _3247_;
-  wire [2:0] _3248_;
-  wire [8:0] _3249_;
+  wire _3244_;
+  wire [7:0] _3245_;
+  wire [7:0] _3246_;
+  wire _3247_;
+  wire _3248_;
+  wire [1:0] _3249_;
   wire _3250_;
   wire _3251_;
-  wire [1:0] _3252_;
-  wire _3253_;
+  wire [3:0] _3252_;
+  wire [2:0] _3253_;
   wire _3254_;
-  wire [22:0] _3255_;
-  wire [2:0] _3256_;
-  wire [63:0] _3257_;
-  wire [5:0] _3258_;
-  wire [2:0] _3259_;
-  wire [8:0] _3260_;
+  wire [7:0] _3255_;
+  wire [1:0] _3256_;
+  wire _3257_;
+  wire _3258_;
+  wire _3259_;
+  wire _3260_;
   wire _3261_;
-  wire _3262_;
-  wire _3263_;
-  wire _3264_;
-  wire _3265_;
-  wire [1:0] _3266_;
-  wire [31:0] _3267_;
-  wire _3268_;
-  wire [1:0] _3269_;
+  wire [31:0] _3262_;
+  wire [1:0] _3263_;
+  wire [1:0] _3264_;
+  wire [1:0] _3265_;
+  wire _3266_;
+  wire _3267_;
+  wire [3:0] _3268_;
+  wire _3269_;
   wire _3270_;
-  wire [2:0] _3271_;
-  wire [255:0] _3272_;
-  wire _3273_;
-  wire _3274_;
+  wire _3271_;
+  wire [7:0] _3272_;
+  wire [1:0] _3273_;
+  wire [1:0] _3274_;
   wire _3275_;
-  wire [31:0] _3276_;
+  wire [7:0] _3276_;
   wire [2:0] _3277_;
-  wire _3278_;
-  wire _3279_;
+  wire [7:0] _3278_;
+  wire [1:0] _3279_;
   wire _3280_;
-  wire _3281_;
+  wire [1:0] _3281_;
   wire [1:0] _3282_;
   wire _3283_;
-  wire _3284_;
-  wire _3285_;
-  wire _3286_;
-  wire _3287_;
+  wire [7:0] _3284_;
+  wire [2:0] _3285_;
+  wire [7:0] _3286_;
+  wire [1:0] _3287_;
   wire _3288_;
   wire [31:0] _3289_;
-  wire [2:0] _3290_;
-  wire [31:0] _3291_;
-  wire [8:0] _3292_;
-  wire _3293_;
+  wire [1:0] _3290_;
+  wire [1:0] _3291_;
+  wire _3292_;
+  wire [7:0] _3293_;
   wire _3294_;
   wire _3295_;
-  wire [7:0] _3296_;
+  wire [2:0] _3296_;
   wire [7:0] _3297_;
-  wire [7:0] _3298_;
-  wire [7:0] _3299_;
-  wire [7:0] _3300_;
-  wire [7:0] _3301_;
+  wire [1:0] _3298_;
+  wire _3299_;
+  wire [1:0] _3300_;
+  wire [1:0] _3301_;
   wire _3302_;
-  wire [7:0] _3303_;
+  wire _3303_;
   wire [7:0] _3304_;
-  wire [7:0] _3305_;
+  wire _3305_;
   wire [7:0] _3306_;
-  wire [7:0] _3307_;
-  wire [7:0] _3308_;
-  wire _3309_;
+  wire [2:0] _3307_;
+  wire _3308_;
+  wire [7:0] _3309_;
   wire [7:0] _3310_;
-  wire [7:0] _3311_;
-  wire [7:0] _3312_;
-  wire [7:0] _3313_;
-  wire [7:0] _3314_;
-  wire [7:0] _3315_;
+  wire [1:0] _3311_;
+  wire _3312_;
+  wire [1:0] _3313_;
+  wire [1:0] _3314_;
+  wire _3315_;
   wire _3316_;
   wire [7:0] _3317_;
-  wire [7:0] _3318_;
+  wire _3318_;
   wire [7:0] _3319_;
-  wire [7:0] _3320_;
-  wire [7:0] _3321_;
-  wire [7:0] _3322_;
-  wire _3323_;
+  wire [3:0] _3320_;
+  wire [2:0] _3321_;
+  wire _3322_;
+  wire [7:0] _3323_;
   wire [7:0] _3324_;
-  wire [7:0] _3325_;
-  wire [7:0] _3326_;
-  wire [7:0] _3327_;
-  wire [7:0] _3328_;
-  wire [7:0] _3329_;
+  wire [1:0] _3325_;
+  wire _3326_;
+  wire _3327_;
+  wire [1:0] _3328_;
+  wire [1:0] _3329_;
   wire _3330_;
-  wire [7:0] _3331_;
-  wire [7:0] _3332_;
-  wire [7:0] _3333_;
+  wire _3331_;
+  wire _3332_;
+  wire [6:0] _3333_;
   wire [7:0] _3334_;
-  wire [7:0] _3335_;
-  wire [7:0] _3336_;
-  wire _3337_;
-  wire [7:0] _3338_;
-  wire [7:0] _3339_;
-  wire [7:0] _3340_;
+  wire _3335_;
+  wire _3336_;
+  wire [1:0] _3337_;
+  wire _3338_;
+  wire _3339_;
+  wire _3340_;
   wire [7:0] _3341_;
-  wire [7:0] _3342_;
-  wire [7:0] _3343_;
+  wire [3:0] _3342_;
+  wire [2:0] _3343_;
   wire _3344_;
   wire [7:0] _3345_;
   wire [7:0] _3346_;
-  wire [7:0] _3347_;
-  wire [7:0] _3348_;
-  wire [7:0] _3349_;
-  wire [7:0] _3350_;
+  wire [1:0] _3347_;
+  wire _3348_;
+  wire [1:0] _3349_;
+  wire [1:0] _3350_;
   wire _3351_;
-  wire [7:0] _3352_;
+  wire _3352_;
   wire [7:0] _3353_;
   wire [7:0] _3354_;
-  wire [7:0] _3355_;
-  wire [7:0] _3356_;
-  wire [7:0] _3357_;
+  wire _3355_;
+  wire _3356_;
+  wire [1:0] _3357_;
   wire _3358_;
-  wire [7:0] _3359_;
-  wire [7:0] _3360_;
-  wire [7:0] _3361_;
-  wire [7:0] _3362_;
-  wire [7:0] _3363_;
-  wire [7:0] _3364_;
-  wire _3365_;
-  wire [7:0] _3366_;
-  wire [7:0] _3367_;
-  wire [7:0] _3368_;
-  wire [7:0] _3369_;
-  wire [7:0] _3370_;
+  wire _3359_;
+  wire _3360_;
+  wire _3361_;
+  wire _3362_;
+  wire _3363_;
+  wire _3364_;
+  wire [7:0] _3365_;
+  wire _3366_;
+  wire _3367_;
+  wire [3:0] _3368_;
+  wire [2:0] _3369_;
+  wire _3370_;
   wire [7:0] _3371_;
-  wire _3372_;
-  wire [7:0] _3373_;
-  wire [7:0] _3374_;
-  wire [7:0] _3375_;
-  wire [7:0] _3376_;
-  wire [7:0] _3377_;
-  wire [7:0] _3378_;
-  wire _3379_;
-  wire [7:0] _3380_;
-  wire [7:0] _3381_;
-  wire [7:0] _3382_;
-  wire [7:0] _3383_;
-  wire [7:0] _3384_;
-  wire [7:0] _3385_;
+  wire [7:0] _3372_;
+  wire [1:0] _3373_;
+  wire _3374_;
+  wire [31:0] _3375_;
+  wire [31:0] _3376_;
+  wire [63:0] _3377_;
+  wire [31:0] _3378_;
+  wire [31:0] _3379_;
+  wire [63:0] _3380_;
+  wire _3381_;
+  wire _3382_;
+  wire _3383_;
+  wire _3384_;
+  wire _3385_;
   wire _3386_;
-  wire [7:0] _3387_;
-  wire [7:0] _3388_;
-  wire [7:0] _3389_;
-  wire [7:0] _3390_;
-  wire [7:0] _3391_;
-  wire [7:0] _3392_;
+  wire _3387_;
+  wire _3388_;
+  wire _3389_;
+  wire [31:0] _3390_;
+  wire [2:0] _3391_;
+  wire _3392_;
   wire _3393_;
-  wire [7:0] _3394_;
-  wire [7:0] _3395_;
-  wire [7:0] _3396_;
-  wire [7:0] _3397_;
-  wire [7:0] _3398_;
-  wire [7:0] _3399_;
+  wire _3394_;
+  wire _3395_;
+  wire _3396_;
+  wire _3397_;
+  wire _3398_;
+  wire _3399_;
   wire _3400_;
-  wire [7:0] _3401_;
-  wire [7:0] _3402_;
-  wire [7:0] _3403_;
-  wire [7:0] _3404_;
-  wire [7:0] _3405_;
-  wire [7:0] _3406_;
-  wire _3407_;
-  wire [7:0] _3408_;
-  wire [7:0] _3409_;
-  wire [7:0] _3410_;
-  wire [7:0] _3411_;
-  wire [7:0] _3412_;
-  wire [7:0] _3413_;
+  wire _3401_;
+  wire _3402_;
+  wire _3403_;
+  wire [30:0] _3404_;
+  wire _3405_;
+  wire _3406_;
+  wire [30:0] _3407_;
+  wire _3408_;
+  wire [30:0] _3409_;
+  wire _3410_;
+  wire [31:0] _3411_;
+  wire [6:0] _3412_;
+  wire _3413_;
   wire _3414_;
-  wire [7:0] _3415_;
-  wire [7:0] _3416_;
-  wire [7:0] _3417_;
-  wire [7:0] _3418_;
-  wire [7:0] _3419_;
-  wire [7:0] _3420_;
-  wire _3421_;
-  wire [7:0] _3422_;
-  wire [7:0] _3423_;
-  wire [7:0] _3424_;
-  wire [7:0] _3425_;
-  wire [7:0] _3426_;
-  wire [7:0] _3427_;
+  wire [30:0] _3415_;
+  wire _3416_;
+  wire [30:0] _3417_;
+  wire _3418_;
+  wire [30:0] _3419_;
+  wire _3420_;
+  wire [7:0] _3421_;
+  wire [30:0] _3422_;
+  wire _3423_;
+  wire [31:0] _3424_;
+  wire [2:0] _3425_;
+  wire [6:0] _3426_;
+  wire [30:0] _3427_;
   wire _3428_;
-  wire [7:0] _3429_;
-  wire [7:0] _3430_;
-  wire [7:0] _3431_;
-  wire [7:0] _3432_;
-  wire [7:0] _3433_;
-  wire [7:0] _3434_;
+  wire _3429_;
+  wire [31:0] _3430_;
+  wire [31:0] _3431_;
+  wire [31:0] _3432_;
+  wire [31:0] _3433_;
+  wire _3434_;
   wire _3435_;
-  wire [7:0] _3436_;
-  wire [7:0] _3437_;
-  wire [7:0] _3438_;
-  wire [7:0] _3439_;
-  wire [7:0] _3440_;
-  wire [7:0] _3441_;
+  wire _3436_;
+  wire _3437_;
+  wire _3438_;
+  wire _3439_;
+  wire _3440_;
+  wire _3441_;
   wire _3442_;
-  wire [7:0] _3443_;
-  wire [7:0] _3444_;
-  wire [7:0] _3445_;
-  wire [7:0] _3446_;
-  wire [7:0] _3447_;
-  wire [7:0] _3448_;
+  wire _3443_;
+  wire _3444_;
+  wire _3445_;
+  wire _3446_;
+  wire _3447_;
+  wire _3448_;
   wire _3449_;
-  wire [7:0] _3450_;
-  wire [7:0] _3451_;
-  wire [7:0] _3452_;
-  wire [7:0] _3453_;
-  wire [7:0] _3454_;
-  wire [7:0] _3455_;
+  wire _3450_;
+  wire _3451_;
+  wire _3452_;
+  wire _3453_;
+  wire _3454_;
+  wire _3455_;
   wire _3456_;
-  wire [7:0] _3457_;
-  wire [7:0] _3458_;
-  wire [7:0] _3459_;
-  wire [7:0] _3460_;
-  wire [7:0] _3461_;
-  wire [7:0] _3462_;
-  wire _3463_;
-  wire [7:0] _3464_;
-  wire [7:0] _3465_;
-  wire [7:0] _3466_;
-  wire [7:0] _3467_;
-  wire [7:0] _3468_;
-  wire [7:0] _3469_;
-  wire _3470_;
+  wire _3457_;
+  wire [31:0] _3458_;
+  wire _3459_;
+  wire _3460_;
+  wire _3461_;
+  wire _3462_;
+  wire [31:0] _3463_;
+  wire _3464_;
+  wire _3465_;
+  wire _3466_;
+  wire _3467_;
+  wire _3468_;
+  wire _3469_;
+  wire [7:0] _3470_;
   wire [7:0] _3471_;
-  wire [7:0] _3472_;
-  wire [7:0] _3473_;
-  wire [7:0] _3474_;
-  wire [7:0] _3475_;
+  wire _3472_;
+  wire [31:0] _3473_;
+  wire [31:0] _3474_;
+  wire _3475_;
   wire [7:0] _3476_;
   wire _3477_;
   wire [7:0] _3478_;
-  wire [7:0] _3479_;
+  wire _3479_;
   wire [7:0] _3480_;
-  wire [7:0] _3481_;
+  wire _3481_;
   wire [7:0] _3482_;
-  wire [7:0] _3483_;
-  wire _3484_;
-  wire [7:0] _3485_;
+  wire _3483_;
+  wire [31:0] _3484_;
+  wire _3485_;
   wire [7:0] _3486_;
   wire [7:0] _3487_;
-  wire [7:0] _3488_;
+  wire _3488_;
   wire [7:0] _3489_;
   wire [7:0] _3490_;
   wire _3491_;
   wire [7:0] _3492_;
   wire [7:0] _3493_;
-  wire [7:0] _3494_;
+  wire _3494_;
   wire [7:0] _3495_;
   wire [7:0] _3496_;
-  wire [7:0] _3497_;
-  wire _3498_;
+  wire _3497_;
+  wire [7:0] _3498_;
   wire [7:0] _3499_;
-  wire [7:0] _3500_;
+  wire _3500_;
   wire [7:0] _3501_;
   wire [7:0] _3502_;
-  wire [7:0] _3503_;
+  wire _3503_;
   wire [7:0] _3504_;
-  wire _3505_;
-  wire [7:0] _3506_;
+  wire [7:0] _3505_;
+  wire _3506_;
   wire [7:0] _3507_;
   wire [7:0] _3508_;
-  wire [7:0] _3509_;
+  wire _3509_;
   wire [7:0] _3510_;
   wire [7:0] _3511_;
   wire _3512_;
   wire [7:0] _3513_;
   wire [7:0] _3514_;
-  wire [7:0] _3515_;
+  wire _3515_;
   wire [7:0] _3516_;
   wire [7:0] _3517_;
-  wire [7:0] _3518_;
-  wire [31:0] _3519_;
-  wire [255:0] _3520_;
-  wire [5:0] _3521_;
-  wire [255:0] _3522_;
-  wire [31:0] _3523_;
-  wire [2:0] _3524_;
-  wire _3525_;
-  wire _3526_;
+  wire _3518_;
+  wire [7:0] _3519_;
+  wire [7:0] _3520_;
+  wire _3521_;
+  wire [7:0] _3522_;
+  wire [7:0] _3523_;
+  wire _3524_;
+  wire [7:0] _3525_;
+  wire [7:0] _3526_;
   wire _3527_;
-  wire _3528_;
-  wire _3529_;
+  wire [7:0] _3528_;
+  wire [7:0] _3529_;
   wire _3530_;
-  wire _3531_;
-  wire _3532_;
+  wire [7:0] _3531_;
+  wire [7:0] _3532_;
   wire _3533_;
-  wire _3534_;
-  wire _3535_;
+  wire [7:0] _3534_;
+  wire [7:0] _3535_;
   wire _3536_;
-  wire _3537_;
-  wire _3538_;
+  wire [7:0] _3537_;
+  wire [7:0] _3538_;
   wire _3539_;
-  wire [1:0] _3540_;
-  wire _3541_;
-  wire [1:0] _3542_;
-  wire _3543_;
-  wire _3544_;
-  wire [22:0] _3545_;
-  wire [2:0] _3546_;
-  wire [191:0] _3547_;
-  wire [63:0] _3548_;
-  wire [5:0] _3549_;
-  wire [2:0] _3550_;
-  wire [8:0] _3551_;
-  wire _3552_;
-  wire _3553_;
+  wire [7:0] _3540_;
+  wire [7:0] _3541_;
+  wire _3542_;
+  wire [7:0] _3543_;
+  wire [7:0] _3544_;
+  wire _3545_;
+  wire [7:0] _3546_;
+  wire [7:0] _3547_;
+  wire _3548_;
+  wire [7:0] _3549_;
+  wire [7:0] _3550_;
+  wire _3551_;
+  wire [7:0] _3552_;
+  wire [7:0] _3553_;
   wire _3554_;
-  wire [255:0] _3555_;
-  wire [5:0] _3556_;
-  wire [63:0] _3557_;
-  wire [1:0] _3558_;
-  wire _3559_;
+  wire [7:0] _3555_;
+  wire [7:0] _3556_;
+  wire _3557_;
+  wire [7:0] _3558_;
+  wire [7:0] _3559_;
   wire _3560_;
-  wire [22:0] _3561_;
-  wire [2:0] _3562_;
-  wire [255:0] _3563_;
-  wire [5:0] _3564_;
-  wire [2:0] _3565_;
-  wire [8:0] _3566_;
-  wire _3567_;
-  wire _3568_;
-  wire [30:0] _3569_;
-  wire [31:0] _3570_;
-  wire _3571_;
+  wire [7:0] _3561_;
+  wire [7:0] _3562_;
+  wire _3563_;
+  wire [7:0] _3564_;
+  wire [7:0] _3565_;
+  wire _3566_;
+  wire [7:0] _3567_;
+  wire [7:0] _3568_;
+  wire _3569_;
+  wire [7:0] _3570_;
+  wire [7:0] _3571_;
   wire _3572_;
-  wire [255:0] _3573_;
-  wire [6:0] _3574_;
+  wire [7:0] _3573_;
+  wire [7:0] _3574_;
   wire _3575_;
-  wire _3576_;
-  wire [31:0] _3577_;
-  wire [31:0] _3578_;
-  wire [31:0] _3579_;
-  wire [1:0] _3580_;
+  wire [7:0] _3576_;
+  wire [7:0] _3577_;
+  wire _3578_;
+  wire [7:0] _3579_;
+  wire [7:0] _3580_;
   wire [1:0] _3581_;
-  wire _3582_;
-  wire [7:0] _3583_;
-  wire [7:0] _3584_;
-  wire _3585_;
-  wire _3586_;
-  wire [63:0] _3587_;
+  wire [7:0] _3582_;
+  wire _3583_;
+  wire _3584_;
+  wire [1:0] _3585_;
+  wire [7:0] _3586_;
+  wire _3587_;
   wire _3588_;
-  wire _3589_;
-  wire _3590_;
+  wire [1:0] _3589_;
+  wire [7:0] _3590_;
   wire _3591_;
   wire _3592_;
-  wire _3593_;
-  wire _3594_;
+  wire [1:0] _3593_;
+  wire [7:0] _3594_;
   wire _3595_;
   wire _3596_;
   wire _3597_;
@@ -3607,215 +3607,646 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire _3600_;
   wire _3601_;
   wire _3602_;
-  wire [31:0] _3603_;
-  wire [31:0] _3604_;
+  wire _3603_;
+  wire _3604_;
   wire [31:0] _3605_;
   wire [31:0] _3606_;
-  wire [31:0] _3607_;
-  wire [31:0] _3608_;
-  wire [31:0] _3609_;
-  wire [31:0] _3610_;
+  wire _3607_;
+  wire _3608_;
+  wire [1:0] _3609_;
+  wire _3610_;
   wire _3611_;
   wire _3612_;
   wire _3613_;
   wire _3614_;
   wire _3615_;
   wire _3616_;
-  wire [63:0] _3617_;
-  wire [63:0] _3618_;
-  wire [63:0] _3619_;
-  wire [63:0] _3620_;
+  wire [31:0] _3617_;
+  wire _3618_;
+  wire _3619_;
+  wire _3620_;
   wire _3621_;
   wire _3622_;
   wire _3623_;
   wire _3624_;
-  wire _3625_;
+  wire [6:0] _3625_;
   wire _3626_;
   wire _3627_;
   wire _3628_;
-  wire _3629_;
+  wire [6:0] _3629_;
   wire _3630_;
   wire _3631_;
   wire _3632_;
   wire _3633_;
   wire _3634_;
-  wire _3635_;
+  wire [30:0] _3635_;
   wire _3636_;
   wire _3637_;
   wire _3638_;
   wire _3639_;
   wire _3640_;
-  wire _3641_;
+  wire [31:0] _3641_;
   wire _3642_;
-  wire _3643_;
-  wire _3644_;
-  wire [8:0] _3645_;
+  wire [31:0] _3643_;
+  wire [2:0] _3644_;
+  wire [255:0] _3645_;
   wire _3646_;
-  wire [7:0] _3647_;
+  wire _3647_;
   wire _3648_;
-  wire _3649_;
-  wire _3650_;
-  wire _3651_;
-  wire _3652_;
-  wire _3653_;
+  wire [5:0] _3649_;
+  wire [31:0] _3650_;
+  wire [31:0] _3651_;
+  wire [30:0] _3652_;
+  wire [31:0] _3653_;
   wire _3654_;
   wire _3655_;
-  wire _3656_;
-  wire _3657_;
-  wire _3658_;
-  wire [7:0] _3659_;
-  wire [7:0] _3660_;
+  wire [255:0] _3656_;
+  wire [5:0] _3657_;
+  wire [63:0] _3658_;
+  wire [30:0] _3659_;
+  wire [31:0] _3660_;
   wire _3661_;
   wire _3662_;
-  wire _3663_;
+  wire [255:0] _3663_;
   wire _3664_;
-  wire [1:0] _3665_;
-  wire [1:0] _3666_;
-  wire [1:0] _3667_;
-  wire [1:0] _3668_;
+  wire _3665_;
+  wire _3666_;
+  wire _3667_;
+  wire _3668_;
   wire [1:0] _3669_;
-  wire _3670_;
+  wire [1:0] _3670_;
   wire _3671_;
-  wire [7:0] _3672_;
+  wire [1:0] _3672_;
   wire _3673_;
   wire _3674_;
-  wire _3675_;
-  wire _3676_;
-  wire _3677_;
-  wire [1:0] _3678_;
-  wire [1:0] _3679_;
-  wire _3680_;
+  wire [22:0] _3675_;
+  wire [2:0] _3676_;
+  wire [63:0] _3677_;
+  wire [5:0] _3678_;
+  wire [2:0] _3679_;
+  wire [8:0] _3680_;
   wire _3681_;
-  wire [7:0] _3682_;
-  wire [7:0] _3683_;
+  wire _3682_;
+  wire [1:0] _3683_;
   wire _3684_;
   wire _3685_;
-  wire [1:0] _3686_;
-  wire _3687_;
-  wire _3688_;
-  wire [3:0] _3689_;
+  wire [22:0] _3686_;
+  wire [2:0] _3687_;
+  wire [63:0] _3688_;
+  wire [5:0] _3689_;
   wire [2:0] _3690_;
-  wire _3691_;
-  wire [7:0] _3692_;
-  wire [1:0] _3693_;
+  wire [8:0] _3691_;
+  wire _3692_;
+  wire _3693_;
   wire _3694_;
   wire _3695_;
   wire _3696_;
-  wire _3697_;
-  wire _3698_;
-  wire [31:0] _3699_;
+  wire [1:0] _3697_;
+  wire [31:0] _3698_;
+  wire _3699_;
   wire [1:0] _3700_;
-  wire [1:0] _3701_;
-  wire [1:0] _3702_;
-  wire _3703_;
+  wire _3701_;
+  wire [2:0] _3702_;
+  wire [255:0] _3703_;
   wire _3704_;
-  wire [3:0] _3705_;
+  wire _3705_;
   wire _3706_;
-  wire _3707_;
-  wire _3708_;
-  wire [7:0] _3709_;
-  wire [1:0] _3710_;
-  wire [1:0] _3711_;
+  wire [31:0] _3707_;
+  wire [2:0] _3708_;
+  wire _3709_;
+  wire _3710_;
+  wire _3711_;
   wire _3712_;
-  wire [7:0] _3713_;
-  wire [2:0] _3714_;
-  wire [7:0] _3715_;
-  wire [1:0] _3716_;
+  wire [1:0] _3713_;
+  wire _3714_;
+  wire _3715_;
+  wire _3716_;
   wire _3717_;
-  wire [1:0] _3718_;
-  wire [1:0] _3719_;
-  wire _3720_;
-  wire [7:0] _3721_;
-  wire [2:0] _3722_;
-  wire [7:0] _3723_;
-  wire [1:0] _3724_;
+  wire _3718_;
+  wire _3719_;
+  wire [31:0] _3720_;
+  wire [2:0] _3721_;
+  wire [31:0] _3722_;
+  wire [8:0] _3723_;
+  wire _3724_;
   wire _3725_;
-  wire [31:0] _3726_;
-  wire [1:0] _3727_;
-  wire [1:0] _3728_;
-  wire _3729_;
+  wire _3726_;
+  wire [7:0] _3727_;
+  wire [7:0] _3728_;
+  wire [7:0] _3729_;
   wire [7:0] _3730_;
-  wire _3731_;
-  wire _3732_;
-  wire [2:0] _3733_;
+  wire [7:0] _3731_;
+  wire [7:0] _3732_;
+  wire _3733_;
   wire [7:0] _3734_;
-  wire [1:0] _3735_;
-  wire _3736_;
-  wire [1:0] _3737_;
-  wire [1:0] _3738_;
-  wire _3739_;
+  wire [7:0] _3735_;
+  wire [7:0] _3736_;
+  wire [7:0] _3737_;
+  wire [7:0] _3738_;
+  wire [7:0] _3739_;
   wire _3740_;
   wire [7:0] _3741_;
-  wire _3742_;
+  wire [7:0] _3742_;
   wire [7:0] _3743_;
-  wire [2:0] _3744_;
-  wire _3745_;
+  wire [7:0] _3744_;
+  wire [7:0] _3745_;
   wire [7:0] _3746_;
-  wire [7:0] _3747_;
-  wire [1:0] _3748_;
-  wire _3749_;
-  wire [1:0] _3750_;
-  wire [1:0] _3751_;
-  wire _3752_;
-  wire _3753_;
-  wire [7:0] _3754_;
-  wire _3755_;
+  wire _3747_;
+  wire [7:0] _3748_;
+  wire [7:0] _3749_;
+  wire [7:0] _3750_;
+  wire [7:0] _3751_;
+  wire [7:0] _3752_;
+  wire [7:0] _3753_;
+  wire _3754_;
+  wire [7:0] _3755_;
   wire [7:0] _3756_;
-  wire [3:0] _3757_;
-  wire [2:0] _3758_;
-  wire _3759_;
+  wire [7:0] _3757_;
+  wire [7:0] _3758_;
+  wire [7:0] _3759_;
   wire [7:0] _3760_;
-  wire [7:0] _3761_;
-  wire [1:0] _3762_;
-  wire _3763_;
-  wire _3764_;
-  wire [1:0] _3765_;
-  wire [1:0] _3766_;
-  wire _3767_;
+  wire _3761_;
+  wire [7:0] _3762_;
+  wire [7:0] _3763_;
+  wire [7:0] _3764_;
+  wire [7:0] _3765_;
+  wire [7:0] _3766_;
+  wire [7:0] _3767_;
   wire _3768_;
-  wire _3769_;
-  wire [6:0] _3770_;
+  wire [7:0] _3769_;
+  wire [7:0] _3770_;
   wire [7:0] _3771_;
-  wire _3772_;
-  wire _3773_;
-  wire [1:0] _3774_;
+  wire [7:0] _3772_;
+  wire [7:0] _3773_;
+  wire [7:0] _3774_;
   wire _3775_;
-  wire _3776_;
-  wire _3777_;
+  wire [7:0] _3776_;
+  wire [7:0] _3777_;
   wire [7:0] _3778_;
-  wire [3:0] _3779_;
-  wire [2:0] _3780_;
-  wire _3781_;
-  wire [7:0] _3782_;
+  wire [7:0] _3779_;
+  wire [7:0] _3780_;
+  wire [7:0] _3781_;
+  wire _3782_;
   wire [7:0] _3783_;
-  wire [1:0] _3784_;
-  wire _3785_;
-  wire [1:0] _3786_;
-  wire [1:0] _3787_;
-  wire _3788_;
+  wire [7:0] _3784_;
+  wire [7:0] _3785_;
+  wire [7:0] _3786_;
+  wire [7:0] _3787_;
+  wire [7:0] _3788_;
   wire _3789_;
   wire [7:0] _3790_;
   wire [7:0] _3791_;
-  wire _3792_;
-  wire _3793_;
-  wire [1:0] _3794_;
-  wire _3795_;
+  wire [7:0] _3792_;
+  wire [7:0] _3793_;
+  wire [7:0] _3794_;
+  wire [7:0] _3795_;
   wire _3796_;
-  wire _3797_;
-  wire _3798_;
-  wire _3799_;
-  wire _3800_;
-  wire _3801_;
+  wire [7:0] _3797_;
+  wire [7:0] _3798_;
+  wire [7:0] _3799_;
+  wire [7:0] _3800_;
+  wire [7:0] _3801_;
   wire [7:0] _3802_;
   wire _3803_;
-  wire _3804_;
-  wire [3:0] _3805_;
-  wire [2:0] _3806_;
-  wire _3807_;
+  wire [7:0] _3804_;
+  wire [7:0] _3805_;
+  wire [7:0] _3806_;
+  wire [7:0] _3807_;
   wire [7:0] _3808_;
   wire [7:0] _3809_;
-  wire [1:0] _3810_;
-  wire _3811_;
+  wire _3810_;
+  wire [7:0] _3811_;
+  wire [7:0] _3812_;
+  wire [7:0] _3813_;
+  wire [7:0] _3814_;
+  wire [7:0] _3815_;
+  wire [7:0] _3816_;
+  wire _3817_;
+  wire [7:0] _3818_;
+  wire [7:0] _3819_;
+  wire [7:0] _3820_;
+  wire [7:0] _3821_;
+  wire [7:0] _3822_;
+  wire [7:0] _3823_;
+  wire _3824_;
+  wire [7:0] _3825_;
+  wire [7:0] _3826_;
+  wire [7:0] _3827_;
+  wire [7:0] _3828_;
+  wire [7:0] _3829_;
+  wire [7:0] _3830_;
+  wire _3831_;
+  wire [7:0] _3832_;
+  wire [7:0] _3833_;
+  wire [7:0] _3834_;
+  wire [7:0] _3835_;
+  wire [7:0] _3836_;
+  wire [7:0] _3837_;
+  wire _3838_;
+  wire [7:0] _3839_;
+  wire [7:0] _3840_;
+  wire [7:0] _3841_;
+  wire [7:0] _3842_;
+  wire [7:0] _3843_;
+  wire [7:0] _3844_;
+  wire _3845_;
+  wire [7:0] _3846_;
+  wire [7:0] _3847_;
+  wire [7:0] _3848_;
+  wire [7:0] _3849_;
+  wire [7:0] _3850_;
+  wire [7:0] _3851_;
+  wire _3852_;
+  wire [7:0] _3853_;
+  wire [7:0] _3854_;
+  wire [7:0] _3855_;
+  wire [7:0] _3856_;
+  wire [7:0] _3857_;
+  wire [7:0] _3858_;
+  wire _3859_;
+  wire [7:0] _3860_;
+  wire [7:0] _3861_;
+  wire [7:0] _3862_;
+  wire [7:0] _3863_;
+  wire [7:0] _3864_;
+  wire [7:0] _3865_;
+  wire _3866_;
+  wire [7:0] _3867_;
+  wire [7:0] _3868_;
+  wire [7:0] _3869_;
+  wire [7:0] _3870_;
+  wire [7:0] _3871_;
+  wire [7:0] _3872_;
+  wire _3873_;
+  wire [7:0] _3874_;
+  wire [7:0] _3875_;
+  wire [7:0] _3876_;
+  wire [7:0] _3877_;
+  wire [7:0] _3878_;
+  wire [7:0] _3879_;
+  wire _3880_;
+  wire [7:0] _3881_;
+  wire [7:0] _3882_;
+  wire [7:0] _3883_;
+  wire [7:0] _3884_;
+  wire [7:0] _3885_;
+  wire [7:0] _3886_;
+  wire _3887_;
+  wire [7:0] _3888_;
+  wire [7:0] _3889_;
+  wire [7:0] _3890_;
+  wire [7:0] _3891_;
+  wire [7:0] _3892_;
+  wire [7:0] _3893_;
+  wire _3894_;
+  wire [7:0] _3895_;
+  wire [7:0] _3896_;
+  wire [7:0] _3897_;
+  wire [7:0] _3898_;
+  wire [7:0] _3899_;
+  wire [7:0] _3900_;
+  wire _3901_;
+  wire [7:0] _3902_;
+  wire [7:0] _3903_;
+  wire [7:0] _3904_;
+  wire [7:0] _3905_;
+  wire [7:0] _3906_;
+  wire [7:0] _3907_;
+  wire _3908_;
+  wire [7:0] _3909_;
+  wire [7:0] _3910_;
+  wire [7:0] _3911_;
+  wire [7:0] _3912_;
+  wire [7:0] _3913_;
+  wire [7:0] _3914_;
+  wire _3915_;
+  wire [7:0] _3916_;
+  wire [7:0] _3917_;
+  wire [7:0] _3918_;
+  wire [7:0] _3919_;
+  wire [7:0] _3920_;
+  wire [7:0] _3921_;
+  wire _3922_;
+  wire [7:0] _3923_;
+  wire [7:0] _3924_;
+  wire [7:0] _3925_;
+  wire [7:0] _3926_;
+  wire [7:0] _3927_;
+  wire [7:0] _3928_;
+  wire _3929_;
+  wire [7:0] _3930_;
+  wire [7:0] _3931_;
+  wire [7:0] _3932_;
+  wire [7:0] _3933_;
+  wire [7:0] _3934_;
+  wire [7:0] _3935_;
+  wire _3936_;
+  wire [7:0] _3937_;
+  wire [7:0] _3938_;
+  wire [7:0] _3939_;
+  wire [7:0] _3940_;
+  wire [7:0] _3941_;
+  wire [7:0] _3942_;
+  wire _3943_;
+  wire [7:0] _3944_;
+  wire [7:0] _3945_;
+  wire [7:0] _3946_;
+  wire [7:0] _3947_;
+  wire [7:0] _3948_;
+  wire [7:0] _3949_;
+  wire [31:0] _3950_;
+  wire [255:0] _3951_;
+  wire [5:0] _3952_;
+  wire [255:0] _3953_;
+  wire [31:0] _3954_;
+  wire [2:0] _3955_;
+  wire _3956_;
+  wire _3957_;
+  wire _3958_;
+  wire _3959_;
+  wire _3960_;
+  wire _3961_;
+  wire _3962_;
+  wire _3963_;
+  wire _3964_;
+  wire _3965_;
+  wire _3966_;
+  wire _3967_;
+  wire _3968_;
+  wire _3969_;
+  wire _3970_;
+  wire [1:0] _3971_;
+  wire _3972_;
+  wire [1:0] _3973_;
+  wire _3974_;
+  wire _3975_;
+  wire [22:0] _3976_;
+  wire [2:0] _3977_;
+  wire [191:0] _3978_;
+  wire [63:0] _3979_;
+  wire [5:0] _3980_;
+  wire [2:0] _3981_;
+  wire [8:0] _3982_;
+  wire _3983_;
+  wire _3984_;
+  wire _3985_;
+  wire [255:0] _3986_;
+  wire [5:0] _3987_;
+  wire [63:0] _3988_;
+  wire [1:0] _3989_;
+  wire _3990_;
+  wire _3991_;
+  wire [22:0] _3992_;
+  wire [2:0] _3993_;
+  wire [255:0] _3994_;
+  wire [5:0] _3995_;
+  wire [2:0] _3996_;
+  wire [8:0] _3997_;
+  wire _3998_;
+  wire _3999_;
+  wire [30:0] _4000_;
+  wire [31:0] _4001_;
+  wire _4002_;
+  wire _4003_;
+  wire [255:0] _4004_;
+  wire [6:0] _4005_;
+  wire _4006_;
+  wire _4007_;
+  wire [31:0] _4008_;
+  wire [31:0] _4009_;
+  wire [31:0] _4010_;
+  wire [1:0] _4011_;
+  wire [1:0] _4012_;
+  wire _4013_;
+  wire [7:0] _4014_;
+  wire [7:0] _4015_;
+  wire _4016_;
+  wire _4017_;
+  wire [63:0] _4018_;
+  wire _4019_;
+  wire _4020_;
+  wire _4021_;
+  wire _4022_;
+  wire _4023_;
+  wire _4024_;
+  wire _4025_;
+  wire _4026_;
+  wire _4027_;
+  wire _4028_;
+  wire _4029_;
+  wire _4030_;
+  wire _4031_;
+  wire _4032_;
+  wire _4033_;
+  wire [31:0] _4034_;
+  wire [31:0] _4035_;
+  wire [31:0] _4036_;
+  wire [31:0] _4037_;
+  wire [31:0] _4038_;
+  wire [31:0] _4039_;
+  wire [31:0] _4040_;
+  wire [31:0] _4041_;
+  wire _4042_;
+  wire _4043_;
+  wire _4044_;
+  wire _4045_;
+  wire _4046_;
+  wire _4047_;
+  wire [63:0] _4048_;
+  wire [63:0] _4049_;
+  wire [63:0] _4050_;
+  wire [63:0] _4051_;
+  wire _4052_;
+  wire _4053_;
+  wire _4054_;
+  wire _4055_;
+  wire _4056_;
+  wire _4057_;
+  wire _4058_;
+  wire _4059_;
+  wire _4060_;
+  wire _4061_;
+  wire _4062_;
+  wire _4063_;
+  wire _4064_;
+  wire _4065_;
+  wire _4066_;
+  wire _4067_;
+  wire _4068_;
+  wire _4069_;
+  wire _4070_;
+  wire _4071_;
+  wire _4072_;
+  wire _4073_;
+  wire _4074_;
+  wire _4075_;
+  wire [8:0] _4076_;
+  wire _4077_;
+  wire [7:0] _4078_;
+  wire _4079_;
+  wire _4080_;
+  wire _4081_;
+  wire _4082_;
+  wire _4083_;
+  wire _4084_;
+  wire _4085_;
+  wire _4086_;
+  wire _4087_;
+  wire _4088_;
+  wire _4089_;
+  wire [7:0] _4090_;
+  wire [7:0] _4091_;
+  wire _4092_;
+  wire _4093_;
+  wire _4094_;
+  wire _4095_;
+  wire [1:0] _4096_;
+  wire [1:0] _4097_;
+  wire [1:0] _4098_;
+  wire [1:0] _4099_;
+  wire [1:0] _4100_;
+  wire _4101_;
+  wire _4102_;
+  wire [7:0] _4103_;
+  wire _4104_;
+  wire _4105_;
+  wire _4106_;
+  wire _4107_;
+  wire _4108_;
+  wire [1:0] _4109_;
+  wire [1:0] _4110_;
+  wire _4111_;
+  wire _4112_;
+  wire [7:0] _4113_;
+  wire [7:0] _4114_;
+  wire _4115_;
+  wire _4116_;
+  wire [1:0] _4117_;
+  wire _4118_;
+  wire _4119_;
+  wire [3:0] _4120_;
+  wire [2:0] _4121_;
+  wire _4122_;
+  wire [7:0] _4123_;
+  wire [1:0] _4124_;
+  wire _4125_;
+  wire _4126_;
+  wire _4127_;
+  wire _4128_;
+  wire _4129_;
+  wire [31:0] _4130_;
+  wire [1:0] _4131_;
+  wire [1:0] _4132_;
+  wire [1:0] _4133_;
+  wire _4134_;
+  wire _4135_;
+  wire [3:0] _4136_;
+  wire _4137_;
+  wire _4138_;
+  wire _4139_;
+  wire [7:0] _4140_;
+  wire [1:0] _4141_;
+  wire [1:0] _4142_;
+  wire _4143_;
+  wire [7:0] _4144_;
+  wire [2:0] _4145_;
+  wire [7:0] _4146_;
+  wire [1:0] _4147_;
+  wire _4148_;
+  wire [1:0] _4149_;
+  wire [1:0] _4150_;
+  wire _4151_;
+  wire [7:0] _4152_;
+  wire [2:0] _4153_;
+  wire [7:0] _4154_;
+  wire [1:0] _4155_;
+  wire _4156_;
+  wire [31:0] _4157_;
+  wire [1:0] _4158_;
+  wire [1:0] _4159_;
+  wire _4160_;
+  wire [7:0] _4161_;
+  wire _4162_;
+  wire _4163_;
+  wire [2:0] _4164_;
+  wire [7:0] _4165_;
+  wire [1:0] _4166_;
+  wire _4167_;
+  wire [1:0] _4168_;
+  wire [1:0] _4169_;
+  wire _4170_;
+  wire _4171_;
+  wire [7:0] _4172_;
+  wire _4173_;
+  wire [7:0] _4174_;
+  wire [2:0] _4175_;
+  wire _4176_;
+  wire [7:0] _4177_;
+  wire [7:0] _4178_;
+  wire [1:0] _4179_;
+  wire _4180_;
+  wire [1:0] _4181_;
+  wire [1:0] _4182_;
+  wire _4183_;
+  wire _4184_;
+  wire [7:0] _4185_;
+  wire _4186_;
+  wire [7:0] _4187_;
+  wire [3:0] _4188_;
+  wire [2:0] _4189_;
+  wire _4190_;
+  wire [7:0] _4191_;
+  wire [7:0] _4192_;
+  wire [1:0] _4193_;
+  wire _4194_;
+  wire _4195_;
+  wire [1:0] _4196_;
+  wire [1:0] _4197_;
+  wire _4198_;
+  wire _4199_;
+  wire _4200_;
+  wire [6:0] _4201_;
+  wire [7:0] _4202_;
+  wire _4203_;
+  wire _4204_;
+  wire [1:0] _4205_;
+  wire _4206_;
+  wire _4207_;
+  wire _4208_;
+  wire [7:0] _4209_;
+  wire [3:0] _4210_;
+  wire [2:0] _4211_;
+  wire _4212_;
+  wire [7:0] _4213_;
+  wire [7:0] _4214_;
+  wire [1:0] _4215_;
+  wire _4216_;
+  wire [1:0] _4217_;
+  wire [1:0] _4218_;
+  wire _4219_;
+  wire _4220_;
+  wire [7:0] _4221_;
+  wire [7:0] _4222_;
+  wire _4223_;
+  wire _4224_;
+  wire [1:0] _4225_;
+  wire _4226_;
+  wire _4227_;
+  wire _4228_;
+  wire _4229_;
+  wire _4230_;
+  wire _4231_;
+  wire _4232_;
+  wire [7:0] _4233_;
+  wire _4234_;
+  wire _4235_;
+  wire [3:0] _4236_;
+  wire [2:0] _4237_;
+  wire _4238_;
+  wire [7:0] _4239_;
+  wire [7:0] _4240_;
+  wire [1:0] _4241_;
+  wire _4242_;
   input CLK_i;
   wire CLK_i;
   output [7:0] GPIO_OE_o;
@@ -4298,8 +4729,10 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire [65:0] \u_tahx_1.stack_mem_rsp ;
   wire \u_tahx_1.u_attributs.acc ;
   reg \u_tahx_1.u_attributs.att_dbg ;
+  reg \u_tahx_1.u_attributs.att_dc ;
   reg \u_tahx_1.u_attributs.att_r ;
-  reg \u_tahx_1.u_attributs.attente ;
+  reg \u_tahx_1.u_attributs.att_rr ;
+  wire \u_tahx_1.u_attributs.attente ;
   wire \u_tahx_1.u_attributs.attr_en_i ;
   wire \u_tahx_1.u_attributs.boot_sel_i ;
   wire \u_tahx_1.u_attributs.c_ready_o ;
@@ -4338,11 +4771,17 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire \u_tahx_1.u_attributs.g_write_i ;
   wire \u_tahx_1.u_attributs.halted_i ;
   wire \u_tahx_1.u_attributs.hors ;
+  reg [3:0] \u_tahx_1.u_attributs.m_abs ;
+  reg [3:0] \u_tahx_1.u_attributs.m_flash ;
+  reg [31:0] \u_tahx_1.u_attributs.m_garde ;
+  reg \u_tahx_1.u_attributs.m_garde_on ;
+  reg [111:0] \u_tahx_1.u_attributs.m_loin ;
   wire [4:0] \u_tahx_1.u_attributs.null_guard_i ;
   wire \u_tahx_1.u_attributs.pret ;
   wire \u_tahx_1.u_attributs.pret_dest ;
   wire [19:0] \u_tahx_1.u_attributs.r_addr_o ;
   wire \u_tahx_1.u_attributs.r_fault_i ;
+  wire \u_tahx_1.u_attributs.r_pret ;
   wire [63:0] \u_tahx_1.u_attributs.r_rdata_i ;
   wire \u_tahx_1.u_attributs.r_ready_i ;
   wire \u_tahx_1.u_attributs.r_req_o ;
@@ -5047,792 +5486,792 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   wire [7:0] xb_dq_oe;
   wire xb_dqs_oe;
   wire xb_we;
-  reg [26:0] \u_tahx_1.u_frontend_control.9174  [255:0];
+  reg [26:0] \u_tahx_1.u_frontend_control.9167  [255:0];
   initial begin
-    \u_tahx_1.u_frontend_control.9174 [0] = 27'h1800c03;
-    \u_tahx_1.u_frontend_control.9174 [1] = 27'h3800d09;
-    \u_tahx_1.u_frontend_control.9174 [2] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [3] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [4] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [5] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [6] = 27'h6400cc5;
-    \u_tahx_1.u_frontend_control.9174 [7] = 27'h6400cc5;
-    \u_tahx_1.u_frontend_control.9174 [8] = 27'h1000803;
-    \u_tahx_1.u_frontend_control.9174 [9] = 27'h1000909;
-    \u_tahx_1.u_frontend_control.9174 [10] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [11] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [12] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [13] = 27'h1000909;
-    \u_tahx_1.u_frontend_control.9174 [14] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [15] = 27'h1800cc5;
-    \u_tahx_1.u_frontend_control.9174 [16] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [17] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [18] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [19] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [20] = 27'h10019eb;
-    \u_tahx_1.u_frontend_control.9174 [21] = 27'h10019c9;
-    \u_tahx_1.u_frontend_control.9174 [22] = 27'h10019a7;
-    \u_tahx_1.u_frontend_control.9174 [23] = 27'h1001985;
-    \u_tahx_1.u_frontend_control.9174 [24] = 27'h10019eb;
-    \u_tahx_1.u_frontend_control.9174 [25] = 27'h10019c9;
-    \u_tahx_1.u_frontend_control.9174 [26] = 27'h10019a7;
-    \u_tahx_1.u_frontend_control.9174 [27] = 27'h1001985;
-    \u_tahx_1.u_frontend_control.9174 [28] = 27'h10009eb;
-    \u_tahx_1.u_frontend_control.9174 [29] = 27'h10009c9;
-    \u_tahx_1.u_frontend_control.9174 [30] = 27'h10009a7;
-    \u_tahx_1.u_frontend_control.9174 [31] = 27'h1000985;
-    \u_tahx_1.u_frontend_control.9174 [32] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [33] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [34] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [35] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [36] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [37] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [38] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [39] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [40] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [41] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [42] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [43] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [44] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [45] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [46] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [47] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9174 [48] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [49] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9174 [50] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9174 [51] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9174 [52] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9174 [53] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9174 [54] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9174 [55] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9174 [56] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [57] = 27'h000a367;
-    \u_tahx_1.u_frontend_control.9174 [58] = 27'h0009367;
-    \u_tahx_1.u_frontend_control.9174 [59] = 27'h0009367;
-    \u_tahx_1.u_frontend_control.9174 [60] = 27'h0008353;
-    \u_tahx_1.u_frontend_control.9174 [61] = 27'h000832b;
-    \u_tahx_1.u_frontend_control.9174 [62] = 27'h00082e7;
-    \u_tahx_1.u_frontend_control.9174 [63] = 27'h00082c5;
-    \u_tahx_1.u_frontend_control.9174 [64] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [65] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9174 [66] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9174 [67] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9174 [68] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [69] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [70] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [71] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [72] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [73] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [74] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [75] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [76] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [77] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [78] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [79] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [80] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [81] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [82] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [83] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [84] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9174 [85] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9174 [86] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9174 [87] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9174 [88] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9174 [89] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9174 [90] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9174 [91] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9174 [92] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [93] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [94] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [95] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [96] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9174 [97] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9174 [98] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9174 [99] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9174 [100] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [101] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [102] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [103] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [104] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [105] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [106] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [107] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [108] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [109] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [110] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [111] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [112] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [113] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [114] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [115] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [116] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9174 [117] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [118] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [119] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [120] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9174 [121] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [122] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [123] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [124] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [125] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [126] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [127] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [128] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [129] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9174 [130] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9174 [131] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9174 [132] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [133] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9174 [134] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9174 [135] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9174 [136] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [137] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9174 [138] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9174 [139] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9174 [140] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [141] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [142] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [143] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [144] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [145] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [146] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [147] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [148] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9174 [149] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9174 [150] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9174 [151] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9174 [152] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9174 [153] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9174 [154] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9174 [155] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9174 [156] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [157] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [158] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [159] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9174 [160] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9174 [161] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9174 [162] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9174 [163] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9174 [164] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9174 [165] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9174 [166] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9174 [167] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9174 [168] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9174 [169] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9174 [170] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9174 [171] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9174 [172] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [173] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [174] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [175] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9174 [176] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [177] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [178] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [179] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [180] = 27'h0208269;
-    \u_tahx_1.u_frontend_control.9174 [181] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [182] = 27'h2400c69;
-    \u_tahx_1.u_frontend_control.9174 [183] = 27'h6400c69;
-    \u_tahx_1.u_frontend_control.9174 [184] = 27'h0208247;
-    \u_tahx_1.u_frontend_control.9174 [185] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [186] = 27'h2400c47;
-    \u_tahx_1.u_frontend_control.9174 [187] = 27'h6400c47;
-    \u_tahx_1.u_frontend_control.9174 [188] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [189] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [190] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [191] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [192] = 27'h2002c03;
-    \u_tahx_1.u_frontend_control.9174 [193] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9174 [194] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9174 [195] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9174 [196] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [197] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [198] = 27'h0009c03;
-    \u_tahx_1.u_frontend_control.9174 [199] = 27'h0009c03;
-    \u_tahx_1.u_frontend_control.9174 [200] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [201] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [202] = 27'h200bc03;
-    \u_tahx_1.u_frontend_control.9174 [203] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9174 [204] = 27'h1001803;
-    \u_tahx_1.u_frontend_control.9174 [205] = 27'h009a003;
-    \u_tahx_1.u_frontend_control.9174 [206] = 27'h0051003;
-    \u_tahx_1.u_frontend_control.9174 [207] = 27'h00c1003;
-    \u_tahx_1.u_frontend_control.9174 [208] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9174 [209] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [210] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [211] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [212] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [213] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [214] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [215] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9174 [216] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9174 [217] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9174 [218] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9174 [219] = 27'h000ac03;
-    \u_tahx_1.u_frontend_control.9174 [220] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [221] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [222] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [223] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9174 [224] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [225] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [226] = 27'h000b403;
-    \u_tahx_1.u_frontend_control.9174 [227] = 27'h000b403;
-    \u_tahx_1.u_frontend_control.9174 [228] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9174 [229] = 27'h000c203;
-    \u_tahx_1.u_frontend_control.9174 [230] = 27'h000b203;
-    \u_tahx_1.u_frontend_control.9174 [231] = 27'h000b203;
-    \u_tahx_1.u_frontend_control.9174 [232] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9174 [233] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9174 [234] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9174 [235] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9174 [236] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9174 [237] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [238] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9174 [239] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [240] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9174 [241] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [242] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [243] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [244] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [245] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [246] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [247] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9174 [248] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9174 [249] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [250] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [251] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [252] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9174 [253] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [254] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9174 [255] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [0] = 27'h1800c03;
+    \u_tahx_1.u_frontend_control.9167 [1] = 27'h3800d09;
+    \u_tahx_1.u_frontend_control.9167 [2] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [3] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [4] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [5] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [6] = 27'h6400cc5;
+    \u_tahx_1.u_frontend_control.9167 [7] = 27'h6400cc5;
+    \u_tahx_1.u_frontend_control.9167 [8] = 27'h1000803;
+    \u_tahx_1.u_frontend_control.9167 [9] = 27'h1000909;
+    \u_tahx_1.u_frontend_control.9167 [10] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [11] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [12] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [13] = 27'h1000909;
+    \u_tahx_1.u_frontend_control.9167 [14] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [15] = 27'h1800cc5;
+    \u_tahx_1.u_frontend_control.9167 [16] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [17] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [18] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [19] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [20] = 27'h10019eb;
+    \u_tahx_1.u_frontend_control.9167 [21] = 27'h10019c9;
+    \u_tahx_1.u_frontend_control.9167 [22] = 27'h10019a7;
+    \u_tahx_1.u_frontend_control.9167 [23] = 27'h1001985;
+    \u_tahx_1.u_frontend_control.9167 [24] = 27'h10019eb;
+    \u_tahx_1.u_frontend_control.9167 [25] = 27'h10019c9;
+    \u_tahx_1.u_frontend_control.9167 [26] = 27'h10019a7;
+    \u_tahx_1.u_frontend_control.9167 [27] = 27'h1001985;
+    \u_tahx_1.u_frontend_control.9167 [28] = 27'h10009eb;
+    \u_tahx_1.u_frontend_control.9167 [29] = 27'h10009c9;
+    \u_tahx_1.u_frontend_control.9167 [30] = 27'h10009a7;
+    \u_tahx_1.u_frontend_control.9167 [31] = 27'h1000985;
+    \u_tahx_1.u_frontend_control.9167 [32] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [33] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [34] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [35] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [36] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [37] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [38] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [39] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [40] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [41] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [42] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [43] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [44] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [45] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [46] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [47] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9167 [48] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [49] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9167 [50] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9167 [51] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9167 [52] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9167 [53] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9167 [54] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9167 [55] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9167 [56] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [57] = 27'h000a367;
+    \u_tahx_1.u_frontend_control.9167 [58] = 27'h0009367;
+    \u_tahx_1.u_frontend_control.9167 [59] = 27'h0009367;
+    \u_tahx_1.u_frontend_control.9167 [60] = 27'h0008353;
+    \u_tahx_1.u_frontend_control.9167 [61] = 27'h000832b;
+    \u_tahx_1.u_frontend_control.9167 [62] = 27'h00082e7;
+    \u_tahx_1.u_frontend_control.9167 [63] = 27'h00082c5;
+    \u_tahx_1.u_frontend_control.9167 [64] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [65] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9167 [66] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9167 [67] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9167 [68] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [69] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [70] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [71] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [72] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [73] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [74] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [75] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [76] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [77] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [78] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [79] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [80] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [81] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [82] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [83] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [84] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9167 [85] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9167 [86] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9167 [87] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9167 [88] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9167 [89] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9167 [90] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9167 [91] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9167 [92] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [93] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [94] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [95] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [96] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9167 [97] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9167 [98] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9167 [99] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9167 [100] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [101] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [102] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [103] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [104] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [105] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [106] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [107] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [108] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [109] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [110] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [111] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [112] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [113] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [114] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [115] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [116] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9167 [117] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [118] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [119] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [120] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9167 [121] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [122] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [123] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [124] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [125] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [126] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [127] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [128] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [129] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9167 [130] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9167 [131] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9167 [132] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [133] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9167 [134] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9167 [135] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9167 [136] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [137] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9167 [138] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9167 [139] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9167 [140] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [141] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [142] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [143] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [144] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [145] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [146] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [147] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [148] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9167 [149] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9167 [150] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9167 [151] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9167 [152] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9167 [153] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9167 [154] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9167 [155] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9167 [156] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [157] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [158] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [159] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9167 [160] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9167 [161] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9167 [162] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9167 [163] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9167 [164] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9167 [165] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9167 [166] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9167 [167] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9167 [168] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9167 [169] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9167 [170] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9167 [171] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9167 [172] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [173] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [174] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [175] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9167 [176] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [177] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [178] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [179] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [180] = 27'h0208269;
+    \u_tahx_1.u_frontend_control.9167 [181] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [182] = 27'h2400c69;
+    \u_tahx_1.u_frontend_control.9167 [183] = 27'h6400c69;
+    \u_tahx_1.u_frontend_control.9167 [184] = 27'h0208247;
+    \u_tahx_1.u_frontend_control.9167 [185] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [186] = 27'h2400c47;
+    \u_tahx_1.u_frontend_control.9167 [187] = 27'h6400c47;
+    \u_tahx_1.u_frontend_control.9167 [188] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [189] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [190] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [191] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [192] = 27'h2002c03;
+    \u_tahx_1.u_frontend_control.9167 [193] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9167 [194] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9167 [195] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9167 [196] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [197] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [198] = 27'h0009c03;
+    \u_tahx_1.u_frontend_control.9167 [199] = 27'h0009c03;
+    \u_tahx_1.u_frontend_control.9167 [200] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [201] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [202] = 27'h200bc03;
+    \u_tahx_1.u_frontend_control.9167 [203] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9167 [204] = 27'h1001803;
+    \u_tahx_1.u_frontend_control.9167 [205] = 27'h009a003;
+    \u_tahx_1.u_frontend_control.9167 [206] = 27'h0051003;
+    \u_tahx_1.u_frontend_control.9167 [207] = 27'h00c1003;
+    \u_tahx_1.u_frontend_control.9167 [208] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9167 [209] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [210] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [211] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [212] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [213] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [214] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [215] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9167 [216] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9167 [217] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9167 [218] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9167 [219] = 27'h000ac03;
+    \u_tahx_1.u_frontend_control.9167 [220] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [221] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [222] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [223] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9167 [224] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [225] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [226] = 27'h000b403;
+    \u_tahx_1.u_frontend_control.9167 [227] = 27'h000b403;
+    \u_tahx_1.u_frontend_control.9167 [228] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9167 [229] = 27'h000c203;
+    \u_tahx_1.u_frontend_control.9167 [230] = 27'h000b203;
+    \u_tahx_1.u_frontend_control.9167 [231] = 27'h000b203;
+    \u_tahx_1.u_frontend_control.9167 [232] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9167 [233] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9167 [234] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9167 [235] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9167 [236] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9167 [237] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [238] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9167 [239] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [240] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9167 [241] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [242] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [243] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [244] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [245] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [246] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [247] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9167 [248] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9167 [249] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [250] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [251] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [252] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9167 [253] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [254] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9167 [255] = 27'h000a203;
   end
-  assign _1244_ = \u_tahx_1.u_frontend_control.9174 [_1176_];
-  reg [26:0] \u_tahx_1.u_frontend_control.9176  [255:0];
+  assign _1675_ = \u_tahx_1.u_frontend_control.9167 [_1607_];
+  reg [26:0] \u_tahx_1.u_frontend_control.9169  [255:0];
   initial begin
-    \u_tahx_1.u_frontend_control.9176 [0] = 27'h1800c03;
-    \u_tahx_1.u_frontend_control.9176 [1] = 27'h3800d09;
-    \u_tahx_1.u_frontend_control.9176 [2] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [3] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [4] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [5] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [6] = 27'h6400cc5;
-    \u_tahx_1.u_frontend_control.9176 [7] = 27'h6400cc5;
-    \u_tahx_1.u_frontend_control.9176 [8] = 27'h1000803;
-    \u_tahx_1.u_frontend_control.9176 [9] = 27'h1000909;
-    \u_tahx_1.u_frontend_control.9176 [10] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [11] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [12] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [13] = 27'h1000909;
-    \u_tahx_1.u_frontend_control.9176 [14] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [15] = 27'h1800cc5;
-    \u_tahx_1.u_frontend_control.9176 [16] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [17] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [18] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [19] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [20] = 27'h10019eb;
-    \u_tahx_1.u_frontend_control.9176 [21] = 27'h10019c9;
-    \u_tahx_1.u_frontend_control.9176 [22] = 27'h10019a7;
-    \u_tahx_1.u_frontend_control.9176 [23] = 27'h1001985;
-    \u_tahx_1.u_frontend_control.9176 [24] = 27'h10019eb;
-    \u_tahx_1.u_frontend_control.9176 [25] = 27'h10019c9;
-    \u_tahx_1.u_frontend_control.9176 [26] = 27'h10019a7;
-    \u_tahx_1.u_frontend_control.9176 [27] = 27'h1001985;
-    \u_tahx_1.u_frontend_control.9176 [28] = 27'h10009eb;
-    \u_tahx_1.u_frontend_control.9176 [29] = 27'h10009c9;
-    \u_tahx_1.u_frontend_control.9176 [30] = 27'h10009a7;
-    \u_tahx_1.u_frontend_control.9176 [31] = 27'h1000985;
-    \u_tahx_1.u_frontend_control.9176 [32] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [33] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [34] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [35] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [36] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [37] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [38] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [39] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [40] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [41] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [42] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [43] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [44] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [45] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [46] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [47] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9176 [48] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [49] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9176 [50] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9176 [51] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9176 [52] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9176 [53] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9176 [54] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9176 [55] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9176 [56] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [57] = 27'h000a367;
-    \u_tahx_1.u_frontend_control.9176 [58] = 27'h0009367;
-    \u_tahx_1.u_frontend_control.9176 [59] = 27'h0009367;
-    \u_tahx_1.u_frontend_control.9176 [60] = 27'h0008353;
-    \u_tahx_1.u_frontend_control.9176 [61] = 27'h000832b;
-    \u_tahx_1.u_frontend_control.9176 [62] = 27'h00082e7;
-    \u_tahx_1.u_frontend_control.9176 [63] = 27'h00082c5;
-    \u_tahx_1.u_frontend_control.9176 [64] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [65] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9176 [66] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9176 [67] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9176 [68] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [69] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [70] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [71] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [72] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [73] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [74] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [75] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [76] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [77] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [78] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [79] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [80] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [81] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [82] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [83] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [84] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9176 [85] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9176 [86] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9176 [87] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9176 [88] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9176 [89] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9176 [90] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9176 [91] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9176 [92] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [93] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [94] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [95] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [96] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9176 [97] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9176 [98] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9176 [99] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9176 [100] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [101] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [102] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [103] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [104] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [105] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [106] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [107] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [108] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [109] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [110] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [111] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [112] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [113] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [114] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [115] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [116] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9176 [117] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [118] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [119] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [120] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9176 [121] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [122] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [123] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [124] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [125] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [126] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [127] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [128] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [129] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9176 [130] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9176 [131] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9176 [132] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [133] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9176 [134] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9176 [135] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9176 [136] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [137] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9176 [138] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9176 [139] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9176 [140] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [141] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [142] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [143] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [144] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [145] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [146] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [147] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [148] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9176 [149] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9176 [150] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9176 [151] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9176 [152] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9176 [153] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9176 [154] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9176 [155] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9176 [156] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [157] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [158] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [159] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9176 [160] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9176 [161] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9176 [162] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9176 [163] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9176 [164] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9176 [165] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9176 [166] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9176 [167] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9176 [168] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9176 [169] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9176 [170] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9176 [171] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9176 [172] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [173] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [174] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [175] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9176 [176] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [177] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [178] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [179] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [180] = 27'h0208269;
-    \u_tahx_1.u_frontend_control.9176 [181] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [182] = 27'h2400c69;
-    \u_tahx_1.u_frontend_control.9176 [183] = 27'h6400c69;
-    \u_tahx_1.u_frontend_control.9176 [184] = 27'h0208247;
-    \u_tahx_1.u_frontend_control.9176 [185] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [186] = 27'h2400c47;
-    \u_tahx_1.u_frontend_control.9176 [187] = 27'h6400c47;
-    \u_tahx_1.u_frontend_control.9176 [188] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [189] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [190] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [191] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [192] = 27'h2002c03;
-    \u_tahx_1.u_frontend_control.9176 [193] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9176 [194] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9176 [195] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9176 [196] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [197] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [198] = 27'h0009c03;
-    \u_tahx_1.u_frontend_control.9176 [199] = 27'h0009c03;
-    \u_tahx_1.u_frontend_control.9176 [200] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [201] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [202] = 27'h200bc03;
-    \u_tahx_1.u_frontend_control.9176 [203] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9176 [204] = 27'h1001803;
-    \u_tahx_1.u_frontend_control.9176 [205] = 27'h009a003;
-    \u_tahx_1.u_frontend_control.9176 [206] = 27'h0051003;
-    \u_tahx_1.u_frontend_control.9176 [207] = 27'h00c1003;
-    \u_tahx_1.u_frontend_control.9176 [208] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9176 [209] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [210] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [211] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [212] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [213] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [214] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [215] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9176 [216] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9176 [217] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9176 [218] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9176 [219] = 27'h000ac03;
-    \u_tahx_1.u_frontend_control.9176 [220] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [221] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [222] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [223] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9176 [224] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [225] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [226] = 27'h000b403;
-    \u_tahx_1.u_frontend_control.9176 [227] = 27'h000b403;
-    \u_tahx_1.u_frontend_control.9176 [228] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9176 [229] = 27'h000c203;
-    \u_tahx_1.u_frontend_control.9176 [230] = 27'h000b203;
-    \u_tahx_1.u_frontend_control.9176 [231] = 27'h000b203;
-    \u_tahx_1.u_frontend_control.9176 [232] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9176 [233] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9176 [234] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9176 [235] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9176 [236] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9176 [237] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [238] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9176 [239] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [240] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9176 [241] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [242] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [243] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [244] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [245] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [246] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [247] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9176 [248] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9176 [249] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [250] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [251] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [252] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9176 [253] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [254] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9176 [255] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [0] = 27'h1800c03;
+    \u_tahx_1.u_frontend_control.9169 [1] = 27'h3800d09;
+    \u_tahx_1.u_frontend_control.9169 [2] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [3] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [4] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [5] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [6] = 27'h6400cc5;
+    \u_tahx_1.u_frontend_control.9169 [7] = 27'h6400cc5;
+    \u_tahx_1.u_frontend_control.9169 [8] = 27'h1000803;
+    \u_tahx_1.u_frontend_control.9169 [9] = 27'h1000909;
+    \u_tahx_1.u_frontend_control.9169 [10] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [11] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [12] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [13] = 27'h1000909;
+    \u_tahx_1.u_frontend_control.9169 [14] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [15] = 27'h1800cc5;
+    \u_tahx_1.u_frontend_control.9169 [16] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [17] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [18] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [19] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [20] = 27'h10019eb;
+    \u_tahx_1.u_frontend_control.9169 [21] = 27'h10019c9;
+    \u_tahx_1.u_frontend_control.9169 [22] = 27'h10019a7;
+    \u_tahx_1.u_frontend_control.9169 [23] = 27'h1001985;
+    \u_tahx_1.u_frontend_control.9169 [24] = 27'h10019eb;
+    \u_tahx_1.u_frontend_control.9169 [25] = 27'h10019c9;
+    \u_tahx_1.u_frontend_control.9169 [26] = 27'h10019a7;
+    \u_tahx_1.u_frontend_control.9169 [27] = 27'h1001985;
+    \u_tahx_1.u_frontend_control.9169 [28] = 27'h10009eb;
+    \u_tahx_1.u_frontend_control.9169 [29] = 27'h10009c9;
+    \u_tahx_1.u_frontend_control.9169 [30] = 27'h10009a7;
+    \u_tahx_1.u_frontend_control.9169 [31] = 27'h1000985;
+    \u_tahx_1.u_frontend_control.9169 [32] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [33] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [34] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [35] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [36] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [37] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [38] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [39] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [40] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [41] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [42] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [43] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [44] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [45] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [46] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [47] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9169 [48] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [49] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9169 [50] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9169 [51] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9169 [52] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9169 [53] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9169 [54] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9169 [55] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9169 [56] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [57] = 27'h000a367;
+    \u_tahx_1.u_frontend_control.9169 [58] = 27'h0009367;
+    \u_tahx_1.u_frontend_control.9169 [59] = 27'h0009367;
+    \u_tahx_1.u_frontend_control.9169 [60] = 27'h0008353;
+    \u_tahx_1.u_frontend_control.9169 [61] = 27'h000832b;
+    \u_tahx_1.u_frontend_control.9169 [62] = 27'h00082e7;
+    \u_tahx_1.u_frontend_control.9169 [63] = 27'h00082c5;
+    \u_tahx_1.u_frontend_control.9169 [64] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [65] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9169 [66] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9169 [67] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9169 [68] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [69] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [70] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [71] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [72] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [73] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [74] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [75] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [76] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [77] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [78] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [79] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [80] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [81] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [82] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [83] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [84] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9169 [85] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9169 [86] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9169 [87] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9169 [88] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9169 [89] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9169 [90] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9169 [91] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9169 [92] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [93] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [94] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [95] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [96] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9169 [97] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9169 [98] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9169 [99] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9169 [100] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [101] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [102] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [103] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [104] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [105] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [106] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [107] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [108] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [109] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [110] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [111] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [112] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [113] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [114] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [115] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [116] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9169 [117] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [118] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [119] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [120] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9169 [121] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [122] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [123] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [124] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [125] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [126] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [127] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [128] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [129] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9169 [130] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9169 [131] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9169 [132] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [133] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9169 [134] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9169 [135] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9169 [136] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [137] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9169 [138] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9169 [139] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9169 [140] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [141] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [142] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [143] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [144] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [145] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [146] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [147] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [148] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9169 [149] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9169 [150] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9169 [151] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9169 [152] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9169 [153] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9169 [154] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9169 [155] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9169 [156] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [157] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [158] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [159] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9169 [160] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9169 [161] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9169 [162] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9169 [163] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9169 [164] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9169 [165] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9169 [166] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9169 [167] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9169 [168] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9169 [169] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9169 [170] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9169 [171] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9169 [172] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [173] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [174] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [175] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9169 [176] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [177] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [178] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [179] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [180] = 27'h0208269;
+    \u_tahx_1.u_frontend_control.9169 [181] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [182] = 27'h2400c69;
+    \u_tahx_1.u_frontend_control.9169 [183] = 27'h6400c69;
+    \u_tahx_1.u_frontend_control.9169 [184] = 27'h0208247;
+    \u_tahx_1.u_frontend_control.9169 [185] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [186] = 27'h2400c47;
+    \u_tahx_1.u_frontend_control.9169 [187] = 27'h6400c47;
+    \u_tahx_1.u_frontend_control.9169 [188] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [189] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [190] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [191] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [192] = 27'h2002c03;
+    \u_tahx_1.u_frontend_control.9169 [193] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9169 [194] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9169 [195] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9169 [196] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [197] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [198] = 27'h0009c03;
+    \u_tahx_1.u_frontend_control.9169 [199] = 27'h0009c03;
+    \u_tahx_1.u_frontend_control.9169 [200] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [201] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [202] = 27'h200bc03;
+    \u_tahx_1.u_frontend_control.9169 [203] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9169 [204] = 27'h1001803;
+    \u_tahx_1.u_frontend_control.9169 [205] = 27'h009a003;
+    \u_tahx_1.u_frontend_control.9169 [206] = 27'h0051003;
+    \u_tahx_1.u_frontend_control.9169 [207] = 27'h00c1003;
+    \u_tahx_1.u_frontend_control.9169 [208] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9169 [209] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [210] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [211] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [212] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [213] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [214] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [215] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9169 [216] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9169 [217] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9169 [218] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9169 [219] = 27'h000ac03;
+    \u_tahx_1.u_frontend_control.9169 [220] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [221] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [222] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [223] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9169 [224] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [225] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [226] = 27'h000b403;
+    \u_tahx_1.u_frontend_control.9169 [227] = 27'h000b403;
+    \u_tahx_1.u_frontend_control.9169 [228] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9169 [229] = 27'h000c203;
+    \u_tahx_1.u_frontend_control.9169 [230] = 27'h000b203;
+    \u_tahx_1.u_frontend_control.9169 [231] = 27'h000b203;
+    \u_tahx_1.u_frontend_control.9169 [232] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9169 [233] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9169 [234] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9169 [235] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9169 [236] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9169 [237] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [238] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9169 [239] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [240] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9169 [241] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [242] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [243] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [244] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [245] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [246] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [247] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9169 [248] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9169 [249] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [250] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [251] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [252] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9169 [253] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [254] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9169 [255] = 27'h000a203;
   end
-  assign _1245_ = \u_tahx_1.u_frontend_control.9176 [_1208_];
-  reg [26:0] \u_tahx_1.u_frontend_control.9178  [255:0];
+  assign _1676_ = \u_tahx_1.u_frontend_control.9169 [_1639_];
+  reg [26:0] \u_tahx_1.u_frontend_control.9171  [255:0];
   initial begin
-    \u_tahx_1.u_frontend_control.9178 [0] = 27'h1800c03;
-    \u_tahx_1.u_frontend_control.9178 [1] = 27'h3800d09;
-    \u_tahx_1.u_frontend_control.9178 [2] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [3] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [4] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [5] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [6] = 27'h6400cc5;
-    \u_tahx_1.u_frontend_control.9178 [7] = 27'h6400cc5;
-    \u_tahx_1.u_frontend_control.9178 [8] = 27'h1000803;
-    \u_tahx_1.u_frontend_control.9178 [9] = 27'h1000909;
-    \u_tahx_1.u_frontend_control.9178 [10] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [11] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [12] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [13] = 27'h1000909;
-    \u_tahx_1.u_frontend_control.9178 [14] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [15] = 27'h1800cc5;
-    \u_tahx_1.u_frontend_control.9178 [16] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [17] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [18] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [19] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [20] = 27'h10019eb;
-    \u_tahx_1.u_frontend_control.9178 [21] = 27'h10019c9;
-    \u_tahx_1.u_frontend_control.9178 [22] = 27'h10019a7;
-    \u_tahx_1.u_frontend_control.9178 [23] = 27'h1001985;
-    \u_tahx_1.u_frontend_control.9178 [24] = 27'h10019eb;
-    \u_tahx_1.u_frontend_control.9178 [25] = 27'h10019c9;
-    \u_tahx_1.u_frontend_control.9178 [26] = 27'h10019a7;
-    \u_tahx_1.u_frontend_control.9178 [27] = 27'h1001985;
-    \u_tahx_1.u_frontend_control.9178 [28] = 27'h10009eb;
-    \u_tahx_1.u_frontend_control.9178 [29] = 27'h10009c9;
-    \u_tahx_1.u_frontend_control.9178 [30] = 27'h10009a7;
-    \u_tahx_1.u_frontend_control.9178 [31] = 27'h1000985;
-    \u_tahx_1.u_frontend_control.9178 [32] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [33] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [34] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [35] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [36] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [37] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [38] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [39] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [40] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [41] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [42] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [43] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [44] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [45] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [46] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [47] = 27'h0008223;
-    \u_tahx_1.u_frontend_control.9178 [48] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [49] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9178 [50] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9178 [51] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9178 [52] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9178 [53] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9178 [54] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9178 [55] = 27'h200cc03;
-    \u_tahx_1.u_frontend_control.9178 [56] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [57] = 27'h000a367;
-    \u_tahx_1.u_frontend_control.9178 [58] = 27'h0009367;
-    \u_tahx_1.u_frontend_control.9178 [59] = 27'h0009367;
-    \u_tahx_1.u_frontend_control.9178 [60] = 27'h0008353;
-    \u_tahx_1.u_frontend_control.9178 [61] = 27'h000832b;
-    \u_tahx_1.u_frontend_control.9178 [62] = 27'h00082e7;
-    \u_tahx_1.u_frontend_control.9178 [63] = 27'h00082c5;
-    \u_tahx_1.u_frontend_control.9178 [64] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [65] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9178 [66] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9178 [67] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9178 [68] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [69] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [70] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [71] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [72] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [73] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [74] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [75] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [76] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [77] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [78] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [79] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [80] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [81] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [82] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [83] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [84] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9178 [85] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9178 [86] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9178 [87] = 27'h22016ab;
-    \u_tahx_1.u_frontend_control.9178 [88] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9178 [89] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9178 [90] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9178 [91] = 27'h2201689;
-    \u_tahx_1.u_frontend_control.9178 [92] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [93] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [94] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [95] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [96] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9178 [97] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9178 [98] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9178 [99] = 27'h25096ab;
-    \u_tahx_1.u_frontend_control.9178 [100] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [101] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [102] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [103] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [104] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [105] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [106] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [107] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [108] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [109] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [110] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [111] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [112] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [113] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [114] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [115] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [116] = 27'h22086ab;
-    \u_tahx_1.u_frontend_control.9178 [117] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [118] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [119] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [120] = 27'h2208689;
-    \u_tahx_1.u_frontend_control.9178 [121] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [122] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [123] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [124] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [125] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [126] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [127] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [128] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [129] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9178 [130] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9178 [131] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9178 [132] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [133] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9178 [134] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9178 [135] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9178 [136] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [137] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9178 [138] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9178 [139] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9178 [140] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [141] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [142] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [143] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [144] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [145] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [146] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [147] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [148] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9178 [149] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9178 [150] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9178 [151] = 27'h2201669;
-    \u_tahx_1.u_frontend_control.9178 [152] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9178 [153] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9178 [154] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9178 [155] = 27'h2201647;
-    \u_tahx_1.u_frontend_control.9178 [156] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [157] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [158] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [159] = 27'h2201603;
-    \u_tahx_1.u_frontend_control.9178 [160] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9178 [161] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9178 [162] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9178 [163] = 27'h2509669;
-    \u_tahx_1.u_frontend_control.9178 [164] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9178 [165] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9178 [166] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9178 [167] = 27'h2208669;
-    \u_tahx_1.u_frontend_control.9178 [168] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9178 [169] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9178 [170] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9178 [171] = 27'h2208647;
-    \u_tahx_1.u_frontend_control.9178 [172] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [173] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [174] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [175] = 27'h2208603;
-    \u_tahx_1.u_frontend_control.9178 [176] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [177] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [178] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [179] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [180] = 27'h0208269;
-    \u_tahx_1.u_frontend_control.9178 [181] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [182] = 27'h2400c69;
-    \u_tahx_1.u_frontend_control.9178 [183] = 27'h6400c69;
-    \u_tahx_1.u_frontend_control.9178 [184] = 27'h0208247;
-    \u_tahx_1.u_frontend_control.9178 [185] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [186] = 27'h2400c47;
-    \u_tahx_1.u_frontend_control.9178 [187] = 27'h6400c47;
-    \u_tahx_1.u_frontend_control.9178 [188] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [189] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [190] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [191] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [192] = 27'h2002c03;
-    \u_tahx_1.u_frontend_control.9178 [193] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9178 [194] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9178 [195] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9178 [196] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [197] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [198] = 27'h0009c03;
-    \u_tahx_1.u_frontend_control.9178 [199] = 27'h0009c03;
-    \u_tahx_1.u_frontend_control.9178 [200] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [201] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [202] = 27'h200bc03;
-    \u_tahx_1.u_frontend_control.9178 [203] = 27'h2003c03;
-    \u_tahx_1.u_frontend_control.9178 [204] = 27'h1001803;
-    \u_tahx_1.u_frontend_control.9178 [205] = 27'h009a003;
-    \u_tahx_1.u_frontend_control.9178 [206] = 27'h0051003;
-    \u_tahx_1.u_frontend_control.9178 [207] = 27'h00c1003;
-    \u_tahx_1.u_frontend_control.9178 [208] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9178 [209] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [210] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [211] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [212] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [213] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [214] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [215] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9178 [216] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9178 [217] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9178 [218] = 27'h0009a03;
-    \u_tahx_1.u_frontend_control.9178 [219] = 27'h000ac03;
-    \u_tahx_1.u_frontend_control.9178 [220] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [221] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [222] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [223] = 27'h000aa03;
-    \u_tahx_1.u_frontend_control.9178 [224] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [225] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [226] = 27'h000b403;
-    \u_tahx_1.u_frontend_control.9178 [227] = 27'h000b403;
-    \u_tahx_1.u_frontend_control.9178 [228] = 27'h0000002;
-    \u_tahx_1.u_frontend_control.9178 [229] = 27'h000c203;
-    \u_tahx_1.u_frontend_control.9178 [230] = 27'h000b203;
-    \u_tahx_1.u_frontend_control.9178 [231] = 27'h000b203;
-    \u_tahx_1.u_frontend_control.9178 [232] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9178 [233] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9178 [234] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9178 [235] = 27'h000a403;
-    \u_tahx_1.u_frontend_control.9178 [236] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9178 [237] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [238] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9178 [239] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [240] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9178 [241] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [242] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [243] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [244] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [245] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [246] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [247] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9178 [248] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9178 [249] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [250] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [251] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [252] = 27'h0009203;
-    \u_tahx_1.u_frontend_control.9178 [253] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [254] = 27'h000a203;
-    \u_tahx_1.u_frontend_control.9178 [255] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [0] = 27'h1800c03;
+    \u_tahx_1.u_frontend_control.9171 [1] = 27'h3800d09;
+    \u_tahx_1.u_frontend_control.9171 [2] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [3] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [4] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [5] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [6] = 27'h6400cc5;
+    \u_tahx_1.u_frontend_control.9171 [7] = 27'h6400cc5;
+    \u_tahx_1.u_frontend_control.9171 [8] = 27'h1000803;
+    \u_tahx_1.u_frontend_control.9171 [9] = 27'h1000909;
+    \u_tahx_1.u_frontend_control.9171 [10] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [11] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [12] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [13] = 27'h1000909;
+    \u_tahx_1.u_frontend_control.9171 [14] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [15] = 27'h1800cc5;
+    \u_tahx_1.u_frontend_control.9171 [16] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [17] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [18] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [19] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [20] = 27'h10019eb;
+    \u_tahx_1.u_frontend_control.9171 [21] = 27'h10019c9;
+    \u_tahx_1.u_frontend_control.9171 [22] = 27'h10019a7;
+    \u_tahx_1.u_frontend_control.9171 [23] = 27'h1001985;
+    \u_tahx_1.u_frontend_control.9171 [24] = 27'h10019eb;
+    \u_tahx_1.u_frontend_control.9171 [25] = 27'h10019c9;
+    \u_tahx_1.u_frontend_control.9171 [26] = 27'h10019a7;
+    \u_tahx_1.u_frontend_control.9171 [27] = 27'h1001985;
+    \u_tahx_1.u_frontend_control.9171 [28] = 27'h10009eb;
+    \u_tahx_1.u_frontend_control.9171 [29] = 27'h10009c9;
+    \u_tahx_1.u_frontend_control.9171 [30] = 27'h10009a7;
+    \u_tahx_1.u_frontend_control.9171 [31] = 27'h1000985;
+    \u_tahx_1.u_frontend_control.9171 [32] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [33] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [34] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [35] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [36] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [37] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [38] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [39] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [40] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [41] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [42] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [43] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [44] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [45] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [46] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [47] = 27'h0008223;
+    \u_tahx_1.u_frontend_control.9171 [48] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [49] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9171 [50] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9171 [51] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9171 [52] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9171 [53] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9171 [54] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9171 [55] = 27'h200cc03;
+    \u_tahx_1.u_frontend_control.9171 [56] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [57] = 27'h000a367;
+    \u_tahx_1.u_frontend_control.9171 [58] = 27'h0009367;
+    \u_tahx_1.u_frontend_control.9171 [59] = 27'h0009367;
+    \u_tahx_1.u_frontend_control.9171 [60] = 27'h0008353;
+    \u_tahx_1.u_frontend_control.9171 [61] = 27'h000832b;
+    \u_tahx_1.u_frontend_control.9171 [62] = 27'h00082e7;
+    \u_tahx_1.u_frontend_control.9171 [63] = 27'h00082c5;
+    \u_tahx_1.u_frontend_control.9171 [64] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [65] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9171 [66] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9171 [67] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9171 [68] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [69] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [70] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [71] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [72] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [73] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [74] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [75] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [76] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [77] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [78] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [79] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [80] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [81] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [82] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [83] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [84] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9171 [85] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9171 [86] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9171 [87] = 27'h22016ab;
+    \u_tahx_1.u_frontend_control.9171 [88] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9171 [89] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9171 [90] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9171 [91] = 27'h2201689;
+    \u_tahx_1.u_frontend_control.9171 [92] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [93] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [94] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [95] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [96] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9171 [97] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9171 [98] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9171 [99] = 27'h25096ab;
+    \u_tahx_1.u_frontend_control.9171 [100] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [101] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [102] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [103] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [104] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [105] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [106] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [107] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [108] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [109] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [110] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [111] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [112] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [113] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [114] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [115] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [116] = 27'h22086ab;
+    \u_tahx_1.u_frontend_control.9171 [117] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [118] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [119] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [120] = 27'h2208689;
+    \u_tahx_1.u_frontend_control.9171 [121] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [122] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [123] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [124] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [125] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [126] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [127] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [128] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [129] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9171 [130] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9171 [131] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9171 [132] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [133] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9171 [134] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9171 [135] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9171 [136] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [137] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9171 [138] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9171 [139] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9171 [140] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [141] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [142] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [143] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [144] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [145] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [146] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [147] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [148] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9171 [149] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9171 [150] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9171 [151] = 27'h2201669;
+    \u_tahx_1.u_frontend_control.9171 [152] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9171 [153] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9171 [154] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9171 [155] = 27'h2201647;
+    \u_tahx_1.u_frontend_control.9171 [156] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [157] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [158] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [159] = 27'h2201603;
+    \u_tahx_1.u_frontend_control.9171 [160] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9171 [161] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9171 [162] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9171 [163] = 27'h2509669;
+    \u_tahx_1.u_frontend_control.9171 [164] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9171 [165] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9171 [166] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9171 [167] = 27'h2208669;
+    \u_tahx_1.u_frontend_control.9171 [168] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9171 [169] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9171 [170] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9171 [171] = 27'h2208647;
+    \u_tahx_1.u_frontend_control.9171 [172] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [173] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [174] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [175] = 27'h2208603;
+    \u_tahx_1.u_frontend_control.9171 [176] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [177] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [178] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [179] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [180] = 27'h0208269;
+    \u_tahx_1.u_frontend_control.9171 [181] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [182] = 27'h2400c69;
+    \u_tahx_1.u_frontend_control.9171 [183] = 27'h6400c69;
+    \u_tahx_1.u_frontend_control.9171 [184] = 27'h0208247;
+    \u_tahx_1.u_frontend_control.9171 [185] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [186] = 27'h2400c47;
+    \u_tahx_1.u_frontend_control.9171 [187] = 27'h6400c47;
+    \u_tahx_1.u_frontend_control.9171 [188] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [189] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [190] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [191] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [192] = 27'h2002c03;
+    \u_tahx_1.u_frontend_control.9171 [193] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9171 [194] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9171 [195] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9171 [196] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [197] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [198] = 27'h0009c03;
+    \u_tahx_1.u_frontend_control.9171 [199] = 27'h0009c03;
+    \u_tahx_1.u_frontend_control.9171 [200] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [201] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [202] = 27'h200bc03;
+    \u_tahx_1.u_frontend_control.9171 [203] = 27'h2003c03;
+    \u_tahx_1.u_frontend_control.9171 [204] = 27'h1001803;
+    \u_tahx_1.u_frontend_control.9171 [205] = 27'h009a003;
+    \u_tahx_1.u_frontend_control.9171 [206] = 27'h0051003;
+    \u_tahx_1.u_frontend_control.9171 [207] = 27'h00c1003;
+    \u_tahx_1.u_frontend_control.9171 [208] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9171 [209] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [210] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [211] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [212] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [213] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [214] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [215] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9171 [216] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9171 [217] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9171 [218] = 27'h0009a03;
+    \u_tahx_1.u_frontend_control.9171 [219] = 27'h000ac03;
+    \u_tahx_1.u_frontend_control.9171 [220] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [221] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [222] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [223] = 27'h000aa03;
+    \u_tahx_1.u_frontend_control.9171 [224] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [225] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [226] = 27'h000b403;
+    \u_tahx_1.u_frontend_control.9171 [227] = 27'h000b403;
+    \u_tahx_1.u_frontend_control.9171 [228] = 27'h0000002;
+    \u_tahx_1.u_frontend_control.9171 [229] = 27'h000c203;
+    \u_tahx_1.u_frontend_control.9171 [230] = 27'h000b203;
+    \u_tahx_1.u_frontend_control.9171 [231] = 27'h000b203;
+    \u_tahx_1.u_frontend_control.9171 [232] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9171 [233] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9171 [234] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9171 [235] = 27'h000a403;
+    \u_tahx_1.u_frontend_control.9171 [236] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9171 [237] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [238] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9171 [239] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [240] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9171 [241] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [242] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [243] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [244] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [245] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [246] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [247] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9171 [248] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9171 [249] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [250] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [251] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [252] = 27'h0009203;
+    \u_tahx_1.u_frontend_control.9171 [253] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [254] = 27'h000a203;
+    \u_tahx_1.u_frontend_control.9171 [255] = 27'h000a203;
   end
-  assign _1246_ = \u_tahx_1.u_frontend_control.9178 [_1218_];
+  assign _1677_ = \u_tahx_1.u_frontend_control.9171 [_1649_];
   reg [7:0] \u_uart.txf:1  [7:0];
   always @(posedge CLK_i) begin
-    if (_1869_)
+    if (_2295_)
       \u_uart.txf:1 [\u_uart.tx_ecr ] <= \u_i2c.wdata_i [7:0];
   end
-  assign _1870_ = \u_uart.txf:1 [\u_uart.tx_lec ];
+  assign _2296_ = \u_uart.txf:1 [\u_uart.tx_lec ];
   assign _0093_ = _0131_[0] ? \u_i2c.rxf [15:8] : \u_i2c.rxf [7:0];
   assign _0094_ = _0131_[0] ? \u_i2c.rxf [47:40] : \u_i2c.rxf [39:32];
   assign _0095_ = _0204_[0] ? \u_i2c.cmdf [23] : \u_i2c.cmdf [10];
@@ -5881,42 +6320,42 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0389_ = _0215_[1] ? _0122_ : _0106_;
   assign _0391_ = _0216_[1] ? _0123_ : _0107_;
   assign _0392_ = _0216_[1] ? _0124_ : _0108_;
-  assign _1835_ = _1919_[0] ? \u_uart.rxf [16:9] : \u_uart.rxf [7:0];
-  assign _1836_ = _1919_[0] ? \u_uart.rxf [52:45] : \u_uart.rxf [43:36];
-  assign _1837_ = _1920_[0] ? \u_uart.rxf [17] : \u_uart.rxf [8];
-  assign _1838_ = _1920_[0] ? \u_uart.rxf [53] : \u_uart.rxf [44];
-  assign _1839_ = _1971_[0] ? \u_uart.tx_sh [1] : \u_uart.tx_sh [0];
-  assign _1840_ = _1971_[0] ? \u_uart.tx_sh [5] : \u_uart.tx_sh [4];
-  assign _1841_ = _1919_[0] ? \u_uart.rxf [34:27] : \u_uart.rxf [25:18];
-  assign _1842_ = _1919_[0] ? \u_uart.rxf [70:63] : \u_uart.rxf [61:54];
-  assign _1843_ = _1920_[0] ? \u_uart.rxf [35] : \u_uart.rxf [26];
-  assign _1844_ = _1920_[0] ? \u_uart.rxf [71] : \u_uart.rxf [62];
-  assign _1845_ = _1971_[0] ? \u_uart.tx_sh [3] : \u_uart.tx_sh [2];
-  assign _1846_ = _1971_[0] ? \u_uart.tx_sh [7] : \u_uart.tx_sh [6];
-  assign _1871_ = _1919_[1] ? _1841_ : _1835_;
-  assign _1872_ = _1919_[1] ? _1842_ : _1836_;
-  assign _1874_ = _1920_[1] ? _1843_ : _1837_;
-  assign _1875_ = _1920_[1] ? _1844_ : _1838_;
-  assign _1877_ = _1971_[1] ? _1845_ : _1839_;
-  assign _1878_ = _1971_[1] ? _1846_ : _1840_;
-  assign _2076_ = _2092_[0] ? \u_xspi_a.ctrl.tampon [63:32] : \u_xspi_a.ctrl.tampon [31:0];
-  assign _2077_ = _2092_[0] ? \u_xspi_a.ctrl.tampon [191:160] : \u_xspi_a.ctrl.tampon [159:128];
-  assign _2078_ = _2310_[0] ? \u_xspi_a.ctrl.ligne [127:64] : \u_xspi_a.ctrl.ligne [63:0];
-  assign _2079_ = _2092_[0] ? \u_xspi_a.ctrl.tampon [127:96] : \u_xspi_a.ctrl.tampon [95:64];
-  assign _2080_ = _2092_[0] ? \u_xspi_a.ctrl.tampon [255:224] : \u_xspi_a.ctrl.tampon [223:192];
-  assign _2081_ = _2310_[0] ? \u_xspi_a.ctrl.ligne [255:192] : \u_xspi_a.ctrl.ligne [191:128];
-  assign _2709_ = _2092_[1] ? _2079_ : _2076_;
-  assign _2710_ = _2092_[1] ? _2080_ : _2077_;
-  assign _2719_ = _2310_[1] ? _2081_ : _2078_;
-  assign _2944_ = _2960_[0] ? \u_xspi_b.ctrl.tampon [63:32] : \u_xspi_b.ctrl.tampon [31:0];
-  assign _2945_ = _2960_[0] ? \u_xspi_b.ctrl.tampon [191:160] : \u_xspi_b.ctrl.tampon [159:128];
-  assign _2946_ = _3178_[0] ? \u_xspi_b.ctrl.ligne [127:64] : \u_xspi_b.ctrl.ligne [63:0];
-  assign _2947_ = _2960_[0] ? \u_xspi_b.ctrl.tampon [127:96] : \u_xspi_b.ctrl.tampon [95:64];
-  assign _2948_ = _2960_[0] ? \u_xspi_b.ctrl.tampon [255:224] : \u_xspi_b.ctrl.tampon [223:192];
-  assign _2949_ = _3178_[0] ? \u_xspi_b.ctrl.ligne [255:192] : \u_xspi_b.ctrl.ligne [191:128];
-  assign _3577_ = _2960_[1] ? _2947_ : _2944_;
-  assign _3578_ = _2960_[1] ? _2948_ : _2945_;
-  assign _3587_ = _3178_[1] ? _2949_ : _2946_;
+  assign _2266_ = _2345_[0] ? \u_uart.rxf [16:9] : \u_uart.rxf [7:0];
+  assign _2267_ = _2345_[0] ? \u_uart.rxf [52:45] : \u_uart.rxf [43:36];
+  assign _2268_ = _2346_[0] ? \u_uart.rxf [17] : \u_uart.rxf [8];
+  assign _2269_ = _2346_[0] ? \u_uart.rxf [53] : \u_uart.rxf [44];
+  assign _2270_ = _2397_[0] ? \u_uart.tx_sh [1] : \u_uart.tx_sh [0];
+  assign _2271_ = _2397_[0] ? \u_uart.tx_sh [5] : \u_uart.tx_sh [4];
+  assign _2272_ = _2345_[0] ? \u_uart.rxf [34:27] : \u_uart.rxf [25:18];
+  assign _2273_ = _2345_[0] ? \u_uart.rxf [70:63] : \u_uart.rxf [61:54];
+  assign _2274_ = _2346_[0] ? \u_uart.rxf [35] : \u_uart.rxf [26];
+  assign _2275_ = _2346_[0] ? \u_uart.rxf [71] : \u_uart.rxf [62];
+  assign _2276_ = _2397_[0] ? \u_uart.tx_sh [3] : \u_uart.tx_sh [2];
+  assign _2277_ = _2397_[0] ? \u_uart.tx_sh [7] : \u_uart.tx_sh [6];
+  assign _2297_ = _2345_[1] ? _2272_ : _2266_;
+  assign _2298_ = _2345_[1] ? _2273_ : _2267_;
+  assign _2300_ = _2346_[1] ? _2274_ : _2268_;
+  assign _2301_ = _2346_[1] ? _2275_ : _2269_;
+  assign _2303_ = _2397_[1] ? _2276_ : _2270_;
+  assign _2304_ = _2397_[1] ? _2277_ : _2271_;
+  assign _2507_ = _2523_[0] ? \u_xspi_a.ctrl.tampon [63:32] : \u_xspi_a.ctrl.tampon [31:0];
+  assign _2508_ = _2523_[0] ? \u_xspi_a.ctrl.tampon [191:160] : \u_xspi_a.ctrl.tampon [159:128];
+  assign _2509_ = _2741_[0] ? \u_xspi_a.ctrl.ligne [127:64] : \u_xspi_a.ctrl.ligne [63:0];
+  assign _2510_ = _2523_[0] ? \u_xspi_a.ctrl.tampon [127:96] : \u_xspi_a.ctrl.tampon [95:64];
+  assign _2511_ = _2523_[0] ? \u_xspi_a.ctrl.tampon [255:224] : \u_xspi_a.ctrl.tampon [223:192];
+  assign _2512_ = _2741_[0] ? \u_xspi_a.ctrl.ligne [255:192] : \u_xspi_a.ctrl.ligne [191:128];
+  assign _3140_ = _2523_[1] ? _2510_ : _2507_;
+  assign _3141_ = _2523_[1] ? _2511_ : _2508_;
+  assign _3150_ = _2741_[1] ? _2512_ : _2509_;
+  assign _3375_ = _3391_[0] ? \u_xspi_b.ctrl.tampon [63:32] : \u_xspi_b.ctrl.tampon [31:0];
+  assign _3376_ = _3391_[0] ? \u_xspi_b.ctrl.tampon [191:160] : \u_xspi_b.ctrl.tampon [159:128];
+  assign _3377_ = _3609_[0] ? \u_xspi_b.ctrl.ligne [127:64] : \u_xspi_b.ctrl.ligne [63:0];
+  assign _3378_ = _3391_[0] ? \u_xspi_b.ctrl.tampon [127:96] : \u_xspi_b.ctrl.tampon [95:64];
+  assign _3379_ = _3391_[0] ? \u_xspi_b.ctrl.tampon [255:224] : \u_xspi_b.ctrl.tampon [223:192];
+  assign _3380_ = _3609_[0] ? \u_xspi_b.ctrl.ligne [255:192] : \u_xspi_b.ctrl.ligne [191:128];
+  assign _4008_ = _3391_[1] ? _3378_ : _3375_;
+  assign _4009_ = _3391_[1] ? _3379_ : _3376_;
+  assign _4018_ = _3609_[1] ? _3380_ : _3377_;
   assign XA_SCLK_OE_o = ~ \u_i2c.bits.reset_i ;
   assign XA_CS_OE_o = ~ \u_i2c.bits.reset_i ;
   assign XA_DQ_OE_o = \u_i2c.bits.reset_i  ? 8'h00 : \u_xspi_a.phy.oe_r ;
@@ -5958,60 +6397,60 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0018_ = \u_debug.adr_i [2:0] == 3'h1;
   assign _0019_ = \u_debug.adr_i [2:0] == 3'h2;
   assign _0020_ = \u_debug.adr_i [2:0] == 3'h3;
-  function [7:0] \u_debug.5028 ;
+  function [7:0] \u_debug.5021 ;
     input [7:0] a;
     input [31:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_debug.5028  = b[7:0];
+        \u_debug.5021  = b[7:0];
       4'b??1?:
-        \u_debug.5028  = b[15:8];
+        \u_debug.5021  = b[15:8];
       4'b?1??:
-        \u_debug.5028  = b[23:16];
+        \u_debug.5021  = b[23:16];
       4'b1???:
-        \u_debug.5028  = b[31:24];
+        \u_debug.5021  = b[31:24];
       default:
-        \u_debug.5028  = a;
+        \u_debug.5021  = a;
     endcase
   endfunction
-  assign _0021_ = \u_debug.5028 ({ 5'h00, \u_systeme.halt_cause_i  }, { \u_systeme.fcode_i , \u_debug.fpc_i [7:0], \u_debug.halt_pc_i [7:0], \u_debug.dpc [7:0] }, { _0020_, _0019_, _0018_, _0017_ });
-  function [7:0] \u_debug.5034 ;
+  assign _0021_ = \u_debug.5021 ({ 5'h00, \u_systeme.halt_cause_i  }, { \u_systeme.fcode_i , \u_debug.fpc_i [7:0], \u_debug.halt_pc_i [7:0], \u_debug.dpc [7:0] }, { _0020_, _0019_, _0018_, _0017_ });
+  function [7:0] \u_debug.5027 ;
     input [7:0] a;
     input [31:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_debug.5034  = b[7:0];
+        \u_debug.5027  = b[7:0];
       4'b??1?:
-        \u_debug.5034  = b[15:8];
+        \u_debug.5027  = b[15:8];
       4'b?1??:
-        \u_debug.5034  = b[23:16];
+        \u_debug.5027  = b[23:16];
       4'b1???:
-        \u_debug.5034  = b[31:24];
+        \u_debug.5027  = b[31:24];
       default:
-        \u_debug.5034  = a;
+        \u_debug.5027  = a;
     endcase
   endfunction
-  assign _0022_ = \u_debug.5034 (8'h00, { 8'h00, \u_debug.fpc_i [15:8], \u_debug.halt_pc_i [15:8], \u_debug.dpc [15:8] }, { _0020_, _0019_, _0018_, _0017_ });
-  function [15:0] \u_debug.5039 ;
+  assign _0022_ = \u_debug.5027 (8'h00, { 8'h00, \u_debug.fpc_i [15:8], \u_debug.halt_pc_i [15:8], \u_debug.dpc [15:8] }, { _0020_, _0019_, _0018_, _0017_ });
+  function [15:0] \u_debug.5032 ;
     input [15:0] a;
     input [63:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_debug.5039  = b[15:0];
+        \u_debug.5032  = b[15:0];
       4'b??1?:
-        \u_debug.5039  = b[31:16];
+        \u_debug.5032  = b[31:16];
       4'b?1??:
-        \u_debug.5039  = b[47:32];
+        \u_debug.5032  = b[47:32];
       4'b1???:
-        \u_debug.5039  = b[63:48];
+        \u_debug.5032  = b[63:48];
       default:
-        \u_debug.5039  = a;
+        \u_debug.5032  = a;
     endcase
   endfunction
-  assign _0023_ = \u_debug.5039 (16'h0000, { 16'h0000, \u_debug.fpc_i [31:16], \u_debug.halt_pc_i [31:16], \u_debug.dpc [31:16] }, { _0020_, _0019_, _0018_, _0017_ });
+  assign _0023_ = \u_debug.5032 (16'h0000, { 16'h0000, \u_debug.fpc_i [31:16], \u_debug.halt_pc_i [31:16], \u_debug.dpc [31:16] }, { _0020_, _0019_, _0018_, _0017_ });
   assign _0024_ = _0014_ & \u_debug.ctl_i [5];
   assign _0025_ = \u_debug.ctl_i [5] ? \u_debug.rdata  : { 32'h00000000, _0023_, _0022_, _0021_ };
   assign _0026_ = \u_debug.ctl_i [5] ? _0016_ : 1'h0;
@@ -6052,13 +6491,13 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0061_ = \u_debug.m_ready_i  & _0060_;
   assign _0062_ = _0061_ ? 1'h1 : _0047_;
   assign _0063_ = \u_debug.attente  | \u_debug.m_ready_i ;
-  assign _0064_ = _0063_ & \u_tahx_1.dbg_rsp [0];
+  assign _0064_ = _0063_ & \u_debug.m_rvalid_i ;
   assign _0065_ = ~ \u_debug.ctl [5];
-  assign _0066_ = _0072_ ? \u_tahx_1.dbg_rsp [64:1] : _0035_;
+  assign _0066_ = _0072_ ? \u_tahx_1.u_attributs.rsp [64:1] : _0035_;
   assign _0067_ = _0065_ & _0064_;
   assign _0068_ = _0073_ ? 1'h0 : _0043_;
   assign _0069_ = _0074_ ? 1'h1 : _0055_;
-  assign _0070_ = _0075_ ? \u_tahx_1.dbg_rsp [65] : _0056_;
+  assign _0070_ = _0075_ ? \u_debug.m_fault_i  : _0056_;
   assign _0071_ = _0064_ ? 1'h0 : _0062_;
   assign _0072_ = _0067_ & \u_debug.occupe ;
   assign _0073_ = _0064_ & \u_debug.occupe ;
@@ -6132,198 +6571,198 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0137_ = _0136_ ? 1'h1 : 1'h0;
   assign _0138_ = \u_registres.num [1:0] == 2'h1;
   assign _0139_ = \u_registres.num [1:0] == 2'h2;
-  function [0:0] \u_i2c.2833 ;
+  function [0:0] \u_i2c.2826 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2833  = b[0:0];
+        \u_i2c.2826  = b[0:0];
       3'b?1?:
-        \u_i2c.2833  = b[1:1];
+        \u_i2c.2826  = b[1:1];
       3'b1??:
-        \u_i2c.2833  = b[2:2];
+        \u_i2c.2826  = b[2:2];
       default:
-        \u_i2c.2833  = a;
+        \u_i2c.2826  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [96] = \u_i2c.2833 (\u_i2c.actif , { \u_i2c.bits.t_bas_i [0], \u_i2c.occupe , _0132_[0] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2837 ;
+  assign \u_registres.rdata_i [96] = \u_i2c.2826 (\u_i2c.actif , { \u_i2c.bits.t_bas_i [0], \u_i2c.occupe , _0132_[0] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2830 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2837  = b[0:0];
+        \u_i2c.2830  = b[0:0];
       3'b?1?:
-        \u_i2c.2837  = b[1:1];
+        \u_i2c.2830  = b[1:1];
       3'b1??:
-        \u_i2c.2837  = b[2:2];
+        \u_i2c.2830  = b[2:2];
       default:
-        \u_i2c.2837  = a;
+        \u_i2c.2830  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [97] = \u_i2c.2837 (\u_i2c.ie_fin , { \u_i2c.bits.t_bas_i [1], _0135_, _0132_[1] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2841 ;
+  assign \u_registres.rdata_i [97] = \u_i2c.2830 (\u_i2c.ie_fin , { \u_i2c.bits.t_bas_i [1], _0135_, _0132_[1] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2834 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2841  = b[0:0];
+        \u_i2c.2834  = b[0:0];
       3'b?1?:
-        \u_i2c.2841  = b[1:1];
+        \u_i2c.2834  = b[1:1];
       3'b1??:
-        \u_i2c.2841  = b[2:2];
+        \u_i2c.2834  = b[2:2];
       default:
-        \u_i2c.2841  = a;
+        \u_i2c.2834  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [98] = \u_i2c.2841 (\u_i2c.ie_err , { \u_i2c.bits.t_bas_i [2], _0137_, _0132_[2] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2845 ;
+  assign \u_registres.rdata_i [98] = \u_i2c.2834 (\u_i2c.ie_err , { \u_i2c.bits.t_bas_i [2], _0137_, _0132_[2] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2838 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2845  = b[0:0];
+        \u_i2c.2838  = b[0:0];
       3'b?1?:
-        \u_i2c.2845  = b[1:1];
+        \u_i2c.2838  = b[1:1];
       3'b1??:
-        \u_i2c.2845  = b[2:2];
+        \u_i2c.2838  = b[2:2];
       default:
-        \u_i2c.2845  = a;
+        \u_i2c.2838  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [99] = \u_i2c.2845 (\u_i2c.bits.scl_pp_i , { \u_i2c.bits.t_bas_i [3], \u_i2c.nack_c , _0132_[3] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2849 ;
+  assign \u_registres.rdata_i [99] = \u_i2c.2838 (\u_i2c.bits.scl_pp_i , { \u_i2c.bits.t_bas_i [3], \u_i2c.nack_c , _0132_[3] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2842 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2849  = b[0:0];
+        \u_i2c.2842  = b[0:0];
       3'b?1?:
-        \u_i2c.2849  = b[1:1];
+        \u_i2c.2842  = b[1:1];
       3'b1??:
-        \u_i2c.2849  = b[2:2];
+        \u_i2c.2842  = b[2:2];
       default:
-        \u_i2c.2849  = a;
+        \u_i2c.2842  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [100] = \u_i2c.2849 (\u_i2c.rappel , { \u_i2c.bits.t_bas_i [4], \u_i2c.perdu_c , _0132_[4] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2853 ;
+  assign \u_registres.rdata_i [100] = \u_i2c.2842 (\u_i2c.rappel , { \u_i2c.bits.t_bas_i [4], \u_i2c.perdu_c , _0132_[4] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2846 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2853  = b[0:0];
+        \u_i2c.2846  = b[0:0];
       3'b?1?:
-        \u_i2c.2853  = b[1:1];
+        \u_i2c.2846  = b[1:1];
       3'b1??:
-        \u_i2c.2853  = b[2:2];
+        \u_i2c.2846  = b[2:2];
       default:
-        \u_i2c.2853  = a;
+        \u_i2c.2846  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [101] = \u_i2c.2853 (1'h0, { \u_i2c.bits.t_bas_i [5], \u_i2c.cmd_perdue , _0132_[5] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2857 ;
+  assign \u_registres.rdata_i [101] = \u_i2c.2846 (1'h0, { \u_i2c.bits.t_bas_i [5], \u_i2c.cmd_perdue , _0132_[5] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2850 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2857  = b[0:0];
+        \u_i2c.2850  = b[0:0];
       3'b?1?:
-        \u_i2c.2857  = b[1:1];
+        \u_i2c.2850  = b[1:1];
       3'b1??:
-        \u_i2c.2857  = b[2:2];
+        \u_i2c.2850  = b[2:2];
       default:
-        \u_i2c.2857  = a;
+        \u_i2c.2850  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [102] = \u_i2c.2857 (1'h0, { \u_i2c.bits.t_bas_i [6], \u_i2c.b_occupe , _0132_[6] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2861 ;
+  assign \u_registres.rdata_i [102] = \u_i2c.2850 (1'h0, { \u_i2c.bits.t_bas_i [6], \u_i2c.b_occupe , _0132_[6] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2854 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2861  = b[0:0];
+        \u_i2c.2854  = b[0:0];
       3'b?1?:
-        \u_i2c.2861  = b[1:1];
+        \u_i2c.2854  = b[1:1];
       3'b1??:
-        \u_i2c.2861  = b[2:2];
+        \u_i2c.2854  = b[2:2];
       default:
-        \u_i2c.2861  = a;
+        \u_i2c.2854  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [103] = \u_i2c.2861 (1'h0, { \u_i2c.bits.t_bas_i [7], \u_i2c.b_possede , _0132_[7] }, { _0139_, _0138_, _0133_ });
-  function [0:0] \u_i2c.2866 ;
+  assign \u_registres.rdata_i [103] = \u_i2c.2854 (1'h0, { \u_i2c.bits.t_bas_i [7], \u_i2c.b_possede , _0132_[7] }, { _0139_, _0138_, _0133_ });
+  function [0:0] \u_i2c.2859 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2866  = b[0:0];
+        \u_i2c.2859  = b[0:0];
       3'b?1?:
-        \u_i2c.2866  = b[1:1];
+        \u_i2c.2859  = b[1:1];
       3'b1??:
-        \u_i2c.2866  = b[2:2];
+        \u_i2c.2859  = b[2:2];
       default:
-        \u_i2c.2866  = a;
+        \u_i2c.2859  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [104] = \u_i2c.2866 (1'h0, { \u_i2c.bits.t_bas_i [8], \u_i2c.cf_n [0], _0132_[8] }, { _0139_, _0138_, _0133_ });
-  function [2:0] \u_i2c.2870 ;
+  assign \u_registres.rdata_i [104] = \u_i2c.2859 (1'h0, { \u_i2c.bits.t_bas_i [8], \u_i2c.cf_n [0], _0132_[8] }, { _0139_, _0138_, _0133_ });
+  function [2:0] \u_i2c.2863 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2870  = b[2:0];
+        \u_i2c.2863  = b[2:0];
       3'b?1?:
-        \u_i2c.2870  = b[5:3];
+        \u_i2c.2863  = b[5:3];
       3'b1??:
-        \u_i2c.2870  = b[8:6];
+        \u_i2c.2863  = b[8:6];
       default:
-        \u_i2c.2870  = a;
+        \u_i2c.2863  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [107:105] = \u_i2c.2870 (3'h0, { \u_i2c.bits.t_bas_i [11:9], \u_i2c.cf_n [3:1], 3'h0 }, { _0139_, _0138_, _0133_ });
-  function [3:0] \u_i2c.2873 ;
+  assign \u_registres.rdata_i [107:105] = \u_i2c.2863 (3'h0, { \u_i2c.bits.t_bas_i [11:9], \u_i2c.cf_n [3:1], 3'h0 }, { _0139_, _0138_, _0133_ });
+  function [3:0] \u_i2c.2866 ;
     input [3:0] a;
     input [11:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2873  = b[3:0];
+        \u_i2c.2866  = b[3:0];
       3'b?1?:
-        \u_i2c.2873  = b[7:4];
+        \u_i2c.2866  = b[7:4];
       3'b1??:
-        \u_i2c.2873  = b[11:8];
+        \u_i2c.2866  = b[11:8];
       default:
-        \u_i2c.2873  = a;
+        \u_i2c.2866  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [111:108] = \u_i2c.2873 (4'h0, { \u_i2c.bits.t_bas_i [15:12], \u_i2c.r_n , 4'h0 }, { _0139_, _0138_, _0133_ });
-  function [15:0] \u_i2c.2876 ;
+  assign \u_registres.rdata_i [111:108] = \u_i2c.2866 (4'h0, { \u_i2c.bits.t_bas_i [15:12], \u_i2c.r_n , 4'h0 }, { _0139_, _0138_, _0133_ });
+  function [15:0] \u_i2c.2869 ;
     input [15:0] a;
     input [47:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2876  = b[15:0];
+        \u_i2c.2869  = b[15:0];
       3'b?1?:
-        \u_i2c.2876  = b[31:16];
+        \u_i2c.2869  = b[31:16];
       3'b1??:
-        \u_i2c.2876  = b[47:32];
+        \u_i2c.2869  = b[47:32];
       default:
-        \u_i2c.2876  = a;
+        \u_i2c.2869  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [127:112] = \u_i2c.2876 (16'h0000, { \u_i2c.bits.t_haut_i , 32'h00000000 }, { _0139_, _0138_, _0133_ });
+  assign \u_registres.rdata_i [127:112] = \u_i2c.2869 (16'h0000, { \u_i2c.bits.t_haut_i , 32'h00000000 }, { _0139_, _0138_, _0133_ });
   assign _0140_ = \u_i2c.etape  == 3'h1;
   assign _0141_ = \u_i2c.etape  == 3'h2;
   assign _0142_ = _0140_ | _0141_;
@@ -6358,38 +6797,150 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0168_ = \u_i2c.wdata_i [5] ? 1'h0 : \u_i2c.cmd_perdue ;
   assign _0169_ = \u_registres.num [1:0] == 2'h1;
   assign _0170_ = \u_registres.num [1:0] == 2'h2;
-  function [15:0] \u_i2c.2977 ;
+  function [15:0] \u_i2c.2970 ;
     input [15:0] a;
     input [47:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2977  = b[15:0];
+        \u_i2c.2970  = b[15:0];
       3'b?1?:
-        \u_i2c.2977  = b[31:16];
+        \u_i2c.2970  = b[31:16];
       3'b1??:
-        \u_i2c.2977  = b[47:32];
+        \u_i2c.2970  = b[47:32];
+      default:
+        \u_i2c.2970  = a;
+    endcase
+  endfunction
+  assign _0171_ = \u_i2c.2970 (\u_i2c.bits.t_bas_i , { \u_i2c.wdata_i [15:0], \u_i2c.bits.t_bas_i , \u_i2c.bits.t_bas_i  }, { _0170_, _0169_, _0165_ });
+  function [15:0] \u_i2c.2971 ;
+    input [15:0] a;
+    input [47:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_i2c.2971  = b[15:0];
+      3'b?1?:
+        \u_i2c.2971  = b[31:16];
+      3'b1??:
+        \u_i2c.2971  = b[47:32];
+      default:
+        \u_i2c.2971  = a;
+    endcase
+  endfunction
+  assign _0172_ = \u_i2c.2971 (\u_i2c.bits.t_haut_i , { \u_i2c.wdata_i [31:16], \u_i2c.bits.t_haut_i , \u_i2c.bits.t_haut_i  }, { _0170_, _0169_, _0165_ });
+  function [0:0] \u_i2c.2972 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_i2c.2972  = b[0:0];
+      3'b?1?:
+        \u_i2c.2972  = b[1:1];
+      3'b1??:
+        \u_i2c.2972  = b[2:2];
+      default:
+        \u_i2c.2972  = a;
+    endcase
+  endfunction
+  assign _0173_ = \u_i2c.2972 (\u_i2c.wdata_i [0], { \u_i2c.actif , \u_i2c.actif , \u_i2c.actif  }, { _0170_, _0169_, _0165_ });
+  function [0:0] \u_i2c.2973 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_i2c.2973  = b[0:0];
+      3'b?1?:
+        \u_i2c.2973  = b[1:1];
+      3'b1??:
+        \u_i2c.2973  = b[2:2];
+      default:
+        \u_i2c.2973  = a;
+    endcase
+  endfunction
+  assign _0174_ = \u_i2c.2973 (\u_i2c.wdata_i [1], { \u_i2c.ie_fin , \u_i2c.ie_fin , \u_i2c.ie_fin  }, { _0170_, _0169_, _0165_ });
+  function [0:0] \u_i2c.2974 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_i2c.2974  = b[0:0];
+      3'b?1?:
+        \u_i2c.2974  = b[1:1];
+      3'b1??:
+        \u_i2c.2974  = b[2:2];
+      default:
+        \u_i2c.2974  = a;
+    endcase
+  endfunction
+  assign _0175_ = \u_i2c.2974 (\u_i2c.wdata_i [2], { \u_i2c.ie_err , \u_i2c.ie_err , \u_i2c.ie_err  }, { _0170_, _0169_, _0165_ });
+  function [0:0] \u_i2c.2975 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_i2c.2975  = b[0:0];
+      3'b?1?:
+        \u_i2c.2975  = b[1:1];
+      3'b1??:
+        \u_i2c.2975  = b[2:2];
+      default:
+        \u_i2c.2975  = a;
+    endcase
+  endfunction
+  assign _0176_ = \u_i2c.2975 (\u_i2c.wdata_i [3], { \u_i2c.bits.scl_pp_i , \u_i2c.bits.scl_pp_i , \u_i2c.bits.scl_pp_i  }, { _0170_, _0169_, _0165_ });
+  function [0:0] \u_i2c.2976 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_i2c.2976  = b[0:0];
+      3'b?1?:
+        \u_i2c.2976  = b[1:1];
+      3'b1??:
+        \u_i2c.2976  = b[2:2];
+      default:
+        \u_i2c.2976  = a;
+    endcase
+  endfunction
+  assign _0177_ = \u_i2c.2976 (\u_i2c.wdata_i [4], { \u_i2c.rappel , \u_i2c.rappel , \u_i2c.rappel  }, { _0170_, _0169_, _0165_ });
+  function [0:0] \u_i2c.2977 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_i2c.2977  = b[0:0];
+      3'b?1?:
+        \u_i2c.2977  = b[1:1];
+      3'b1??:
+        \u_i2c.2977  = b[2:2];
       default:
         \u_i2c.2977  = a;
     endcase
   endfunction
-  assign _0171_ = \u_i2c.2977 (\u_i2c.bits.t_bas_i , { \u_i2c.wdata_i [15:0], \u_i2c.bits.t_bas_i , \u_i2c.bits.t_bas_i  }, { _0170_, _0169_, _0165_ });
-  function [15:0] \u_i2c.2978 ;
-    input [15:0] a;
-    input [47:0] b;
+  assign _0178_ = \u_i2c.2977 (\u_i2c.nack_c , { \u_i2c.nack_c , _0166_, \u_i2c.nack_c  }, { _0170_, _0169_, _0165_ });
+  function [0:0] \u_i2c.2978 ;
+    input [0:0] a;
+    input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2978  = b[15:0];
+        \u_i2c.2978  = b[0:0];
       3'b?1?:
-        \u_i2c.2978  = b[31:16];
+        \u_i2c.2978  = b[1:1];
       3'b1??:
-        \u_i2c.2978  = b[47:32];
+        \u_i2c.2978  = b[2:2];
       default:
         \u_i2c.2978  = a;
     endcase
   endfunction
-  assign _0172_ = \u_i2c.2978 (\u_i2c.bits.t_haut_i , { \u_i2c.wdata_i [31:16], \u_i2c.bits.t_haut_i , \u_i2c.bits.t_haut_i  }, { _0170_, _0169_, _0165_ });
+  assign _0179_ = \u_i2c.2978 (\u_i2c.perdu_c , { \u_i2c.perdu_c , _0167_, \u_i2c.perdu_c  }, { _0170_, _0169_, _0165_ });
   function [0:0] \u_i2c.2979 ;
     input [0:0] a;
     input [2:0] b;
@@ -6405,39 +6956,23 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
         \u_i2c.2979  = a;
     endcase
   endfunction
-  assign _0173_ = \u_i2c.2979 (\u_i2c.wdata_i [0], { \u_i2c.actif , \u_i2c.actif , \u_i2c.actif  }, { _0170_, _0169_, _0165_ });
-  function [0:0] \u_i2c.2980 ;
-    input [0:0] a;
-    input [2:0] b;
+  assign _0180_ = \u_i2c.2979 (\u_i2c.cmd_perdue , { \u_i2c.cmd_perdue , _0168_, _0162_ }, { _0170_, _0169_, _0165_ });
+  function [103:0] \u_i2c.2980 ;
+    input [103:0] a;
+    input [311:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.2980  = b[0:0];
+        \u_i2c.2980  = b[103:0];
       3'b?1?:
-        \u_i2c.2980  = b[1:1];
+        \u_i2c.2980  = b[207:104];
       3'b1??:
-        \u_i2c.2980  = b[2:2];
+        \u_i2c.2980  = b[311:208];
       default:
         \u_i2c.2980  = a;
     endcase
   endfunction
-  assign _0174_ = \u_i2c.2980 (\u_i2c.wdata_i [1], { \u_i2c.ie_fin , \u_i2c.ie_fin , \u_i2c.ie_fin  }, { _0170_, _0169_, _0165_ });
-  function [0:0] \u_i2c.2981 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_i2c.2981  = b[0:0];
-      3'b?1?:
-        \u_i2c.2981  = b[1:1];
-      3'b1??:
-        \u_i2c.2981  = b[2:2];
-      default:
-        \u_i2c.2981  = a;
-    endcase
-  endfunction
-  assign _0175_ = \u_i2c.2981 (\u_i2c.wdata_i [2], { \u_i2c.ie_err , \u_i2c.ie_err , \u_i2c.ie_err  }, { _0170_, _0169_, _0165_ });
+  assign _0181_ = \u_i2c.2980 (\u_i2c.cmdf , { \u_i2c.cmdf , \u_i2c.cmdf , _0163_ }, { _0170_, _0169_, _0165_ });
   function [0:0] \u_i2c.2982 ;
     input [0:0] a;
     input [2:0] b;
@@ -6453,103 +6988,7 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
         \u_i2c.2982  = a;
     endcase
   endfunction
-  assign _0176_ = \u_i2c.2982 (\u_i2c.wdata_i [3], { \u_i2c.bits.scl_pp_i , \u_i2c.bits.scl_pp_i , \u_i2c.bits.scl_pp_i  }, { _0170_, _0169_, _0165_ });
-  function [0:0] \u_i2c.2983 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_i2c.2983  = b[0:0];
-      3'b?1?:
-        \u_i2c.2983  = b[1:1];
-      3'b1??:
-        \u_i2c.2983  = b[2:2];
-      default:
-        \u_i2c.2983  = a;
-    endcase
-  endfunction
-  assign _0177_ = \u_i2c.2983 (\u_i2c.wdata_i [4], { \u_i2c.rappel , \u_i2c.rappel , \u_i2c.rappel  }, { _0170_, _0169_, _0165_ });
-  function [0:0] \u_i2c.2984 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_i2c.2984  = b[0:0];
-      3'b?1?:
-        \u_i2c.2984  = b[1:1];
-      3'b1??:
-        \u_i2c.2984  = b[2:2];
-      default:
-        \u_i2c.2984  = a;
-    endcase
-  endfunction
-  assign _0178_ = \u_i2c.2984 (\u_i2c.nack_c , { \u_i2c.nack_c , _0166_, \u_i2c.nack_c  }, { _0170_, _0169_, _0165_ });
-  function [0:0] \u_i2c.2985 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_i2c.2985  = b[0:0];
-      3'b?1?:
-        \u_i2c.2985  = b[1:1];
-      3'b1??:
-        \u_i2c.2985  = b[2:2];
-      default:
-        \u_i2c.2985  = a;
-    endcase
-  endfunction
-  assign _0179_ = \u_i2c.2985 (\u_i2c.perdu_c , { \u_i2c.perdu_c , _0167_, \u_i2c.perdu_c  }, { _0170_, _0169_, _0165_ });
-  function [0:0] \u_i2c.2986 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_i2c.2986  = b[0:0];
-      3'b?1?:
-        \u_i2c.2986  = b[1:1];
-      3'b1??:
-        \u_i2c.2986  = b[2:2];
-      default:
-        \u_i2c.2986  = a;
-    endcase
-  endfunction
-  assign _0180_ = \u_i2c.2986 (\u_i2c.cmd_perdue , { \u_i2c.cmd_perdue , _0168_, _0162_ }, { _0170_, _0169_, _0165_ });
-  function [103:0] \u_i2c.2987 ;
-    input [103:0] a;
-    input [311:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_i2c.2987  = b[103:0];
-      3'b?1?:
-        \u_i2c.2987  = b[207:104];
-      3'b1??:
-        \u_i2c.2987  = b[311:208];
-      default:
-        \u_i2c.2987  = a;
-    endcase
-  endfunction
-  assign _0181_ = \u_i2c.2987 (\u_i2c.cmdf , { \u_i2c.cmdf , \u_i2c.cmdf , _0163_ }, { _0170_, _0169_, _0165_ });
-  function [0:0] \u_i2c.2989 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_i2c.2989  = b[0:0];
-      3'b?1?:
-        \u_i2c.2989  = b[1:1];
-      3'b1??:
-        \u_i2c.2989  = b[2:2];
-      default:
-        \u_i2c.2989  = a;
-    endcase
-  endfunction
-  assign _0182_ = \u_i2c.2989 (1'h0, { 2'h0, _0164_ }, { _0170_, _0169_, _0165_ });
+  assign _0182_ = \u_i2c.2982 (1'h0, { 2'h0, _0164_ }, { _0170_, _0169_, _0165_ });
   assign _0183_ = _0159_ ? _0171_ : \u_i2c.bits.t_bas_i ;
   assign _0184_ = _0159_ ? _0172_ : \u_i2c.bits.t_haut_i ;
   assign _0185_ = _0159_ ? _0173_ : \u_i2c.actif ;
@@ -6620,118 +7059,118 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0250_ = _0247_ ? 3'h4 : _0248_;
   assign _0251_ = _0247_ ? 1'h1 : 1'h0;
   assign _0252_ = \u_i2c.suite  == 3'h3;
-  function [0:0] \u_i2c.3143 ;
+  function [0:0] \u_i2c.3136 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3143  = b[0:0];
+        \u_i2c.3136  = b[0:0];
       3'b?1?:
-        \u_i2c.3143  = b[1:1];
+        \u_i2c.3136  = b[1:1];
       3'b1??:
-        \u_i2c.3143  = b[2:2];
+        \u_i2c.3136  = b[2:2];
       default:
-        \u_i2c.3143  = a;
+        \u_i2c.3136  = a;
     endcase
   endfunction
-  assign _0253_ = \u_i2c.3143 (_0190_, { _0249_, _0190_, _0190_ }, { _0252_, _0242_, _0237_ });
-  function [63:0] \u_i2c.3144 ;
+  assign _0253_ = \u_i2c.3136 (_0190_, { _0249_, _0190_, _0190_ }, { _0252_, _0242_, _0237_ });
+  function [63:0] \u_i2c.3137 ;
     input [63:0] a;
     input [191:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3144  = b[63:0];
+        \u_i2c.3137  = b[63:0];
       3'b?1?:
-        \u_i2c.3144  = b[127:64];
+        \u_i2c.3137  = b[127:64];
       3'b1??:
-        \u_i2c.3144  = b[191:128];
+        \u_i2c.3137  = b[191:128];
       default:
-        \u_i2c.3144  = a;
+        \u_i2c.3137  = a;
     endcase
   endfunction
-  assign _0254_ = \u_i2c.3144 (\u_i2c.rxf , { _0244_, \u_i2c.rxf , \u_i2c.rxf  }, { _0252_, _0242_, _0237_ });
-  function [2:0] \u_i2c.3146 ;
+  assign _0254_ = \u_i2c.3137 (\u_i2c.rxf , { _0244_, \u_i2c.rxf , \u_i2c.rxf  }, { _0252_, _0242_, _0237_ });
+  function [2:0] \u_i2c.3139 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3146  = b[2:0];
+        \u_i2c.3139  = b[2:0];
       3'b?1?:
-        \u_i2c.3146  = b[5:3];
+        \u_i2c.3139  = b[5:3];
       3'b1??:
-        \u_i2c.3146  = b[8:6];
+        \u_i2c.3139  = b[8:6];
       default:
-        \u_i2c.3146  = a;
+        \u_i2c.3139  = a;
     endcase
   endfunction
-  assign _0255_ = \u_i2c.3146 (3'h0, { _0250_, _0240_, _0236_ }, { _0252_, _0242_, _0237_ });
-  function [2:0] \u_i2c.3147 ;
+  assign _0255_ = \u_i2c.3139 (3'h0, { _0250_, _0240_, _0236_ }, { _0252_, _0242_, _0237_ });
+  function [2:0] \u_i2c.3140 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3147  = b[2:0];
+        \u_i2c.3140  = b[2:0];
       3'b?1?:
-        \u_i2c.3147  = b[5:3];
+        \u_i2c.3140  = b[5:3];
       3'b1??:
-        \u_i2c.3147  = b[8:6];
+        \u_i2c.3140  = b[8:6];
       default:
-        \u_i2c.3147  = a;
+        \u_i2c.3140  = a;
     endcase
   endfunction
-  assign _0256_ = \u_i2c.3147 (\u_i2c.nbit , { \u_i2c.nbit , _0241_, \u_i2c.nbit  }, { _0252_, _0242_, _0237_ });
-  function [7:0] \u_i2c.3148 ;
+  assign _0256_ = \u_i2c.3140 (\u_i2c.nbit , { \u_i2c.nbit , _0241_, \u_i2c.nbit  }, { _0252_, _0242_, _0237_ });
+  function [7:0] \u_i2c.3141 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3148  = b[7:0];
+        \u_i2c.3141  = b[7:0];
       3'b?1?:
-        \u_i2c.3148  = b[15:8];
+        \u_i2c.3141  = b[15:8];
       3'b1??:
-        \u_i2c.3148  = b[23:16];
+        \u_i2c.3141  = b[23:16];
       default:
-        \u_i2c.3148  = a;
+        \u_i2c.3141  = a;
     endcase
   endfunction
-  assign _0257_ = \u_i2c.3148 (\u_i2c.sh , { \u_i2c.sh , \u_i2c.sh [6:0], \u_i2c.b_lu , \u_i2c.sh  }, { _0252_, _0242_, _0237_ });
-  function [0:0] \u_i2c.3151 ;
+  assign _0257_ = \u_i2c.3141 (\u_i2c.sh , { \u_i2c.sh , \u_i2c.sh [6:0], \u_i2c.b_lu , \u_i2c.sh  }, { _0252_, _0242_, _0237_ });
+  function [0:0] \u_i2c.3144 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3151  = b[0:0];
+        \u_i2c.3144  = b[0:0];
       3'b?1?:
-        \u_i2c.3151  = b[1:1];
+        \u_i2c.3144  = b[1:1];
       3'b1??:
-        \u_i2c.3151  = b[2:2];
+        \u_i2c.3144  = b[2:2];
       default:
-        \u_i2c.3151  = a;
+        \u_i2c.3144  = a;
     endcase
   endfunction
-  assign _0258_ = \u_i2c.3151 (1'h0, { _0245_, 2'h0 }, { _0252_, _0242_, _0237_ });
-  function [0:0] \u_i2c.3153 ;
+  assign _0258_ = \u_i2c.3144 (1'h0, { _0245_, 2'h0 }, { _0252_, _0242_, _0237_ });
+  function [0:0] \u_i2c.3146 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3153  = b[0:0];
+        \u_i2c.3146  = b[0:0];
       3'b?1?:
-        \u_i2c.3153  = b[1:1];
+        \u_i2c.3146  = b[1:1];
       3'b1??:
-        \u_i2c.3153  = b[2:2];
+        \u_i2c.3146  = b[2:2];
       default:
-        \u_i2c.3153  = a;
+        \u_i2c.3146  = a;
     endcase
   endfunction
-  assign _0259_ = \u_i2c.3153 (1'h0, { _0251_, 2'h0 }, { _0252_, _0242_, _0237_ });
+  assign _0259_ = \u_i2c.3146 (1'h0, { _0251_, 2'h0 }, { _0252_, _0242_, _0237_ });
   assign _0260_ = \u_i2c.b_perdu  ? _0190_ : _0253_;
   assign _0261_ = _0269_ ? 1'h1 : _0191_;
   assign _0262_ = \u_i2c.b_perdu  ? \u_i2c.rxf  : _0254_;
@@ -6749,182 +7188,182 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0274_ = \u_i2c.b_fait  ? _0266_ : 1'h0;
   assign _0275_ = \u_i2c.b_fait  ? _0267_ : 1'h0;
   assign _0276_ = \u_i2c.etape  == 3'h5;
-  function [0:0] \u_i2c.3181 ;
+  function [0:0] \u_i2c.3174 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3181  = b[0:0];
+        \u_i2c.3174  = b[0:0];
       3'b?1?:
-        \u_i2c.3181  = b[1:1];
+        \u_i2c.3174  = b[1:1];
       3'b1??:
-        \u_i2c.3181  = b[2:2];
+        \u_i2c.3174  = b[2:2];
       default:
-        \u_i2c.3181  = a;
+        \u_i2c.3174  = a;
     endcase
   endfunction
-  assign _0277_ = \u_i2c.3181 (_0190_, { _0268_, _0190_, _0190_ }, { _0276_, _0234_, _0225_ });
-  function [0:0] \u_i2c.3182 ;
+  assign _0277_ = \u_i2c.3174 (_0190_, { _0268_, _0190_, _0190_ }, { _0276_, _0234_, _0225_ });
+  function [0:0] \u_i2c.3175 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3182  = b[0:0];
+        \u_i2c.3175  = b[0:0];
       3'b?1?:
-        \u_i2c.3182  = b[1:1];
+        \u_i2c.3175  = b[1:1];
       3'b1??:
-        \u_i2c.3182  = b[2:2];
+        \u_i2c.3175  = b[2:2];
       default:
-        \u_i2c.3182  = a;
+        \u_i2c.3175  = a;
     endcase
   endfunction
-  assign _0278_ = \u_i2c.3182 (_0191_, { _0261_, _0191_, _0191_ }, { _0276_, _0234_, _0225_ });
-  function [63:0] \u_i2c.3183 ;
+  assign _0278_ = \u_i2c.3175 (_0191_, { _0261_, _0191_, _0191_ }, { _0276_, _0234_, _0225_ });
+  function [63:0] \u_i2c.3176 ;
     input [63:0] a;
     input [191:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3183  = b[63:0];
+        \u_i2c.3176  = b[63:0];
       3'b?1?:
-        \u_i2c.3183  = b[127:64];
+        \u_i2c.3176  = b[127:64];
       3'b1??:
-        \u_i2c.3183  = b[191:128];
+        \u_i2c.3176  = b[191:128];
       default:
-        \u_i2c.3183  = a;
+        \u_i2c.3176  = a;
     endcase
   endfunction
-  assign _0279_ = \u_i2c.3183 (\u_i2c.rxf , { _0270_, \u_i2c.rxf , \u_i2c.rxf  }, { _0276_, _0234_, _0225_ });
-  function [2:0] \u_i2c.3185 ;
+  assign _0279_ = \u_i2c.3176 (\u_i2c.rxf , { _0270_, \u_i2c.rxf , \u_i2c.rxf  }, { _0276_, _0234_, _0225_ });
+  function [2:0] \u_i2c.3178 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3185  = b[2:0];
+        \u_i2c.3178  = b[2:0];
       3'b?1?:
-        \u_i2c.3185  = b[5:3];
+        \u_i2c.3178  = b[5:3];
       3'b1??:
-        \u_i2c.3185  = b[8:6];
+        \u_i2c.3178  = b[8:6];
       default:
-        \u_i2c.3185  = a;
+        \u_i2c.3178  = a;
     endcase
   endfunction
-  assign _0280_ = \u_i2c.3185 (3'h0, { _0271_, _0226_, _0220_ }, { _0276_, _0234_, _0225_ });
-  function [2:0] \u_i2c.3186 ;
+  assign _0280_ = \u_i2c.3178 (3'h0, { _0271_, _0226_, _0220_ }, { _0276_, _0234_, _0225_ });
+  function [2:0] \u_i2c.3179 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3186  = b[2:0];
+        \u_i2c.3179  = b[2:0];
       3'b?1?:
-        \u_i2c.3186  = b[5:3];
+        \u_i2c.3179  = b[5:3];
       3'b1??:
-        \u_i2c.3186  = b[8:6];
+        \u_i2c.3179  = b[8:6];
       default:
-        \u_i2c.3186  = a;
+        \u_i2c.3179  = a;
     endcase
   endfunction
-  assign _0281_ = \u_i2c.3186 (\u_i2c.suite , { \u_i2c.suite , _0227_, \u_i2c.suite  }, { _0276_, _0234_, _0225_ });
-  function [12:0] \u_i2c.3187 ;
+  assign _0281_ = \u_i2c.3179 (\u_i2c.suite , { \u_i2c.suite , _0227_, \u_i2c.suite  }, { _0276_, _0234_, _0225_ });
+  function [12:0] \u_i2c.3180 ;
     input [12:0] a;
     input [38:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3187  = b[12:0];
+        \u_i2c.3180  = b[12:0];
       3'b?1?:
-        \u_i2c.3187  = b[25:13];
+        \u_i2c.3180  = b[25:13];
       3'b1??:
-        \u_i2c.3187  = b[38:26];
+        \u_i2c.3180  = b[38:26];
       default:
-        \u_i2c.3187  = a;
+        \u_i2c.3180  = a;
     endcase
   endfunction
-  assign _0282_ = \u_i2c.3187 (\u_i2c.cour , { \u_i2c.cour , \u_i2c.cour , _0221_ }, { _0276_, _0234_, _0225_ });
-  function [2:0] \u_i2c.3188 ;
+  assign _0282_ = \u_i2c.3180 (\u_i2c.cour , { \u_i2c.cour , \u_i2c.cour , _0221_ }, { _0276_, _0234_, _0225_ });
+  function [2:0] \u_i2c.3181 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3188  = b[2:0];
+        \u_i2c.3181  = b[2:0];
       3'b?1?:
-        \u_i2c.3188  = b[5:3];
+        \u_i2c.3181  = b[5:3];
       3'b1??:
-        \u_i2c.3188  = b[8:6];
+        \u_i2c.3181  = b[8:6];
       default:
-        \u_i2c.3188  = a;
+        \u_i2c.3181  = a;
     endcase
   endfunction
-  assign _0283_ = \u_i2c.3188 (\u_i2c.nbit , { _0272_, \u_i2c.nbit , _0222_ }, { _0276_, _0234_, _0225_ });
-  function [7:0] \u_i2c.3189 ;
+  assign _0283_ = \u_i2c.3181 (\u_i2c.nbit , { _0272_, \u_i2c.nbit , _0222_ }, { _0276_, _0234_, _0225_ });
+  function [7:0] \u_i2c.3182 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3189  = b[7:0];
+        \u_i2c.3182  = b[7:0];
       3'b?1?:
-        \u_i2c.3189  = b[15:8];
+        \u_i2c.3182  = b[15:8];
       3'b1??:
-        \u_i2c.3189  = b[23:16];
+        \u_i2c.3182  = b[23:16];
       default:
-        \u_i2c.3189  = a;
+        \u_i2c.3182  = a;
     endcase
   endfunction
-  assign _0284_ = \u_i2c.3189 (\u_i2c.sh , { _0273_, \u_i2c.sh , _0223_ }, { _0276_, _0234_, _0225_ });
-  function [0:0] \u_i2c.3192 ;
+  assign _0284_ = \u_i2c.3182 (\u_i2c.sh , { _0273_, \u_i2c.sh , _0223_ }, { _0276_, _0234_, _0225_ });
+  function [0:0] \u_i2c.3185 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3192  = b[0:0];
+        \u_i2c.3185  = b[0:0];
       3'b?1?:
-        \u_i2c.3192  = b[1:1];
+        \u_i2c.3185  = b[1:1];
       3'b1??:
-        \u_i2c.3192  = b[2:2];
+        \u_i2c.3185  = b[2:2];
       default:
-        \u_i2c.3192  = a;
+        \u_i2c.3185  = a;
     endcase
   endfunction
-  assign _0285_ = \u_i2c.3192 (1'h0, { 2'h0, _0224_ }, { _0276_, _0234_, _0225_ });
-  function [0:0] \u_i2c.3195 ;
+  assign _0285_ = \u_i2c.3185 (1'h0, { 2'h0, _0224_ }, { _0276_, _0234_, _0225_ });
+  function [0:0] \u_i2c.3188 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3195  = b[0:0];
+        \u_i2c.3188  = b[0:0];
       3'b?1?:
-        \u_i2c.3195  = b[1:1];
+        \u_i2c.3188  = b[1:1];
       3'b1??:
-        \u_i2c.3195  = b[2:2];
+        \u_i2c.3188  = b[2:2];
       default:
-        \u_i2c.3195  = a;
+        \u_i2c.3188  = a;
     endcase
   endfunction
-  assign _0286_ = \u_i2c.3195 (1'h0, { _0274_, 2'h0 }, { _0276_, _0234_, _0225_ });
-  function [0:0] \u_i2c.3198 ;
+  assign _0286_ = \u_i2c.3188 (1'h0, { _0274_, 2'h0 }, { _0276_, _0234_, _0225_ });
+  function [0:0] \u_i2c.3191 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_i2c.3198  = b[0:0];
+        \u_i2c.3191  = b[0:0];
       3'b?1?:
-        \u_i2c.3198  = b[1:1];
+        \u_i2c.3191  = b[1:1];
       3'b1??:
-        \u_i2c.3198  = b[2:2];
+        \u_i2c.3191  = b[2:2];
       default:
-        \u_i2c.3198  = a;
+        \u_i2c.3191  = a;
     endcase
   endfunction
-  assign _0287_ = \u_i2c.3198 (1'h0, { _0275_, 2'h0 }, { _0276_, _0234_, _0225_ });
+  assign _0287_ = \u_i2c.3191 (1'h0, { _0275_, 2'h0 }, { _0276_, _0234_, _0225_ });
   assign _0288_ = \u_i2c.actif  ? _0280_ : 3'h0;
   assign _0289_ = \u_i2c.cf_ecr  == 3'h7;
   assign _0290_ = { 29'h00000000, \u_i2c.cf_ecr  } + 32'd1;
@@ -7200,336 +7639,336 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0526_ = _0519_ ? \u_i2c.b_possede  : 1'h0;
   assign _0527_ = \u_i2c.bits.etat  == 4'h8;
   assign _0528_ = \u_i2c.bits.etat  == 4'h9;
-  function [0:0] \u_i2c.bits.13916 ;
+  function [0:0] \u_i2c.bits.15081 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13916  = b[0:0];
+        \u_i2c.bits.15081  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13916  = b[1:1];
+        \u_i2c.bits.15081  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13916  = b[2:2];
+        \u_i2c.bits.15081  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13916  = b[3:3];
+        \u_i2c.bits.15081  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13916  = b[4:4];
+        \u_i2c.bits.15081  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13916  = b[5:5];
+        \u_i2c.bits.15081  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13916  = b[6:6];
+        \u_i2c.bits.15081  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13916  = b[7:7];
+        \u_i2c.bits.15081  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13916  = b[8:8];
+        \u_i2c.bits.15081  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13916  = b[9:9];
+        \u_i2c.bits.15081  = b[9:9];
       default:
-        \u_i2c.bits.13916  = a;
+        \u_i2c.bits.15081  = a;
     endcase
   endfunction
-  assign _0529_ = \u_i2c.bits.13916 (1'hx, { 1'h1, _0522_, _0514_, _0505_, 6'h00 }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [0:0] \u_i2c.bits.13918 ;
+  assign _0529_ = \u_i2c.bits.15081 (1'hx, { 1'h1, _0522_, _0514_, _0505_, 6'h00 }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [0:0] \u_i2c.bits.15083 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13918  = b[0:0];
+        \u_i2c.bits.15083  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13918  = b[1:1];
+        \u_i2c.bits.15083  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13918  = b[2:2];
+        \u_i2c.bits.15083  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13918  = b[3:3];
+        \u_i2c.bits.15083  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13918  = b[4:4];
+        \u_i2c.bits.15083  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13918  = b[5:5];
+        \u_i2c.bits.15083  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13918  = b[6:6];
+        \u_i2c.bits.15083  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13918  = b[7:7];
+        \u_i2c.bits.15083  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13918  = b[8:8];
+        \u_i2c.bits.15083  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13918  = b[9:9];
+        \u_i2c.bits.15083  = b[9:9];
       default:
-        \u_i2c.bits.13918  = a;
+        \u_i2c.bits.15083  = a;
     endcase
   endfunction
-  assign _0530_ = \u_i2c.bits.13918 (1'hx, { \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , _0506_, \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [0:0] \u_i2c.bits.13922 ;
+  assign _0530_ = \u_i2c.bits.15083 (1'hx, { \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , _0506_, \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu , \u_i2c.b_lu  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [0:0] \u_i2c.bits.15087 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13922  = b[0:0];
+        \u_i2c.bits.15087  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13922  = b[1:1];
+        \u_i2c.bits.15087  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13922  = b[2:2];
+        \u_i2c.bits.15087  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13922  = b[3:3];
+        \u_i2c.bits.15087  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13922  = b[4:4];
+        \u_i2c.bits.15087  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13922  = b[5:5];
+        \u_i2c.bits.15087  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13922  = b[6:6];
+        \u_i2c.bits.15087  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13922  = b[7:7];
+        \u_i2c.bits.15087  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13922  = b[8:8];
+        \u_i2c.bits.15087  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13922  = b[9:9];
+        \u_i2c.bits.15087  = b[9:9];
       default:
-        \u_i2c.bits.13922  = a;
+        \u_i2c.bits.15087  = a;
     endcase
   endfunction
-  assign _0531_ = \u_i2c.bits.13922 (1'hx, { 1'h1, _0523_, 8'h00 }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [3:0] \u_i2c.bits.13925 ;
+  assign _0531_ = \u_i2c.bits.15087 (1'hx, { 1'h1, _0523_, 8'h00 }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [3:0] \u_i2c.bits.15090 ;
     input [3:0] a;
     input [39:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13925  = b[3:0];
+        \u_i2c.bits.15090  = b[3:0];
       10'b????????1?:
-        \u_i2c.bits.13925  = b[7:4];
+        \u_i2c.bits.15090  = b[7:4];
       10'b???????1??:
-        \u_i2c.bits.13925  = b[11:8];
+        \u_i2c.bits.15090  = b[11:8];
       10'b??????1???:
-        \u_i2c.bits.13925  = b[15:12];
+        \u_i2c.bits.15090  = b[15:12];
       10'b?????1????:
-        \u_i2c.bits.13925  = b[19:16];
+        \u_i2c.bits.15090  = b[19:16];
       10'b????1?????:
-        \u_i2c.bits.13925  = b[23:20];
+        \u_i2c.bits.15090  = b[23:20];
       10'b???1??????:
-        \u_i2c.bits.13925  = b[27:24];
+        \u_i2c.bits.15090  = b[27:24];
       10'b??1???????:
-        \u_i2c.bits.13925  = b[31:28];
+        \u_i2c.bits.15090  = b[31:28];
       10'b?1????????:
-        \u_i2c.bits.13925  = b[35:32];
+        \u_i2c.bits.15090  = b[35:32];
       10'b1?????????:
-        \u_i2c.bits.13925  = b[39:36];
+        \u_i2c.bits.15090  = b[39:36];
       default:
-        \u_i2c.bits.13925  = a;
+        \u_i2c.bits.15090  = a;
     endcase
   endfunction
-  assign _0532_ = \u_i2c.bits.13925 (4'hx, { 4'h0, _0524_, _0515_, _0507_, _0485_, _0469_, _0464_, _0458_, _0445_, _0437_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [1:0] \u_i2c.bits.13927 ;
+  assign _0532_ = \u_i2c.bits.15090 (4'hx, { 4'h0, _0524_, _0515_, _0507_, _0485_, _0469_, _0464_, _0458_, _0445_, _0437_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [1:0] \u_i2c.bits.15092 ;
     input [1:0] a;
     input [19:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13927  = b[1:0];
+        \u_i2c.bits.15092  = b[1:0];
       10'b????????1?:
-        \u_i2c.bits.13927  = b[3:2];
+        \u_i2c.bits.15092  = b[3:2];
       10'b???????1??:
-        \u_i2c.bits.13927  = b[5:4];
+        \u_i2c.bits.15092  = b[5:4];
       10'b??????1???:
-        \u_i2c.bits.13927  = b[7:6];
+        \u_i2c.bits.15092  = b[7:6];
       10'b?????1????:
-        \u_i2c.bits.13927  = b[9:8];
+        \u_i2c.bits.15092  = b[9:8];
       10'b????1?????:
-        \u_i2c.bits.13927  = b[11:10];
+        \u_i2c.bits.15092  = b[11:10];
       10'b???1??????:
-        \u_i2c.bits.13927  = b[13:12];
+        \u_i2c.bits.15092  = b[13:12];
       10'b??1???????:
-        \u_i2c.bits.13927  = b[15:14];
+        \u_i2c.bits.15092  = b[15:14];
       10'b?1????????:
-        \u_i2c.bits.13927  = b[17:16];
+        \u_i2c.bits.15092  = b[17:16];
       10'b1?????????:
-        \u_i2c.bits.13927  = b[19:18];
+        \u_i2c.bits.15092  = b[19:18];
       default:
-        \u_i2c.bits.13927  = a;
+        \u_i2c.bits.15092  = a;
     endcase
   endfunction
-  assign _0533_ = \u_i2c.bits.13927 (2'hx, { \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , _0438_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [0:0] \u_i2c.bits.13929 ;
+  assign _0533_ = \u_i2c.bits.15092 (2'hx, { \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , \u_i2c.bits.cmd , _0438_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [0:0] \u_i2c.bits.15094 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13929  = b[0:0];
+        \u_i2c.bits.15094  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13929  = b[1:1];
+        \u_i2c.bits.15094  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13929  = b[2:2];
+        \u_i2c.bits.15094  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13929  = b[3:3];
+        \u_i2c.bits.15094  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13929  = b[4:4];
+        \u_i2c.bits.15094  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13929  = b[5:5];
+        \u_i2c.bits.15094  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13929  = b[6:6];
+        \u_i2c.bits.15094  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13929  = b[7:7];
+        \u_i2c.bits.15094  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13929  = b[8:8];
+        \u_i2c.bits.15094  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13929  = b[9:9];
+        \u_i2c.bits.15094  = b[9:9];
       default:
-        \u_i2c.bits.13929  = a;
+        \u_i2c.bits.15094  = a;
     endcase
   endfunction
-  assign _0534_ = \u_i2c.bits.13929 (1'hx, { \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , _0439_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [15:0] \u_i2c.bits.13931 ;
+  assign _0534_ = \u_i2c.bits.15094 (1'hx, { \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , \u_i2c.bits.bit_e , _0439_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [15:0] \u_i2c.bits.15096 ;
     input [15:0] a;
     input [159:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13931  = b[15:0];
+        \u_i2c.bits.15096  = b[15:0];
       10'b????????1?:
-        \u_i2c.bits.13931  = b[31:16];
+        \u_i2c.bits.15096  = b[31:16];
       10'b???????1??:
-        \u_i2c.bits.13931  = b[47:32];
+        \u_i2c.bits.15096  = b[47:32];
       10'b??????1???:
-        \u_i2c.bits.13931  = b[63:48];
+        \u_i2c.bits.15096  = b[63:48];
       10'b?????1????:
-        \u_i2c.bits.13931  = b[79:64];
+        \u_i2c.bits.15096  = b[79:64];
       10'b????1?????:
-        \u_i2c.bits.13931  = b[95:80];
+        \u_i2c.bits.15096  = b[95:80];
       10'b???1??????:
-        \u_i2c.bits.13931  = b[111:96];
+        \u_i2c.bits.15096  = b[111:96];
       10'b??1???????:
-        \u_i2c.bits.13931  = b[127:112];
+        \u_i2c.bits.15096  = b[127:112];
       10'b?1????????:
-        \u_i2c.bits.13931  = b[143:128];
+        \u_i2c.bits.15096  = b[143:128];
       10'b1?????????:
-        \u_i2c.bits.13931  = b[159:144];
+        \u_i2c.bits.15096  = b[159:144];
       default:
-        \u_i2c.bits.13931  = a;
+        \u_i2c.bits.15096  = a;
     endcase
   endfunction
-  assign _0535_ = \u_i2c.bits.13931 (16'hxxxx, { \u_i2c.bits.cpt , _0525_, _0516_, _0508_, _0486_, _0470_, _0465_, _0459_, _0446_, _0440_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [0:0] \u_i2c.bits.13934 ;
+  assign _0535_ = \u_i2c.bits.15096 (16'hxxxx, { \u_i2c.bits.cpt , _0525_, _0516_, _0508_, _0486_, _0470_, _0465_, _0459_, _0446_, _0440_ }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [0:0] \u_i2c.bits.15099 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13934  = b[0:0];
+        \u_i2c.bits.15099  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13934  = b[1:1];
+        \u_i2c.bits.15099  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13934  = b[2:2];
+        \u_i2c.bits.15099  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13934  = b[3:3];
+        \u_i2c.bits.15099  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13934  = b[4:4];
+        \u_i2c.bits.15099  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13934  = b[5:5];
+        \u_i2c.bits.15099  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13934  = b[6:6];
+        \u_i2c.bits.15099  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13934  = b[7:7];
+        \u_i2c.bits.15099  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13934  = b[8:8];
+        \u_i2c.bits.15099  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13934  = b[9:9];
+        \u_i2c.bits.15099  = b[9:9];
       default:
-        \u_i2c.bits.13934  = a;
+        \u_i2c.bits.15099  = a;
     endcase
   endfunction
-  assign _0536_ = \u_i2c.bits.13934 (1'hx, { 1'h0, \u_i2c.bits.scl_bas , _0517_, _0509_, \u_i2c.bits.scl_bas , \u_i2c.bits.scl_bas , _0466_, \u_i2c.bits.scl_bas , \u_i2c.bits.scl_bas , \u_i2c.bits.scl_bas  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [0:0] \u_i2c.bits.13937 ;
+  assign _0536_ = \u_i2c.bits.15099 (1'hx, { 1'h0, \u_i2c.bits.scl_bas , _0517_, _0509_, \u_i2c.bits.scl_bas , \u_i2c.bits.scl_bas , _0466_, \u_i2c.bits.scl_bas , \u_i2c.bits.scl_bas , \u_i2c.bits.scl_bas  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [0:0] \u_i2c.bits.15102 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13937  = b[0:0];
+        \u_i2c.bits.15102  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13937  = b[1:1];
+        \u_i2c.bits.15102  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13937  = b[2:2];
+        \u_i2c.bits.15102  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13937  = b[3:3];
+        \u_i2c.bits.15102  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13937  = b[4:4];
+        \u_i2c.bits.15102  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13937  = b[5:5];
+        \u_i2c.bits.15102  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13937  = b[6:6];
+        \u_i2c.bits.15102  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13937  = b[7:7];
+        \u_i2c.bits.15102  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13937  = b[8:8];
+        \u_i2c.bits.15102  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13937  = b[9:9];
+        \u_i2c.bits.15102  = b[9:9];
       default:
-        \u_i2c.bits.13937  = a;
+        \u_i2c.bits.15102  = a;
     endcase
   endfunction
-  assign _0537_ = \u_i2c.bits.13937 (1'hx, { 1'h0, \u_i2c.bits.sda_bas , \u_i2c.bits.sda_bas , _0510_, \u_i2c.bits.sda_bas , \u_i2c.bits.sda_bas , \u_i2c.bits.sda_bas , _0460_, _0447_, \u_i2c.bits.sda_bas  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [0:0] \u_i2c.bits.13940 ;
+  assign _0537_ = \u_i2c.bits.15102 (1'hx, { 1'h0, \u_i2c.bits.sda_bas , \u_i2c.bits.sda_bas , _0510_, \u_i2c.bits.sda_bas , \u_i2c.bits.sda_bas , \u_i2c.bits.sda_bas , _0460_, _0447_, \u_i2c.bits.sda_bas  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [0:0] \u_i2c.bits.15105 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13940  = b[0:0];
+        \u_i2c.bits.15105  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13940  = b[1:1];
+        \u_i2c.bits.15105  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13940  = b[2:2];
+        \u_i2c.bits.15105  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13940  = b[3:3];
+        \u_i2c.bits.15105  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13940  = b[4:4];
+        \u_i2c.bits.15105  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13940  = b[5:5];
+        \u_i2c.bits.15105  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13940  = b[6:6];
+        \u_i2c.bits.15105  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13940  = b[7:7];
+        \u_i2c.bits.15105  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13940  = b[8:8];
+        \u_i2c.bits.15105  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13940  = b[9:9];
+        \u_i2c.bits.15105  = b[9:9];
       default:
-        \u_i2c.bits.13940  = a;
+        \u_i2c.bits.15105  = a;
     endcase
   endfunction
-  assign _0538_ = \u_i2c.bits.13940 (1'hx, { 1'h0, _0526_, \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , _0448_, \u_i2c.b_possede  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
-  function [0:0] \u_i2c.bits.13942 ;
+  assign _0538_ = \u_i2c.bits.15105 (1'hx, { 1'h0, _0526_, \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , \u_i2c.b_possede , _0448_, \u_i2c.b_possede  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  function [0:0] \u_i2c.bits.15107 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_i2c.bits.13942  = b[0:0];
+        \u_i2c.bits.15107  = b[0:0];
       10'b????????1?:
-        \u_i2c.bits.13942  = b[1:1];
+        \u_i2c.bits.15107  = b[1:1];
       10'b???????1??:
-        \u_i2c.bits.13942  = b[2:2];
+        \u_i2c.bits.15107  = b[2:2];
       10'b??????1???:
-        \u_i2c.bits.13942  = b[3:3];
+        \u_i2c.bits.15107  = b[3:3];
       10'b?????1????:
-        \u_i2c.bits.13942  = b[4:4];
+        \u_i2c.bits.15107  = b[4:4];
       10'b????1?????:
-        \u_i2c.bits.13942  = b[5:5];
+        \u_i2c.bits.15107  = b[5:5];
       10'b???1??????:
-        \u_i2c.bits.13942  = b[6:6];
+        \u_i2c.bits.15107  = b[6:6];
       10'b??1???????:
-        \u_i2c.bits.13942  = b[7:7];
+        \u_i2c.bits.15107  = b[7:7];
       10'b?1????????:
-        \u_i2c.bits.13942  = b[8:8];
+        \u_i2c.bits.15107  = b[8:8];
       10'b1?????????:
-        \u_i2c.bits.13942  = b[9:9];
+        \u_i2c.bits.15107  = b[9:9];
       default:
-        \u_i2c.bits.13942  = a;
+        \u_i2c.bits.15107  = a;
     endcase
   endfunction
-  assign _0539_ = \u_i2c.bits.13942 (1'hx, { \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , _0487_, \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
+  assign _0539_ = \u_i2c.bits.15107 (1'hx, { \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , _0487_, \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu , \u_i2c.bits.lu  }, { _0528_, _0527_, _0518_, _0511_, _0488_, _0471_, _0467_, _0461_, _0449_, _0441_ });
   assign _0540_ = _0431_ ? 1'h0 : _0529_;
   assign _0541_ = _0431_ ? 1'h0 : _0530_;
   assign _0542_ = _0431_ ? 1'h0 : _0531_;
@@ -7853,1081 +8292,1076 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign _0757_ = _0732_ ? _0756_ : _0732_;
   assign _0758_ = _0757_ ? 1'h1 : 1'h0;
   assign _0759_ = \u_registres.r_req_i  ? 2'h1 : \u_registres.etat ;
-  assign _0760_ = \u_registres.r_req_i  ? \u_tahx_1.u_attributs.req [1] : \u_i2c.we_i ;
-  assign _0761_ = \u_registres.r_req_i  ? \u_tahx_1.u_attributs.req [22:15] : \u_registres.bloc ;
-  assign _0762_ = \u_registres.r_req_i  ? \u_tahx_1.u_attributs.req [14:5] : \u_registres.num ;
-  assign _0763_ = \u_registres.r_req_i  ? \u_tahx_1.u_attributs.req [100:69] : \u_i2c.wdata_i ;
-  assign _0764_ = \u_registres.r_req_i  ? _0758_ : \u_registres.valide ;
-  assign _0765_ = ! \u_registres.etat ;
-  assign _0766_ = ~ \u_registres.valide ;
-  assign _0767_ = ~ \u_i2c.we_i ;
-  assign _0768_ = _0767_ & \u_registres.valide ;
-  assign _0769_ = ! \u_registres.bloc ;
-  assign _0770_ = _0769_ ? \u_registres.rdata_i [31:0] : 32'd0;
-  assign _0771_ = \u_registres.bloc  == 8'h01;
-  assign _0772_ = _0771_ ? \u_registres.rdata_i [63:32] : _0770_;
-  assign _0773_ = \u_registres.bloc  == 8'h02;
-  assign _0774_ = _0773_ ? { 13'h0000, \u_registres.rdata_i [82:64] } : _0772_;
-  assign _0775_ = \u_registres.bloc  == 8'h03;
-  assign _0776_ = _0775_ ? \u_registres.rdata_i [127:96] : _0774_;
-  assign _0777_ = \u_registres.bloc  == 8'h04;
-  assign _0778_ = _0777_ ? \u_registres.rdata_i [159:128] : _0776_;
-  assign _0779_ = \u_registres.bloc  == 8'h05;
-  assign _0780_ = _0779_ ? \u_registres.rdata_i [191:160] : _0778_;
-  assign _0781_ = _0768_ ? _0780_ : 32'd0;
-  assign _0782_ = \u_registres.etat  == 2'h1;
-  assign _0783_ = \u_registres.etat  == 2'h2;
-  function [1:0] \u_registres.1430 ;
+  assign _0760_ = ! \u_registres.etat ;
+  assign _0761_ = ~ \u_registres.valide ;
+  assign _0762_ = ~ \u_i2c.we_i ;
+  assign _0763_ = _0762_ & \u_registres.valide ;
+  assign _0764_ = ! \u_registres.bloc ;
+  assign _0765_ = _0764_ ? \u_registres.rdata_i [31:0] : 32'd0;
+  assign _0766_ = \u_registres.bloc  == 8'h01;
+  assign _0767_ = _0766_ ? \u_registres.rdata_i [63:32] : _0765_;
+  assign _0768_ = \u_registres.bloc  == 8'h02;
+  assign _0769_ = _0768_ ? { 13'h0000, \u_registres.rdata_i [82:64] } : _0767_;
+  assign _0770_ = \u_registres.bloc  == 8'h03;
+  assign _0771_ = _0770_ ? \u_registres.rdata_i [127:96] : _0769_;
+  assign _0772_ = \u_registres.bloc  == 8'h04;
+  assign _0773_ = _0772_ ? \u_registres.rdata_i [159:128] : _0771_;
+  assign _0774_ = \u_registres.bloc  == 8'h05;
+  assign _0775_ = _0774_ ? \u_registres.rdata_i [191:160] : _0773_;
+  assign _0776_ = _0763_ ? _0775_ : 32'd0;
+  assign _0777_ = \u_registres.etat  == 2'h1;
+  assign _0778_ = \u_registres.etat  == 2'h2;
+  function [1:0] \u_registres.1423 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_registres.1430  = b[1:0];
+        \u_registres.1423  = b[1:0];
       3'b?1?:
-        \u_registres.1430  = b[3:2];
+        \u_registres.1423  = b[3:2];
       3'b1??:
-        \u_registres.1430  = b[5:4];
+        \u_registres.1423  = b[5:4];
       default:
-        \u_registres.1430  = a;
+        \u_registres.1423  = a;
     endcase
   endfunction
-  assign _0784_ = \u_registres.1430 (2'hx, { 4'h2, _0759_ }, { _0783_, _0782_, _0765_ });
-  function [0:0] \u_registres.1432 ;
+  assign _0779_ = \u_registres.1423 (2'hx, { 4'h2, _0759_ }, { _0778_, _0777_, _0760_ });
+  function [0:0] \u_registres.1425 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_registres.1432  = b[0:0];
+        \u_registres.1425  = b[0:0];
       3'b?1?:
-        \u_registres.1432  = b[1:1];
+        \u_registres.1425  = b[1:1];
       3'b1??:
-        \u_registres.1432  = b[2:2];
+        \u_registres.1425  = b[2:2];
       default:
-        \u_registres.1432  = a;
+        \u_registres.1425  = a;
     endcase
   endfunction
-  assign _0785_ = \u_registres.1432 (1'hx, { \u_i2c.we_i , \u_i2c.we_i , _0760_ }, { _0783_, _0782_, _0765_ });
-  function [7:0] \u_registres.1434 ;
+  assign _0780_ = \u_registres.1425 (1'hx, { \u_i2c.we_i , \u_i2c.we_i , \u_tahx_1.u_attributs.req [1] }, { _0778_, _0777_, _0760_ });
+  function [7:0] \u_registres.1427 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_registres.1434  = b[7:0];
+        \u_registres.1427  = b[7:0];
       3'b?1?:
-        \u_registres.1434  = b[15:8];
+        \u_registres.1427  = b[15:8];
       3'b1??:
-        \u_registres.1434  = b[23:16];
+        \u_registres.1427  = b[23:16];
       default:
-        \u_registres.1434  = a;
+        \u_registres.1427  = a;
     endcase
   endfunction
-  assign _0786_ = \u_registres.1434 (8'hxx, { \u_registres.bloc , \u_registres.bloc , _0761_ }, { _0783_, _0782_, _0765_ });
-  function [9:0] \u_registres.1436 ;
+  assign _0781_ = \u_registres.1427 (8'hxx, { \u_registres.bloc , \u_registres.bloc , \u_tahx_1.u_attributs.req [22:15] }, { _0778_, _0777_, _0760_ });
+  function [9:0] \u_registres.1429 ;
     input [9:0] a;
     input [29:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_registres.1436  = b[9:0];
+        \u_registres.1429  = b[9:0];
       3'b?1?:
-        \u_registres.1436  = b[19:10];
+        \u_registres.1429  = b[19:10];
       3'b1??:
-        \u_registres.1436  = b[29:20];
+        \u_registres.1429  = b[29:20];
       default:
-        \u_registres.1436  = a;
+        \u_registres.1429  = a;
     endcase
   endfunction
-  assign _0787_ = \u_registres.1436 (10'hxxx, { \u_registres.num , \u_registres.num , _0762_ }, { _0783_, _0782_, _0765_ });
-  function [31:0] \u_registres.1438 ;
+  assign _0782_ = \u_registres.1429 (10'hxxx, { \u_registres.num , \u_registres.num , \u_tahx_1.u_attributs.req [14:5] }, { _0778_, _0777_, _0760_ });
+  function [31:0] \u_registres.1431 ;
     input [31:0] a;
     input [95:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_registres.1438  = b[31:0];
+        \u_registres.1431  = b[31:0];
       3'b?1?:
-        \u_registres.1438  = b[63:32];
+        \u_registres.1431  = b[63:32];
       3'b1??:
-        \u_registres.1438  = b[95:64];
+        \u_registres.1431  = b[95:64];
+      default:
+        \u_registres.1431  = a;
+    endcase
+  endfunction
+  assign _0783_ = \u_registres.1431 (32'hxxxxxxxx, { \u_i2c.wdata_i , \u_i2c.wdata_i , \u_tahx_1.u_attributs.req [100:69] }, { _0778_, _0777_, _0760_ });
+  function [0:0] \u_registres.1433 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_registres.1433  = b[0:0];
+      3'b?1?:
+        \u_registres.1433  = b[1:1];
+      3'b1??:
+        \u_registres.1433  = b[2:2];
+      default:
+        \u_registres.1433  = a;
+    endcase
+  endfunction
+  assign _0784_ = \u_registres.1433 (1'hx, { \u_registres.valide , \u_registres.valide , _0758_ }, { _0778_, _0777_, _0760_ });
+  function [31:0] \u_registres.1435 ;
+    input [31:0] a;
+    input [95:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_registres.1435  = b[31:0];
+      3'b?1?:
+        \u_registres.1435  = b[63:32];
+      3'b1??:
+        \u_registres.1435  = b[95:64];
+      default:
+        \u_registres.1435  = a;
+    endcase
+  endfunction
+  assign _0785_ = \u_registres.1435 (32'hxxxxxxxx, { \u_registres.lu , _0776_, \u_registres.lu  }, { _0778_, _0777_, _0760_ });
+  function [0:0] \u_registres.1438 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_registres.1438  = b[0:0];
+      3'b?1?:
+        \u_registres.1438  = b[1:1];
+      3'b1??:
+        \u_registres.1438  = b[2:2];
       default:
         \u_registres.1438  = a;
     endcase
   endfunction
-  assign _0788_ = \u_registres.1438 (32'hxxxxxxxx, { \u_i2c.wdata_i , \u_i2c.wdata_i , _0763_ }, { _0783_, _0782_, _0765_ });
-  function [0:0] \u_registres.1440 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_registres.1440  = b[0:0];
-      3'b?1?:
-        \u_registres.1440  = b[1:1];
-      3'b1??:
-        \u_registres.1440  = b[2:2];
-      default:
-        \u_registres.1440  = a;
-    endcase
-  endfunction
-  assign _0789_ = \u_registres.1440 (1'hx, { \u_registres.valide , \u_registres.valide , _0764_ }, { _0783_, _0782_, _0765_ });
-  function [31:0] \u_registres.1442 ;
-    input [31:0] a;
-    input [95:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_registres.1442  = b[31:0];
-      3'b?1?:
-        \u_registres.1442  = b[63:32];
-      3'b1??:
-        \u_registres.1442  = b[95:64];
-      default:
-        \u_registres.1442  = a;
-    endcase
-  endfunction
-  assign _0790_ = \u_registres.1442 (32'hxxxxxxxx, { \u_registres.lu , _0781_, \u_registres.lu  }, { _0783_, _0782_, _0765_ });
-  function [0:0] \u_registres.1445 ;
-    input [0:0] a;
-    input [2:0] b;
-    input [2:0] s;
-    casez (s) // synopsys parallel_case
-      3'b??1:
-        \u_registres.1445  = b[0:0];
-      3'b?1?:
-        \u_registres.1445  = b[1:1];
-      3'b1??:
-        \u_registres.1445  = b[2:2];
-      default:
-        \u_registres.1445  = a;
-    endcase
-  endfunction
-  assign _0791_ = \u_registres.1445 (1'hx, { 1'h0, _0766_, \u_registres.faute  }, { _0783_, _0782_, _0765_ });
-  assign _0792_ = \u_i2c.bits.reset_i  ? 2'h0 : _0784_;
-  assign _0793_ = \u_i2c.bits.reset_i  ? \u_i2c.we_i  : _0785_;
-  assign _0794_ = \u_i2c.bits.reset_i  ? \u_registres.bloc  : _0786_;
-  assign _0795_ = \u_i2c.bits.reset_i  ? \u_registres.num  : _0787_;
-  assign _0796_ = \u_i2c.bits.reset_i  ? \u_i2c.wdata_i  : _0788_;
-  assign _0797_ = \u_i2c.bits.reset_i  ? 1'h0 : _0789_;
-  assign _0798_ = \u_i2c.bits.reset_i  ? 32'd0 : _0790_;
-  assign _0799_ = \u_i2c.bits.reset_i  ? 1'h0 : _0791_;
+  assign _0786_ = \u_registres.1438 (1'hx, { 1'h0, _0761_, \u_registres.faute  }, { _0778_, _0777_, _0760_ });
+  assign _0787_ = \u_i2c.bits.reset_i  ? 2'h0 : _0779_;
+  assign _0788_ = \u_i2c.bits.reset_i  ? \u_i2c.we_i  : _0780_;
+  assign _0789_ = \u_i2c.bits.reset_i  ? \u_registres.bloc  : _0781_;
+  assign _0790_ = \u_i2c.bits.reset_i  ? \u_registres.num  : _0782_;
+  assign _0791_ = \u_i2c.bits.reset_i  ? \u_i2c.wdata_i  : _0783_;
+  assign _0792_ = \u_i2c.bits.reset_i  ? 1'h0 : _0784_;
+  assign _0793_ = \u_i2c.bits.reset_i  ? 32'd0 : _0785_;
+  assign _0794_ = \u_i2c.bits.reset_i  ? 1'h0 : _0786_;
   always @(posedge CLK_i)
-    \u_registres.etat  <= _0792_;
+    \u_registres.etat  <= _0787_;
   always @(posedge CLK_i)
-    \u_i2c.we_i  <= _0793_;
+    \u_i2c.we_i  <= _0788_;
   always @(posedge CLK_i)
-    \u_registres.bloc  <= _0794_;
+    \u_registres.bloc  <= _0789_;
   always @(posedge CLK_i)
-    \u_registres.num  <= _0795_;
+    \u_registres.num  <= _0790_;
   always @(posedge CLK_i)
-    \u_i2c.wdata_i  <= _0796_;
+    \u_i2c.wdata_i  <= _0791_;
   always @(posedge CLK_i)
-    \u_registres.valide  <= _0797_;
+    \u_registres.valide  <= _0792_;
   always @(posedge CLK_i)
-    \u_registres.lu  <= _0798_;
+    \u_registres.lu  <= _0793_;
   always @(posedge CLK_i)
-    \u_registres.faute  <= _0799_;
-  assign _0800_ = \u_systeme.demar  == 2'h3;
-  assign \u_systeme.pret  = _0800_ ? 1'h1 : 1'h0;
+    \u_registres.faute  <= _0794_;
+  assign _0795_ = \u_systeme.demar  == 2'h3;
+  assign \u_systeme.pret  = _0795_ ? 1'h1 : 1'h0;
   assign core_hold = ~ \u_systeme.pret ;
   assign \u_tahx_1.u_core.irq_pending_i  = { 27'h0000000, \u_systeme.irq_gpio_o , \u_i2c.irq_o , \u_uart.irq_o , \u_systeme.irq_sources_i [1:0] } & \u_systeme.masque ;
-  assign _0801_ = \u_systeme.it_etat  & \u_systeme.it_en ;
-  assign _0802_ = | _0801_;
-  assign \u_systeme.irq_gpio_o  = _0802_ ? 1'h1 : 1'h0;
-  assign _0803_ = ! \u_systeme.demar ;
-  assign MEM_RESET_OE_o = _0803_ ? 1'h0 : 1'h1;
-  assign _0804_ = \u_systeme.demar  == 2'h1;
-  assign _0805_ = _0804_ | \u_systeme.mr_a ;
-  assign MEM_RESET_A_N_o = _0805_ ? 1'h0 : 1'h1;
-  assign _0806_ = \u_systeme.demar  == 2'h1;
-  assign _0807_ = _0806_ | \u_systeme.mr_b ;
-  assign MEM_RESET_B_N_o = _0807_ ? 1'h0 : 1'h1;
+  assign _0796_ = \u_systeme.it_etat  & \u_systeme.it_en ;
+  assign _0797_ = | _0796_;
+  assign \u_systeme.irq_gpio_o  = _0797_ ? 1'h1 : 1'h0;
+  assign _0798_ = ! \u_systeme.demar ;
+  assign MEM_RESET_OE_o = _0798_ ? 1'h0 : 1'h1;
+  assign _0799_ = \u_systeme.demar  == 2'h1;
+  assign _0800_ = _0799_ | \u_systeme.mr_a ;
+  assign MEM_RESET_A_N_o = _0800_ ? 1'h0 : 1'h1;
+  assign _0801_ = \u_systeme.demar  == 2'h1;
+  assign _0802_ = _0801_ | \u_systeme.mr_b ;
+  assign MEM_RESET_B_N_o = _0802_ ? 1'h0 : 1'h1;
   assign GPIO_OE_o[7] = \u_systeme.dir [7] | \u_systeme.fonction ;
   assign GPIO_o[7] = \u_systeme.fonction  ? \u_debug.halted_i  : \u_systeme.sortie [7];
-  assign _0808_ = ! \u_registres.num [4:0];
-  assign _0809_ = \u_registres.num [4:0] == 5'h01;
-  assign _0810_ = \u_registres.num [4:0] == 5'h02;
-  assign _0811_ = \u_registres.num [4:0] == 5'h03;
-  assign _0812_ = \u_registres.num [4:0] == 5'h04;
-  assign _0813_ = \u_registres.num [4:0] == 5'h06;
-  assign _0814_ = \u_registres.num [4:0] == 5'h07;
-  assign _0815_ = \u_registres.num [4:0] == 5'h08;
-  assign _0816_ = \u_registres.num [4:0] == 5'h09;
-  assign _0817_ = \u_registres.num [4:0] == 5'h0a;
-  assign _0818_ = \u_registres.num [4:0] == 5'h0b;
-  assign _0819_ = \u_registres.num [4:0] == 5'h0c;
-  assign _0820_ = \u_registres.num [4:0] == 5'h0d;
-  assign _0821_ = \u_registres.num [4:0] == 5'h0e;
-  assign _0822_ = \u_registres.num [4:0] == 5'h0f;
-  assign _0823_ = \u_registres.num [4:0] == 5'h10;
-  assign _0824_ = \u_registres.num [4:0] == 5'h11;
-  function [0:0] \u_systeme.1590 ;
+  assign _0803_ = ! \u_registres.num [4:0];
+  assign _0804_ = \u_registres.num [4:0] == 5'h01;
+  assign _0805_ = \u_registres.num [4:0] == 5'h02;
+  assign _0806_ = \u_registres.num [4:0] == 5'h03;
+  assign _0807_ = \u_registres.num [4:0] == 5'h04;
+  assign _0808_ = \u_registres.num [4:0] == 5'h06;
+  assign _0809_ = \u_registres.num [4:0] == 5'h07;
+  assign _0810_ = \u_registres.num [4:0] == 5'h08;
+  assign _0811_ = \u_registres.num [4:0] == 5'h09;
+  assign _0812_ = \u_registres.num [4:0] == 5'h0a;
+  assign _0813_ = \u_registres.num [4:0] == 5'h0b;
+  assign _0814_ = \u_registres.num [4:0] == 5'h0c;
+  assign _0815_ = \u_registres.num [4:0] == 5'h0d;
+  assign _0816_ = \u_registres.num [4:0] == 5'h0e;
+  assign _0817_ = \u_registres.num [4:0] == 5'h0f;
+  assign _0818_ = \u_registres.num [4:0] == 5'h10;
+  assign _0819_ = \u_registres.num [4:0] == 5'h11;
+  function [0:0] \u_systeme.1583 ;
     input [0:0] a;
     input [16:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1590  = b[0:0];
+        \u_systeme.1583  = b[0:0];
       17'b???????????????1?:
-        \u_systeme.1590  = b[1:1];
+        \u_systeme.1583  = b[1:1];
       17'b??????????????1??:
-        \u_systeme.1590  = b[2:2];
+        \u_systeme.1583  = b[2:2];
       17'b?????????????1???:
-        \u_systeme.1590  = b[3:3];
+        \u_systeme.1583  = b[3:3];
       17'b????????????1????:
-        \u_systeme.1590  = b[4:4];
+        \u_systeme.1583  = b[4:4];
       17'b???????????1?????:
-        \u_systeme.1590  = b[5:5];
+        \u_systeme.1583  = b[5:5];
       17'b??????????1??????:
-        \u_systeme.1590  = b[6:6];
+        \u_systeme.1583  = b[6:6];
       17'b?????????1???????:
-        \u_systeme.1590  = b[7:7];
+        \u_systeme.1583  = b[7:7];
       17'b????????1????????:
-        \u_systeme.1590  = b[8:8];
+        \u_systeme.1583  = b[8:8];
       17'b???????1?????????:
-        \u_systeme.1590  = b[9:9];
+        \u_systeme.1583  = b[9:9];
       17'b??????1??????????:
-        \u_systeme.1590  = b[10:10];
+        \u_systeme.1583  = b[10:10];
       17'b?????1???????????:
-        \u_systeme.1590  = b[11:11];
+        \u_systeme.1583  = b[11:11];
       17'b????1????????????:
-        \u_systeme.1590  = b[12:12];
+        \u_systeme.1583  = b[12:12];
       17'b???1?????????????:
-        \u_systeme.1590  = b[13:13];
+        \u_systeme.1583  = b[13:13];
       17'b??1??????????????:
-        \u_systeme.1590  = b[14:14];
+        \u_systeme.1583  = b[14:14];
       17'b?1???????????????:
-        \u_systeme.1590  = b[15:15];
+        \u_systeme.1583  = b[15:15];
       17'b1????????????????:
-        \u_systeme.1590  = b[16:16];
+        \u_systeme.1583  = b[16:16];
       default:
-        \u_systeme.1590  = a;
+        \u_systeme.1583  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [0] = \u_systeme.1590 (1'h0, { \u_systeme.scratch [0], \u_systeme.fcode_i [0], \u_debug.fpc_i [0], \u_systeme.exit_code_i [32], \u_systeme.exit_code_i [0], \u_systeme.fonction , \u_systeme.it_etat [0], \u_systeme.it_en [0], \u_systeme.e2 [0], \u_systeme.sortie [0], \u_systeme.dir [0], \u_systeme.mr_a , \u_systeme.masque [0], \u_systeme.irq_sources_i [0], \u_systeme.ng [0], \u_matrice.boot_sel_i , 1'h1 }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  function [1:0] \u_systeme.1607 ;
+  assign \u_registres.rdata_i [0] = \u_systeme.1583 (1'h0, { \u_systeme.scratch [0], \u_systeme.fcode_i [0], \u_debug.fpc_i [0], \u_systeme.exit_code_i [32], \u_systeme.exit_code_i [0], \u_systeme.fonction , \u_systeme.it_etat [0], \u_systeme.it_en [0], \u_systeme.e2 [0], \u_systeme.sortie [0], \u_systeme.dir [0], \u_systeme.mr_a , \u_systeme.masque [0], \u_systeme.irq_sources_i [0], \u_systeme.ng [0], \u_matrice.boot_sel_i , 1'h1 }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  function [1:0] \u_systeme.1600 ;
     input [1:0] a;
     input [33:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1607  = b[1:0];
+        \u_systeme.1600  = b[1:0];
       17'b???????????????1?:
-        \u_systeme.1607  = b[3:2];
+        \u_systeme.1600  = b[3:2];
       17'b??????????????1??:
-        \u_systeme.1607  = b[5:4];
+        \u_systeme.1600  = b[5:4];
       17'b?????????????1???:
-        \u_systeme.1607  = b[7:6];
+        \u_systeme.1600  = b[7:6];
       17'b????????????1????:
-        \u_systeme.1607  = b[9:8];
+        \u_systeme.1600  = b[9:8];
       17'b???????????1?????:
-        \u_systeme.1607  = b[11:10];
+        \u_systeme.1600  = b[11:10];
       17'b??????????1??????:
-        \u_systeme.1607  = b[13:12];
+        \u_systeme.1600  = b[13:12];
       17'b?????????1???????:
-        \u_systeme.1607  = b[15:14];
+        \u_systeme.1600  = b[15:14];
       17'b????????1????????:
-        \u_systeme.1607  = b[17:16];
+        \u_systeme.1600  = b[17:16];
       17'b???????1?????????:
-        \u_systeme.1607  = b[19:18];
+        \u_systeme.1600  = b[19:18];
       17'b??????1??????????:
-        \u_systeme.1607  = b[21:20];
+        \u_systeme.1600  = b[21:20];
       17'b?????1???????????:
-        \u_systeme.1607  = b[23:22];
+        \u_systeme.1600  = b[23:22];
       17'b????1????????????:
-        \u_systeme.1607  = b[25:24];
+        \u_systeme.1600  = b[25:24];
       17'b???1?????????????:
-        \u_systeme.1607  = b[27:26];
+        \u_systeme.1600  = b[27:26];
       17'b??1??????????????:
-        \u_systeme.1607  = b[29:28];
+        \u_systeme.1600  = b[29:28];
       17'b?1???????????????:
-        \u_systeme.1607  = b[31:30];
+        \u_systeme.1600  = b[31:30];
       17'b1????????????????:
-        \u_systeme.1607  = b[33:32];
+        \u_systeme.1600  = b[33:32];
       default:
-        \u_systeme.1607  = a;
+        \u_systeme.1600  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [2:1] = \u_systeme.1607 (2'h0, { \u_systeme.scratch [2:1], \u_systeme.fcode_i [2:1], \u_debug.fpc_i [2:1], \u_systeme.exit_code_i [34:33], \u_systeme.exit_code_i [2:1], 2'h0, \u_systeme.it_etat [2:1], \u_systeme.it_en [2:1], \u_systeme.e2 [2:1], \u_systeme.sortie [2:1], \u_systeme.dir [2:1], \u_systeme.pret , \u_systeme.mr_b , \u_systeme.masque [2:1], \u_uart.irq_o , \u_systeme.irq_sources_i [1], \u_systeme.ng [2:1], 4'h0 }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  function [1:0] \u_systeme.1623 ;
+  assign \u_registres.rdata_i [2:1] = \u_systeme.1600 (2'h0, { \u_systeme.scratch [2:1], \u_systeme.fcode_i [2:1], \u_debug.fpc_i [2:1], \u_systeme.exit_code_i [34:33], \u_systeme.exit_code_i [2:1], 2'h0, \u_systeme.it_etat [2:1], \u_systeme.it_en [2:1], \u_systeme.e2 [2:1], \u_systeme.sortie [2:1], \u_systeme.dir [2:1], \u_systeme.pret , \u_systeme.mr_b , \u_systeme.masque [2:1], \u_uart.irq_o , \u_systeme.irq_sources_i [1], \u_systeme.ng [2:1], 4'h0 }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  function [1:0] \u_systeme.1616 ;
     input [1:0] a;
     input [33:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1623  = b[1:0];
+        \u_systeme.1616  = b[1:0];
       17'b???????????????1?:
-        \u_systeme.1623  = b[3:2];
+        \u_systeme.1616  = b[3:2];
       17'b??????????????1??:
-        \u_systeme.1623  = b[5:4];
+        \u_systeme.1616  = b[5:4];
       17'b?????????????1???:
-        \u_systeme.1623  = b[7:6];
+        \u_systeme.1616  = b[7:6];
       17'b????????????1????:
-        \u_systeme.1623  = b[9:8];
+        \u_systeme.1616  = b[9:8];
       17'b???????????1?????:
-        \u_systeme.1623  = b[11:10];
+        \u_systeme.1616  = b[11:10];
       17'b??????????1??????:
-        \u_systeme.1623  = b[13:12];
+        \u_systeme.1616  = b[13:12];
       17'b?????????1???????:
-        \u_systeme.1623  = b[15:14];
+        \u_systeme.1616  = b[15:14];
       17'b????????1????????:
-        \u_systeme.1623  = b[17:16];
+        \u_systeme.1616  = b[17:16];
       17'b???????1?????????:
-        \u_systeme.1623  = b[19:18];
+        \u_systeme.1616  = b[19:18];
       17'b??????1??????????:
-        \u_systeme.1623  = b[21:20];
+        \u_systeme.1616  = b[21:20];
       17'b?????1???????????:
-        \u_systeme.1623  = b[23:22];
+        \u_systeme.1616  = b[23:22];
       17'b????1????????????:
-        \u_systeme.1623  = b[25:24];
+        \u_systeme.1616  = b[25:24];
       17'b???1?????????????:
-        \u_systeme.1623  = b[27:26];
+        \u_systeme.1616  = b[27:26];
       17'b??1??????????????:
-        \u_systeme.1623  = b[29:28];
+        \u_systeme.1616  = b[29:28];
       17'b?1???????????????:
-        \u_systeme.1623  = b[31:30];
+        \u_systeme.1616  = b[31:30];
       17'b1????????????????:
-        \u_systeme.1623  = b[33:32];
+        \u_systeme.1616  = b[33:32];
       default:
-        \u_systeme.1623  = a;
+        \u_systeme.1616  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [4:3] = \u_systeme.1623 (2'h0, { \u_systeme.scratch [4:3], \u_systeme.fcode_i [4:3], \u_debug.fpc_i [4:3], \u_systeme.exit_code_i [36:35], \u_systeme.exit_code_i [4:3], 2'h0, \u_systeme.it_etat [4:3], \u_systeme.it_en [4:3], \u_systeme.e2 [4:3], \u_systeme.sortie [4:3], \u_systeme.dir [4:3], 2'h0, \u_systeme.masque [4:3], \u_systeme.irq_gpio_o , \u_i2c.irq_o , \u_systeme.ng [4:3], 4'h0 }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  function [2:0] \u_systeme.1638 ;
+  assign \u_registres.rdata_i [4:3] = \u_systeme.1616 (2'h0, { \u_systeme.scratch [4:3], \u_systeme.fcode_i [4:3], \u_debug.fpc_i [4:3], \u_systeme.exit_code_i [36:35], \u_systeme.exit_code_i [4:3], 2'h0, \u_systeme.it_etat [4:3], \u_systeme.it_en [4:3], \u_systeme.e2 [4:3], \u_systeme.sortie [4:3], \u_systeme.dir [4:3], 2'h0, \u_systeme.masque [4:3], \u_systeme.irq_gpio_o , \u_i2c.irq_o , \u_systeme.ng [4:3], 4'h0 }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  function [2:0] \u_systeme.1631 ;
     input [2:0] a;
     input [50:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1638  = b[2:0];
+        \u_systeme.1631  = b[2:0];
       17'b???????????????1?:
-        \u_systeme.1638  = b[5:3];
+        \u_systeme.1631  = b[5:3];
       17'b??????????????1??:
-        \u_systeme.1638  = b[8:6];
+        \u_systeme.1631  = b[8:6];
       17'b?????????????1???:
-        \u_systeme.1638  = b[11:9];
+        \u_systeme.1631  = b[11:9];
       17'b????????????1????:
-        \u_systeme.1638  = b[14:12];
+        \u_systeme.1631  = b[14:12];
       17'b???????????1?????:
-        \u_systeme.1638  = b[17:15];
+        \u_systeme.1631  = b[17:15];
       17'b??????????1??????:
-        \u_systeme.1638  = b[20:18];
+        \u_systeme.1631  = b[20:18];
       17'b?????????1???????:
-        \u_systeme.1638  = b[23:21];
+        \u_systeme.1631  = b[23:21];
       17'b????????1????????:
-        \u_systeme.1638  = b[26:24];
+        \u_systeme.1631  = b[26:24];
       17'b???????1?????????:
-        \u_systeme.1638  = b[29:27];
+        \u_systeme.1631  = b[29:27];
       17'b??????1??????????:
-        \u_systeme.1638  = b[32:30];
+        \u_systeme.1631  = b[32:30];
       17'b?????1???????????:
-        \u_systeme.1638  = b[35:33];
+        \u_systeme.1631  = b[35:33];
       17'b????1????????????:
-        \u_systeme.1638  = b[38:36];
+        \u_systeme.1631  = b[38:36];
       17'b???1?????????????:
-        \u_systeme.1638  = b[41:39];
+        \u_systeme.1631  = b[41:39];
       17'b??1??????????????:
-        \u_systeme.1638  = b[44:42];
+        \u_systeme.1631  = b[44:42];
       17'b?1???????????????:
-        \u_systeme.1638  = b[47:45];
+        \u_systeme.1631  = b[47:45];
       17'b1????????????????:
-        \u_systeme.1638  = b[50:48];
+        \u_systeme.1631  = b[50:48];
       default:
-        \u_systeme.1638  = a;
+        \u_systeme.1631  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [7:5] = \u_systeme.1638 (3'h0, { \u_systeme.scratch [7:5], \u_systeme.fcode_i [7:5], \u_debug.fpc_i [7:5], \u_systeme.exit_code_i [39:37], \u_systeme.exit_code_i [7:5], 3'h0, \u_systeme.it_etat [7:5], \u_systeme.it_en [7:5], \u_systeme.e2 [7:5], \u_systeme.sortie [7:5], \u_systeme.dir [7:5], 3'h0, \u_systeme.masque [7:5], 12'h000 }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  function [2:0] \u_systeme.1647 ;
+  assign \u_registres.rdata_i [7:5] = \u_systeme.1631 (3'h0, { \u_systeme.scratch [7:5], \u_systeme.fcode_i [7:5], \u_debug.fpc_i [7:5], \u_systeme.exit_code_i [39:37], \u_systeme.exit_code_i [7:5], 3'h0, \u_systeme.it_etat [7:5], \u_systeme.it_en [7:5], \u_systeme.e2 [7:5], \u_systeme.sortie [7:5], \u_systeme.dir [7:5], 3'h0, \u_systeme.masque [7:5], 12'h000 }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  function [2:0] \u_systeme.1640 ;
     input [2:0] a;
     input [50:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1647  = b[2:0];
+        \u_systeme.1640  = b[2:0];
       17'b???????????????1?:
-        \u_systeme.1647  = b[5:3];
+        \u_systeme.1640  = b[5:3];
       17'b??????????????1??:
-        \u_systeme.1647  = b[8:6];
+        \u_systeme.1640  = b[8:6];
       17'b?????????????1???:
-        \u_systeme.1647  = b[11:9];
+        \u_systeme.1640  = b[11:9];
       17'b????????????1????:
-        \u_systeme.1647  = b[14:12];
+        \u_systeme.1640  = b[14:12];
       17'b???????????1?????:
-        \u_systeme.1647  = b[17:15];
+        \u_systeme.1640  = b[17:15];
       17'b??????????1??????:
-        \u_systeme.1647  = b[20:18];
+        \u_systeme.1640  = b[20:18];
       17'b?????????1???????:
-        \u_systeme.1647  = b[23:21];
+        \u_systeme.1640  = b[23:21];
       17'b????????1????????:
-        \u_systeme.1647  = b[26:24];
+        \u_systeme.1640  = b[26:24];
       17'b???????1?????????:
-        \u_systeme.1647  = b[29:27];
+        \u_systeme.1640  = b[29:27];
       17'b??????1??????????:
-        \u_systeme.1647  = b[32:30];
+        \u_systeme.1640  = b[32:30];
       17'b?????1???????????:
-        \u_systeme.1647  = b[35:33];
+        \u_systeme.1640  = b[35:33];
       17'b????1????????????:
-        \u_systeme.1647  = b[38:36];
+        \u_systeme.1640  = b[38:36];
       17'b???1?????????????:
-        \u_systeme.1647  = b[41:39];
+        \u_systeme.1640  = b[41:39];
       17'b??1??????????????:
-        \u_systeme.1647  = b[44:42];
+        \u_systeme.1640  = b[44:42];
       17'b?1???????????????:
-        \u_systeme.1647  = b[47:45];
+        \u_systeme.1640  = b[47:45];
       17'b1????????????????:
-        \u_systeme.1647  = b[50:48];
+        \u_systeme.1640  = b[50:48];
       default:
-        \u_systeme.1647  = a;
+        \u_systeme.1640  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [10:8] = \u_systeme.1647 (3'h0, { \u_systeme.scratch [10:8], \u_systeme.halt_cause_i , \u_debug.fpc_i [10:8], \u_systeme.exit_code_i [42:40], \u_systeme.exit_code_i [10:8], 21'h000000, \u_systeme.masque [10:8], 12'h000 }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  function [4:0] \u_systeme.1656 ;
+  assign \u_registres.rdata_i [10:8] = \u_systeme.1640 (3'h0, { \u_systeme.scratch [10:8], \u_systeme.halt_cause_i , \u_debug.fpc_i [10:8], \u_systeme.exit_code_i [42:40], \u_systeme.exit_code_i [10:8], 21'h000000, \u_systeme.masque [10:8], 12'h000 }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  function [4:0] \u_systeme.1649 ;
     input [4:0] a;
     input [84:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1656  = b[4:0];
+        \u_systeme.1649  = b[4:0];
       17'b???????????????1?:
-        \u_systeme.1656  = b[9:5];
+        \u_systeme.1649  = b[9:5];
       17'b??????????????1??:
-        \u_systeme.1656  = b[14:10];
+        \u_systeme.1649  = b[14:10];
       17'b?????????????1???:
-        \u_systeme.1656  = b[19:15];
+        \u_systeme.1649  = b[19:15];
       17'b????????????1????:
-        \u_systeme.1656  = b[24:20];
+        \u_systeme.1649  = b[24:20];
       17'b???????????1?????:
-        \u_systeme.1656  = b[29:25];
+        \u_systeme.1649  = b[29:25];
       17'b??????????1??????:
-        \u_systeme.1656  = b[34:30];
+        \u_systeme.1649  = b[34:30];
       17'b?????????1???????:
-        \u_systeme.1656  = b[39:35];
+        \u_systeme.1649  = b[39:35];
       17'b????????1????????:
-        \u_systeme.1656  = b[44:40];
+        \u_systeme.1649  = b[44:40];
       17'b???????1?????????:
-        \u_systeme.1656  = b[49:45];
+        \u_systeme.1649  = b[49:45];
       17'b??????1??????????:
-        \u_systeme.1656  = b[54:50];
+        \u_systeme.1649  = b[54:50];
       17'b?????1???????????:
-        \u_systeme.1656  = b[59:55];
+        \u_systeme.1649  = b[59:55];
       17'b????1????????????:
-        \u_systeme.1656  = b[64:60];
+        \u_systeme.1649  = b[64:60];
       17'b???1?????????????:
-        \u_systeme.1656  = b[69:65];
+        \u_systeme.1649  = b[69:65];
       17'b??1??????????????:
-        \u_systeme.1656  = b[74:70];
+        \u_systeme.1649  = b[74:70];
       17'b?1???????????????:
-        \u_systeme.1656  = b[79:75];
+        \u_systeme.1649  = b[79:75];
       17'b1????????????????:
-        \u_systeme.1656  = b[84:80];
+        \u_systeme.1649  = b[84:80];
       default:
-        \u_systeme.1656  = a;
+        \u_systeme.1649  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [15:11] = \u_systeme.1656 (5'h00, { \u_systeme.scratch [15:11], 5'h00, \u_debug.fpc_i [15:11], \u_systeme.exit_code_i [47:43], \u_systeme.exit_code_i [15:11], 35'h000000000, \u_systeme.masque [15:11], 20'h00000 }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  function [0:0] \u_systeme.1665 ;
+  assign \u_registres.rdata_i [15:11] = \u_systeme.1649 (5'h00, { \u_systeme.scratch [15:11], 5'h00, \u_debug.fpc_i [15:11], \u_systeme.exit_code_i [47:43], \u_systeme.exit_code_i [15:11], 35'h000000000, \u_systeme.masque [15:11], 20'h00000 }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  function [0:0] \u_systeme.1658 ;
     input [0:0] a;
     input [16:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1665  = b[0:0];
+        \u_systeme.1658  = b[0:0];
       17'b???????????????1?:
-        \u_systeme.1665  = b[1:1];
+        \u_systeme.1658  = b[1:1];
       17'b??????????????1??:
-        \u_systeme.1665  = b[2:2];
+        \u_systeme.1658  = b[2:2];
       17'b?????????????1???:
-        \u_systeme.1665  = b[3:3];
+        \u_systeme.1658  = b[3:3];
       17'b????????????1????:
-        \u_systeme.1665  = b[4:4];
+        \u_systeme.1658  = b[4:4];
       17'b???????????1?????:
-        \u_systeme.1665  = b[5:5];
+        \u_systeme.1658  = b[5:5];
       17'b??????????1??????:
-        \u_systeme.1665  = b[6:6];
+        \u_systeme.1658  = b[6:6];
       17'b?????????1???????:
-        \u_systeme.1665  = b[7:7];
+        \u_systeme.1658  = b[7:7];
       17'b????????1????????:
-        \u_systeme.1665  = b[8:8];
+        \u_systeme.1658  = b[8:8];
       17'b???????1?????????:
-        \u_systeme.1665  = b[9:9];
+        \u_systeme.1658  = b[9:9];
       17'b??????1??????????:
-        \u_systeme.1665  = b[10:10];
+        \u_systeme.1658  = b[10:10];
       17'b?????1???????????:
-        \u_systeme.1665  = b[11:11];
+        \u_systeme.1658  = b[11:11];
       17'b????1????????????:
-        \u_systeme.1665  = b[12:12];
+        \u_systeme.1658  = b[12:12];
       17'b???1?????????????:
-        \u_systeme.1665  = b[13:13];
+        \u_systeme.1658  = b[13:13];
       17'b??1??????????????:
-        \u_systeme.1665  = b[14:14];
+        \u_systeme.1658  = b[14:14];
       17'b?1???????????????:
-        \u_systeme.1665  = b[15:15];
+        \u_systeme.1658  = b[15:15];
       17'b1????????????????:
-        \u_systeme.1665  = b[16:16];
+        \u_systeme.1658  = b[16:16];
       default:
-        \u_systeme.1665  = a;
+        \u_systeme.1658  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [16] = \u_systeme.1665 (1'h0, { \u_systeme.scratch [16], \u_debug.halted_i , \u_debug.fpc_i [16], \u_systeme.exit_code_i [48], \u_systeme.exit_code_i [16], 7'h00, \u_systeme.masque [16], 4'h0 }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  function [14:0] \u_systeme.1674 ;
+  assign \u_registres.rdata_i [16] = \u_systeme.1658 (1'h0, { \u_systeme.scratch [16], \u_debug.halted_i , \u_debug.fpc_i [16], \u_systeme.exit_code_i [48], \u_systeme.exit_code_i [16], 7'h00, \u_systeme.masque [16], 4'h0 }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  function [14:0] \u_systeme.1667 ;
     input [14:0] a;
     input [254:0] b;
     input [16:0] s;
     casez (s) // synopsys parallel_case
       17'b????????????????1:
-        \u_systeme.1674  = b[14:0];
+        \u_systeme.1667  = b[14:0];
       17'b???????????????1?:
-        \u_systeme.1674  = b[29:15];
+        \u_systeme.1667  = b[29:15];
       17'b??????????????1??:
-        \u_systeme.1674  = b[44:30];
+        \u_systeme.1667  = b[44:30];
       17'b?????????????1???:
-        \u_systeme.1674  = b[59:45];
+        \u_systeme.1667  = b[59:45];
       17'b????????????1????:
-        \u_systeme.1674  = b[74:60];
+        \u_systeme.1667  = b[74:60];
       17'b???????????1?????:
-        \u_systeme.1674  = b[89:75];
+        \u_systeme.1667  = b[89:75];
       17'b??????????1??????:
-        \u_systeme.1674  = b[104:90];
+        \u_systeme.1667  = b[104:90];
       17'b?????????1???????:
-        \u_systeme.1674  = b[119:105];
+        \u_systeme.1667  = b[119:105];
       17'b????????1????????:
-        \u_systeme.1674  = b[134:120];
+        \u_systeme.1667  = b[134:120];
       17'b???????1?????????:
-        \u_systeme.1674  = b[149:135];
+        \u_systeme.1667  = b[149:135];
       17'b??????1??????????:
-        \u_systeme.1674  = b[164:150];
+        \u_systeme.1667  = b[164:150];
       17'b?????1???????????:
-        \u_systeme.1674  = b[179:165];
+        \u_systeme.1667  = b[179:165];
       17'b????1????????????:
-        \u_systeme.1674  = b[194:180];
+        \u_systeme.1667  = b[194:180];
       17'b???1?????????????:
-        \u_systeme.1674  = b[209:195];
+        \u_systeme.1667  = b[209:195];
       17'b??1??????????????:
-        \u_systeme.1674  = b[224:210];
+        \u_systeme.1667  = b[224:210];
       17'b?1???????????????:
-        \u_systeme.1674  = b[239:225];
+        \u_systeme.1667  = b[239:225];
       17'b1????????????????:
-        \u_systeme.1674  = b[254:240];
+        \u_systeme.1667  = b[254:240];
       default:
-        \u_systeme.1674  = a;
+        \u_systeme.1667  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [31:17] = \u_systeme.1674 (15'h0000, { \u_systeme.scratch [31:17], 15'h0000, \u_debug.fpc_i [31:17], \u_systeme.exit_code_i [63:49], \u_systeme.exit_code_i [31:17], 105'h000000000000000000000000000, \u_systeme.masque [31:17], 60'h000000000003d2c }, { _0824_, _0823_, _0822_, _0821_, _0820_, _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_ });
-  assign _0825_ = ! \u_systeme.demar ;
-  assign _0826_ = \u_systeme.cpt  == 12'h023;
+  assign \u_registres.rdata_i [31:17] = \u_systeme.1667 (15'h0000, { \u_systeme.scratch [31:17], 15'h0000, \u_debug.fpc_i [31:17], \u_systeme.exit_code_i [63:49], \u_systeme.exit_code_i [31:17], 105'h000000000000000000000000000, \u_systeme.masque [31:17], 60'h000000000003d2c }, { _0819_, _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_ });
+  assign _0820_ = ! \u_systeme.demar ;
+  assign _0821_ = \u_systeme.cpt  == 12'h023;
+  assign _0822_ = { 20'h00000, \u_systeme.cpt  } + 32'd1;
+  assign _0823_ = _0821_ ? 2'h2 : \u_systeme.demar ;
+  assign _0824_ = _0821_ ? 12'h000 : _0822_[11:0];
+  assign _0825_ = \u_systeme.demar  == 2'h1;
+  assign _0826_ = \u_systeme.cpt  == 12'he0f;
   assign _0827_ = { 20'h00000, \u_systeme.cpt  } + 32'd1;
-  assign _0828_ = _0826_ ? 2'h2 : \u_systeme.demar ;
-  assign _0829_ = _0826_ ? 12'h000 : _0827_[11:0];
-  assign _0830_ = \u_systeme.demar  == 2'h1;
-  assign _0831_ = \u_systeme.cpt  == 12'he0f;
-  assign _0832_ = { 20'h00000, \u_systeme.cpt  } + 32'd1;
-  assign _0833_ = _0831_ ? 2'h3 : \u_systeme.demar ;
-  assign _0834_ = _0831_ ? \u_systeme.cpt  : _0832_[11:0];
-  assign _0835_ = \u_systeme.demar  == 2'h2;
-  assign _0836_ = \u_systeme.demar  == 2'h3;
-  function [1:0] \u_systeme.1719 ;
+  assign _0828_ = _0826_ ? 2'h3 : \u_systeme.demar ;
+  assign _0829_ = _0826_ ? \u_systeme.cpt  : _0827_[11:0];
+  assign _0830_ = \u_systeme.demar  == 2'h2;
+  assign _0831_ = \u_systeme.demar  == 2'h3;
+  function [1:0] \u_systeme.1712 ;
     input [1:0] a;
     input [7:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_systeme.1719  = b[1:0];
+        \u_systeme.1712  = b[1:0];
       4'b??1?:
-        \u_systeme.1719  = b[3:2];
+        \u_systeme.1712  = b[3:2];
       4'b?1??:
-        \u_systeme.1719  = b[5:4];
+        \u_systeme.1712  = b[5:4];
       4'b1???:
-        \u_systeme.1719  = b[7:6];
+        \u_systeme.1712  = b[7:6];
       default:
-        \u_systeme.1719  = a;
+        \u_systeme.1712  = a;
     endcase
   endfunction
-  assign _0837_ = \u_systeme.1719 (2'hx, { \u_systeme.demar , _0833_, _0828_, 2'h1 }, { _0836_, _0835_, _0830_, _0825_ });
-  function [11:0] \u_systeme.1722 ;
+  assign _0832_ = \u_systeme.1712 (2'hx, { \u_systeme.demar , _0828_, _0823_, 2'h1 }, { _0831_, _0830_, _0825_, _0820_ });
+  function [11:0] \u_systeme.1715 ;
     input [11:0] a;
     input [47:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_systeme.1722  = b[11:0];
+        \u_systeme.1715  = b[11:0];
       4'b??1?:
-        \u_systeme.1722  = b[23:12];
+        \u_systeme.1715  = b[23:12];
       4'b?1??:
-        \u_systeme.1722  = b[35:24];
+        \u_systeme.1715  = b[35:24];
       4'b1???:
-        \u_systeme.1722  = b[47:36];
+        \u_systeme.1715  = b[47:36];
       default:
-        \u_systeme.1722  = a;
+        \u_systeme.1715  = a;
     endcase
   endfunction
-  assign _0838_ = \u_systeme.1722 (12'hxxx, { \u_systeme.cpt , _0834_, _0829_, 12'h000 }, { _0836_, _0835_, _0830_, _0825_ });
-  function [0:0] \u_systeme.1724 ;
+  assign _0833_ = \u_systeme.1715 (12'hxxx, { \u_systeme.cpt , _0829_, _0824_, 12'h000 }, { _0831_, _0830_, _0825_, _0820_ });
+  function [0:0] \u_systeme.1717 ;
     input [0:0] a;
     input [3:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_systeme.1724  = b[0:0];
+        \u_systeme.1717  = b[0:0];
       4'b??1?:
-        \u_systeme.1724  = b[1:1];
+        \u_systeme.1717  = b[1:1];
       4'b?1??:
-        \u_systeme.1724  = b[2:2];
+        \u_systeme.1717  = b[2:2];
       4'b1???:
-        \u_systeme.1724  = b[3:3];
+        \u_systeme.1717  = b[3:3];
       default:
-        \u_systeme.1724  = a;
+        \u_systeme.1717  = a;
     endcase
   endfunction
-  assign _0839_ = \u_systeme.1724 (1'hx, { \u_matrice.boot_sel_i , \u_matrice.boot_sel_i , \u_matrice.boot_sel_i , \u_systeme.e2 [0] }, { _0836_, _0835_, _0830_, _0825_ });
-  assign _0840_ = \u_systeme.mr_a  | \u_systeme.mr_b ;
-  assign _0841_ = \u_systeme.mr_cpt  == 6'h23;
-  assign _0842_ = { 26'h0000000, \u_systeme.mr_cpt  } + 32'd1;
-  assign _0843_ = _0846_ ? 1'h0 : \u_systeme.mr_a ;
-  assign _0844_ = _0847_ ? 1'h0 : \u_systeme.mr_b ;
-  assign _0845_ = _0841_ ? 6'h00 : _0842_[5:0];
-  assign _0846_ = _0841_ & _0840_;
-  assign _0847_ = _0841_ & _0840_;
-  assign _0848_ = _0840_ ? _0845_ : \u_systeme.mr_cpt ;
-  assign _0849_ = ~ \u_systeme.e3 ;
-  assign _0850_ = \u_systeme.e2  & _0849_;
-  assign _0851_ = \u_systeme.it_etat  | _0850_;
-  assign _0852_ = \u_i2c.we_i  & \u_registres.sel_o [0];
-  assign _0853_ = \u_registres.num [4:0] == 5'h02;
-  assign _0854_ = \u_registres.num [4:0] == 5'h04;
-  assign _0855_ = \u_registres.num [4:0] == 5'h05;
-  assign _0856_ = ~ \u_systeme.mr_a ;
-  assign _0857_ = ~ \u_systeme.mr_b ;
-  assign _0858_ = _0857_ & _0856_;
-  assign _0859_ = _0858_ ? \u_i2c.wdata_i [0] : _0843_;
-  assign _0860_ = _0858_ ? \u_i2c.wdata_i [1] : _0844_;
-  assign _0861_ = _0858_ ? 6'h00 : _0848_;
-  assign _0862_ = \u_registres.num [4:0] == 5'h06;
-  assign _0863_ = \u_registres.num [4:0] == 5'h07;
-  assign _0864_ = \u_registres.num [4:0] == 5'h08;
-  assign _0865_ = \u_registres.num [4:0] == 5'h0a;
-  assign _0866_ = ~ \u_systeme.e3 ;
-  assign _0867_ = \u_systeme.e2  & _0866_;
-  assign _0868_ = \u_systeme.it_etat  | _0867_;
-  assign _0869_ = ~ \u_i2c.wdata_i [7:0];
-  assign _0870_ = _0868_ & _0869_;
-  assign _0871_ = \u_registres.num [4:0] == 5'h0b;
-  assign _0872_ = \u_registres.num [4:0] == 5'h0c;
-  assign _0873_ = \u_registres.num [4:0] == 5'h11;
-  function [0:0] \u_systeme.1789 ;
+  assign _0834_ = \u_systeme.1717 (1'hx, { \u_matrice.boot_sel_i , \u_matrice.boot_sel_i , \u_matrice.boot_sel_i , \u_systeme.e2 [0] }, { _0831_, _0830_, _0825_, _0820_ });
+  assign _0835_ = \u_systeme.mr_a  | \u_systeme.mr_b ;
+  assign _0836_ = \u_systeme.mr_cpt  == 6'h23;
+  assign _0837_ = { 26'h0000000, \u_systeme.mr_cpt  } + 32'd1;
+  assign _0838_ = _0841_ ? 1'h0 : \u_systeme.mr_a ;
+  assign _0839_ = _0842_ ? 1'h0 : \u_systeme.mr_b ;
+  assign _0840_ = _0836_ ? 6'h00 : _0837_[5:0];
+  assign _0841_ = _0836_ & _0835_;
+  assign _0842_ = _0836_ & _0835_;
+  assign _0843_ = _0835_ ? _0840_ : \u_systeme.mr_cpt ;
+  assign _0844_ = ~ \u_systeme.e3 ;
+  assign _0845_ = \u_systeme.e2  & _0844_;
+  assign _0846_ = \u_systeme.it_etat  | _0845_;
+  assign _0847_ = \u_i2c.we_i  & \u_registres.sel_o [0];
+  assign _0848_ = \u_registres.num [4:0] == 5'h02;
+  assign _0849_ = \u_registres.num [4:0] == 5'h04;
+  assign _0850_ = \u_registres.num [4:0] == 5'h05;
+  assign _0851_ = ~ \u_systeme.mr_a ;
+  assign _0852_ = ~ \u_systeme.mr_b ;
+  assign _0853_ = _0852_ & _0851_;
+  assign _0854_ = _0853_ ? \u_i2c.wdata_i [0] : _0838_;
+  assign _0855_ = _0853_ ? \u_i2c.wdata_i [1] : _0839_;
+  assign _0856_ = _0853_ ? 6'h00 : _0843_;
+  assign _0857_ = \u_registres.num [4:0] == 5'h06;
+  assign _0858_ = \u_registres.num [4:0] == 5'h07;
+  assign _0859_ = \u_registres.num [4:0] == 5'h08;
+  assign _0860_ = \u_registres.num [4:0] == 5'h0a;
+  assign _0861_ = ~ \u_systeme.e3 ;
+  assign _0862_ = \u_systeme.e2  & _0861_;
+  assign _0863_ = \u_systeme.it_etat  | _0862_;
+  assign _0864_ = ~ \u_i2c.wdata_i [7:0];
+  assign _0865_ = _0863_ & _0864_;
+  assign _0866_ = \u_registres.num [4:0] == 5'h0b;
+  assign _0867_ = \u_registres.num [4:0] == 5'h0c;
+  assign _0868_ = \u_registres.num [4:0] == 5'h11;
+  function [0:0] \u_systeme.1782 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_systeme.1789  = b[0:0];
+        \u_systeme.1782  = b[0:0];
       10'b????????1?:
-        \u_systeme.1789  = b[1:1];
+        \u_systeme.1782  = b[1:1];
       10'b???????1??:
-        \u_systeme.1789  = b[2:2];
+        \u_systeme.1782  = b[2:2];
       10'b??????1???:
-        \u_systeme.1789  = b[3:3];
+        \u_systeme.1782  = b[3:3];
       10'b?????1????:
-        \u_systeme.1789  = b[4:4];
+        \u_systeme.1782  = b[4:4];
       10'b????1?????:
-        \u_systeme.1789  = b[5:5];
+        \u_systeme.1782  = b[5:5];
       10'b???1??????:
-        \u_systeme.1789  = b[6:6];
+        \u_systeme.1782  = b[6:6];
       10'b??1???????:
-        \u_systeme.1789  = b[7:7];
+        \u_systeme.1782  = b[7:7];
       10'b?1????????:
-        \u_systeme.1789  = b[8:8];
+        \u_systeme.1782  = b[8:8];
       10'b1?????????:
-        \u_systeme.1789  = b[9:9];
+        \u_systeme.1782  = b[9:9];
       default:
-        \u_systeme.1789  = a;
+        \u_systeme.1782  = a;
     endcase
   endfunction
-  assign _0874_ = \u_systeme.1789 (_0843_, { _0843_, _0843_, _0843_, _0843_, _0843_, _0843_, _0859_, _0843_, _0843_, _0843_ }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [0:0] \u_systeme.1790 ;
+  assign _0869_ = \u_systeme.1782 (_0838_, { _0838_, _0838_, _0838_, _0838_, _0838_, _0838_, _0854_, _0838_, _0838_, _0838_ }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [0:0] \u_systeme.1783 ;
     input [0:0] a;
     input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_systeme.1790  = b[0:0];
+        \u_systeme.1783  = b[0:0];
       10'b????????1?:
-        \u_systeme.1790  = b[1:1];
+        \u_systeme.1783  = b[1:1];
       10'b???????1??:
-        \u_systeme.1790  = b[2:2];
+        \u_systeme.1783  = b[2:2];
       10'b??????1???:
-        \u_systeme.1790  = b[3:3];
+        \u_systeme.1783  = b[3:3];
       10'b?????1????:
-        \u_systeme.1790  = b[4:4];
+        \u_systeme.1783  = b[4:4];
       10'b????1?????:
-        \u_systeme.1790  = b[5:5];
+        \u_systeme.1783  = b[5:5];
       10'b???1??????:
-        \u_systeme.1790  = b[6:6];
+        \u_systeme.1783  = b[6:6];
       10'b??1???????:
-        \u_systeme.1790  = b[7:7];
+        \u_systeme.1783  = b[7:7];
       10'b?1????????:
-        \u_systeme.1790  = b[8:8];
+        \u_systeme.1783  = b[8:8];
       10'b1?????????:
-        \u_systeme.1790  = b[9:9];
+        \u_systeme.1783  = b[9:9];
       default:
-        \u_systeme.1790  = a;
+        \u_systeme.1783  = a;
     endcase
   endfunction
-  assign _0875_ = \u_systeme.1790 (_0844_, { _0844_, _0844_, _0844_, _0844_, _0844_, _0844_, _0860_, _0844_, _0844_, _0844_ }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [5:0] \u_systeme.1791 ;
+  assign _0870_ = \u_systeme.1783 (_0839_, { _0839_, _0839_, _0839_, _0839_, _0839_, _0839_, _0855_, _0839_, _0839_, _0839_ }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [5:0] \u_systeme.1784 ;
     input [5:0] a;
     input [59:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_systeme.1791  = b[5:0];
+        \u_systeme.1784  = b[5:0];
       10'b????????1?:
-        \u_systeme.1791  = b[11:6];
+        \u_systeme.1784  = b[11:6];
       10'b???????1??:
-        \u_systeme.1791  = b[17:12];
+        \u_systeme.1784  = b[17:12];
       10'b??????1???:
-        \u_systeme.1791  = b[23:18];
+        \u_systeme.1784  = b[23:18];
       10'b?????1????:
-        \u_systeme.1791  = b[29:24];
+        \u_systeme.1784  = b[29:24];
       10'b????1?????:
-        \u_systeme.1791  = b[35:30];
+        \u_systeme.1784  = b[35:30];
       10'b???1??????:
-        \u_systeme.1791  = b[41:36];
+        \u_systeme.1784  = b[41:36];
       10'b??1???????:
-        \u_systeme.1791  = b[47:42];
+        \u_systeme.1784  = b[47:42];
       10'b?1????????:
-        \u_systeme.1791  = b[53:48];
+        \u_systeme.1784  = b[53:48];
       10'b1?????????:
-        \u_systeme.1791  = b[59:54];
+        \u_systeme.1784  = b[59:54];
       default:
-        \u_systeme.1791  = a;
+        \u_systeme.1784  = a;
     endcase
   endfunction
-  assign _0876_ = \u_systeme.1791 (_0848_, { _0848_, _0848_, _0848_, _0848_, _0848_, _0848_, _0861_, _0848_, _0848_, _0848_ }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [4:0] \u_systeme.1792 ;
+  assign _0871_ = \u_systeme.1784 (_0843_, { _0843_, _0843_, _0843_, _0843_, _0843_, _0843_, _0856_, _0843_, _0843_, _0843_ }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [4:0] \u_systeme.1785 ;
     input [4:0] a;
     input [49:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_systeme.1792  = b[4:0];
+        \u_systeme.1785  = b[4:0];
       10'b????????1?:
-        \u_systeme.1792  = b[9:5];
+        \u_systeme.1785  = b[9:5];
       10'b???????1??:
-        \u_systeme.1792  = b[14:10];
+        \u_systeme.1785  = b[14:10];
       10'b??????1???:
-        \u_systeme.1792  = b[19:15];
+        \u_systeme.1785  = b[19:15];
       10'b?????1????:
-        \u_systeme.1792  = b[24:20];
+        \u_systeme.1785  = b[24:20];
       10'b????1?????:
-        \u_systeme.1792  = b[29:25];
+        \u_systeme.1785  = b[29:25];
       10'b???1??????:
-        \u_systeme.1792  = b[34:30];
+        \u_systeme.1785  = b[34:30];
       10'b??1???????:
-        \u_systeme.1792  = b[39:35];
+        \u_systeme.1785  = b[39:35];
       10'b?1????????:
-        \u_systeme.1792  = b[44:40];
+        \u_systeme.1785  = b[44:40];
       10'b1?????????:
-        \u_systeme.1792  = b[49:45];
+        \u_systeme.1785  = b[49:45];
+      default:
+        \u_systeme.1785  = a;
+    endcase
+  endfunction
+  assign _0872_ = \u_systeme.1785 (\u_systeme.ng , { \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_i2c.wdata_i [4:0] }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [31:0] \u_systeme.1786 ;
+    input [31:0] a;
+    input [319:0] b;
+    input [9:0] s;
+    casez (s) // synopsys parallel_case
+      10'b?????????1:
+        \u_systeme.1786  = b[31:0];
+      10'b????????1?:
+        \u_systeme.1786  = b[63:32];
+      10'b???????1??:
+        \u_systeme.1786  = b[95:64];
+      10'b??????1???:
+        \u_systeme.1786  = b[127:96];
+      10'b?????1????:
+        \u_systeme.1786  = b[159:128];
+      10'b????1?????:
+        \u_systeme.1786  = b[191:160];
+      10'b???1??????:
+        \u_systeme.1786  = b[223:192];
+      10'b??1???????:
+        \u_systeme.1786  = b[255:224];
+      10'b?1????????:
+        \u_systeme.1786  = b[287:256];
+      10'b1?????????:
+        \u_systeme.1786  = b[319:288];
+      default:
+        \u_systeme.1786  = a;
+    endcase
+  endfunction
+  assign _0873_ = \u_systeme.1786 (\u_systeme.masque , { \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_i2c.wdata_i , \u_systeme.masque  }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [0:0] \u_systeme.1788 ;
+    input [0:0] a;
+    input [9:0] b;
+    input [9:0] s;
+    casez (s) // synopsys parallel_case
+      10'b?????????1:
+        \u_systeme.1788  = b[0:0];
+      10'b????????1?:
+        \u_systeme.1788  = b[1:1];
+      10'b???????1??:
+        \u_systeme.1788  = b[2:2];
+      10'b??????1???:
+        \u_systeme.1788  = b[3:3];
+      10'b?????1????:
+        \u_systeme.1788  = b[4:4];
+      10'b????1?????:
+        \u_systeme.1788  = b[5:5];
+      10'b???1??????:
+        \u_systeme.1788  = b[6:6];
+      10'b??1???????:
+        \u_systeme.1788  = b[7:7];
+      10'b?1????????:
+        \u_systeme.1788  = b[8:8];
+      10'b1?????????:
+        \u_systeme.1788  = b[9:9];
+      default:
+        \u_systeme.1788  = a;
+    endcase
+  endfunction
+  assign _0874_ = \u_systeme.1788 (1'h0, { 7'h00, \u_i2c.wdata_i [0], 2'h0 }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [7:0] \u_systeme.1789 ;
+    input [7:0] a;
+    input [79:0] b;
+    input [9:0] s;
+    casez (s) // synopsys parallel_case
+      10'b?????????1:
+        \u_systeme.1789  = b[7:0];
+      10'b????????1?:
+        \u_systeme.1789  = b[15:8];
+      10'b???????1??:
+        \u_systeme.1789  = b[23:16];
+      10'b??????1???:
+        \u_systeme.1789  = b[31:24];
+      10'b?????1????:
+        \u_systeme.1789  = b[39:32];
+      10'b????1?????:
+        \u_systeme.1789  = b[47:40];
+      10'b???1??????:
+        \u_systeme.1789  = b[55:48];
+      10'b??1???????:
+        \u_systeme.1789  = b[63:56];
+      10'b?1????????:
+        \u_systeme.1789  = b[71:64];
+      10'b1?????????:
+        \u_systeme.1789  = b[79:72];
+      default:
+        \u_systeme.1789  = a;
+    endcase
+  endfunction
+  assign _0875_ = \u_systeme.1789 (\u_systeme.dir , { \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_i2c.wdata_i [7:0], \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_systeme.dir  }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [7:0] \u_systeme.1790 ;
+    input [7:0] a;
+    input [79:0] b;
+    input [9:0] s;
+    casez (s) // synopsys parallel_case
+      10'b?????????1:
+        \u_systeme.1790  = b[7:0];
+      10'b????????1?:
+        \u_systeme.1790  = b[15:8];
+      10'b???????1??:
+        \u_systeme.1790  = b[23:16];
+      10'b??????1???:
+        \u_systeme.1790  = b[31:24];
+      10'b?????1????:
+        \u_systeme.1790  = b[39:32];
+      10'b????1?????:
+        \u_systeme.1790  = b[47:40];
+      10'b???1??????:
+        \u_systeme.1790  = b[55:48];
+      10'b??1???????:
+        \u_systeme.1790  = b[63:56];
+      10'b?1????????:
+        \u_systeme.1790  = b[71:64];
+      10'b1?????????:
+        \u_systeme.1790  = b[79:72];
+      default:
+        \u_systeme.1790  = a;
+    endcase
+  endfunction
+  assign _0876_ = \u_systeme.1790 (\u_systeme.sortie , { \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_i2c.wdata_i [7:0], \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie  }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [7:0] \u_systeme.1791 ;
+    input [7:0] a;
+    input [79:0] b;
+    input [9:0] s;
+    casez (s) // synopsys parallel_case
+      10'b?????????1:
+        \u_systeme.1791  = b[7:0];
+      10'b????????1?:
+        \u_systeme.1791  = b[15:8];
+      10'b???????1??:
+        \u_systeme.1791  = b[23:16];
+      10'b??????1???:
+        \u_systeme.1791  = b[31:24];
+      10'b?????1????:
+        \u_systeme.1791  = b[39:32];
+      10'b????1?????:
+        \u_systeme.1791  = b[47:40];
+      10'b???1??????:
+        \u_systeme.1791  = b[55:48];
+      10'b??1???????:
+        \u_systeme.1791  = b[63:56];
+      10'b?1????????:
+        \u_systeme.1791  = b[71:64];
+      10'b1?????????:
+        \u_systeme.1791  = b[79:72];
+      default:
+        \u_systeme.1791  = a;
+    endcase
+  endfunction
+  assign _0877_ = \u_systeme.1791 (\u_systeme.it_en , { \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_i2c.wdata_i [7:0], \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en  }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [7:0] \u_systeme.1792 ;
+    input [7:0] a;
+    input [79:0] b;
+    input [9:0] s;
+    casez (s) // synopsys parallel_case
+      10'b?????????1:
+        \u_systeme.1792  = b[7:0];
+      10'b????????1?:
+        \u_systeme.1792  = b[15:8];
+      10'b???????1??:
+        \u_systeme.1792  = b[23:16];
+      10'b??????1???:
+        \u_systeme.1792  = b[31:24];
+      10'b?????1????:
+        \u_systeme.1792  = b[39:32];
+      10'b????1?????:
+        \u_systeme.1792  = b[47:40];
+      10'b???1??????:
+        \u_systeme.1792  = b[55:48];
+      10'b??1???????:
+        \u_systeme.1792  = b[63:56];
+      10'b?1????????:
+        \u_systeme.1792  = b[71:64];
+      10'b1?????????:
+        \u_systeme.1792  = b[79:72];
       default:
         \u_systeme.1792  = a;
     endcase
   endfunction
-  assign _0877_ = \u_systeme.1792 (\u_systeme.ng , { \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_systeme.ng , \u_i2c.wdata_i [4:0] }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [31:0] \u_systeme.1793 ;
-    input [31:0] a;
-    input [319:0] b;
+  assign _0878_ = \u_systeme.1792 (_0846_, { _0846_, _0846_, _0865_, _0846_, _0846_, _0846_, _0846_, _0846_, _0846_, _0846_ }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [0:0] \u_systeme.1793 ;
+    input [0:0] a;
+    input [9:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_systeme.1793  = b[31:0];
+        \u_systeme.1793  = b[0:0];
       10'b????????1?:
-        \u_systeme.1793  = b[63:32];
+        \u_systeme.1793  = b[1:1];
       10'b???????1??:
-        \u_systeme.1793  = b[95:64];
+        \u_systeme.1793  = b[2:2];
       10'b??????1???:
-        \u_systeme.1793  = b[127:96];
+        \u_systeme.1793  = b[3:3];
       10'b?????1????:
-        \u_systeme.1793  = b[159:128];
+        \u_systeme.1793  = b[4:4];
       10'b????1?????:
-        \u_systeme.1793  = b[191:160];
+        \u_systeme.1793  = b[5:5];
       10'b???1??????:
-        \u_systeme.1793  = b[223:192];
+        \u_systeme.1793  = b[6:6];
       10'b??1???????:
-        \u_systeme.1793  = b[255:224];
+        \u_systeme.1793  = b[7:7];
       10'b?1????????:
-        \u_systeme.1793  = b[287:256];
+        \u_systeme.1793  = b[8:8];
       10'b1?????????:
-        \u_systeme.1793  = b[319:288];
+        \u_systeme.1793  = b[9:9];
       default:
         \u_systeme.1793  = a;
     endcase
   endfunction
-  assign _0878_ = \u_systeme.1793 (\u_systeme.masque , { \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_systeme.masque , \u_i2c.wdata_i , \u_systeme.masque  }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [0:0] \u_systeme.1795 ;
-    input [0:0] a;
-    input [9:0] b;
-    input [9:0] s;
-    casez (s) // synopsys parallel_case
-      10'b?????????1:
-        \u_systeme.1795  = b[0:0];
-      10'b????????1?:
-        \u_systeme.1795  = b[1:1];
-      10'b???????1??:
-        \u_systeme.1795  = b[2:2];
-      10'b??????1???:
-        \u_systeme.1795  = b[3:3];
-      10'b?????1????:
-        \u_systeme.1795  = b[4:4];
-      10'b????1?????:
-        \u_systeme.1795  = b[5:5];
-      10'b???1??????:
-        \u_systeme.1795  = b[6:6];
-      10'b??1???????:
-        \u_systeme.1795  = b[7:7];
-      10'b?1????????:
-        \u_systeme.1795  = b[8:8];
-      10'b1?????????:
-        \u_systeme.1795  = b[9:9];
-      default:
-        \u_systeme.1795  = a;
-    endcase
-  endfunction
-  assign _0879_ = \u_systeme.1795 (1'h0, { 7'h00, \u_i2c.wdata_i [0], 2'h0 }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [7:0] \u_systeme.1796 ;
-    input [7:0] a;
-    input [79:0] b;
-    input [9:0] s;
-    casez (s) // synopsys parallel_case
-      10'b?????????1:
-        \u_systeme.1796  = b[7:0];
-      10'b????????1?:
-        \u_systeme.1796  = b[15:8];
-      10'b???????1??:
-        \u_systeme.1796  = b[23:16];
-      10'b??????1???:
-        \u_systeme.1796  = b[31:24];
-      10'b?????1????:
-        \u_systeme.1796  = b[39:32];
-      10'b????1?????:
-        \u_systeme.1796  = b[47:40];
-      10'b???1??????:
-        \u_systeme.1796  = b[55:48];
-      10'b??1???????:
-        \u_systeme.1796  = b[63:56];
-      10'b?1????????:
-        \u_systeme.1796  = b[71:64];
-      10'b1?????????:
-        \u_systeme.1796  = b[79:72];
-      default:
-        \u_systeme.1796  = a;
-    endcase
-  endfunction
-  assign _0880_ = \u_systeme.1796 (\u_systeme.dir , { \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_i2c.wdata_i [7:0], \u_systeme.dir , \u_systeme.dir , \u_systeme.dir , \u_systeme.dir  }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [7:0] \u_systeme.1797 ;
-    input [7:0] a;
-    input [79:0] b;
-    input [9:0] s;
-    casez (s) // synopsys parallel_case
-      10'b?????????1:
-        \u_systeme.1797  = b[7:0];
-      10'b????????1?:
-        \u_systeme.1797  = b[15:8];
-      10'b???????1??:
-        \u_systeme.1797  = b[23:16];
-      10'b??????1???:
-        \u_systeme.1797  = b[31:24];
-      10'b?????1????:
-        \u_systeme.1797  = b[39:32];
-      10'b????1?????:
-        \u_systeme.1797  = b[47:40];
-      10'b???1??????:
-        \u_systeme.1797  = b[55:48];
-      10'b??1???????:
-        \u_systeme.1797  = b[63:56];
-      10'b?1????????:
-        \u_systeme.1797  = b[71:64];
-      10'b1?????????:
-        \u_systeme.1797  = b[79:72];
-      default:
-        \u_systeme.1797  = a;
-    endcase
-  endfunction
-  assign _0881_ = \u_systeme.1797 (\u_systeme.sortie , { \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_i2c.wdata_i [7:0], \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie , \u_systeme.sortie  }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [7:0] \u_systeme.1798 ;
-    input [7:0] a;
-    input [79:0] b;
-    input [9:0] s;
-    casez (s) // synopsys parallel_case
-      10'b?????????1:
-        \u_systeme.1798  = b[7:0];
-      10'b????????1?:
-        \u_systeme.1798  = b[15:8];
-      10'b???????1??:
-        \u_systeme.1798  = b[23:16];
-      10'b??????1???:
-        \u_systeme.1798  = b[31:24];
-      10'b?????1????:
-        \u_systeme.1798  = b[39:32];
-      10'b????1?????:
-        \u_systeme.1798  = b[47:40];
-      10'b???1??????:
-        \u_systeme.1798  = b[55:48];
-      10'b??1???????:
-        \u_systeme.1798  = b[63:56];
-      10'b?1????????:
-        \u_systeme.1798  = b[71:64];
-      10'b1?????????:
-        \u_systeme.1798  = b[79:72];
-      default:
-        \u_systeme.1798  = a;
-    endcase
-  endfunction
-  assign _0882_ = \u_systeme.1798 (\u_systeme.it_en , { \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_i2c.wdata_i [7:0], \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en , \u_systeme.it_en  }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [7:0] \u_systeme.1799 ;
-    input [7:0] a;
-    input [79:0] b;
-    input [9:0] s;
-    casez (s) // synopsys parallel_case
-      10'b?????????1:
-        \u_systeme.1799  = b[7:0];
-      10'b????????1?:
-        \u_systeme.1799  = b[15:8];
-      10'b???????1??:
-        \u_systeme.1799  = b[23:16];
-      10'b??????1???:
-        \u_systeme.1799  = b[31:24];
-      10'b?????1????:
-        \u_systeme.1799  = b[39:32];
-      10'b????1?????:
-        \u_systeme.1799  = b[47:40];
-      10'b???1??????:
-        \u_systeme.1799  = b[55:48];
-      10'b??1???????:
-        \u_systeme.1799  = b[63:56];
-      10'b?1????????:
-        \u_systeme.1799  = b[71:64];
-      10'b1?????????:
-        \u_systeme.1799  = b[79:72];
-      default:
-        \u_systeme.1799  = a;
-    endcase
-  endfunction
-  assign _0883_ = \u_systeme.1799 (_0851_, { _0851_, _0851_, _0870_, _0851_, _0851_, _0851_, _0851_, _0851_, _0851_, _0851_ }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [0:0] \u_systeme.1800 ;
-    input [0:0] a;
-    input [9:0] b;
-    input [9:0] s;
-    casez (s) // synopsys parallel_case
-      10'b?????????1:
-        \u_systeme.1800  = b[0:0];
-      10'b????????1?:
-        \u_systeme.1800  = b[1:1];
-      10'b???????1??:
-        \u_systeme.1800  = b[2:2];
-      10'b??????1???:
-        \u_systeme.1800  = b[3:3];
-      10'b?????1????:
-        \u_systeme.1800  = b[4:4];
-      10'b????1?????:
-        \u_systeme.1800  = b[5:5];
-      10'b???1??????:
-        \u_systeme.1800  = b[6:6];
-      10'b??1???????:
-        \u_systeme.1800  = b[7:7];
-      10'b?1????????:
-        \u_systeme.1800  = b[8:8];
-      10'b1?????????:
-        \u_systeme.1800  = b[9:9];
-      default:
-        \u_systeme.1800  = a;
-    endcase
-  endfunction
-  assign _0884_ = \u_systeme.1800 (\u_systeme.fonction , { \u_systeme.fonction , \u_i2c.wdata_i [0], \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction  }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  function [31:0] \u_systeme.1801 ;
+  assign _0879_ = \u_systeme.1793 (\u_systeme.fonction , { \u_systeme.fonction , \u_i2c.wdata_i [0], \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction , \u_systeme.fonction  }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  function [31:0] \u_systeme.1794 ;
     input [31:0] a;
     input [319:0] b;
     input [9:0] s;
     casez (s) // synopsys parallel_case
       10'b?????????1:
-        \u_systeme.1801  = b[31:0];
+        \u_systeme.1794  = b[31:0];
       10'b????????1?:
-        \u_systeme.1801  = b[63:32];
+        \u_systeme.1794  = b[63:32];
       10'b???????1??:
-        \u_systeme.1801  = b[95:64];
+        \u_systeme.1794  = b[95:64];
       10'b??????1???:
-        \u_systeme.1801  = b[127:96];
+        \u_systeme.1794  = b[127:96];
       10'b?????1????:
-        \u_systeme.1801  = b[159:128];
+        \u_systeme.1794  = b[159:128];
       10'b????1?????:
-        \u_systeme.1801  = b[191:160];
+        \u_systeme.1794  = b[191:160];
       10'b???1??????:
-        \u_systeme.1801  = b[223:192];
+        \u_systeme.1794  = b[223:192];
       10'b??1???????:
-        \u_systeme.1801  = b[255:224];
+        \u_systeme.1794  = b[255:224];
       10'b?1????????:
-        \u_systeme.1801  = b[287:256];
+        \u_systeme.1794  = b[287:256];
       10'b1?????????:
-        \u_systeme.1801  = b[319:288];
+        \u_systeme.1794  = b[319:288];
       default:
-        \u_systeme.1801  = a;
+        \u_systeme.1794  = a;
     endcase
   endfunction
-  assign _0885_ = \u_systeme.1801 (\u_systeme.scratch , { \u_i2c.wdata_i , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch  }, { _0873_, _0872_, _0871_, _0865_, _0864_, _0863_, _0862_, _0855_, _0854_, _0853_ });
-  assign _0886_ = _0852_ ? _0874_ : _0843_;
-  assign _0887_ = _0852_ ? _0875_ : _0844_;
-  assign _0888_ = _0852_ ? _0876_ : _0848_;
-  assign _0889_ = _0852_ ? _0877_ : \u_systeme.ng ;
-  assign _0890_ = _0852_ ? _0878_ : \u_systeme.masque ;
-  assign _0891_ = _0852_ ? _0879_ : 1'h0;
-  assign _0892_ = _0852_ ? _0880_ : \u_systeme.dir ;
-  assign _0893_ = _0852_ ? _0881_ : \u_systeme.sortie ;
-  assign _0894_ = _0852_ ? _0882_ : \u_systeme.it_en ;
-  assign _0895_ = _0852_ ? _0883_ : _0851_;
-  assign _0896_ = _0852_ ? _0884_ : \u_systeme.fonction ;
-  assign _0897_ = _0852_ ? _0885_ : \u_systeme.scratch ;
-  assign _0898_ = \u_i2c.bits.reset_i  ? 2'h0 : _0837_;
-  assign _0899_ = \u_i2c.bits.reset_i  ? 12'h000 : _0838_;
-  assign _0900_ = \u_i2c.bits.reset_i  ? 1'h0 : _0886_;
-  assign _0901_ = \u_i2c.bits.reset_i  ? 1'h0 : _0887_;
-  assign _0902_ = \u_i2c.bits.reset_i  ? 6'h00 : _0888_;
-  assign _0903_ = \u_i2c.bits.reset_i  ? 1'h0 : _0839_;
-  assign _0904_ = \u_i2c.bits.reset_i  ? 5'h00 : _0889_;
-  assign _0905_ = \u_i2c.bits.reset_i  ? 32'd0 : _0890_;
-  assign _0906_ = \u_i2c.bits.reset_i  ? 1'h0 : _0891_;
-  assign _0907_ = \u_i2c.bits.reset_i  ? 8'h00 : _0892_;
-  assign _0908_ = \u_i2c.bits.reset_i  ? 8'h00 : _0893_;
-  assign _0909_ = \u_i2c.bits.reset_i  ? 8'h00 : _0894_;
-  assign _0910_ = \u_i2c.bits.reset_i  ? 8'h00 : _0895_;
-  assign _0911_ = \u_i2c.bits.reset_i  ? 1'h1 : _0896_;
-  assign _0912_ = \u_i2c.bits.reset_i  ? 32'd0 : _0897_;
+  assign _0880_ = \u_systeme.1794 (\u_systeme.scratch , { \u_i2c.wdata_i , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch , \u_systeme.scratch  }, { _0868_, _0867_, _0866_, _0860_, _0859_, _0858_, _0857_, _0850_, _0849_, _0848_ });
+  assign _0881_ = _0847_ ? _0869_ : _0838_;
+  assign _0882_ = _0847_ ? _0870_ : _0839_;
+  assign _0883_ = _0847_ ? _0871_ : _0843_;
+  assign _0884_ = _0847_ ? _0872_ : \u_systeme.ng ;
+  assign _0885_ = _0847_ ? _0873_ : \u_systeme.masque ;
+  assign _0886_ = _0847_ ? _0874_ : 1'h0;
+  assign _0887_ = _0847_ ? _0875_ : \u_systeme.dir ;
+  assign _0888_ = _0847_ ? _0876_ : \u_systeme.sortie ;
+  assign _0889_ = _0847_ ? _0877_ : \u_systeme.it_en ;
+  assign _0890_ = _0847_ ? _0878_ : _0846_;
+  assign _0891_ = _0847_ ? _0879_ : \u_systeme.fonction ;
+  assign _0892_ = _0847_ ? _0880_ : \u_systeme.scratch ;
+  assign _0893_ = \u_i2c.bits.reset_i  ? 2'h0 : _0832_;
+  assign _0894_ = \u_i2c.bits.reset_i  ? 12'h000 : _0833_;
+  assign _0895_ = \u_i2c.bits.reset_i  ? 1'h0 : _0881_;
+  assign _0896_ = \u_i2c.bits.reset_i  ? 1'h0 : _0882_;
+  assign _0897_ = \u_i2c.bits.reset_i  ? 6'h00 : _0883_;
+  assign _0898_ = \u_i2c.bits.reset_i  ? 1'h0 : _0834_;
+  assign _0899_ = \u_i2c.bits.reset_i  ? 5'h00 : _0884_;
+  assign _0900_ = \u_i2c.bits.reset_i  ? 32'd0 : _0885_;
+  assign _0901_ = \u_i2c.bits.reset_i  ? 1'h0 : _0886_;
+  assign _0902_ = \u_i2c.bits.reset_i  ? 8'h00 : _0887_;
+  assign _0903_ = \u_i2c.bits.reset_i  ? 8'h00 : _0888_;
+  assign _0904_ = \u_i2c.bits.reset_i  ? 8'h00 : _0889_;
+  assign _0905_ = \u_i2c.bits.reset_i  ? 8'h00 : _0890_;
+  assign _0906_ = \u_i2c.bits.reset_i  ? 1'h1 : _0891_;
+  assign _0907_ = \u_i2c.bits.reset_i  ? 32'd0 : _0892_;
   always @(posedge CLK_i)
-    \u_systeme.demar  <= _0898_;
+    \u_systeme.demar  <= _0893_;
   always @(posedge CLK_i)
-    \u_systeme.cpt  <= _0899_;
+    \u_systeme.cpt  <= _0894_;
   always @(posedge CLK_i)
-    \u_systeme.mr_a  <= _0900_;
+    \u_systeme.mr_a  <= _0895_;
   always @(posedge CLK_i)
-    \u_systeme.mr_b  <= _0901_;
+    \u_systeme.mr_b  <= _0896_;
   always @(posedge CLK_i)
-    \u_systeme.mr_cpt  <= _0902_;
+    \u_systeme.mr_cpt  <= _0897_;
   always @(posedge CLK_i)
-    \u_matrice.boot_sel_i  <= _0903_;
+    \u_matrice.boot_sel_i  <= _0898_;
   always @(posedge CLK_i)
-    \u_systeme.ng  <= _0904_;
+    \u_systeme.ng  <= _0899_;
   always @(posedge CLK_i)
-    \u_systeme.masque  <= _0905_;
+    \u_systeme.masque  <= _0900_;
   always @(posedge CLK_i)
-    \u_tahx_1.u_instruction.icache_invalidate_i  <= _0906_;
+    \u_tahx_1.u_instruction.icache_invalidate_i  <= _0901_;
   always @(posedge CLK_i)
-    \u_systeme.dir  <= _0907_;
+    \u_systeme.dir  <= _0902_;
   always @(posedge CLK_i)
-    \u_systeme.sortie  <= _0908_;
+    \u_systeme.sortie  <= _0903_;
   always @(posedge CLK_i)
-    \u_systeme.it_en  <= _0909_;
+    \u_systeme.it_en  <= _0904_;
   always @(posedge CLK_i)
-    \u_systeme.it_etat  <= _0910_;
+    \u_systeme.it_etat  <= _0905_;
   always @(posedge CLK_i)
     \u_systeme.e1  <= GPIO_i;
   always @(posedge CLK_i)
@@ -8935,326 +9369,884 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   always @(posedge CLK_i)
     \u_systeme.e3  <= \u_systeme.e2 ;
   always @(posedge CLK_i)
-    \u_systeme.fonction  <= _0911_;
+    \u_systeme.fonction  <= _0906_;
   always @(posedge CLK_i)
-    \u_systeme.scratch  <= _0912_;
-  assign _0913_ = | \u_tahx_1.dq_take ;
-  assign \u_tahx_1.dq_take_1  = _0913_ ? 1'h1 : 1'h0;
+    \u_systeme.scratch  <= _0907_;
+  assign _0908_ = | \u_tahx_1.dq_take ;
+  assign \u_tahx_1.dq_take_1  = _0908_ ? 1'h1 : 1'h0;
   assign \u_tahx_1.u_core.decode_count_i  = \u_tahx_1.dq_slot [0] ? 4'h1 : 4'h0;
+  assign _1157_ = $signed(32'd26) >= $signed({ 27'h0000000, _1104_ });
+  assign _1158_ = _1157_ ? 1'h1 : 1'h0;
+  assign _1159_ = $signed(32'd27) >= $signed({ 27'h0000000, _1104_ });
+  assign _1160_ = _1159_ ? 1'h1 : 1'h0;
+  assign _1161_ = ! _1103_;
+  assign _1162_ = _1161_ ? 1'h1 : 1'h0;
+  assign _1163_ = _1103_ == 2'h1;
+  assign _1164_ = _1163_ ? 1'h1 : 1'h0;
+  assign _1165_ = $signed(32'd0) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1166_ = _1165_ ? 1'h1 : 1'h0;
+  assign _1167_ = $signed(32'd1) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1168_ = _1167_ ? 1'h1 : 1'h0;
+  assign _1169_ = $signed(32'd2) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1170_ = _1169_ ? 1'h1 : 1'h0;
+  assign _1171_ = $signed(32'd3) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1172_ = _1171_ ? 1'h1 : 1'h0;
+  assign _1173_ = $signed(32'd4) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1174_ = _1173_ ? 1'h1 : 1'h0;
+  assign _1175_ = $signed(32'd5) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1176_ = _1175_ ? 1'h1 : 1'h0;
+  assign _1177_ = $signed(32'd6) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1178_ = _1177_ ? 1'h1 : 1'h0;
+  assign _1179_ = $signed(32'd7) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1180_ = _1179_ ? 1'h1 : 1'h0;
+  assign _1181_ = $signed(32'd8) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1182_ = _1181_ ? 1'h1 : 1'h0;
+  assign _1183_ = $signed(32'd9) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1184_ = _1183_ ? 1'h1 : 1'h0;
+  assign _1185_ = $signed(32'd10) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1186_ = _1185_ ? 1'h1 : 1'h0;
+  assign _1187_ = $signed(32'd11) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1188_ = _1187_ ? 1'h1 : 1'h0;
+  assign _1189_ = $signed(32'd12) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1190_ = _1189_ ? 1'h1 : 1'h0;
+  assign _1191_ = $signed(32'd13) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1192_ = _1191_ ? 1'h1 : 1'h0;
+  assign _1193_ = $signed(32'd14) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1194_ = _1193_ ? 1'h1 : 1'h0;
+  assign _1195_ = $signed(32'd15) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1196_ = _1195_ ? 1'h1 : 1'h0;
+  assign _1197_ = $signed(32'd16) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1198_ = _1197_ ? 1'h1 : 1'h0;
+  assign _1199_ = $signed(32'd17) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1200_ = _1199_ ? 1'h1 : 1'h0;
+  assign _1201_ = $signed(32'd18) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1202_ = _1201_ ? 1'h1 : 1'h0;
+  assign _1203_ = $signed(32'd19) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1204_ = _1203_ ? 1'h1 : 1'h0;
+  assign _1205_ = $signed(32'd20) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1206_ = _1205_ ? 1'h1 : 1'h0;
+  assign _1207_ = $signed(32'd21) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1208_ = _1207_ ? 1'h1 : 1'h0;
+  assign _1209_ = $signed(32'd22) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1210_ = _1209_ ? 1'h1 : 1'h0;
+  assign _1211_ = $signed(32'd23) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1212_ = _1211_ ? 1'h1 : 1'h0;
+  assign _1213_ = $signed(32'd24) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1214_ = _1213_ ? 1'h1 : 1'h0;
+  assign _1215_ = $signed(32'd25) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1216_ = _1215_ ? 1'h1 : 1'h0;
+  assign _1217_ = $signed(32'd26) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1218_ = _1217_ ? 1'h1 : 1'h0;
+  assign _1219_ = $signed(32'd27) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1220_ = _1219_ ? 1'h1 : 1'h0;
+  assign _1221_ = $signed(32'd28) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1222_ = _1221_ ? 1'h1 : 1'h0;
+  assign _1223_ = $signed(32'd29) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1224_ = _1223_ ? 1'h1 : 1'h0;
+  assign _1225_ = $signed(32'd30) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1226_ = _1225_ ? 1'h1 : 1'h0;
+  assign _1227_ = $signed(32'd31) >= $signed({ 27'h0000000, \u_systeme.ng  });
+  assign _1228_ = _1227_ ? 1'h1 : 1'h0;
+  assign _1229_ = | \u_systeme.ng ;
+  assign _1230_ = _1229_ ? 1'h1 : 1'h0;
+  assign _1231_ = \u_tahx_1.u_attributs.req [3] & \u_tahx_1.u_attributs.m_loin [84];
+  assign _1232_ = \u_tahx_1.u_attributs.req [4] & \u_tahx_1.u_attributs.m_loin [85];
+  assign _1233_ = _1231_ | _1232_;
+  assign _1234_ = \u_tahx_1.u_attributs.req [5] & \u_tahx_1.u_attributs.m_loin [86];
+  assign _1235_ = _1233_ | _1234_;
+  assign _1236_ = \u_tahx_1.u_attributs.req [6] & \u_tahx_1.u_attributs.m_loin [87];
+  assign _1237_ = _1235_ | _1236_;
+  assign _1238_ = \u_tahx_1.u_attributs.req [7] & \u_tahx_1.u_attributs.m_loin [88];
+  assign _1239_ = _1237_ | _1238_;
+  assign _1240_ = \u_tahx_1.u_attributs.req [8] & \u_tahx_1.u_attributs.m_loin [89];
+  assign _1241_ = _1239_ | _1240_;
+  assign _1242_ = \u_tahx_1.u_attributs.req [9] & \u_tahx_1.u_attributs.m_loin [90];
+  assign _1243_ = _1241_ | _1242_;
+  assign _1244_ = \u_tahx_1.u_attributs.req [10] & \u_tahx_1.u_attributs.m_loin [91];
+  assign _1245_ = _1243_ | _1244_;
+  assign _1246_ = \u_tahx_1.u_attributs.req [11] & \u_tahx_1.u_attributs.m_loin [92];
+  assign _1247_ = _1245_ | _1246_;
+  assign _1248_ = \u_tahx_1.u_attributs.req [12] & \u_tahx_1.u_attributs.m_loin [93];
+  assign _1249_ = _1247_ | _1248_;
+  assign _1250_ = \u_tahx_1.u_attributs.req [13] & \u_tahx_1.u_attributs.m_loin [94];
+  assign _1251_ = _1249_ | _1250_;
+  assign _1252_ = \u_tahx_1.u_attributs.req [14] & \u_tahx_1.u_attributs.m_loin [95];
+  assign _1253_ = _1251_ | _1252_;
+  assign _1254_ = \u_tahx_1.u_attributs.req [15] & \u_tahx_1.u_attributs.m_loin [96];
+  assign _1255_ = _1253_ | _1254_;
+  assign _1256_ = \u_tahx_1.u_attributs.req [16] & \u_tahx_1.u_attributs.m_loin [97];
+  assign _1257_ = _1255_ | _1256_;
+  assign _1258_ = \u_tahx_1.u_attributs.req [17] & \u_tahx_1.u_attributs.m_loin [98];
+  assign _1259_ = _1257_ | _1258_;
+  assign _1260_ = \u_tahx_1.u_attributs.req [18] & \u_tahx_1.u_attributs.m_loin [99];
+  assign _1261_ = _1259_ | _1260_;
+  assign _1262_ = \u_tahx_1.u_attributs.req [19] & \u_tahx_1.u_attributs.m_loin [100];
+  assign _1263_ = _1261_ | _1262_;
+  assign _1264_ = \u_tahx_1.u_attributs.req [20] & \u_tahx_1.u_attributs.m_loin [101];
+  assign _1265_ = _1263_ | _1264_;
+  assign _1266_ = \u_tahx_1.u_attributs.req [21] & \u_tahx_1.u_attributs.m_loin [102];
+  assign _1267_ = _1265_ | _1266_;
+  assign _1268_ = \u_tahx_1.u_attributs.req [22] & \u_tahx_1.u_attributs.m_loin [103];
+  assign _1269_ = _1267_ | _1268_;
+  assign _1270_ = \u_tahx_1.u_attributs.req [23] & \u_tahx_1.u_attributs.m_loin [104];
+  assign _1271_ = _1269_ | _1270_;
+  assign _1272_ = \u_tahx_1.u_attributs.req [24] & \u_tahx_1.u_attributs.m_loin [105];
+  assign _1273_ = _1271_ | _1272_;
+  assign _1274_ = \u_tahx_1.u_attributs.req [25] & \u_tahx_1.u_attributs.m_loin [106];
+  assign _1275_ = _1273_ | _1274_;
+  assign _1276_ = \u_tahx_1.u_attributs.req [26] & \u_tahx_1.u_attributs.m_loin [107];
+  assign _1277_ = _1275_ | _1276_;
+  assign _1278_ = \u_tahx_1.u_attributs.req [27] & \u_tahx_1.u_attributs.m_loin [108];
+  assign _1279_ = _1277_ | _1278_;
+  assign _1280_ = \u_tahx_1.u_attributs.req [28] & \u_tahx_1.u_attributs.m_loin [109];
+  assign _1281_ = _1279_ | _1280_;
+  assign _1282_ = \u_tahx_1.u_attributs.req [29] & \u_tahx_1.u_attributs.m_loin [110];
+  assign _1283_ = _1281_ | _1282_;
+  assign _1284_ = \u_tahx_1.u_attributs.req [30] & \u_tahx_1.u_attributs.m_loin [111];
+  assign _1285_ = _1283_ | _1284_;
+  assign _1286_ = \u_tahx_1.u_attributs.m_flash [0] & \u_tahx_1.u_attributs.req [1];
+  assign _1287_ = \u_tahx_1.u_attributs.m_abs [0] | _1286_;
+  assign _1288_ = _1287_ | _1285_;
+  assign _1289_ = \u_tahx_1.u_attributs.req [3] & \u_tahx_1.u_attributs.m_loin [56];
+  assign _1290_ = \u_tahx_1.u_attributs.req [4] & \u_tahx_1.u_attributs.m_loin [57];
+  assign _1291_ = _1289_ | _1290_;
+  assign _1292_ = \u_tahx_1.u_attributs.req [5] & \u_tahx_1.u_attributs.m_loin [58];
+  assign _1293_ = _1291_ | _1292_;
+  assign _1294_ = \u_tahx_1.u_attributs.req [6] & \u_tahx_1.u_attributs.m_loin [59];
+  assign _1295_ = _1293_ | _1294_;
+  assign _1296_ = \u_tahx_1.u_attributs.req [7] & \u_tahx_1.u_attributs.m_loin [60];
+  assign _1297_ = _1295_ | _1296_;
+  assign _1298_ = \u_tahx_1.u_attributs.req [8] & \u_tahx_1.u_attributs.m_loin [61];
+  assign _1299_ = _1297_ | _1298_;
+  assign _1300_ = \u_tahx_1.u_attributs.req [9] & \u_tahx_1.u_attributs.m_loin [62];
+  assign _1301_ = _1299_ | _1300_;
+  assign _1302_ = \u_tahx_1.u_attributs.req [10] & \u_tahx_1.u_attributs.m_loin [63];
+  assign _1303_ = _1301_ | _1302_;
+  assign _1304_ = \u_tahx_1.u_attributs.req [11] & \u_tahx_1.u_attributs.m_loin [64];
+  assign _1305_ = _1303_ | _1304_;
+  assign _1306_ = \u_tahx_1.u_attributs.req [12] & \u_tahx_1.u_attributs.m_loin [65];
+  assign _1307_ = _1305_ | _1306_;
+  assign _1308_ = \u_tahx_1.u_attributs.req [13] & \u_tahx_1.u_attributs.m_loin [66];
+  assign _1309_ = _1307_ | _1308_;
+  assign _1310_ = \u_tahx_1.u_attributs.req [14] & \u_tahx_1.u_attributs.m_loin [67];
+  assign _1311_ = _1309_ | _1310_;
+  assign _1312_ = \u_tahx_1.u_attributs.req [15] & \u_tahx_1.u_attributs.m_loin [68];
+  assign _1313_ = _1311_ | _1312_;
+  assign _1314_ = \u_tahx_1.u_attributs.req [16] & \u_tahx_1.u_attributs.m_loin [69];
+  assign _1315_ = _1313_ | _1314_;
+  assign _1316_ = \u_tahx_1.u_attributs.req [17] & \u_tahx_1.u_attributs.m_loin [70];
+  assign _1317_ = _1315_ | _1316_;
+  assign _1318_ = \u_tahx_1.u_attributs.req [18] & \u_tahx_1.u_attributs.m_loin [71];
+  assign _1319_ = _1317_ | _1318_;
+  assign _1320_ = \u_tahx_1.u_attributs.req [19] & \u_tahx_1.u_attributs.m_loin [72];
+  assign _1321_ = _1319_ | _1320_;
+  assign _1322_ = \u_tahx_1.u_attributs.req [20] & \u_tahx_1.u_attributs.m_loin [73];
+  assign _1323_ = _1321_ | _1322_;
+  assign _1324_ = \u_tahx_1.u_attributs.req [21] & \u_tahx_1.u_attributs.m_loin [74];
+  assign _1325_ = _1323_ | _1324_;
+  assign _1326_ = \u_tahx_1.u_attributs.req [22] & \u_tahx_1.u_attributs.m_loin [75];
+  assign _1327_ = _1325_ | _1326_;
+  assign _1328_ = \u_tahx_1.u_attributs.req [23] & \u_tahx_1.u_attributs.m_loin [76];
+  assign _1329_ = _1327_ | _1328_;
+  assign _1330_ = \u_tahx_1.u_attributs.req [24] & \u_tahx_1.u_attributs.m_loin [77];
+  assign _1331_ = _1329_ | _1330_;
+  assign _1332_ = \u_tahx_1.u_attributs.req [25] & \u_tahx_1.u_attributs.m_loin [78];
+  assign _1333_ = _1331_ | _1332_;
+  assign _1334_ = \u_tahx_1.u_attributs.req [26] & \u_tahx_1.u_attributs.m_loin [79];
+  assign _1335_ = _1333_ | _1334_;
+  assign _1336_ = \u_tahx_1.u_attributs.req [27] & \u_tahx_1.u_attributs.m_loin [80];
+  assign _1337_ = _1335_ | _1336_;
+  assign _1338_ = \u_tahx_1.u_attributs.req [28] & \u_tahx_1.u_attributs.m_loin [81];
+  assign _1339_ = _1337_ | _1338_;
+  assign _1340_ = \u_tahx_1.u_attributs.req [29] & \u_tahx_1.u_attributs.m_loin [82];
+  assign _1341_ = _1339_ | _1340_;
+  assign _1342_ = \u_tahx_1.u_attributs.req [30] & \u_tahx_1.u_attributs.m_loin [83];
+  assign _1343_ = _1341_ | _1342_;
+  assign _1344_ = \u_tahx_1.u_attributs.m_flash [1] & \u_tahx_1.u_attributs.req [1];
+  assign _1345_ = \u_tahx_1.u_attributs.m_abs [1] | _1344_;
+  assign _1346_ = _1345_ | _1343_;
+  assign _1347_ = \u_tahx_1.u_attributs.req [3] & \u_tahx_1.u_attributs.m_loin [28];
+  assign _1348_ = \u_tahx_1.u_attributs.req [4] & \u_tahx_1.u_attributs.m_loin [29];
+  assign _1349_ = _1347_ | _1348_;
+  assign _1350_ = \u_tahx_1.u_attributs.req [5] & \u_tahx_1.u_attributs.m_loin [30];
+  assign _1351_ = _1349_ | _1350_;
+  assign _1352_ = \u_tahx_1.u_attributs.req [6] & \u_tahx_1.u_attributs.m_loin [31];
+  assign _1353_ = _1351_ | _1352_;
+  assign _1354_ = \u_tahx_1.u_attributs.req [7] & \u_tahx_1.u_attributs.m_loin [32];
+  assign _1355_ = _1353_ | _1354_;
+  assign _1356_ = \u_tahx_1.u_attributs.req [8] & \u_tahx_1.u_attributs.m_loin [33];
+  assign _1357_ = _1355_ | _1356_;
+  assign _1358_ = \u_tahx_1.u_attributs.req [9] & \u_tahx_1.u_attributs.m_loin [34];
+  assign _1359_ = _1357_ | _1358_;
+  assign _1360_ = \u_tahx_1.u_attributs.req [10] & \u_tahx_1.u_attributs.m_loin [35];
+  assign _1361_ = _1359_ | _1360_;
+  assign _1362_ = \u_tahx_1.u_attributs.req [11] & \u_tahx_1.u_attributs.m_loin [36];
+  assign _1363_ = _1361_ | _1362_;
+  assign _1364_ = \u_tahx_1.u_attributs.req [12] & \u_tahx_1.u_attributs.m_loin [37];
+  assign _1365_ = _1363_ | _1364_;
+  assign _1366_ = \u_tahx_1.u_attributs.req [13] & \u_tahx_1.u_attributs.m_loin [38];
+  assign _1367_ = _1365_ | _1366_;
+  assign _1368_ = \u_tahx_1.u_attributs.req [14] & \u_tahx_1.u_attributs.m_loin [39];
+  assign _1369_ = _1367_ | _1368_;
+  assign _1370_ = \u_tahx_1.u_attributs.req [15] & \u_tahx_1.u_attributs.m_loin [40];
+  assign _1371_ = _1369_ | _1370_;
+  assign _1372_ = \u_tahx_1.u_attributs.req [16] & \u_tahx_1.u_attributs.m_loin [41];
+  assign _1373_ = _1371_ | _1372_;
+  assign _1374_ = \u_tahx_1.u_attributs.req [17] & \u_tahx_1.u_attributs.m_loin [42];
+  assign _1375_ = _1373_ | _1374_;
+  assign _1376_ = \u_tahx_1.u_attributs.req [18] & \u_tahx_1.u_attributs.m_loin [43];
+  assign _1377_ = _1375_ | _1376_;
+  assign _1378_ = \u_tahx_1.u_attributs.req [19] & \u_tahx_1.u_attributs.m_loin [44];
+  assign _1379_ = _1377_ | _1378_;
+  assign _1380_ = \u_tahx_1.u_attributs.req [20] & \u_tahx_1.u_attributs.m_loin [45];
+  assign _1381_ = _1379_ | _1380_;
+  assign _1382_ = \u_tahx_1.u_attributs.req [21] & \u_tahx_1.u_attributs.m_loin [46];
+  assign _1383_ = _1381_ | _1382_;
+  assign _1384_ = \u_tahx_1.u_attributs.req [22] & \u_tahx_1.u_attributs.m_loin [47];
+  assign _1385_ = _1383_ | _1384_;
+  assign _1386_ = \u_tahx_1.u_attributs.req [23] & \u_tahx_1.u_attributs.m_loin [48];
+  assign _1387_ = _1385_ | _1386_;
+  assign _1388_ = \u_tahx_1.u_attributs.req [24] & \u_tahx_1.u_attributs.m_loin [49];
+  assign _1389_ = _1387_ | _1388_;
+  assign _1390_ = \u_tahx_1.u_attributs.req [25] & \u_tahx_1.u_attributs.m_loin [50];
+  assign _1391_ = _1389_ | _1390_;
+  assign _1392_ = \u_tahx_1.u_attributs.req [26] & \u_tahx_1.u_attributs.m_loin [51];
+  assign _1393_ = _1391_ | _1392_;
+  assign _1394_ = \u_tahx_1.u_attributs.req [27] & \u_tahx_1.u_attributs.m_loin [52];
+  assign _1395_ = _1393_ | _1394_;
+  assign _1396_ = \u_tahx_1.u_attributs.req [28] & \u_tahx_1.u_attributs.m_loin [53];
+  assign _1397_ = _1395_ | _1396_;
+  assign _1398_ = \u_tahx_1.u_attributs.req [29] & \u_tahx_1.u_attributs.m_loin [54];
+  assign _1399_ = _1397_ | _1398_;
+  assign _1400_ = \u_tahx_1.u_attributs.req [30] & \u_tahx_1.u_attributs.m_loin [55];
+  assign _1401_ = _1399_ | _1400_;
+  assign _1402_ = \u_tahx_1.u_attributs.m_flash [2] & \u_tahx_1.u_attributs.req [1];
+  assign _1403_ = \u_tahx_1.u_attributs.m_abs [2] | _1402_;
+  assign _1404_ = _1403_ | _1401_;
+  assign _1405_ = \u_tahx_1.u_attributs.req [3] & \u_tahx_1.u_attributs.m_loin [0];
+  assign _1406_ = \u_tahx_1.u_attributs.req [4] & \u_tahx_1.u_attributs.m_loin [1];
+  assign _1407_ = _1405_ | _1406_;
+  assign _1408_ = \u_tahx_1.u_attributs.req [5] & \u_tahx_1.u_attributs.m_loin [2];
+  assign _1409_ = _1407_ | _1408_;
+  assign _1410_ = \u_tahx_1.u_attributs.req [6] & \u_tahx_1.u_attributs.m_loin [3];
+  assign _1411_ = _1409_ | _1410_;
+  assign _1412_ = \u_tahx_1.u_attributs.req [7] & \u_tahx_1.u_attributs.m_loin [4];
+  assign _1413_ = _1411_ | _1412_;
+  assign _1414_ = \u_tahx_1.u_attributs.req [8] & \u_tahx_1.u_attributs.m_loin [5];
+  assign _1415_ = _1413_ | _1414_;
+  assign _1416_ = \u_tahx_1.u_attributs.req [9] & \u_tahx_1.u_attributs.m_loin [6];
+  assign _1417_ = _1415_ | _1416_;
+  assign _1418_ = \u_tahx_1.u_attributs.req [10] & \u_tahx_1.u_attributs.m_loin [7];
+  assign _1419_ = _1417_ | _1418_;
+  assign _1420_ = \u_tahx_1.u_attributs.req [11] & \u_tahx_1.u_attributs.m_loin [8];
+  assign _1421_ = _1419_ | _1420_;
+  assign _1422_ = \u_tahx_1.u_attributs.req [12] & \u_tahx_1.u_attributs.m_loin [9];
+  assign _1423_ = _1421_ | _1422_;
+  assign _1424_ = \u_tahx_1.u_attributs.req [13] & \u_tahx_1.u_attributs.m_loin [10];
+  assign _1425_ = _1423_ | _1424_;
+  assign _1426_ = \u_tahx_1.u_attributs.req [14] & \u_tahx_1.u_attributs.m_loin [11];
+  assign _1427_ = _1425_ | _1426_;
+  assign _1428_ = \u_tahx_1.u_attributs.req [15] & \u_tahx_1.u_attributs.m_loin [12];
+  assign _1429_ = _1427_ | _1428_;
+  assign _1430_ = \u_tahx_1.u_attributs.req [16] & \u_tahx_1.u_attributs.m_loin [13];
+  assign _1431_ = _1429_ | _1430_;
+  assign _1432_ = \u_tahx_1.u_attributs.req [17] & \u_tahx_1.u_attributs.m_loin [14];
+  assign _1433_ = _1431_ | _1432_;
+  assign _1434_ = \u_tahx_1.u_attributs.req [18] & \u_tahx_1.u_attributs.m_loin [15];
+  assign _1435_ = _1433_ | _1434_;
+  assign _1436_ = \u_tahx_1.u_attributs.req [19] & \u_tahx_1.u_attributs.m_loin [16];
+  assign _1437_ = _1435_ | _1436_;
+  assign _1438_ = \u_tahx_1.u_attributs.req [20] & \u_tahx_1.u_attributs.m_loin [17];
+  assign _1439_ = _1437_ | _1438_;
+  assign _1440_ = \u_tahx_1.u_attributs.req [21] & \u_tahx_1.u_attributs.m_loin [18];
+  assign _1441_ = _1439_ | _1440_;
+  assign _1442_ = \u_tahx_1.u_attributs.req [22] & \u_tahx_1.u_attributs.m_loin [19];
+  assign _1443_ = _1441_ | _1442_;
+  assign _1444_ = \u_tahx_1.u_attributs.req [23] & \u_tahx_1.u_attributs.m_loin [20];
+  assign _1445_ = _1443_ | _1444_;
+  assign _1446_ = \u_tahx_1.u_attributs.req [24] & \u_tahx_1.u_attributs.m_loin [21];
+  assign _1447_ = _1445_ | _1446_;
+  assign _1448_ = \u_tahx_1.u_attributs.req [25] & \u_tahx_1.u_attributs.m_loin [22];
+  assign _1449_ = _1447_ | _1448_;
+  assign _1450_ = \u_tahx_1.u_attributs.req [26] & \u_tahx_1.u_attributs.m_loin [23];
+  assign _1451_ = _1449_ | _1450_;
+  assign _1452_ = \u_tahx_1.u_attributs.req [27] & \u_tahx_1.u_attributs.m_loin [24];
+  assign _1453_ = _1451_ | _1452_;
+  assign _1454_ = \u_tahx_1.u_attributs.req [28] & \u_tahx_1.u_attributs.m_loin [25];
+  assign _1455_ = _1453_ | _1454_;
+  assign _1456_ = \u_tahx_1.u_attributs.req [29] & \u_tahx_1.u_attributs.m_loin [26];
+  assign _1457_ = _1455_ | _1456_;
+  assign _1458_ = \u_tahx_1.u_attributs.req [30] & \u_tahx_1.u_attributs.m_loin [27];
+  assign _1459_ = _1457_ | _1458_;
+  assign _1460_ = \u_tahx_1.u_attributs.m_flash [3] & \u_tahx_1.u_attributs.req [1];
+  assign _1461_ = \u_tahx_1.u_attributs.m_abs [3] | _1460_;
+  assign _1462_ = _1461_ | _1459_;
+  assign _1463_ = \u_tahx_1.u_attributs.req [3] & \u_tahx_1.u_attributs.m_garde [0];
+  assign _1464_ = \u_tahx_1.u_attributs.req [4] & \u_tahx_1.u_attributs.m_garde [1];
+  assign _1465_ = _1463_ | _1464_;
+  assign _1466_ = \u_tahx_1.u_attributs.req [5] & \u_tahx_1.u_attributs.m_garde [2];
+  assign _1467_ = _1465_ | _1466_;
+  assign _1468_ = \u_tahx_1.u_attributs.req [6] & \u_tahx_1.u_attributs.m_garde [3];
+  assign _1469_ = _1467_ | _1468_;
+  assign _1470_ = \u_tahx_1.u_attributs.req [7] & \u_tahx_1.u_attributs.m_garde [4];
+  assign _1471_ = _1469_ | _1470_;
+  assign _1472_ = \u_tahx_1.u_attributs.req [8] & \u_tahx_1.u_attributs.m_garde [5];
+  assign _1473_ = _1471_ | _1472_;
+  assign _1474_ = \u_tahx_1.u_attributs.req [9] & \u_tahx_1.u_attributs.m_garde [6];
+  assign _1475_ = _1473_ | _1474_;
+  assign _1476_ = \u_tahx_1.u_attributs.req [10] & \u_tahx_1.u_attributs.m_garde [7];
+  assign _1477_ = _1475_ | _1476_;
+  assign _1478_ = \u_tahx_1.u_attributs.req [11] & \u_tahx_1.u_attributs.m_garde [8];
+  assign _1479_ = _1477_ | _1478_;
+  assign _1480_ = \u_tahx_1.u_attributs.req [12] & \u_tahx_1.u_attributs.m_garde [9];
+  assign _1481_ = _1479_ | _1480_;
+  assign _1482_ = \u_tahx_1.u_attributs.req [13] & \u_tahx_1.u_attributs.m_garde [10];
+  assign _1483_ = _1481_ | _1482_;
+  assign _1484_ = \u_tahx_1.u_attributs.req [14] & \u_tahx_1.u_attributs.m_garde [11];
+  assign _1485_ = _1483_ | _1484_;
+  assign _1486_ = \u_tahx_1.u_attributs.req [15] & \u_tahx_1.u_attributs.m_garde [12];
+  assign _1487_ = _1485_ | _1486_;
+  assign _1488_ = \u_tahx_1.u_attributs.req [16] & \u_tahx_1.u_attributs.m_garde [13];
+  assign _1489_ = _1487_ | _1488_;
+  assign _1490_ = \u_tahx_1.u_attributs.req [17] & \u_tahx_1.u_attributs.m_garde [14];
+  assign _1491_ = _1489_ | _1490_;
+  assign _1492_ = \u_tahx_1.u_attributs.req [18] & \u_tahx_1.u_attributs.m_garde [15];
+  assign _1493_ = _1491_ | _1492_;
+  assign _1494_ = \u_tahx_1.u_attributs.req [19] & \u_tahx_1.u_attributs.m_garde [16];
+  assign _1495_ = _1493_ | _1494_;
+  assign _1496_ = \u_tahx_1.u_attributs.req [20] & \u_tahx_1.u_attributs.m_garde [17];
+  assign _1497_ = _1495_ | _1496_;
+  assign _1498_ = \u_tahx_1.u_attributs.req [21] & \u_tahx_1.u_attributs.m_garde [18];
+  assign _1499_ = _1497_ | _1498_;
+  assign _1500_ = \u_tahx_1.u_attributs.req [22] & \u_tahx_1.u_attributs.m_garde [19];
+  assign _1501_ = _1499_ | _1500_;
+  assign _1502_ = \u_tahx_1.u_attributs.req [23] & \u_tahx_1.u_attributs.m_garde [20];
+  assign _1503_ = _1501_ | _1502_;
+  assign _1504_ = \u_tahx_1.u_attributs.req [24] & \u_tahx_1.u_attributs.m_garde [21];
+  assign _1505_ = _1503_ | _1504_;
+  assign _1506_ = \u_tahx_1.u_attributs.req [25] & \u_tahx_1.u_attributs.m_garde [22];
+  assign _1507_ = _1505_ | _1506_;
+  assign _1508_ = \u_tahx_1.u_attributs.req [26] & \u_tahx_1.u_attributs.m_garde [23];
+  assign _1509_ = _1507_ | _1508_;
+  assign _1510_ = \u_tahx_1.u_attributs.req [27] & \u_tahx_1.u_attributs.m_garde [24];
+  assign _1511_ = _1509_ | _1510_;
+  assign _1512_ = \u_tahx_1.u_attributs.req [28] & \u_tahx_1.u_attributs.m_garde [25];
+  assign _1513_ = _1511_ | _1512_;
+  assign _1514_ = \u_tahx_1.u_attributs.req [29] & \u_tahx_1.u_attributs.m_garde [26];
+  assign _1515_ = _1513_ | _1514_;
+  assign _1516_ = \u_tahx_1.u_attributs.req [30] & \u_tahx_1.u_attributs.m_garde [27];
+  assign _1517_ = _1515_ | _1516_;
+  assign _1518_ = \u_tahx_1.u_attributs.req [31] & \u_tahx_1.u_attributs.m_garde [28];
+  assign _1519_ = _1517_ | _1518_;
+  assign _1520_ = \u_tahx_1.u_attributs.req [32] & \u_tahx_1.u_attributs.m_garde [29];
+  assign _1521_ = _1519_ | _1520_;
+  assign _1522_ = \u_tahx_1.u_attributs.req [33] & \u_tahx_1.u_attributs.m_garde [30];
+  assign _1523_ = _1521_ | _1522_;
+  assign _1524_ = \u_tahx_1.u_attributs.req [34] & \u_tahx_1.u_attributs.m_garde [31];
+  assign _1525_ = _1523_ | _1524_;
+  assign _1526_ = ~ \u_tahx_1.u_attributs.dbg ;
+  assign _1527_ = \u_tahx_1.u_attributs.m_garde_on  & _1526_;
+  assign _1528_ = ~ _1525_;
+  assign _1529_ = _1527_ & _1528_;
+  assign _1530_ = ! \u_tahx_1.u_attributs.req [66:35];
+  assign _1531_ = \u_tahx_1.u_attributs.req [34:23] == 12'hf00;
+  assign _1532_ = | \u_tahx_1.u_attributs.req [34:33];
+  assign _1533_ = _1288_ | _1529_;
+  assign _1534_ = ! \u_tahx_1.u_attributs.req [32:31];
+  assign _1535_ = _1346_ | _1529_;
+  assign _1536_ = \u_tahx_1.u_attributs.req [32:31] == 2'h1;
+  assign _1537_ = _1404_ | _1529_;
+  assign _1538_ = \u_tahx_1.u_attributs.req [32:31] == 2'h2;
+  assign _1539_ = _1462_ | _1529_;
+  function [0:0] \u_tahx_1.u_attributs.10892 ;
+    input [0:0] a;
+    input [2:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_tahx_1.u_attributs.10892  = b[0:0];
+      3'b?1?:
+        \u_tahx_1.u_attributs.10892  = b[1:1];
+      3'b1??:
+        \u_tahx_1.u_attributs.10892  = b[2:2];
+      default:
+        \u_tahx_1.u_attributs.10892  = a;
+    endcase
+  endfunction
+  assign _1540_ = \u_tahx_1.u_attributs.10892 (_1539_, { _1537_, _1535_, _1533_ }, { _1538_, _1536_, _1534_ });
+  assign _1541_ = _1532_ ? 1'h1 : _1540_;
+  assign _1542_ = _1531_ ? 1'h1 : 1'h0;
+  assign _1543_ = _1531_ ? 1'h0 : _1541_;
+  assign _1544_ = 1'h1 ? _1542_ : 1'h0;
+  assign _1545_ = 1'h1 ? _1543_ : 1'h0;
+  assign \u_tahx_1.u_attributs.vers_r  = _1530_ ? _1544_ : 1'h0;
+  assign \u_tahx_1.u_attributs.hors  = _1530_ ? _1545_ : 1'h1;
+  assign \u_tahx_1.u_attributs.attente  = \u_tahx_1.u_attributs.att_dc  | \u_tahx_1.u_attributs.att_rr ;
+  assign _1546_ = ~ 1'h1;
+  assign \u_tahx_1.u_attributs.r_pret  = \u_tahx_1.u_attributs.r_ready_i  | _1546_;
+  assign _1547_ = ~ \u_tahx_1.u_attributs.attente ;
+  assign _1548_ = \u_tahx_1.u_attributs.req [0] & _1547_;
+  assign \u_tahx_1.u_attributs.dc_req_o.valid  = _1548_ & \u_tahx_1.u_attributs.r_pret ;
+  assign \u_tahx_1.u_attributs.dc_req_o.outside  = \u_tahx_1.u_attributs.hors  | \u_tahx_1.u_attributs.vers_r ;
+  assign _1549_ = ~ \u_tahx_1.u_attributs.attente ;
+  assign _1550_ = \u_tahx_1.u_attributs.req [0] & _1549_;
+  assign _1551_ = _1550_ & \u_tahx_1.u_attributs.vers_r ;
+  assign \u_registres.r_req_i  = _1551_ & \u_tahx_1.u_attributs.dc_ready_i ;
+  assign \u_tahx_1.u_attributs.pret_dest  = \u_tahx_1.u_attributs.r_pret  & \u_tahx_1.u_attributs.dc_ready_i ;
+  assign _1552_ = ~ \u_tahx_1.u_attributs.attente ;
+  assign \u_tahx_1.u_attributs.pret  = \u_tahx_1.u_attributs.pret_dest  & _1552_;
+  assign \u_tahx_1.u_attributs.acc  = \u_tahx_1.u_attributs.pret  & \u_tahx_1.u_attributs.req [0];
+  assign _1553_ = ~ \u_tahx_1.u_attributs.dbg ;
+  assign \u_tahx_1.u_core.exec_mem_ready_i  = \u_tahx_1.u_attributs.pret  & _1553_;
+  assign \u_debug.m_ready_i  = \u_tahx_1.u_attributs.pret  & \u_tahx_1.u_attributs.dbg ;
+  assign \u_tahx_1.u_attributs.rsp  = \u_tahx_1.u_attributs.att_r  ? { \u_registres.faute , 32'h00000000, \u_registres.lu , \u_tahx_1.u_attributs.r_rvalid_i  } : { \u_tahx_1.u_attributs.dc_rsp_i.fault , \u_tahx_1.u_attributs.dc_rsp_i.rdata , \u_tahx_1.u_attributs.dc_rsp_i.valid  };
+  assign _1554_ = ~ \u_tahx_1.u_attributs.att_dbg ;
+  assign \u_tahx_1.u_core.exec_mem_rsp_i.valid  = \u_tahx_1.u_attributs.rsp [0] & _1554_;
+  assign _1555_ = ~ \u_tahx_1.u_attributs.att_dbg ;
+  assign \u_tahx_1.u_core.exec_mem_rsp_i.fault  = \u_tahx_1.u_attributs.rsp [65] & _1555_;
+  assign \u_debug.m_rvalid_i  = \u_tahx_1.u_attributs.rsp [0] & \u_tahx_1.u_attributs.att_dbg ;
+  assign \u_debug.m_fault_i  = \u_tahx_1.u_attributs.rsp [65] & \u_tahx_1.u_attributs.att_dbg ;
+  assign _1556_ = ~ \u_tahx_1.u_attributs.attente ;
+  assign _1557_ = \u_tahx_1.u_attributs.acc  ? 1'h1 : \u_tahx_1.u_attributs.att_dc ;
+  assign _1558_ = \u_tahx_1.u_attributs.acc  ? \u_tahx_1.u_attributs.vers_r  : \u_tahx_1.u_attributs.att_rr ;
+  assign _1559_ = _1565_ ? \u_tahx_1.u_attributs.vers_r  : \u_tahx_1.u_attributs.att_r ;
+  assign _1560_ = _1566_ ? \u_tahx_1.u_attributs.dbg  : \u_tahx_1.u_attributs.att_dbg ;
+  assign _1561_ = \u_tahx_1.u_attributs.dc_rsp_i.valid  ? 1'h0 : \u_tahx_1.u_attributs.att_dc ;
+  assign _1562_ = \u_tahx_1.u_attributs.r_rvalid_i  ? 1'h0 : \u_tahx_1.u_attributs.att_rr ;
+  assign _1563_ = \u_tahx_1.u_attributs.attente  ? _1561_ : _1557_;
+  assign _1564_ = \u_tahx_1.u_attributs.attente  ? _1562_ : _1558_;
+  assign _1565_ = \u_tahx_1.u_attributs.acc  & _1556_;
+  assign _1566_ = \u_tahx_1.u_attributs.acc  & _1556_;
+  assign _1567_ = \u_tahx_1.reset_i  ? 1'h0 : _1563_;
+  assign _1568_ = \u_tahx_1.reset_i  ? 1'h0 : _1564_;
+  assign _1569_ = \u_tahx_1.reset_i  ? 1'h0 : _1559_;
+  assign _1570_ = \u_tahx_1.reset_i  ? 1'h0 : _1560_;
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.att_dc  <= _1567_;
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.att_rr  <= _1568_;
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.att_r  <= _1569_;
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.att_dbg  <= _1570_;
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.m_loin  <= { _0970_, _0968_, _0966_, _0964_, _0962_, _0960_, _0958_, _0956_, _0954_, _0952_, _0950_, _0948_, _0946_, _0944_, _0942_, _0940_, _0938_, _0936_, _0934_, _0932_, _0930_, _0928_, _0926_, _0924_, _0922_, _0920_, _0918_, _0916_, _1036_, _1034_, _1032_, _1030_, _1028_, _1026_, _1024_, _1022_, _1020_, _1018_, _1016_, _1014_, _1012_, _1010_, _1008_, _1006_, _1004_, _1002_, _1000_, _0998_, _0996_, _0994_, _0992_, _0990_, _0988_, _0986_, _0984_, _0982_, _1098_, _1096_, _1094_, _1092_, _1090_, _1088_, _1086_, _1084_, _1082_, _1080_, _1078_, _1076_, _1074_, _1072_, _1070_, _1068_, _1066_, _1064_, _1062_, _1060_, _1058_, _1056_, _1054_, _1052_, _1050_, _1048_, _1046_, _1044_, _1160_, _1158_, _1156_, _1154_, _1152_, _1150_, _1148_, _1146_, _1144_, _1142_, _1140_, _1138_, _1136_, _1134_, _1132_, _1130_, _1128_, _1126_, _1124_, _1122_, _1120_, _1118_, _1116_, _1114_, _1112_, _1110_, _1108_, _1106_ };
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.m_abs  <= { _1162_, _1100_, _1038_, _0972_ };
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.m_flash  <= { _1164_, _1102_, _1040_, _0974_ };
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.m_garde  <= { _1228_, _1226_, _1224_, _1222_, _1220_, _1218_, _1216_, _1214_, _1212_, _1210_, _1208_, _1206_, _1204_, _1202_, _1200_, _1198_, _1196_, _1194_, _1192_, _1190_, _1188_, _1186_, _1184_, _1182_, _1180_, _1178_, _1176_, _1174_, _1172_, _1170_, _1168_, _1166_ };
+  always @(posedge CLK_i)
+    \u_tahx_1.u_attributs.m_garde_on  <= _1230_;
   assign \u_tahx_1.u_attributs.dbg  = \u_debug.halted_i  & \u_tahx_1.u_attributs.g_req_i ;
   assign \u_tahx_1.u_attributs.req  = \u_tahx_1.u_attributs.dbg  ? { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_debug.ctl [7:6], 32'h00000000, \u_debug.adr_i , 1'h0, \u_debug.ctl [5], \u_tahx_1.u_attributs.g_req_i  } : \u_tahx_1.exec_mem_req ;
-  assign _0914_ = ! \u_tahx_1.u_attributs.req [66:35];
-  assign _0915_ = \u_tahx_1.u_attributs.req [34:23] == 12'hf00;
-  assign _0916_ = | \u_tahx_1.u_attributs.req [34:33];
-  assign _0917_ = $signed({ 30'h00000000, \u_tahx_1.u_attributs.req [32:31] }) < $signed(32'd2);
-  assign _0918_ = \u_matrice.boot_sel_i  & _0917_;
-  assign _0919_ = 32'd1 - { 30'h00000000, \u_tahx_1.u_attributs.req [32:31] };
-  assign _0920_ = _0918_ ? _0919_[1:0] : \u_tahx_1.u_attributs.req [32:31];
-  assign _0921_ = ! _0920_;
-  assign _0922_ = _0920_ == 2'h1;
-  assign _0923_ = _0920_ == 2'h2;
-  function [1:0] \u_tahx_1.u_attributs.9269 ;
+  assign _0909_ = \u_matrice.boot_sel_i  ? 2'h1 : 2'h0;
+  assign _0910_ = ! _0909_;
+  assign _0911_ = _0909_ == 2'h1;
+  assign _0912_ = _0909_ == 2'h2;
+  function [1:0] \u_tahx_1.u_attributs.9237 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_tahx_1.u_attributs.9269  = b[1:0];
+        \u_tahx_1.u_attributs.9237  = b[1:0];
       3'b?1?:
-        \u_tahx_1.u_attributs.9269  = b[3:2];
+        \u_tahx_1.u_attributs.9237  = b[3:2];
       3'b1??:
-        \u_tahx_1.u_attributs.9269  = b[5:4];
+        \u_tahx_1.u_attributs.9237  = b[5:4];
       default:
-        \u_tahx_1.u_attributs.9269  = a;
+        \u_tahx_1.u_attributs.9237  = a;
     endcase
   endfunction
-  assign _0924_ = \u_tahx_1.u_attributs.9269 (\u_xspi_b.ctrl.cfg [25:24], { \u_xspi_b.ctrl.cfg [57:56], \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] }, { _0923_, _0922_, _0921_ });
-  function [4:0] \u_tahx_1.u_attributs.9270 ;
+  assign _0913_ = \u_tahx_1.u_attributs.9237 (\u_xspi_b.ctrl.cfg [25:24], { \u_xspi_b.ctrl.cfg [57:56], \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] }, { _0912_, _0911_, _0910_ });
+  function [4:0] \u_tahx_1.u_attributs.9238 ;
     input [4:0] a;
     input [14:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_tahx_1.u_attributs.9270  = b[4:0];
+        \u_tahx_1.u_attributs.9238  = b[4:0];
       3'b?1?:
-        \u_tahx_1.u_attributs.9270  = b[9:5];
+        \u_tahx_1.u_attributs.9238  = b[9:5];
       3'b1??:
-        \u_tahx_1.u_attributs.9270  = b[14:10];
+        \u_tahx_1.u_attributs.9238  = b[14:10];
       default:
-        \u_tahx_1.u_attributs.9270  = a;
+        \u_tahx_1.u_attributs.9238  = a;
     endcase
   endfunction
-  assign _0925_ = \u_tahx_1.u_attributs.9270 (\u_xspi_b.ctrl.cfg [30:26], { \u_xspi_b.ctrl.cfg [62:58], \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] }, { _0923_, _0922_, _0921_ });
-  assign _0926_ = ! _0924_;
-  assign _0927_ = _0924_ == 2'h1;
-  assign _0928_ = \u_tahx_1.u_attributs.req [1] & _0927_;
-  assign _0929_ = $signed(32'd0) >= $signed({ 27'h0000000, _0925_ });
-  assign _0930_ = \u_tahx_1.u_attributs.req [3] & _0929_;
-  assign _0931_ = _0930_ ? 1'h1 : 1'h0;
-  assign _0932_ = $signed(32'd1) >= $signed({ 27'h0000000, _0925_ });
-  assign _0933_ = \u_tahx_1.u_attributs.req [4] & _0932_;
-  assign _0934_ = _0933_ ? 1'h1 : _0931_;
-  assign _0935_ = $signed(32'd2) >= $signed({ 27'h0000000, _0925_ });
-  assign _0936_ = \u_tahx_1.u_attributs.req [5] & _0935_;
-  assign _0937_ = _0936_ ? 1'h1 : _0934_;
-  assign _0938_ = $signed(32'd3) >= $signed({ 27'h0000000, _0925_ });
-  assign _0939_ = \u_tahx_1.u_attributs.req [6] & _0938_;
-  assign _0940_ = _0939_ ? 1'h1 : _0937_;
-  assign _0941_ = $signed(32'd4) >= $signed({ 27'h0000000, _0925_ });
-  assign _0942_ = \u_tahx_1.u_attributs.req [7] & _0941_;
-  assign _0943_ = _0942_ ? 1'h1 : _0940_;
-  assign _0944_ = $signed(32'd5) >= $signed({ 27'h0000000, _0925_ });
-  assign _0945_ = \u_tahx_1.u_attributs.req [8] & _0944_;
-  assign _0946_ = _0945_ ? 1'h1 : _0943_;
-  assign _0947_ = $signed(32'd6) >= $signed({ 27'h0000000, _0925_ });
-  assign _0948_ = \u_tahx_1.u_attributs.req [9] & _0947_;
-  assign _0949_ = _0948_ ? 1'h1 : _0946_;
-  assign _0950_ = $signed(32'd7) >= $signed({ 27'h0000000, _0925_ });
-  assign _0951_ = \u_tahx_1.u_attributs.req [10] & _0950_;
-  assign _0952_ = _0951_ ? 1'h1 : _0949_;
-  assign _0953_ = $signed(32'd8) >= $signed({ 27'h0000000, _0925_ });
-  assign _0954_ = \u_tahx_1.u_attributs.req [11] & _0953_;
-  assign _0955_ = _0954_ ? 1'h1 : _0952_;
-  assign _0956_ = $signed(32'd9) >= $signed({ 27'h0000000, _0925_ });
-  assign _0957_ = \u_tahx_1.u_attributs.req [12] & _0956_;
-  assign _0958_ = _0957_ ? 1'h1 : _0955_;
-  assign _0959_ = $signed(32'd10) >= $signed({ 27'h0000000, _0925_ });
-  assign _0960_ = \u_tahx_1.u_attributs.req [13] & _0959_;
-  assign _0961_ = _0960_ ? 1'h1 : _0958_;
-  assign _0962_ = $signed(32'd11) >= $signed({ 27'h0000000, _0925_ });
-  assign _0963_ = \u_tahx_1.u_attributs.req [14] & _0962_;
-  assign _0964_ = _0963_ ? 1'h1 : _0961_;
-  assign _0965_ = $signed(32'd12) >= $signed({ 27'h0000000, _0925_ });
-  assign _0966_ = \u_tahx_1.u_attributs.req [15] & _0965_;
-  assign _0967_ = _0966_ ? 1'h1 : _0964_;
-  assign _0968_ = $signed(32'd13) >= $signed({ 27'h0000000, _0925_ });
-  assign _0969_ = \u_tahx_1.u_attributs.req [16] & _0968_;
-  assign _0970_ = _0969_ ? 1'h1 : _0967_;
-  assign _0971_ = $signed(32'd14) >= $signed({ 27'h0000000, _0925_ });
-  assign _0972_ = \u_tahx_1.u_attributs.req [17] & _0971_;
-  assign _0973_ = _0972_ ? 1'h1 : _0970_;
-  assign _0974_ = $signed(32'd15) >= $signed({ 27'h0000000, _0925_ });
-  assign _0975_ = \u_tahx_1.u_attributs.req [18] & _0974_;
-  assign _0976_ = _0975_ ? 1'h1 : _0973_;
-  assign _0977_ = $signed(32'd16) >= $signed({ 27'h0000000, _0925_ });
-  assign _0978_ = \u_tahx_1.u_attributs.req [19] & _0977_;
-  assign _0979_ = _0978_ ? 1'h1 : _0976_;
-  assign _0980_ = $signed(32'd17) >= $signed({ 27'h0000000, _0925_ });
-  assign _0981_ = \u_tahx_1.u_attributs.req [20] & _0980_;
-  assign _0982_ = _0981_ ? 1'h1 : _0979_;
-  assign _0983_ = $signed(32'd18) >= $signed({ 27'h0000000, _0925_ });
-  assign _0984_ = \u_tahx_1.u_attributs.req [21] & _0983_;
-  assign _0985_ = _0984_ ? 1'h1 : _0982_;
-  assign _0986_ = $signed(32'd19) >= $signed({ 27'h0000000, _0925_ });
-  assign _0987_ = \u_tahx_1.u_attributs.req [22] & _0986_;
-  assign _0988_ = _0987_ ? 1'h1 : _0985_;
-  assign _0989_ = $signed(32'd20) >= $signed({ 27'h0000000, _0925_ });
-  assign _0990_ = \u_tahx_1.u_attributs.req [23] & _0989_;
-  assign _0991_ = _0990_ ? 1'h1 : _0988_;
-  assign _0992_ = $signed(32'd21) >= $signed({ 27'h0000000, _0925_ });
-  assign _0993_ = \u_tahx_1.u_attributs.req [24] & _0992_;
-  assign _0994_ = _0993_ ? 1'h1 : _0991_;
-  assign _0995_ = $signed(32'd22) >= $signed({ 27'h0000000, _0925_ });
-  assign _0996_ = \u_tahx_1.u_attributs.req [25] & _0995_;
-  assign _0997_ = _0996_ ? 1'h1 : _0994_;
-  assign _0998_ = $signed(32'd23) >= $signed({ 27'h0000000, _0925_ });
-  assign _0999_ = \u_tahx_1.u_attributs.req [26] & _0998_;
-  assign _1000_ = _0999_ ? 1'h1 : _0997_;
-  assign _1001_ = $signed(32'd24) >= $signed({ 27'h0000000, _0925_ });
-  assign _1002_ = \u_tahx_1.u_attributs.req [27] & _1001_;
-  assign _1003_ = _1002_ ? 1'h1 : _1000_;
-  assign _1004_ = $signed(32'd25) >= $signed({ 27'h0000000, _0925_ });
-  assign _1005_ = \u_tahx_1.u_attributs.req [28] & _1004_;
-  assign _1006_ = _1005_ ? 1'h1 : _1003_;
-  assign _1007_ = $signed(32'd26) >= $signed({ 27'h0000000, _0925_ });
-  assign _1008_ = \u_tahx_1.u_attributs.req [29] & _1007_;
-  assign _1009_ = _1008_ ? 1'h1 : _1006_;
-  assign _1010_ = $signed(32'd27) >= $signed({ 27'h0000000, _0925_ });
-  assign _1011_ = \u_tahx_1.u_attributs.req [30] & _1010_;
-  assign _1012_ = _1011_ ? 1'h1 : _1009_;
-  assign _1013_ = ~ \u_tahx_1.u_attributs.dbg ;
-  assign _1014_ = | \u_systeme.ng ;
-  assign _1015_ = _1014_ & _1013_;
-  assign _1016_ = $signed(32'd0) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1017_ = \u_tahx_1.u_attributs.req [3] & _1016_;
-  assign _1018_ = _1017_ ? 1'h0 : 1'h1;
-  assign _1019_ = $signed(32'd1) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1020_ = \u_tahx_1.u_attributs.req [4] & _1019_;
-  assign _1021_ = _1020_ ? 1'h0 : _1018_;
-  assign _1022_ = $signed(32'd2) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1023_ = \u_tahx_1.u_attributs.req [5] & _1022_;
-  assign _1024_ = _1023_ ? 1'h0 : _1021_;
-  assign _1025_ = $signed(32'd3) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1026_ = \u_tahx_1.u_attributs.req [6] & _1025_;
-  assign _1027_ = _1026_ ? 1'h0 : _1024_;
-  assign _1028_ = $signed(32'd4) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1029_ = \u_tahx_1.u_attributs.req [7] & _1028_;
-  assign _1030_ = _1029_ ? 1'h0 : _1027_;
-  assign _1031_ = $signed(32'd5) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1032_ = \u_tahx_1.u_attributs.req [8] & _1031_;
-  assign _1033_ = _1032_ ? 1'h0 : _1030_;
-  assign _1034_ = $signed(32'd6) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1035_ = \u_tahx_1.u_attributs.req [9] & _1034_;
-  assign _1036_ = _1035_ ? 1'h0 : _1033_;
-  assign _1037_ = $signed(32'd7) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1038_ = \u_tahx_1.u_attributs.req [10] & _1037_;
-  assign _1039_ = _1038_ ? 1'h0 : _1036_;
-  assign _1040_ = $signed(32'd8) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1041_ = \u_tahx_1.u_attributs.req [11] & _1040_;
-  assign _1042_ = _1041_ ? 1'h0 : _1039_;
-  assign _1043_ = $signed(32'd9) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1044_ = \u_tahx_1.u_attributs.req [12] & _1043_;
-  assign _1045_ = _1044_ ? 1'h0 : _1042_;
-  assign _1046_ = $signed(32'd10) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1047_ = \u_tahx_1.u_attributs.req [13] & _1046_;
-  assign _1048_ = _1047_ ? 1'h0 : _1045_;
-  assign _1049_ = $signed(32'd11) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1050_ = \u_tahx_1.u_attributs.req [14] & _1049_;
-  assign _1051_ = _1050_ ? 1'h0 : _1048_;
-  assign _1052_ = $signed(32'd12) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1053_ = \u_tahx_1.u_attributs.req [15] & _1052_;
-  assign _1054_ = _1053_ ? 1'h0 : _1051_;
-  assign _1055_ = $signed(32'd13) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1056_ = \u_tahx_1.u_attributs.req [16] & _1055_;
-  assign _1057_ = _1056_ ? 1'h0 : _1054_;
-  assign _1058_ = $signed(32'd14) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1059_ = \u_tahx_1.u_attributs.req [17] & _1058_;
-  assign _1060_ = _1059_ ? 1'h0 : _1057_;
-  assign _1061_ = $signed(32'd15) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1062_ = \u_tahx_1.u_attributs.req [18] & _1061_;
-  assign _1063_ = _1062_ ? 1'h0 : _1060_;
-  assign _1064_ = $signed(32'd16) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1065_ = \u_tahx_1.u_attributs.req [19] & _1064_;
-  assign _1066_ = _1065_ ? 1'h0 : _1063_;
-  assign _1067_ = $signed(32'd17) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1068_ = \u_tahx_1.u_attributs.req [20] & _1067_;
-  assign _1069_ = _1068_ ? 1'h0 : _1066_;
-  assign _1070_ = $signed(32'd18) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1071_ = \u_tahx_1.u_attributs.req [21] & _1070_;
-  assign _1072_ = _1071_ ? 1'h0 : _1069_;
-  assign _1073_ = $signed(32'd19) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1074_ = \u_tahx_1.u_attributs.req [22] & _1073_;
-  assign _1075_ = _1074_ ? 1'h0 : _1072_;
-  assign _1076_ = $signed(32'd20) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1077_ = \u_tahx_1.u_attributs.req [23] & _1076_;
-  assign _1078_ = _1077_ ? 1'h0 : _1075_;
-  assign _1079_ = $signed(32'd21) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1080_ = \u_tahx_1.u_attributs.req [24] & _1079_;
-  assign _1081_ = _1080_ ? 1'h0 : _1078_;
-  assign _1082_ = $signed(32'd22) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1083_ = \u_tahx_1.u_attributs.req [25] & _1082_;
-  assign _1084_ = _1083_ ? 1'h0 : _1081_;
-  assign _1085_ = $signed(32'd23) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1086_ = \u_tahx_1.u_attributs.req [26] & _1085_;
-  assign _1087_ = _1086_ ? 1'h0 : _1084_;
-  assign _1088_ = $signed(32'd24) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1089_ = \u_tahx_1.u_attributs.req [27] & _1088_;
-  assign _1090_ = _1089_ ? 1'h0 : _1087_;
-  assign _1091_ = $signed(32'd25) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1092_ = \u_tahx_1.u_attributs.req [28] & _1091_;
-  assign _1093_ = _1092_ ? 1'h0 : _1090_;
-  assign _1094_ = $signed(32'd26) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1095_ = \u_tahx_1.u_attributs.req [29] & _1094_;
-  assign _1096_ = _1095_ ? 1'h0 : _1093_;
-  assign _1097_ = $signed(32'd27) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1098_ = \u_tahx_1.u_attributs.req [30] & _1097_;
-  assign _1099_ = _1098_ ? 1'h0 : _1096_;
-  assign _1100_ = $signed(32'd28) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1101_ = \u_tahx_1.u_attributs.req [31] & _1100_;
-  assign _1102_ = _1101_ ? 1'h0 : _1099_;
-  assign _1103_ = $signed(32'd29) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1104_ = \u_tahx_1.u_attributs.req [32] & _1103_;
-  assign _1105_ = _1104_ ? 1'h0 : _1102_;
-  assign _1106_ = $signed(32'd30) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1107_ = \u_tahx_1.u_attributs.req [33] & _1106_;
-  assign _1108_ = _1107_ ? 1'h0 : _1105_;
-  assign _1109_ = $signed(32'd31) >= $signed({ 27'h0000000, \u_systeme.ng  });
-  assign _1110_ = \u_tahx_1.u_attributs.req [34] & _1109_;
-  assign _1111_ = _1110_ ? 1'h0 : _1108_;
-  assign _1112_ = _1015_ ? _1111_ : 1'h0;
-  assign _1113_ = _0926_ | _0928_;
-  assign _1114_ = _1113_ | _1012_;
-  assign _1115_ = _1114_ | _1112_;
+  assign _0914_ = \u_tahx_1.u_attributs.9238 (\u_xspi_b.ctrl.cfg [30:26], { \u_xspi_b.ctrl.cfg [62:58], \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] }, { _0912_, _0911_, _0910_ });
+  assign _0915_ = $signed(32'd0) >= $signed({ 27'h0000000, _0914_ });
+  assign _0916_ = _0915_ ? 1'h1 : 1'h0;
+  assign _0917_ = $signed(32'd1) >= $signed({ 27'h0000000, _0914_ });
+  assign _0918_ = _0917_ ? 1'h1 : 1'h0;
+  assign _0919_ = $signed(32'd2) >= $signed({ 27'h0000000, _0914_ });
+  assign _0920_ = _0919_ ? 1'h1 : 1'h0;
+  assign _0921_ = $signed(32'd3) >= $signed({ 27'h0000000, _0914_ });
+  assign _0922_ = _0921_ ? 1'h1 : 1'h0;
+  assign _0923_ = $signed(32'd4) >= $signed({ 27'h0000000, _0914_ });
+  assign _0924_ = _0923_ ? 1'h1 : 1'h0;
+  assign _0925_ = $signed(32'd5) >= $signed({ 27'h0000000, _0914_ });
+  assign _0926_ = _0925_ ? 1'h1 : 1'h0;
+  assign _0927_ = $signed(32'd6) >= $signed({ 27'h0000000, _0914_ });
+  assign _0928_ = _0927_ ? 1'h1 : 1'h0;
+  assign _0929_ = $signed(32'd7) >= $signed({ 27'h0000000, _0914_ });
+  assign _0930_ = _0929_ ? 1'h1 : 1'h0;
+  assign _0931_ = $signed(32'd8) >= $signed({ 27'h0000000, _0914_ });
+  assign _0932_ = _0931_ ? 1'h1 : 1'h0;
+  assign _0933_ = $signed(32'd9) >= $signed({ 27'h0000000, _0914_ });
+  assign _0934_ = _0933_ ? 1'h1 : 1'h0;
+  assign _0935_ = $signed(32'd10) >= $signed({ 27'h0000000, _0914_ });
+  assign _0936_ = _0935_ ? 1'h1 : 1'h0;
+  assign _0937_ = $signed(32'd11) >= $signed({ 27'h0000000, _0914_ });
+  assign _0938_ = _0937_ ? 1'h1 : 1'h0;
+  assign _0939_ = $signed(32'd12) >= $signed({ 27'h0000000, _0914_ });
+  assign _0940_ = _0939_ ? 1'h1 : 1'h0;
+  assign _0941_ = $signed(32'd13) >= $signed({ 27'h0000000, _0914_ });
+  assign _0942_ = _0941_ ? 1'h1 : 1'h0;
+  assign _0943_ = $signed(32'd14) >= $signed({ 27'h0000000, _0914_ });
+  assign _0944_ = _0943_ ? 1'h1 : 1'h0;
+  assign _0945_ = $signed(32'd15) >= $signed({ 27'h0000000, _0914_ });
+  assign _0946_ = _0945_ ? 1'h1 : 1'h0;
+  assign _0947_ = $signed(32'd16) >= $signed({ 27'h0000000, _0914_ });
+  assign _0948_ = _0947_ ? 1'h1 : 1'h0;
+  assign _0949_ = $signed(32'd17) >= $signed({ 27'h0000000, _0914_ });
+  assign _0950_ = _0949_ ? 1'h1 : 1'h0;
+  assign _0951_ = $signed(32'd18) >= $signed({ 27'h0000000, _0914_ });
+  assign _0952_ = _0951_ ? 1'h1 : 1'h0;
+  assign _0953_ = $signed(32'd19) >= $signed({ 27'h0000000, _0914_ });
+  assign _0954_ = _0953_ ? 1'h1 : 1'h0;
+  assign _0955_ = $signed(32'd20) >= $signed({ 27'h0000000, _0914_ });
+  assign _0956_ = _0955_ ? 1'h1 : 1'h0;
+  assign _0957_ = $signed(32'd21) >= $signed({ 27'h0000000, _0914_ });
+  assign _0958_ = _0957_ ? 1'h1 : 1'h0;
+  assign _0959_ = $signed(32'd22) >= $signed({ 27'h0000000, _0914_ });
+  assign _0960_ = _0959_ ? 1'h1 : 1'h0;
+  assign _0961_ = $signed(32'd23) >= $signed({ 27'h0000000, _0914_ });
+  assign _0962_ = _0961_ ? 1'h1 : 1'h0;
+  assign _0963_ = $signed(32'd24) >= $signed({ 27'h0000000, _0914_ });
+  assign _0964_ = _0963_ ? 1'h1 : 1'h0;
+  assign _0965_ = $signed(32'd25) >= $signed({ 27'h0000000, _0914_ });
+  assign _0966_ = _0965_ ? 1'h1 : 1'h0;
+  assign _0967_ = $signed(32'd26) >= $signed({ 27'h0000000, _0914_ });
+  assign _0968_ = _0967_ ? 1'h1 : 1'h0;
+  assign _0969_ = $signed(32'd27) >= $signed({ 27'h0000000, _0914_ });
+  assign _0970_ = _0969_ ? 1'h1 : 1'h0;
+  assign _0971_ = ! _0913_;
+  assign _0972_ = _0971_ ? 1'h1 : 1'h0;
+  assign _0973_ = _0913_ == 2'h1;
+  assign _0974_ = _0973_ ? 1'h1 : 1'h0;
+  assign _0975_ = \u_matrice.boot_sel_i  ? 2'h0 : 2'h1;
+  assign _0976_ = ! _0975_;
+  assign _0977_ = _0975_ == 2'h1;
+  assign _0978_ = _0975_ == 2'h2;
+  function [1:0] \u_tahx_1.u_attributs.9442 ;
+    input [1:0] a;
+    input [5:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_tahx_1.u_attributs.9442  = b[1:0];
+      3'b?1?:
+        \u_tahx_1.u_attributs.9442  = b[3:2];
+      3'b1??:
+        \u_tahx_1.u_attributs.9442  = b[5:4];
+      default:
+        \u_tahx_1.u_attributs.9442  = a;
+    endcase
+  endfunction
+  assign _0979_ = \u_tahx_1.u_attributs.9442 (\u_xspi_b.ctrl.cfg [25:24], { \u_xspi_b.ctrl.cfg [57:56], \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] }, { _0978_, _0977_, _0976_ });
+  function [4:0] \u_tahx_1.u_attributs.9443 ;
+    input [4:0] a;
+    input [14:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_tahx_1.u_attributs.9443  = b[4:0];
+      3'b?1?:
+        \u_tahx_1.u_attributs.9443  = b[9:5];
+      3'b1??:
+        \u_tahx_1.u_attributs.9443  = b[14:10];
+      default:
+        \u_tahx_1.u_attributs.9443  = a;
+    endcase
+  endfunction
+  assign _0980_ = \u_tahx_1.u_attributs.9443 (\u_xspi_b.ctrl.cfg [30:26], { \u_xspi_b.ctrl.cfg [62:58], \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] }, { _0978_, _0977_, _0976_ });
+  assign _0981_ = $signed(32'd0) >= $signed({ 27'h0000000, _0980_ });
+  assign _0982_ = _0981_ ? 1'h1 : 1'h0;
+  assign _0983_ = $signed(32'd1) >= $signed({ 27'h0000000, _0980_ });
+  assign _0984_ = _0983_ ? 1'h1 : 1'h0;
+  assign _0985_ = $signed(32'd2) >= $signed({ 27'h0000000, _0980_ });
+  assign _0986_ = _0985_ ? 1'h1 : 1'h0;
+  assign _0987_ = $signed(32'd3) >= $signed({ 27'h0000000, _0980_ });
+  assign _0988_ = _0987_ ? 1'h1 : 1'h0;
+  assign _0989_ = $signed(32'd4) >= $signed({ 27'h0000000, _0980_ });
+  assign _0990_ = _0989_ ? 1'h1 : 1'h0;
+  assign _0991_ = $signed(32'd5) >= $signed({ 27'h0000000, _0980_ });
+  assign _0992_ = _0991_ ? 1'h1 : 1'h0;
+  assign _0993_ = $signed(32'd6) >= $signed({ 27'h0000000, _0980_ });
+  assign _0994_ = _0993_ ? 1'h1 : 1'h0;
+  assign _0995_ = $signed(32'd7) >= $signed({ 27'h0000000, _0980_ });
+  assign _0996_ = _0995_ ? 1'h1 : 1'h0;
+  assign _0997_ = $signed(32'd8) >= $signed({ 27'h0000000, _0980_ });
+  assign _0998_ = _0997_ ? 1'h1 : 1'h0;
+  assign _0999_ = $signed(32'd9) >= $signed({ 27'h0000000, _0980_ });
+  assign _1000_ = _0999_ ? 1'h1 : 1'h0;
+  assign _1001_ = $signed(32'd10) >= $signed({ 27'h0000000, _0980_ });
+  assign _1002_ = _1001_ ? 1'h1 : 1'h0;
+  assign _1003_ = $signed(32'd11) >= $signed({ 27'h0000000, _0980_ });
+  assign _1004_ = _1003_ ? 1'h1 : 1'h0;
+  assign _1005_ = $signed(32'd12) >= $signed({ 27'h0000000, _0980_ });
+  assign _1006_ = _1005_ ? 1'h1 : 1'h0;
+  assign _1007_ = $signed(32'd13) >= $signed({ 27'h0000000, _0980_ });
+  assign _1008_ = _1007_ ? 1'h1 : 1'h0;
+  assign _1009_ = $signed(32'd14) >= $signed({ 27'h0000000, _0980_ });
+  assign _1010_ = _1009_ ? 1'h1 : 1'h0;
+  assign _1011_ = $signed(32'd15) >= $signed({ 27'h0000000, _0980_ });
+  assign _1012_ = _1011_ ? 1'h1 : 1'h0;
+  assign _1013_ = $signed(32'd16) >= $signed({ 27'h0000000, _0980_ });
+  assign _1014_ = _1013_ ? 1'h1 : 1'h0;
+  assign _1015_ = $signed(32'd17) >= $signed({ 27'h0000000, _0980_ });
+  assign _1016_ = _1015_ ? 1'h1 : 1'h0;
+  assign _1017_ = $signed(32'd18) >= $signed({ 27'h0000000, _0980_ });
+  assign _1018_ = _1017_ ? 1'h1 : 1'h0;
+  assign _1019_ = $signed(32'd19) >= $signed({ 27'h0000000, _0980_ });
+  assign _1020_ = _1019_ ? 1'h1 : 1'h0;
+  assign _1021_ = $signed(32'd20) >= $signed({ 27'h0000000, _0980_ });
+  assign _1022_ = _1021_ ? 1'h1 : 1'h0;
+  assign _1023_ = $signed(32'd21) >= $signed({ 27'h0000000, _0980_ });
+  assign _1024_ = _1023_ ? 1'h1 : 1'h0;
+  assign _1025_ = $signed(32'd22) >= $signed({ 27'h0000000, _0980_ });
+  assign _1026_ = _1025_ ? 1'h1 : 1'h0;
+  assign _1027_ = $signed(32'd23) >= $signed({ 27'h0000000, _0980_ });
+  assign _1028_ = _1027_ ? 1'h1 : 1'h0;
+  assign _1029_ = $signed(32'd24) >= $signed({ 27'h0000000, _0980_ });
+  assign _1030_ = _1029_ ? 1'h1 : 1'h0;
+  assign _1031_ = $signed(32'd25) >= $signed({ 27'h0000000, _0980_ });
+  assign _1032_ = _1031_ ? 1'h1 : 1'h0;
+  assign _1033_ = $signed(32'd26) >= $signed({ 27'h0000000, _0980_ });
+  assign _1034_ = _1033_ ? 1'h1 : 1'h0;
+  assign _1035_ = $signed(32'd27) >= $signed({ 27'h0000000, _0980_ });
+  assign _1036_ = _1035_ ? 1'h1 : 1'h0;
+  assign _1037_ = ! _0979_;
+  assign _1038_ = _1037_ ? 1'h1 : 1'h0;
+  assign _1039_ = _0979_ == 2'h1;
+  assign _1040_ = _1039_ ? 1'h1 : 1'h0;
+  function [1:0] \u_tahx_1.u_attributs.9642 ;
+    input [1:0] a;
+    input [5:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_tahx_1.u_attributs.9642  = b[1:0];
+      3'b?1?:
+        \u_tahx_1.u_attributs.9642  = b[3:2];
+      3'b1??:
+        \u_tahx_1.u_attributs.9642  = b[5:4];
+      default:
+        \u_tahx_1.u_attributs.9642  = a;
+    endcase
+  endfunction
+  assign _1041_ = \u_tahx_1.u_attributs.9642 (\u_xspi_b.ctrl.cfg [25:24], { \u_xspi_b.ctrl.cfg [57:56], \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] }, 3'h4);
+  function [4:0] \u_tahx_1.u_attributs.9643 ;
+    input [4:0] a;
+    input [14:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_tahx_1.u_attributs.9643  = b[4:0];
+      3'b?1?:
+        \u_tahx_1.u_attributs.9643  = b[9:5];
+      3'b1??:
+        \u_tahx_1.u_attributs.9643  = b[14:10];
+      default:
+        \u_tahx_1.u_attributs.9643  = a;
+    endcase
+  endfunction
+  assign _1042_ = \u_tahx_1.u_attributs.9643 (\u_xspi_b.ctrl.cfg [30:26], { \u_xspi_b.ctrl.cfg [62:58], \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] }, 3'h4);
+  assign _1043_ = $signed(32'd0) >= $signed({ 27'h0000000, _1042_ });
+  assign _1044_ = _1043_ ? 1'h1 : 1'h0;
+  assign _1045_ = $signed(32'd1) >= $signed({ 27'h0000000, _1042_ });
+  assign _1046_ = _1045_ ? 1'h1 : 1'h0;
+  assign _1047_ = $signed(32'd2) >= $signed({ 27'h0000000, _1042_ });
+  assign _1048_ = _1047_ ? 1'h1 : 1'h0;
+  assign _1049_ = $signed(32'd3) >= $signed({ 27'h0000000, _1042_ });
+  assign _1050_ = _1049_ ? 1'h1 : 1'h0;
+  assign _1051_ = $signed(32'd4) >= $signed({ 27'h0000000, _1042_ });
+  assign _1052_ = _1051_ ? 1'h1 : 1'h0;
+  assign _1053_ = $signed(32'd5) >= $signed({ 27'h0000000, _1042_ });
+  assign _1054_ = _1053_ ? 1'h1 : 1'h0;
+  assign _1055_ = $signed(32'd6) >= $signed({ 27'h0000000, _1042_ });
+  assign _1056_ = _1055_ ? 1'h1 : 1'h0;
+  assign _1057_ = $signed(32'd7) >= $signed({ 27'h0000000, _1042_ });
+  assign _1058_ = _1057_ ? 1'h1 : 1'h0;
+  assign _1059_ = $signed(32'd8) >= $signed({ 27'h0000000, _1042_ });
+  assign _1060_ = _1059_ ? 1'h1 : 1'h0;
+  assign _1061_ = $signed(32'd9) >= $signed({ 27'h0000000, _1042_ });
+  assign _1062_ = _1061_ ? 1'h1 : 1'h0;
+  assign _1063_ = $signed(32'd10) >= $signed({ 27'h0000000, _1042_ });
+  assign _1064_ = _1063_ ? 1'h1 : 1'h0;
+  assign _1065_ = $signed(32'd11) >= $signed({ 27'h0000000, _1042_ });
+  assign _1066_ = _1065_ ? 1'h1 : 1'h0;
+  assign _1067_ = $signed(32'd12) >= $signed({ 27'h0000000, _1042_ });
+  assign _1068_ = _1067_ ? 1'h1 : 1'h0;
+  assign _1069_ = $signed(32'd13) >= $signed({ 27'h0000000, _1042_ });
+  assign _1070_ = _1069_ ? 1'h1 : 1'h0;
+  assign _1071_ = $signed(32'd14) >= $signed({ 27'h0000000, _1042_ });
+  assign _1072_ = _1071_ ? 1'h1 : 1'h0;
+  assign _1073_ = $signed(32'd15) >= $signed({ 27'h0000000, _1042_ });
+  assign _1074_ = _1073_ ? 1'h1 : 1'h0;
+  assign _1075_ = $signed(32'd16) >= $signed({ 27'h0000000, _1042_ });
+  assign _1076_ = _1075_ ? 1'h1 : 1'h0;
+  assign _1077_ = $signed(32'd17) >= $signed({ 27'h0000000, _1042_ });
+  assign _1078_ = _1077_ ? 1'h1 : 1'h0;
+  assign _1079_ = $signed(32'd18) >= $signed({ 27'h0000000, _1042_ });
+  assign _1080_ = _1079_ ? 1'h1 : 1'h0;
+  assign _1081_ = $signed(32'd19) >= $signed({ 27'h0000000, _1042_ });
+  assign _1082_ = _1081_ ? 1'h1 : 1'h0;
+  assign _1083_ = $signed(32'd20) >= $signed({ 27'h0000000, _1042_ });
+  assign _1084_ = _1083_ ? 1'h1 : 1'h0;
+  assign _1085_ = $signed(32'd21) >= $signed({ 27'h0000000, _1042_ });
+  assign _1086_ = _1085_ ? 1'h1 : 1'h0;
+  assign _1087_ = $signed(32'd22) >= $signed({ 27'h0000000, _1042_ });
+  assign _1088_ = _1087_ ? 1'h1 : 1'h0;
+  assign _1089_ = $signed(32'd23) >= $signed({ 27'h0000000, _1042_ });
+  assign _1090_ = _1089_ ? 1'h1 : 1'h0;
+  assign _1091_ = $signed(32'd24) >= $signed({ 27'h0000000, _1042_ });
+  assign _1092_ = _1091_ ? 1'h1 : 1'h0;
+  assign _1093_ = $signed(32'd25) >= $signed({ 27'h0000000, _1042_ });
+  assign _1094_ = _1093_ ? 1'h1 : 1'h0;
+  assign _1095_ = $signed(32'd26) >= $signed({ 27'h0000000, _1042_ });
+  assign _1096_ = _1095_ ? 1'h1 : 1'h0;
+  assign _1097_ = $signed(32'd27) >= $signed({ 27'h0000000, _1042_ });
+  assign _1098_ = _1097_ ? 1'h1 : 1'h0;
+  assign _1099_ = ! _1041_;
+  assign _1100_ = _1099_ ? 1'h1 : 1'h0;
+  assign _1101_ = _1041_ == 2'h1;
+  assign _1102_ = _1101_ ? 1'h1 : 1'h0;
+  function [1:0] \u_tahx_1.u_attributs.9842 ;
+    input [1:0] a;
+    input [5:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_tahx_1.u_attributs.9842  = b[1:0];
+      3'b?1?:
+        \u_tahx_1.u_attributs.9842  = b[3:2];
+      3'b1??:
+        \u_tahx_1.u_attributs.9842  = b[5:4];
+      default:
+        \u_tahx_1.u_attributs.9842  = a;
+    endcase
+  endfunction
+  assign _1103_ = \u_tahx_1.u_attributs.9842 (\u_xspi_b.ctrl.cfg [25:24], { \u_xspi_b.ctrl.cfg [57:56], \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] }, 3'h0);
+  function [4:0] \u_tahx_1.u_attributs.9843 ;
+    input [4:0] a;
+    input [14:0] b;
+    input [2:0] s;
+    casez (s) // synopsys parallel_case
+      3'b??1:
+        \u_tahx_1.u_attributs.9843  = b[4:0];
+      3'b?1?:
+        \u_tahx_1.u_attributs.9843  = b[9:5];
+      3'b1??:
+        \u_tahx_1.u_attributs.9843  = b[14:10];
+      default:
+        \u_tahx_1.u_attributs.9843  = a;
+    endcase
+  endfunction
+  assign _1104_ = \u_tahx_1.u_attributs.9843 (\u_xspi_b.ctrl.cfg [30:26], { \u_xspi_b.ctrl.cfg [62:58], \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] }, 3'h0);
+  assign _1105_ = $signed(32'd0) >= $signed({ 27'h0000000, _1104_ });
+  assign _1106_ = _1105_ ? 1'h1 : 1'h0;
+  assign _1107_ = $signed(32'd1) >= $signed({ 27'h0000000, _1104_ });
+  assign _1108_ = _1107_ ? 1'h1 : 1'h0;
+  assign _1109_ = $signed(32'd2) >= $signed({ 27'h0000000, _1104_ });
+  assign _1110_ = _1109_ ? 1'h1 : 1'h0;
+  assign _1111_ = $signed(32'd3) >= $signed({ 27'h0000000, _1104_ });
+  assign _1112_ = _1111_ ? 1'h1 : 1'h0;
+  assign _1113_ = $signed(32'd4) >= $signed({ 27'h0000000, _1104_ });
+  assign _1114_ = _1113_ ? 1'h1 : 1'h0;
+  assign _1115_ = $signed(32'd5) >= $signed({ 27'h0000000, _1104_ });
   assign _1116_ = _1115_ ? 1'h1 : 1'h0;
-  assign _1117_ = _0916_ ? 1'h1 : _1116_;
-  assign _1118_ = _0915_ ? 1'h1 : 1'h0;
-  assign _1119_ = _0915_ ? 1'h0 : _1117_;
-  assign _1120_ = 1'h1 ? _1118_ : 1'h0;
-  assign _1121_ = 1'h1 ? _1119_ : 1'h0;
-  assign \u_tahx_1.u_attributs.vers_r  = _0914_ ? _1120_ : 1'h0;
-  assign \u_tahx_1.u_attributs.dc_req_o.outside  = _0914_ ? _1121_ : 1'h1;
-  assign _1122_ = ~ \u_tahx_1.u_attributs.attente ;
-  assign _1123_ = \u_tahx_1.u_attributs.req [0] & _1122_;
-  assign _1124_ = ~ \u_tahx_1.u_attributs.vers_r ;
-  assign \u_tahx_1.u_attributs.dc_req_o.valid  = _1123_ & _1124_;
-  assign _1125_ = ~ \u_tahx_1.u_attributs.attente ;
-  assign _1126_ = \u_tahx_1.u_attributs.req [0] & _1125_;
-  assign \u_registres.r_req_i  = _1126_ & \u_tahx_1.u_attributs.vers_r ;
-  assign \u_tahx_1.u_attributs.pret_dest  = \u_tahx_1.u_attributs.vers_r  ? \u_tahx_1.u_attributs.r_ready_i  : \u_tahx_1.u_attributs.dc_ready_i ;
-  assign _1127_ = ~ \u_tahx_1.u_attributs.attente ;
-  assign \u_tahx_1.u_attributs.pret  = \u_tahx_1.u_attributs.pret_dest  & _1127_;
-  assign \u_tahx_1.u_attributs.acc  = \u_tahx_1.u_attributs.pret  & \u_tahx_1.u_attributs.req [0];
-  assign _1128_ = ~ \u_tahx_1.u_attributs.dbg ;
-  assign \u_tahx_1.u_core.exec_mem_ready_i  = \u_tahx_1.u_attributs.pret  & _1128_;
-  assign \u_debug.m_ready_i  = \u_tahx_1.u_attributs.pret  & \u_tahx_1.u_attributs.dbg ;
-  assign \u_tahx_1.u_attributs.rsp  = \u_tahx_1.u_attributs.att_r  ? { \u_registres.faute , 32'h00000000, \u_registres.lu , \u_tahx_1.u_attributs.r_rvalid_i  } : { \u_tahx_1.u_attributs.dc_rsp_i.fault , \u_tahx_1.u_attributs.dc_rsp_i.rdata , \u_tahx_1.u_attributs.dc_rsp_i.valid  };
-  assign \u_tahx_1.exec_mem_rsp  = \u_tahx_1.u_attributs.att_dbg  ? 66'h00000000000000000 : \u_tahx_1.u_attributs.rsp ;
-  assign \u_tahx_1.dbg_rsp  = \u_tahx_1.u_attributs.att_dbg  ? \u_tahx_1.u_attributs.rsp  : 66'h00000000000000000;
-  assign _1129_ = ~ \u_tahx_1.u_attributs.attente ;
-  assign _1130_ = \u_tahx_1.u_attributs.acc  ? 1'h1 : \u_tahx_1.u_attributs.attente ;
-  assign _1131_ = _1135_ ? \u_tahx_1.u_attributs.vers_r  : \u_tahx_1.u_attributs.att_r ;
-  assign _1132_ = _1136_ ? \u_tahx_1.u_attributs.dbg  : \u_tahx_1.u_attributs.att_dbg ;
-  assign _1133_ = \u_tahx_1.u_attributs.rsp [0] ? 1'h0 : \u_tahx_1.u_attributs.attente ;
-  assign _1134_ = \u_tahx_1.u_attributs.attente  ? _1133_ : _1130_;
-  assign _1135_ = \u_tahx_1.u_attributs.acc  & _1129_;
-  assign _1136_ = \u_tahx_1.u_attributs.acc  & _1129_;
-  assign _1137_ = \u_tahx_1.reset_i  ? 1'h0 : _1134_;
-  assign _1138_ = \u_tahx_1.reset_i  ? 1'h0 : _1131_;
-  assign _1139_ = \u_tahx_1.reset_i  ? 1'h0 : _1132_;
-  always @(posedge CLK_i)
-    \u_tahx_1.u_attributs.attente  <= _1137_;
-  always @(posedge CLK_i)
-    \u_tahx_1.u_attributs.att_r  <= _1138_;
-  always @(posedge CLK_i)
-    \u_tahx_1.u_attributs.att_dbg  <= _1139_;
-  assign _1140_ = ~ \u_tahx_1.u_core.system_hold_s ;
-  assign _1141_ = | \u_tahx_1.u_core.decode_count_i ;
-  assign _1142_ = _1141_ & _1140_;
-  assign _1143_ = \u_tahx_1.dq_slot [0] & _1142_;
-  assign _1144_ = ! \u_tahx_1.u_core.irq_pending_i ;
-  assign _1145_ = ~ \u_tahx_1.u_core.halt_req_i ;
-  assign _1146_ = _1145_ & _1144_;
-  assign _1147_ = \u_tahx_1.u_core.stack_idle_s  | _1146_;
-  assign _1148_ = _1147_ & _1143_;
-  assign \u_tahx_1.u_core.decode_valid_s  = _1148_ ? 1'h1 : 1'h0;
+  assign _1117_ = $signed(32'd6) >= $signed({ 27'h0000000, _1104_ });
+  assign _1118_ = _1117_ ? 1'h1 : 1'h0;
+  assign _1119_ = $signed(32'd7) >= $signed({ 27'h0000000, _1104_ });
+  assign _1120_ = _1119_ ? 1'h1 : 1'h0;
+  assign _1121_ = $signed(32'd8) >= $signed({ 27'h0000000, _1104_ });
+  assign _1122_ = _1121_ ? 1'h1 : 1'h0;
+  assign _1123_ = $signed(32'd9) >= $signed({ 27'h0000000, _1104_ });
+  assign _1124_ = _1123_ ? 1'h1 : 1'h0;
+  assign _1125_ = $signed(32'd10) >= $signed({ 27'h0000000, _1104_ });
+  assign _1126_ = _1125_ ? 1'h1 : 1'h0;
+  assign _1127_ = $signed(32'd11) >= $signed({ 27'h0000000, _1104_ });
+  assign _1128_ = _1127_ ? 1'h1 : 1'h0;
+  assign _1129_ = $signed(32'd12) >= $signed({ 27'h0000000, _1104_ });
+  assign _1130_ = _1129_ ? 1'h1 : 1'h0;
+  assign _1131_ = $signed(32'd13) >= $signed({ 27'h0000000, _1104_ });
+  assign _1132_ = _1131_ ? 1'h1 : 1'h0;
+  assign _1133_ = $signed(32'd14) >= $signed({ 27'h0000000, _1104_ });
+  assign _1134_ = _1133_ ? 1'h1 : 1'h0;
+  assign _1135_ = $signed(32'd15) >= $signed({ 27'h0000000, _1104_ });
+  assign _1136_ = _1135_ ? 1'h1 : 1'h0;
+  assign _1137_ = $signed(32'd16) >= $signed({ 27'h0000000, _1104_ });
+  assign _1138_ = _1137_ ? 1'h1 : 1'h0;
+  assign _1139_ = $signed(32'd17) >= $signed({ 27'h0000000, _1104_ });
+  assign _1140_ = _1139_ ? 1'h1 : 1'h0;
+  assign _1141_ = $signed(32'd18) >= $signed({ 27'h0000000, _1104_ });
+  assign _1142_ = _1141_ ? 1'h1 : 1'h0;
+  assign _1143_ = $signed(32'd19) >= $signed({ 27'h0000000, _1104_ });
+  assign _1144_ = _1143_ ? 1'h1 : 1'h0;
+  assign _1145_ = $signed(32'd20) >= $signed({ 27'h0000000, _1104_ });
+  assign _1146_ = _1145_ ? 1'h1 : 1'h0;
+  assign _1147_ = $signed(32'd21) >= $signed({ 27'h0000000, _1104_ });
+  assign _1148_ = _1147_ ? 1'h1 : 1'h0;
+  assign _1149_ = $signed(32'd22) >= $signed({ 27'h0000000, _1104_ });
+  assign _1150_ = _1149_ ? 1'h1 : 1'h0;
+  assign _1151_ = $signed(32'd23) >= $signed({ 27'h0000000, _1104_ });
+  assign _1152_ = _1151_ ? 1'h1 : 1'h0;
+  assign _1153_ = $signed(32'd24) >= $signed({ 27'h0000000, _1104_ });
+  assign _1154_ = _1153_ ? 1'h1 : 1'h0;
+  assign _1155_ = $signed(32'd25) >= $signed({ 27'h0000000, _1104_ });
+  assign _1156_ = _1155_ ? 1'h1 : 1'h0;
+  assign _1571_ = ~ \u_tahx_1.u_core.system_hold_s ;
+  assign _1572_ = | \u_tahx_1.u_core.decode_count_i ;
+  assign _1573_ = _1572_ & _1571_;
+  assign _1574_ = \u_tahx_1.dq_slot [0] & _1573_;
+  assign _1575_ = ! \u_tahx_1.u_core.irq_pending_i ;
+  assign _1576_ = ~ \u_tahx_1.u_core.halt_req_i ;
+  assign _1577_ = _1576_ & _1575_;
+  assign _1578_ = \u_tahx_1.u_core.stack_idle_s  | _1577_;
+  assign _1579_ = _1578_ & _1574_;
+  assign \u_tahx_1.u_core.decode_valid_s  = _1579_ ? 1'h1 : 1'h0;
   assign \u_tahx_1.dq_take  = \u_tahx_1.u_core.decode_take_s  ? 4'h1 : 4'h0;
-  assign _1149_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hf0;
-  assign _1150_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hfe;
-  assign _1151_ = _1149_ | _1150_;
-  assign _1152_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hff;
-  assign _1153_ = _1151_ | _1152_;
-  assign \u_tahx_1.u_core.system_issue_valid_s  = _1153_ ? \u_tahx_1.u_core.issue_valid_s  : 1'h0;
-  assign _1154_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hf0;
-  assign _1155_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hfe;
-  assign _1156_ = _1154_ | _1155_;
-  assign _1157_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hff;
-  assign _1158_ = _1156_ | _1157_;
-  assign \u_tahx_1.u_core.u_backend.issue_valid_i  = _1158_ ? 1'h0 : \u_tahx_1.u_core.issue_valid_s ;
-  assign _1159_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hf0;
-  assign _1160_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hfe;
-  assign _1161_ = _1159_ | _1160_;
-  assign _1162_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hff;
-  assign _1163_ = _1161_ | _1162_;
-  assign \u_tahx_1.u_core.issue_ready_s  = _1163_ ? \u_tahx_1.u_core.system_issue_ready_s  : \u_tahx_1.u_core.backend_issue_ready_s ;
+  assign _1580_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hf0;
+  assign _1581_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hfe;
+  assign _1582_ = _1580_ | _1581_;
+  assign _1583_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hff;
+  assign _1584_ = _1582_ | _1583_;
+  assign \u_tahx_1.u_core.system_issue_valid_s  = _1584_ ? \u_tahx_1.u_core.issue_valid_s  : 1'h0;
+  assign _1585_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hf0;
+  assign _1586_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hfe;
+  assign _1587_ = _1585_ | _1586_;
+  assign _1588_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hff;
+  assign _1589_ = _1587_ | _1588_;
+  assign \u_tahx_1.u_core.u_backend.issue_valid_i  = _1589_ ? 1'h0 : \u_tahx_1.u_core.issue_valid_s ;
+  assign _1590_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hf0;
+  assign _1591_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hfe;
+  assign _1592_ = _1590_ | _1591_;
+  assign _1593_ = \u_tahx_1.u_core.u_backend.issue_i.slot [8:1] == 8'hff;
+  assign _1594_ = _1592_ | _1593_;
+  assign \u_tahx_1.u_core.issue_ready_s  = _1594_ ? \u_tahx_1.u_core.system_issue_ready_s  : \u_tahx_1.u_core.backend_issue_ready_s ;
   assign \u_tahx_1.u_core.complete_s  = \u_tahx_1.u_core.system_complete_s [0] ? { 32'h00000000, \u_tahx_1.u_core.system_complete_s [107:0] } : { 32'h00000000, \u_tahx_1.u_core.u_backend.complete_o.target , \u_tahx_1.u_core.u_backend.complete_o.taken , \u_tahx_1.u_core.u_backend.complete_o.fault , \u_tahx_1.u_core.u_backend.complete_o.result , \u_tahx_1.u_core.u_backend.complete_o.result_valid , \u_tahx_1.u_core.u_backend.complete_o.valid  };
   assign \u_tahx_1.u_core.stack_maint_s  = \u_tahx_1.u_core.system_maint_s [0] ? \u_tahx_1.u_core.system_maint_s  : { \u_tahx_1.u_core.u_backend.stack_maint_o.length , \u_tahx_1.u_core.u_backend.stack_maint_o.base , \u_tahx_1.u_core.u_backend.stack_maint_o.kind , \u_tahx_1.u_core.u_backend.stack_maint_o.valid  };
   assign \u_tahx_1.exec_mem_req  = \u_tahx_1.u_core.system_mem_req_s [0] ? \u_tahx_1.u_core.system_mem_req_s  : { \u_tahx_1.u_core.u_backend.mem_req_o.wdata , \u_tahx_1.u_core.u_backend.mem_req_o.size , \u_tahx_1.u_core.backend_mem_req_s [66:3], \u_tahx_1.u_core.u_backend.mem_req_o.probe , \u_tahx_1.u_core.u_backend.mem_req_o.write , \u_tahx_1.u_core.u_backend.mem_req_o.valid  };
   assign \u_tahx_1.u_core.disp_sel_s  = \u_tahx_1.u_core.system_disp_sel_s  | \u_tahx_1.u_core.backend_disp_sel_s ;
-  assign _1164_ = { 32'h00000000, \u_tahx_1.u_core.u_backend.mem_req_o.address  } + 64'h0000000100000000;
-  assign \u_tahx_1.u_core.backend_mem_req_s [66:3] = \u_tahx_1.u_core.u_backend.mem_req_o.outside  ? _1164_ : { 32'h00000000, \u_tahx_1.u_core.u_backend.mem_req_o.address  };
-  assign _1165_ = \u_tahx_1.u_frontend_control.commit_i.valid  & \u_tahx_1.u_frontend_control.commit_i.fault [0];
-  assign _1166_ = { 32'h00000000, \u_tahx_1.u_core.system_mem_req_pa_s [35:4] } + 64'h0000000100000000;
-  assign \u_tahx_1.u_core.system_mem_req_s [66:3] = \u_tahx_1.u_core.system_mem_req_pa_s [3] ? _1166_ : { 32'h00000000, \u_tahx_1.u_core.system_mem_req_pa_s [35:4] };
+  assign _1595_ = { 32'h00000000, \u_tahx_1.u_core.u_backend.mem_req_o.address  } + 64'h0000000100000000;
+  assign \u_tahx_1.u_core.backend_mem_req_s [66:3] = \u_tahx_1.u_core.u_backend.mem_req_o.outside  ? _1595_ : { 32'h00000000, \u_tahx_1.u_core.u_backend.mem_req_o.address  };
+  assign _1596_ = \u_tahx_1.u_frontend_control.commit_i.valid  & \u_tahx_1.u_frontend_control.commit_i.fault [0];
+  assign _1597_ = { 32'h00000000, \u_tahx_1.u_core.system_mem_req_pa_s [35:4] } + 64'h0000000100000000;
+  assign \u_tahx_1.u_core.system_mem_req_s [66:3] = \u_tahx_1.u_core.system_mem_req_pa_s [3] ? _1597_ : { 32'h00000000, \u_tahx_1.u_core.system_mem_req_pa_s [35:4] };
   ino_exec_arith \u_tahx_1.u_core.u_backend.u_arith  (
     .clk_i(CLK_i),
     .\complete_fault_o.code (\u_tahx_1.u_core.u_backend.arith_fault [8:1]),
@@ -9315,9 +10307,9 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
     .\mem_req_o.valid (\u_tahx_1.u_core.u_backend.mem_req_o.valid ),
     .\mem_req_o.wdata (\u_tahx_1.u_core.u_backend.mem_req_o.wdata ),
     .\mem_req_o.write (\u_tahx_1.u_core.u_backend.mem_req_o.write ),
-    .\mem_rsp_i.fault (\u_tahx_1.exec_mem_rsp [65]),
-    .\mem_rsp_i.rdata (\u_tahx_1.exec_mem_rsp [64:1]),
-    .\mem_rsp_i.valid (\u_tahx_1.exec_mem_rsp [0]),
+    .\mem_rsp_i.fault (\u_tahx_1.u_core.exec_mem_rsp_i.fault ),
+    .\mem_rsp_i.rdata (\u_tahx_1.u_attributs.rsp [64:1]),
+    .\mem_rsp_i.valid (\u_tahx_1.u_core.exec_mem_rsp_i.valid ),
     .reset_i(\u_tahx_1.reset_i ),
     .stack_maint_done_i(\u_tahx_1.u_core.stack_maint_done_s ),
     .\stack_maint_o.base (\u_tahx_1.u_core.u_backend.stack_maint_o.base ),
@@ -9413,7 +10405,7 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
     .\fault_i.code (\u_tahx_1.u_core.commit_o.fault [8:1]),
     .\fault_i.valid (\u_tahx_1.u_frontend_control.commit_i.fault [0]),
     .fault_pc_i(\u_tahx_1.u_core.stack_commit_pa_s [89:58]),
-    .fault_valid_i(_1165_),
+    .fault_valid_i(_1596_),
     .fcode_o(\u_systeme.fcode_i ),
     .fpc_o(\u_debug.fpc_i ),
     .frame_dsp_i(\u_tahx_1.u_core.stack_dsp_pa_s ),
@@ -9444,9 +10436,9 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
     .\mem_req_o.valid (\u_tahx_1.u_core.system_mem_req_s [0]),
     .\mem_req_o.wdata (\u_tahx_1.u_core.system_mem_req_s [132:69]),
     .\mem_req_o.write (\u_tahx_1.u_core.system_mem_req_s [1]),
-    .\mem_rsp_i.fault (\u_tahx_1.exec_mem_rsp [65]),
-    .\mem_rsp_i.rdata (\u_tahx_1.exec_mem_rsp [64:1]),
-    .\mem_rsp_i.valid (\u_tahx_1.exec_mem_rsp [0]),
+    .\mem_rsp_i.fault (\u_tahx_1.u_core.exec_mem_rsp_i.fault ),
+    .\mem_rsp_i.rdata (\u_tahx_1.u_attributs.rsp [64:1]),
+    .\mem_rsp_i.valid (\u_tahx_1.u_core.exec_mem_rsp_i.valid ),
     .redirect_pc_o(\u_tahx_1.u_core.system_redirect_pc_pa_s ),
     .redirect_valid_o(\u_tahx_1.u_frontend_control.system_redirect_valid_i ),
     .reset_i(\u_tahx_1.reset_i ),
@@ -9513,96 +10505,96 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
     .push_valid_i(\u_tahx_1.fe_valid ),
     .reset_i(\u_tahx_1.reset_i )
   );
-  assign _1167_ = \u_tahx_1.u_core.stack_idle_s  & \u_tahx_1.u_frontend_control.boundary_s ;
-  assign _1168_ = | \u_tahx_1.u_core.decode_count_i ;
-  assign _1169_ = _1168_ & _1167_;
-  assign _1170_ = \u_tahx_1.dq_slot [0] & _1169_;
-  assign _1171_ = ~ \u_tahx_1.recovery [0];
-  assign _1172_ = _1171_ & _1170_;
-  assign \u_tahx_1.u_core.boundary_valid_i  = _1172_ ? 1'h1 : 1'h0;
-  assign _1173_ = | \u_tahx_1.u_core.decode_count_i ;
-  assign { \u_tahx_1.boundary_pc [63:32], \u_tahx_1.u_core.boundary_pc_i [31:0] } = _1173_ ? { 32'h00000000, \u_tahx_1.u_core.decode_block_i [709:678] } : 64'h0000000000000000;
-  assign _1174_ = ~ \u_tahx_1.u_frontend_control.commit_i.fault [0];
-  assign _1175_ = _1174_ & \u_tahx_1.u_frontend_control.commit_i.valid ;
-  assign _1176_ = 8'hff - \u_tahx_1.u_frontend_control.commit_i.slot [8:1];
-  assign _1177_ = _1244_[24] ? 1'h1 : 1'h0;
-  assign _1178_ = _1244_[24] ? 1'hx : 1'h0;
-  assign _1179_ = \u_tahx_1.u_frontend_control.commit_i.slot [121] != \u_tahx_1.u_frontend_control.commit_i.taken ;
-  assign _1180_ = _1184_ ? 1'h0 : _1177_;
-  assign _1181_ = _1185_ ? 1'h1 : _1178_;
-  assign _1182_ = _1177_ & _1179_;
-  assign _1183_ = _1177_ & _1179_;
-  assign _1184_ = _1182_ & _1177_;
-  assign _1185_ = _1183_ & _1177_;
-  assign _1186_ = { 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.slot [153:122] } != { 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.target [31:0] };
-  assign _1187_ = _1186_ & \u_tahx_1.u_frontend_control.commit_i.taken ;
-  assign _1188_ = _1180_ ? _1187_ : _1181_;
-  assign _1189_ = _1188_ & _1175_;
-  assign _1190_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] >= 8'he4;
-  assign _1191_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] <= 8'heb;
-  assign _1192_ = _1191_ & _1190_;
-  assign _1193_ = _1192_ ? { \u_tahx_1.u_frontend_control.commit_i.slot [200:186], \u_tahx_1.u_frontend_control.commit_i.taken  } : \u_tahx_1.u_frontend_control.commit_i.slot [201:186];
-  assign _1194_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf2;
-  assign _1195_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'h33;
-  assign _1196_ = _1194_ | _1195_;
-  assign _1197_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] + 5'h01;
-  assign _1198_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf7;
-  assign _1199_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf6;
-  assign _1200_ = _1198_ | _1199_;
-  assign _1201_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] - 5'h01;
-  assign _1202_ = _1200_ ? _1201_ : \u_tahx_1.u_frontend_control.commit_i.slot [206:202];
-  assign _1203_ = _1196_ ? _1197_ : _1202_;
-  assign _1204_ = _1189_ ? 2'h1 : 2'h0;
-  assign _1205_ = _1189_ ? { _1203_, _1193_, 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.target [31:0] } : 85'h0000000000000000000000;
-  assign \u_tahx_1.recovery [1:0] = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? 2'h3 : _1204_;
-  assign { \u_tahx_1.recovery [97:96], \u_tahx_1.u_instruction.recovery_i.ras_ptr [2:0], \u_tahx_1.u_instruction.recovery_i.ghist , \u_tahx_1.recovery [76:45], \u_tahx_1.u_instruction.recovery_i.new_pc [31:0] } = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? { \u_tahx_1.u_frontend_control.committed_ras_s , \u_tahx_1.u_frontend_control.committed_ghist_s , 32'h00000000, \u_tahx_1.u_core.system_redirect_pc_pa_s  } : _1205_;
-  assign _1206_ = ~ \u_tahx_1.u_frontend_control.commit_i.fault [0];
-  assign _1207_ = _1206_ & \u_tahx_1.u_frontend_control.commit_i.valid ;
-  assign _1208_ = 8'hff - \u_tahx_1.u_frontend_control.commit_i.slot [8:1];
-  assign _1209_ = _1245_[24] ? 1'h1 : 1'h0;
-  assign _1210_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] >= 8'he4;
-  assign _1211_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] <= 8'heb;
-  assign _1212_ = _1211_ & _1210_;
-  assign _1213_ = _1212_ ? 1'h1 : 1'h0;
-  assign \u_tahx_1.u_instruction.retire_i [468] = _1207_ ? 1'h1 : 1'h0;
-  assign { \u_tahx_1.retire [539:485], \u_tahx_1.u_instruction.retire_i [484:476] } = _1207_ ? { 32'h00000000, \u_tahx_1.u_core.stack_commit_pa_s [89:58] } : 64'h0000000000000000;
-  assign { \u_tahx_1.retire [623:617], \u_tahx_1.u_instruction.retire_i [616:608], \u_tahx_1.retire [607:544], \u_tahx_1.u_instruction.retire_i [543:541] } = _1207_ ? { \u_tahx_1.u_frontend_control.commit_i.slot [201:186], 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.target [31:0], \u_tahx_1.u_frontend_control.commit_i.taken , _1213_, _1209_ } : 83'h000000000000000000000;
-  assign _1214_ = ~ \u_tahx_1.u_frontend_control.commit_i.fault [0];
-  assign _1215_ = _1214_ & \u_tahx_1.u_frontend_control.commit_i.valid ;
-  assign _1216_ = ! \u_tahx_1.u_frontend_control.commit_i.slot [56:53];
-  assign _1217_ = _1216_ ? 1'h0 : 1'h1;
-  assign _1218_ = 8'hff - \u_tahx_1.u_frontend_control.commit_i.slot [8:1];
-  assign _1219_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] >= 8'he4;
-  assign _1220_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] <= 8'heb;
-  assign _1221_ = _1220_ & _1219_;
-  assign _1222_ = _1221_ ? { \u_tahx_1.u_frontend_control.commit_i.slot [200:186], \u_tahx_1.u_frontend_control.commit_i.taken  } : \u_tahx_1.u_frontend_control.commit_i.slot [201:186];
-  assign _1223_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf2;
-  assign _1224_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'h33;
-  assign _1225_ = _1223_ | _1224_;
-  assign _1226_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] + 5'h01;
-  assign _1227_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf7;
-  assign _1228_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf6;
-  assign _1229_ = _1227_ | _1228_;
-  assign _1230_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] - 5'h01;
-  assign _1231_ = _1229_ ? _1230_ : \u_tahx_1.u_frontend_control.commit_i.slot [206:202];
-  assign _1232_ = _1225_ ? _1226_ : _1231_;
-  assign _1233_ = _1235_ ? _1222_ : \u_tahx_1.u_frontend_control.committed_ghist_s ;
-  assign _1234_ = _1236_ ? _1232_ : \u_tahx_1.u_frontend_control.committed_ras_s ;
-  assign _1235_ = _1246_[24] & _1215_;
-  assign _1236_ = _1246_[24] & _1215_;
-  assign _1237_ = _1215_ ? _1217_ : \u_tahx_1.u_frontend_control.boundary_s ;
-  assign _1238_ = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? \u_tahx_1.u_frontend_control.committed_ghist_s  : _1233_;
-  assign _1239_ = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? \u_tahx_1.u_frontend_control.committed_ras_s  : _1234_;
-  assign _1240_ = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? 1'h1 : _1237_;
-  assign _1241_ = \u_tahx_1.reset_i  ? 16'h0000 : _1238_;
-  assign _1242_ = \u_tahx_1.reset_i  ? 5'h00 : _1239_;
-  assign _1243_ = \u_tahx_1.reset_i  ? 1'h0 : _1240_;
+  assign _1598_ = \u_tahx_1.u_core.stack_idle_s  & \u_tahx_1.u_frontend_control.boundary_s ;
+  assign _1599_ = | \u_tahx_1.u_core.decode_count_i ;
+  assign _1600_ = _1599_ & _1598_;
+  assign _1601_ = \u_tahx_1.dq_slot [0] & _1600_;
+  assign _1602_ = ~ \u_tahx_1.recovery [0];
+  assign _1603_ = _1602_ & _1601_;
+  assign \u_tahx_1.u_core.boundary_valid_i  = _1603_ ? 1'h1 : 1'h0;
+  assign _1604_ = | \u_tahx_1.u_core.decode_count_i ;
+  assign { \u_tahx_1.boundary_pc [63:32], \u_tahx_1.u_core.boundary_pc_i [31:0] } = _1604_ ? { 32'h00000000, \u_tahx_1.u_core.decode_block_i [709:678] } : 64'h0000000000000000;
+  assign _1605_ = ~ \u_tahx_1.u_frontend_control.commit_i.fault [0];
+  assign _1606_ = _1605_ & \u_tahx_1.u_frontend_control.commit_i.valid ;
+  assign _1607_ = 8'hff - \u_tahx_1.u_frontend_control.commit_i.slot [8:1];
+  assign _1608_ = _1675_[24] ? 1'h1 : 1'h0;
+  assign _1609_ = _1675_[24] ? 1'hx : 1'h0;
+  assign _1610_ = \u_tahx_1.u_frontend_control.commit_i.slot [121] != \u_tahx_1.u_frontend_control.commit_i.taken ;
+  assign _1611_ = _1615_ ? 1'h0 : _1608_;
+  assign _1612_ = _1616_ ? 1'h1 : _1609_;
+  assign _1613_ = _1608_ & _1610_;
+  assign _1614_ = _1608_ & _1610_;
+  assign _1615_ = _1613_ & _1608_;
+  assign _1616_ = _1614_ & _1608_;
+  assign _1617_ = { 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.slot [153:122] } != { 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.target [31:0] };
+  assign _1618_ = _1617_ & \u_tahx_1.u_frontend_control.commit_i.taken ;
+  assign _1619_ = _1611_ ? _1618_ : _1612_;
+  assign _1620_ = _1619_ & _1606_;
+  assign _1621_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] >= 8'he4;
+  assign _1622_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] <= 8'heb;
+  assign _1623_ = _1622_ & _1621_;
+  assign _1624_ = _1623_ ? { \u_tahx_1.u_frontend_control.commit_i.slot [200:186], \u_tahx_1.u_frontend_control.commit_i.taken  } : \u_tahx_1.u_frontend_control.commit_i.slot [201:186];
+  assign _1625_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf2;
+  assign _1626_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'h33;
+  assign _1627_ = _1625_ | _1626_;
+  assign _1628_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] + 5'h01;
+  assign _1629_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf7;
+  assign _1630_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf6;
+  assign _1631_ = _1629_ | _1630_;
+  assign _1632_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] - 5'h01;
+  assign _1633_ = _1631_ ? _1632_ : \u_tahx_1.u_frontend_control.commit_i.slot [206:202];
+  assign _1634_ = _1627_ ? _1628_ : _1633_;
+  assign _1635_ = _1620_ ? 2'h1 : 2'h0;
+  assign _1636_ = _1620_ ? { _1634_, _1624_, 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.target [31:0] } : 85'h0000000000000000000000;
+  assign \u_tahx_1.recovery [1:0] = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? 2'h3 : _1635_;
+  assign { \u_tahx_1.recovery [97:96], \u_tahx_1.u_instruction.recovery_i.ras_ptr [2:0], \u_tahx_1.u_instruction.recovery_i.ghist , \u_tahx_1.recovery [76:45], \u_tahx_1.u_instruction.recovery_i.new_pc [31:0] } = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? { \u_tahx_1.u_frontend_control.committed_ras_s , \u_tahx_1.u_frontend_control.committed_ghist_s , 32'h00000000, \u_tahx_1.u_core.system_redirect_pc_pa_s  } : _1636_;
+  assign _1637_ = ~ \u_tahx_1.u_frontend_control.commit_i.fault [0];
+  assign _1638_ = _1637_ & \u_tahx_1.u_frontend_control.commit_i.valid ;
+  assign _1639_ = 8'hff - \u_tahx_1.u_frontend_control.commit_i.slot [8:1];
+  assign _1640_ = _1676_[24] ? 1'h1 : 1'h0;
+  assign _1641_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] >= 8'he4;
+  assign _1642_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] <= 8'heb;
+  assign _1643_ = _1642_ & _1641_;
+  assign _1644_ = _1643_ ? 1'h1 : 1'h0;
+  assign \u_tahx_1.u_instruction.retire_i [468] = _1638_ ? 1'h1 : 1'h0;
+  assign { \u_tahx_1.retire [539:485], \u_tahx_1.u_instruction.retire_i [484:476] } = _1638_ ? { 32'h00000000, \u_tahx_1.u_core.stack_commit_pa_s [89:58] } : 64'h0000000000000000;
+  assign { \u_tahx_1.retire [623:617], \u_tahx_1.u_instruction.retire_i [616:608], \u_tahx_1.retire [607:544], \u_tahx_1.u_instruction.retire_i [543:541] } = _1638_ ? { \u_tahx_1.u_frontend_control.commit_i.slot [201:186], 32'h00000000, \u_tahx_1.u_frontend_control.commit_i.target [31:0], \u_tahx_1.u_frontend_control.commit_i.taken , _1644_, _1640_ } : 83'h000000000000000000000;
+  assign _1645_ = ~ \u_tahx_1.u_frontend_control.commit_i.fault [0];
+  assign _1646_ = _1645_ & \u_tahx_1.u_frontend_control.commit_i.valid ;
+  assign _1647_ = ! \u_tahx_1.u_frontend_control.commit_i.slot [56:53];
+  assign _1648_ = _1647_ ? 1'h0 : 1'h1;
+  assign _1649_ = 8'hff - \u_tahx_1.u_frontend_control.commit_i.slot [8:1];
+  assign _1650_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] >= 8'he4;
+  assign _1651_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] <= 8'heb;
+  assign _1652_ = _1651_ & _1650_;
+  assign _1653_ = _1652_ ? { \u_tahx_1.u_frontend_control.commit_i.slot [200:186], \u_tahx_1.u_frontend_control.commit_i.taken  } : \u_tahx_1.u_frontend_control.commit_i.slot [201:186];
+  assign _1654_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf2;
+  assign _1655_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'h33;
+  assign _1656_ = _1654_ | _1655_;
+  assign _1657_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] + 5'h01;
+  assign _1658_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf7;
+  assign _1659_ = \u_tahx_1.u_frontend_control.commit_i.slot [8:1] == 8'hf6;
+  assign _1660_ = _1658_ | _1659_;
+  assign _1661_ = \u_tahx_1.u_frontend_control.commit_i.slot [206:202] - 5'h01;
+  assign _1662_ = _1660_ ? _1661_ : \u_tahx_1.u_frontend_control.commit_i.slot [206:202];
+  assign _1663_ = _1656_ ? _1657_ : _1662_;
+  assign _1664_ = _1666_ ? _1653_ : \u_tahx_1.u_frontend_control.committed_ghist_s ;
+  assign _1665_ = _1667_ ? _1663_ : \u_tahx_1.u_frontend_control.committed_ras_s ;
+  assign _1666_ = _1677_[24] & _1646_;
+  assign _1667_ = _1677_[24] & _1646_;
+  assign _1668_ = _1646_ ? _1648_ : \u_tahx_1.u_frontend_control.boundary_s ;
+  assign _1669_ = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? \u_tahx_1.u_frontend_control.committed_ghist_s  : _1664_;
+  assign _1670_ = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? \u_tahx_1.u_frontend_control.committed_ras_s  : _1665_;
+  assign _1671_ = \u_tahx_1.u_frontend_control.system_redirect_valid_i  ? 1'h1 : _1668_;
+  assign _1672_ = \u_tahx_1.reset_i  ? 16'h0000 : _1669_;
+  assign _1673_ = \u_tahx_1.reset_i  ? 5'h00 : _1670_;
+  assign _1674_ = \u_tahx_1.reset_i  ? 1'h0 : _1671_;
   always @(posedge CLK_i)
-    \u_tahx_1.u_frontend_control.committed_ghist_s  <= _1241_;
+    \u_tahx_1.u_frontend_control.committed_ghist_s  <= _1672_;
   always @(posedge CLK_i)
-    \u_tahx_1.u_frontend_control.committed_ras_s  <= _1242_;
+    \u_tahx_1.u_frontend_control.committed_ras_s  <= _1673_;
   always @(posedge CLK_i)
-    \u_tahx_1.u_frontend_control.boundary_s  <= _1243_;
+    \u_tahx_1.u_frontend_control.boundary_s  <= _1674_;
   ino_decode_predict \u_tahx_1.u_instruction.u_decode_predict  (
     .clk_i(CLK_i),
     .consume_o(\u_tahx_1.u_instruction.consume ),
@@ -9653,2163 +10645,2283 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
     .window_o(\u_tahx_1.u_instruction.window ),
     .window_pc_o(\u_tahx_1.u_instruction.window_pc )
   );
-  assign _1247_ = ! \u_tap.ir ;
-  assign _1248_ = \u_tap.ir  == 4'h2;
-  assign _1249_ = _1247_ | _1248_;
-  assign \u_tap.bsr_choisi  = _1249_ ? 1'h1 : 1'h0;
-  assign _1250_ = \u_tap.ir  == 4'h1;
-  assign _1251_ = \u_tap.ir  == 4'h8;
-  assign _1252_ = _1250_ | _1251_;
-  assign _1253_ = \u_tap.ir  == 4'h9;
-  assign _1254_ = _1252_ | _1253_;
-  assign _1255_ = \u_tap.ir  == 4'hb;
-  assign _1256_ = _1254_ | _1255_;
-  assign _1257_ = \u_tap.ir  == 4'ha;
-  function [6:0] \u_tap.3644 ;
+  assign _1678_ = ! \u_tap.ir ;
+  assign _1679_ = \u_tap.ir  == 4'h2;
+  assign _1680_ = _1678_ | _1679_;
+  assign \u_tap.bsr_choisi  = _1680_ ? 1'h1 : 1'h0;
+  assign _1681_ = \u_tap.ir  == 4'h1;
+  assign _1682_ = \u_tap.ir  == 4'h8;
+  assign _1683_ = _1681_ | _1682_;
+  assign _1684_ = \u_tap.ir  == 4'h9;
+  assign _1685_ = _1683_ | _1684_;
+  assign _1686_ = \u_tap.ir  == 4'hb;
+  assign _1687_ = _1685_ | _1686_;
+  assign _1688_ = \u_tap.ir  == 4'ha;
+  function [6:0] \u_tap.3637 ;
     input [6:0] a;
     input [13:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_tap.3644  = b[6:0];
+        \u_tap.3637  = b[6:0];
       2'b1?:
-        \u_tap.3644  = b[13:7];
+        \u_tap.3637  = b[13:7];
       default:
-        \u_tap.3644  = a;
+        \u_tap.3637  = a;
     endcase
   endfunction
-  assign \u_tap.lg  = \u_tap.3644 (7'h01, 14'h2020, { _1257_, _1256_ });
-  assign _1258_ = TMS_i ? 4'h0 : 4'h1;
-  assign _1259_ = ! \u_tap.etat ;
-  assign _1260_ = TMS_i ? 4'h2 : 4'h1;
-  assign _1261_ = \u_tap.etat  == 4'h1;
-  assign _1262_ = TMS_i ? 4'h9 : 4'h3;
-  assign _1263_ = \u_tap.etat  == 4'h2;
-  assign _1264_ = TMS_i ? 4'h5 : 4'h4;
-  assign _1265_ = \u_tap.etat  == 4'h3;
-  assign _1266_ = TMS_i ? 4'h5 : 4'h4;
-  assign _1267_ = \u_tap.etat  == 4'h4;
-  assign _1268_ = TMS_i ? 4'h8 : 4'h6;
-  assign _1269_ = \u_tap.etat  == 4'h5;
-  assign _1270_ = TMS_i ? 4'h7 : 4'h6;
-  assign _1271_ = \u_tap.etat  == 4'h6;
-  assign _1272_ = TMS_i ? 4'h8 : 4'h4;
-  assign _1273_ = \u_tap.etat  == 4'h7;
-  assign _1274_ = TMS_i ? 4'h2 : 4'h1;
-  assign _1275_ = \u_tap.etat  == 4'h8;
-  assign _1276_ = TMS_i ? 4'h0 : 4'ha;
-  assign _1277_ = \u_tap.etat  == 4'h9;
-  assign _1278_ = TMS_i ? 4'hc : 4'hb;
-  assign _1279_ = \u_tap.etat  == 4'ha;
-  assign _1280_ = TMS_i ? 4'hc : 4'hb;
-  assign _1281_ = \u_tap.etat  == 4'hb;
-  assign _1282_ = TMS_i ? 4'hf : 4'hd;
-  assign _1283_ = \u_tap.etat  == 4'hc;
-  assign _1284_ = TMS_i ? 4'he : 4'hd;
-  assign _1285_ = \u_tap.etat  == 4'hd;
-  assign _1286_ = TMS_i ? 4'hf : 4'hb;
-  assign _1287_ = \u_tap.etat  == 4'he;
-  assign _1288_ = TMS_i ? 4'h2 : 4'h1;
-  assign _1289_ = \u_tap.etat  == 4'hf;
-  function [3:0] \u_tap.3729 ;
+  assign \u_tap.lg  = \u_tap.3637 (7'h01, 14'h2020, { _1688_, _1687_ });
+  assign _1689_ = TMS_i ? 4'h0 : 4'h1;
+  assign _1690_ = ! \u_tap.etat ;
+  assign _1691_ = TMS_i ? 4'h2 : 4'h1;
+  assign _1692_ = \u_tap.etat  == 4'h1;
+  assign _1693_ = TMS_i ? 4'h9 : 4'h3;
+  assign _1694_ = \u_tap.etat  == 4'h2;
+  assign _1695_ = TMS_i ? 4'h5 : 4'h4;
+  assign _1696_ = \u_tap.etat  == 4'h3;
+  assign _1697_ = TMS_i ? 4'h5 : 4'h4;
+  assign _1698_ = \u_tap.etat  == 4'h4;
+  assign _1699_ = TMS_i ? 4'h8 : 4'h6;
+  assign _1700_ = \u_tap.etat  == 4'h5;
+  assign _1701_ = TMS_i ? 4'h7 : 4'h6;
+  assign _1702_ = \u_tap.etat  == 4'h6;
+  assign _1703_ = TMS_i ? 4'h8 : 4'h4;
+  assign _1704_ = \u_tap.etat  == 4'h7;
+  assign _1705_ = TMS_i ? 4'h2 : 4'h1;
+  assign _1706_ = \u_tap.etat  == 4'h8;
+  assign _1707_ = TMS_i ? 4'h0 : 4'ha;
+  assign _1708_ = \u_tap.etat  == 4'h9;
+  assign _1709_ = TMS_i ? 4'hc : 4'hb;
+  assign _1710_ = \u_tap.etat  == 4'ha;
+  assign _1711_ = TMS_i ? 4'hc : 4'hb;
+  assign _1712_ = \u_tap.etat  == 4'hb;
+  assign _1713_ = TMS_i ? 4'hf : 4'hd;
+  assign _1714_ = \u_tap.etat  == 4'hc;
+  assign _1715_ = TMS_i ? 4'he : 4'hd;
+  assign _1716_ = \u_tap.etat  == 4'hd;
+  assign _1717_ = TMS_i ? 4'hf : 4'hb;
+  assign _1718_ = \u_tap.etat  == 4'he;
+  assign _1719_ = TMS_i ? 4'h2 : 4'h1;
+  assign _1720_ = \u_tap.etat  == 4'hf;
+  function [3:0] \u_tap.3722 ;
     input [3:0] a;
     input [63:0] b;
     input [15:0] s;
     casez (s) // synopsys parallel_case
       16'b???????????????1:
-        \u_tap.3729  = b[3:0];
+        \u_tap.3722  = b[3:0];
       16'b??????????????1?:
-        \u_tap.3729  = b[7:4];
+        \u_tap.3722  = b[7:4];
       16'b?????????????1??:
-        \u_tap.3729  = b[11:8];
+        \u_tap.3722  = b[11:8];
       16'b????????????1???:
-        \u_tap.3729  = b[15:12];
+        \u_tap.3722  = b[15:12];
       16'b???????????1????:
-        \u_tap.3729  = b[19:16];
+        \u_tap.3722  = b[19:16];
       16'b??????????1?????:
-        \u_tap.3729  = b[23:20];
+        \u_tap.3722  = b[23:20];
       16'b?????????1??????:
-        \u_tap.3729  = b[27:24];
+        \u_tap.3722  = b[27:24];
       16'b????????1???????:
-        \u_tap.3729  = b[31:28];
+        \u_tap.3722  = b[31:28];
       16'b???????1????????:
-        \u_tap.3729  = b[35:32];
+        \u_tap.3722  = b[35:32];
       16'b??????1?????????:
-        \u_tap.3729  = b[39:36];
+        \u_tap.3722  = b[39:36];
       16'b?????1??????????:
-        \u_tap.3729  = b[43:40];
+        \u_tap.3722  = b[43:40];
       16'b????1???????????:
-        \u_tap.3729  = b[47:44];
+        \u_tap.3722  = b[47:44];
       16'b???1????????????:
-        \u_tap.3729  = b[51:48];
+        \u_tap.3722  = b[51:48];
       16'b??1?????????????:
-        \u_tap.3729  = b[55:52];
+        \u_tap.3722  = b[55:52];
       16'b?1??????????????:
-        \u_tap.3729  = b[59:56];
+        \u_tap.3722  = b[59:56];
       16'b1???????????????:
-        \u_tap.3729  = b[63:60];
+        \u_tap.3722  = b[63:60];
       default:
-        \u_tap.3729  = a;
+        \u_tap.3722  = a;
     endcase
   endfunction
-  assign _1290_ = \u_tap.3729 (4'hx, { _1288_, _1286_, _1284_, _1282_, _1280_, _1278_, _1276_, _1274_, _1272_, _1270_, _1268_, _1266_, _1264_, _1262_, _1260_, _1258_ }, { _1289_, _1287_, _1285_, _1283_, _1281_, _1279_, _1277_, _1275_, _1273_, _1271_, _1269_, _1267_, _1265_, _1263_, _1261_, _1259_ });
-  assign _1291_ = ! \u_tap.etat ;
-  assign _1292_ = \u_tap.etat  == 4'ha;
-  assign _1293_ = \u_tap.etat  == 4'hb;
-  assign _1294_ = \u_tap.etat  == 4'hf;
-  assign _1295_ = \u_tap.ir  == 4'h1;
-  assign _1296_ = \u_tap.ir  == 4'h8;
-  assign _1297_ = \u_tap.ir  == 4'h9;
-  assign _1298_ = \u_tap.ir  == 4'ha;
-  assign _1299_ = \u_tap.ir  == 4'hb;
-  function [0:0] \u_tap.3764 ;
+  assign _1721_ = \u_tap.3722 (4'hx, { _1719_, _1717_, _1715_, _1713_, _1711_, _1709_, _1707_, _1705_, _1703_, _1701_, _1699_, _1697_, _1695_, _1693_, _1691_, _1689_ }, { _1720_, _1718_, _1716_, _1714_, _1712_, _1710_, _1708_, _1706_, _1704_, _1702_, _1700_, _1698_, _1696_, _1694_, _1692_, _1690_ });
+  assign _1722_ = ! \u_tap.etat ;
+  assign _1723_ = \u_tap.etat  == 4'ha;
+  assign _1724_ = \u_tap.etat  == 4'hb;
+  assign _1725_ = \u_tap.etat  == 4'hf;
+  assign _1726_ = \u_tap.ir  == 4'h1;
+  assign _1727_ = \u_tap.ir  == 4'h8;
+  assign _1728_ = \u_tap.ir  == 4'h9;
+  assign _1729_ = \u_tap.ir  == 4'ha;
+  assign _1730_ = \u_tap.ir  == 4'hb;
+  function [0:0] \u_tap.3757 ;
     input [0:0] a;
     input [4:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_tap.3764  = b[0:0];
+        \u_tap.3757  = b[0:0];
       5'b???1?:
-        \u_tap.3764  = b[1:1];
+        \u_tap.3757  = b[1:1];
       5'b??1??:
-        \u_tap.3764  = b[2:2];
+        \u_tap.3757  = b[2:2];
       5'b?1???:
-        \u_tap.3764  = b[3:3];
+        \u_tap.3757  = b[3:3];
       5'b1????:
-        \u_tap.3764  = b[4:4];
+        \u_tap.3757  = b[4:4];
       default:
-        \u_tap.3764  = a;
+        \u_tap.3757  = a;
     endcase
   endfunction
-  assign _1300_ = \u_tap.3764 (1'h0, { \u_tap.st2 [0], \u_debug.rdata [0], \u_debug.adr_i [0], \u_debug.ctl_i [0], 1'h1 }, { _1299_, _1298_, _1297_, _1296_, _1295_ });
-  function [30:0] \u_tap.3771 ;
+  assign _1731_ = \u_tap.3757 (1'h0, { \u_tap.st2 [0], \u_debug.rdata [0], \u_debug.adr_i [0], \u_debug.ctl_i [0], 1'h1 }, { _1730_, _1729_, _1728_, _1727_, _1726_ });
+  function [30:0] \u_tap.3764 ;
     input [30:0] a;
     input [154:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_tap.3771  = b[30:0];
+        \u_tap.3764  = b[30:0];
       5'b???1?:
-        \u_tap.3771  = b[61:31];
+        \u_tap.3764  = b[61:31];
       5'b??1??:
-        \u_tap.3771  = b[92:62];
+        \u_tap.3764  = b[92:62];
       5'b?1???:
-        \u_tap.3771  = b[123:93];
+        \u_tap.3764  = b[123:93];
       5'b1????:
-        \u_tap.3771  = b[154:124];
+        \u_tap.3764  = b[154:124];
       default:
-        \u_tap.3771  = a;
+        \u_tap.3764  = a;
     endcase
   endfunction
-  assign _1301_ = \u_tap.3771 (\u_tap.dr [31:1], { \u_tap.st2 [31:1], \u_debug.rdata [31:1], \u_debug.adr_i [31:1], \u_debug.ctl_i [31:1], 31'h0d6d4180 }, { _1299_, _1298_, _1297_, _1296_, _1295_ });
-  function [31:0] \u_tap.3774 ;
+  assign _1732_ = \u_tap.3764 (\u_tap.dr [31:1], { \u_tap.st2 [31:1], \u_debug.rdata [31:1], \u_debug.adr_i [31:1], \u_debug.ctl_i [31:1], 31'h0d6d4180 }, { _1730_, _1729_, _1728_, _1727_, _1726_ });
+  function [31:0] \u_tap.3767 ;
     input [31:0] a;
     input [159:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_tap.3774  = b[31:0];
+        \u_tap.3767  = b[31:0];
       5'b???1?:
-        \u_tap.3774  = b[63:32];
+        \u_tap.3767  = b[63:32];
       5'b??1??:
-        \u_tap.3774  = b[95:64];
+        \u_tap.3767  = b[95:64];
       5'b?1???:
-        \u_tap.3774  = b[127:96];
+        \u_tap.3767  = b[127:96];
       5'b1????:
-        \u_tap.3774  = b[159:128];
+        \u_tap.3767  = b[159:128];
       default:
-        \u_tap.3774  = a;
+        \u_tap.3767  = a;
     endcase
   endfunction
-  assign _1302_ = \u_tap.3774 (\u_tap.dr [63:32], { \u_tap.dr [63:32], \u_debug.rdata [63:32], \u_tap.dr [63:32], \u_tap.dr [63:32], \u_tap.dr [63:32] }, { _1299_, _1298_, _1297_, _1296_, _1295_ });
-  assign _1303_ = \u_tap.etat  == 4'h3;
-  assign _1304_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1305_ = $signed(32'd0) < $signed(_1304_);
-  assign _1306_ = _1305_ ? \u_tap.dr [1] : \u_tap.dr [0];
-  assign _1307_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1308_ = $signed(32'd1) < $signed(_1307_);
-  assign _1309_ = _1308_ ? \u_tap.dr [2] : \u_tap.dr [1];
-  assign _1310_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1311_ = $signed(32'd2) < $signed(_1310_);
-  assign _1312_ = _1311_ ? \u_tap.dr [3] : \u_tap.dr [2];
-  assign _1313_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1314_ = $signed(32'd3) < $signed(_1313_);
-  assign _1315_ = _1314_ ? \u_tap.dr [4] : \u_tap.dr [3];
-  assign _1316_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1317_ = $signed(32'd4) < $signed(_1316_);
-  assign _1318_ = _1317_ ? \u_tap.dr [5] : \u_tap.dr [4];
-  assign _1319_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1320_ = $signed(32'd5) < $signed(_1319_);
-  assign _1321_ = _1320_ ? \u_tap.dr [6] : \u_tap.dr [5];
-  assign _1322_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1323_ = $signed(32'd6) < $signed(_1322_);
-  assign _1324_ = _1323_ ? \u_tap.dr [7] : \u_tap.dr [6];
-  assign _1325_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1326_ = $signed(32'd7) < $signed(_1325_);
-  assign _1327_ = _1326_ ? \u_tap.dr [8] : \u_tap.dr [7];
-  assign _1328_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1329_ = $signed(32'd8) < $signed(_1328_);
-  assign _1330_ = _1329_ ? \u_tap.dr [9] : \u_tap.dr [8];
-  assign _1331_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1332_ = $signed(32'd9) < $signed(_1331_);
-  assign _1333_ = _1332_ ? \u_tap.dr [10] : \u_tap.dr [9];
-  assign _1334_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1335_ = $signed(32'd10) < $signed(_1334_);
-  assign _1336_ = _1335_ ? \u_tap.dr [11] : \u_tap.dr [10];
-  assign _1337_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1338_ = $signed(32'd11) < $signed(_1337_);
-  assign _1339_ = _1338_ ? \u_tap.dr [12] : \u_tap.dr [11];
-  assign _1340_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1341_ = $signed(32'd12) < $signed(_1340_);
-  assign _1342_ = _1341_ ? \u_tap.dr [13] : \u_tap.dr [12];
-  assign _1343_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1344_ = $signed(32'd13) < $signed(_1343_);
-  assign _1345_ = _1344_ ? \u_tap.dr [14] : \u_tap.dr [13];
-  assign _1346_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1347_ = $signed(32'd14) < $signed(_1346_);
-  assign _1348_ = _1347_ ? \u_tap.dr [15] : \u_tap.dr [14];
-  assign _1349_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1350_ = $signed(32'd15) < $signed(_1349_);
-  assign _1351_ = _1350_ ? \u_tap.dr [16] : \u_tap.dr [15];
-  assign _1352_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1353_ = $signed(32'd16) < $signed(_1352_);
-  assign _1354_ = _1353_ ? \u_tap.dr [17] : \u_tap.dr [16];
-  assign _1355_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1356_ = $signed(32'd17) < $signed(_1355_);
-  assign _1357_ = _1356_ ? \u_tap.dr [18] : \u_tap.dr [17];
-  assign _1358_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1359_ = $signed(32'd18) < $signed(_1358_);
-  assign _1360_ = _1359_ ? \u_tap.dr [19] : \u_tap.dr [18];
-  assign _1361_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1362_ = $signed(32'd19) < $signed(_1361_);
-  assign _1363_ = _1362_ ? \u_tap.dr [20] : \u_tap.dr [19];
-  assign _1364_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1365_ = $signed(32'd20) < $signed(_1364_);
-  assign _1366_ = _1365_ ? \u_tap.dr [21] : \u_tap.dr [20];
-  assign _1367_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1368_ = $signed(32'd21) < $signed(_1367_);
-  assign _1369_ = _1368_ ? \u_tap.dr [22] : \u_tap.dr [21];
-  assign _1370_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1371_ = $signed(32'd22) < $signed(_1370_);
-  assign _1372_ = _1371_ ? \u_tap.dr [23] : \u_tap.dr [22];
-  assign _1373_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1374_ = $signed(32'd23) < $signed(_1373_);
-  assign _1375_ = _1374_ ? \u_tap.dr [24] : \u_tap.dr [23];
-  assign _1376_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1377_ = $signed(32'd24) < $signed(_1376_);
-  assign _1378_ = _1377_ ? \u_tap.dr [25] : \u_tap.dr [24];
-  assign _1379_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1380_ = $signed(32'd25) < $signed(_1379_);
-  assign _1381_ = _1380_ ? \u_tap.dr [26] : \u_tap.dr [25];
-  assign _1382_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1383_ = $signed(32'd26) < $signed(_1382_);
-  assign _1384_ = _1383_ ? \u_tap.dr [27] : \u_tap.dr [26];
-  assign _1385_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1386_ = $signed(32'd27) < $signed(_1385_);
-  assign _1387_ = _1386_ ? \u_tap.dr [28] : \u_tap.dr [27];
-  assign _1388_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1389_ = $signed(32'd28) < $signed(_1388_);
-  assign _1390_ = _1389_ ? \u_tap.dr [29] : \u_tap.dr [28];
-  assign _1391_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1392_ = $signed(32'd29) < $signed(_1391_);
-  assign _1393_ = _1392_ ? \u_tap.dr [30] : \u_tap.dr [29];
-  assign _1394_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1395_ = $signed(32'd30) < $signed(_1394_);
-  assign _1396_ = _1395_ ? \u_tap.dr [31] : \u_tap.dr [30];
-  assign _1397_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1398_ = $signed(32'd31) < $signed(_1397_);
-  assign _1399_ = _1398_ ? \u_tap.dr [32] : \u_tap.dr [31];
-  assign _1400_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1401_ = $signed(32'd32) < $signed(_1400_);
-  assign _1402_ = _1401_ ? \u_tap.dr [33] : \u_tap.dr [32];
-  assign _1403_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1404_ = $signed(32'd33) < $signed(_1403_);
-  assign _1405_ = _1404_ ? \u_tap.dr [34] : \u_tap.dr [33];
-  assign _1406_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1407_ = $signed(32'd34) < $signed(_1406_);
-  assign _1408_ = _1407_ ? \u_tap.dr [35] : \u_tap.dr [34];
-  assign _1409_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1410_ = $signed(32'd35) < $signed(_1409_);
-  assign _1411_ = _1410_ ? \u_tap.dr [36] : \u_tap.dr [35];
-  assign _1412_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1413_ = $signed(32'd36) < $signed(_1412_);
-  assign _1414_ = _1413_ ? \u_tap.dr [37] : \u_tap.dr [36];
-  assign _1415_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1416_ = $signed(32'd37) < $signed(_1415_);
-  assign _1417_ = _1416_ ? \u_tap.dr [38] : \u_tap.dr [37];
-  assign _1418_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1419_ = $signed(32'd38) < $signed(_1418_);
-  assign _1420_ = _1419_ ? \u_tap.dr [39] : \u_tap.dr [38];
-  assign _1421_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1422_ = $signed(32'd39) < $signed(_1421_);
-  assign _1423_ = _1422_ ? \u_tap.dr [40] : \u_tap.dr [39];
-  assign _1424_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1425_ = $signed(32'd40) < $signed(_1424_);
-  assign _1426_ = _1425_ ? \u_tap.dr [41] : \u_tap.dr [40];
-  assign _1427_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1428_ = $signed(32'd41) < $signed(_1427_);
-  assign _1429_ = _1428_ ? \u_tap.dr [42] : \u_tap.dr [41];
-  assign _1430_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1431_ = $signed(32'd42) < $signed(_1430_);
-  assign _1432_ = _1431_ ? \u_tap.dr [43] : \u_tap.dr [42];
-  assign _1433_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1434_ = $signed(32'd43) < $signed(_1433_);
-  assign _1435_ = _1434_ ? \u_tap.dr [44] : \u_tap.dr [43];
-  assign _1436_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1437_ = $signed(32'd44) < $signed(_1436_);
-  assign _1438_ = _1437_ ? \u_tap.dr [45] : \u_tap.dr [44];
-  assign _1439_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1440_ = $signed(32'd45) < $signed(_1439_);
-  assign _1441_ = _1440_ ? \u_tap.dr [46] : \u_tap.dr [45];
-  assign _1442_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1443_ = $signed(32'd46) < $signed(_1442_);
-  assign _1444_ = _1443_ ? \u_tap.dr [47] : \u_tap.dr [46];
-  assign _1445_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1446_ = $signed(32'd47) < $signed(_1445_);
-  assign _1447_ = _1446_ ? \u_tap.dr [48] : \u_tap.dr [47];
-  assign _1448_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1449_ = $signed(32'd48) < $signed(_1448_);
-  assign _1450_ = _1449_ ? \u_tap.dr [49] : \u_tap.dr [48];
-  assign _1451_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1452_ = $signed(32'd49) < $signed(_1451_);
-  assign _1453_ = _1452_ ? \u_tap.dr [50] : \u_tap.dr [49];
-  assign _1454_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1455_ = $signed(32'd50) < $signed(_1454_);
-  assign _1456_ = _1455_ ? \u_tap.dr [51] : \u_tap.dr [50];
-  assign _1457_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1458_ = $signed(32'd51) < $signed(_1457_);
-  assign _1459_ = _1458_ ? \u_tap.dr [52] : \u_tap.dr [51];
-  assign _1460_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1461_ = $signed(32'd52) < $signed(_1460_);
-  assign _1462_ = _1461_ ? \u_tap.dr [53] : \u_tap.dr [52];
-  assign _1463_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1464_ = $signed(32'd53) < $signed(_1463_);
-  assign _1465_ = _1464_ ? \u_tap.dr [54] : \u_tap.dr [53];
-  assign _1466_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1467_ = $signed(32'd54) < $signed(_1466_);
-  assign _1468_ = _1467_ ? \u_tap.dr [55] : \u_tap.dr [54];
-  assign _1469_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1470_ = $signed(32'd55) < $signed(_1469_);
-  assign _1471_ = _1470_ ? \u_tap.dr [56] : \u_tap.dr [55];
-  assign _1472_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1473_ = $signed(32'd56) < $signed(_1472_);
-  assign _1474_ = _1473_ ? \u_tap.dr [57] : \u_tap.dr [56];
-  assign _1475_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1476_ = $signed(32'd57) < $signed(_1475_);
-  assign _1477_ = _1476_ ? \u_tap.dr [58] : \u_tap.dr [57];
-  assign _1478_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1479_ = $signed(32'd58) < $signed(_1478_);
-  assign _1480_ = _1479_ ? \u_tap.dr [59] : \u_tap.dr [58];
-  assign _1481_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1482_ = $signed(32'd59) < $signed(_1481_);
-  assign _1483_ = _1482_ ? \u_tap.dr [60] : \u_tap.dr [59];
-  assign _1484_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1485_ = $signed(32'd60) < $signed(_1484_);
-  assign _1486_ = _1485_ ? \u_tap.dr [61] : \u_tap.dr [60];
-  assign _1487_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1488_ = $signed(32'd61) < $signed(_1487_);
-  assign _1489_ = _1488_ ? \u_tap.dr [62] : \u_tap.dr [61];
-  assign _1490_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1491_ = $signed(32'd62) < $signed(_1490_);
-  assign _1492_ = _1491_ ? \u_tap.dr [63] : \u_tap.dr [62];
-  assign _1493_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1494_ = ! _1493_;
-  assign _1495_ = _1494_ ? TDI_i : _1306_;
-  assign _1496_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1497_ = 32'd1 == _1496_;
-  assign _1498_ = _1497_ ? TDI_i : _1309_;
-  assign _1499_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1500_ = 32'd2 == _1499_;
-  assign _1501_ = _1500_ ? TDI_i : _1312_;
-  assign _1502_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1503_ = 32'd3 == _1502_;
-  assign _1504_ = _1503_ ? TDI_i : _1315_;
-  assign _1505_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1506_ = 32'd4 == _1505_;
-  assign _1507_ = _1506_ ? TDI_i : _1318_;
-  assign _1508_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1509_ = 32'd5 == _1508_;
-  assign _1510_ = _1509_ ? TDI_i : _1321_;
-  assign _1511_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1512_ = 32'd6 == _1511_;
-  assign _1513_ = _1512_ ? TDI_i : _1324_;
-  assign _1514_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1515_ = 32'd7 == _1514_;
-  assign _1516_ = _1515_ ? TDI_i : _1327_;
-  assign _1517_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1518_ = 32'd8 == _1517_;
-  assign _1519_ = _1518_ ? TDI_i : _1330_;
-  assign _1520_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1521_ = 32'd9 == _1520_;
-  assign _1522_ = _1521_ ? TDI_i : _1333_;
-  assign _1523_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1524_ = 32'd10 == _1523_;
-  assign _1525_ = _1524_ ? TDI_i : _1336_;
-  assign _1526_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1527_ = 32'd11 == _1526_;
-  assign _1528_ = _1527_ ? TDI_i : _1339_;
-  assign _1529_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1530_ = 32'd12 == _1529_;
-  assign _1531_ = _1530_ ? TDI_i : _1342_;
-  assign _1532_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1533_ = 32'd13 == _1532_;
-  assign _1534_ = _1533_ ? TDI_i : _1345_;
-  assign _1535_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1536_ = 32'd14 == _1535_;
-  assign _1537_ = _1536_ ? TDI_i : _1348_;
-  assign _1538_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1539_ = 32'd15 == _1538_;
-  assign _1540_ = _1539_ ? TDI_i : _1351_;
-  assign _1541_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1542_ = 32'd16 == _1541_;
-  assign _1543_ = _1542_ ? TDI_i : _1354_;
-  assign _1544_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1545_ = 32'd17 == _1544_;
-  assign _1546_ = _1545_ ? TDI_i : _1357_;
-  assign _1547_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1548_ = 32'd18 == _1547_;
-  assign _1549_ = _1548_ ? TDI_i : _1360_;
-  assign _1550_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1551_ = 32'd19 == _1550_;
-  assign _1552_ = _1551_ ? TDI_i : _1363_;
-  assign _1553_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1554_ = 32'd20 == _1553_;
-  assign _1555_ = _1554_ ? TDI_i : _1366_;
-  assign _1556_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1557_ = 32'd21 == _1556_;
-  assign _1558_ = _1557_ ? TDI_i : _1369_;
-  assign _1559_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1560_ = 32'd22 == _1559_;
-  assign _1561_ = _1560_ ? TDI_i : _1372_;
-  assign _1562_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1563_ = 32'd23 == _1562_;
-  assign _1564_ = _1563_ ? TDI_i : _1375_;
-  assign _1565_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1566_ = 32'd24 == _1565_;
-  assign _1567_ = _1566_ ? TDI_i : _1378_;
-  assign _1568_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1569_ = 32'd25 == _1568_;
-  assign _1570_ = _1569_ ? TDI_i : _1381_;
-  assign _1571_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1572_ = 32'd26 == _1571_;
-  assign _1573_ = _1572_ ? TDI_i : _1384_;
-  assign _1574_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1575_ = 32'd27 == _1574_;
-  assign _1576_ = _1575_ ? TDI_i : _1387_;
-  assign _1577_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1578_ = 32'd28 == _1577_;
-  assign _1579_ = _1578_ ? TDI_i : _1390_;
-  assign _1580_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1581_ = 32'd29 == _1580_;
-  assign _1582_ = _1581_ ? TDI_i : _1393_;
-  assign _1583_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1584_ = 32'd30 == _1583_;
-  assign _1585_ = _1584_ ? TDI_i : _1396_;
-  assign _1586_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1587_ = 32'd31 == _1586_;
-  assign _1588_ = _1587_ ? TDI_i : _1399_;
-  assign _1589_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1590_ = 32'd32 == _1589_;
-  assign _1591_ = _1590_ ? TDI_i : _1402_;
-  assign _1592_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1593_ = 32'd33 == _1592_;
-  assign _1594_ = _1593_ ? TDI_i : _1405_;
-  assign _1595_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1596_ = 32'd34 == _1595_;
-  assign _1597_ = _1596_ ? TDI_i : _1408_;
-  assign _1598_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1599_ = 32'd35 == _1598_;
-  assign _1600_ = _1599_ ? TDI_i : _1411_;
-  assign _1601_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1602_ = 32'd36 == _1601_;
-  assign _1603_ = _1602_ ? TDI_i : _1414_;
-  assign _1604_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1605_ = 32'd37 == _1604_;
-  assign _1606_ = _1605_ ? TDI_i : _1417_;
-  assign _1607_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1608_ = 32'd38 == _1607_;
-  assign _1609_ = _1608_ ? TDI_i : _1420_;
-  assign _1610_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1611_ = 32'd39 == _1610_;
-  assign _1612_ = _1611_ ? TDI_i : _1423_;
-  assign _1613_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1614_ = 32'd40 == _1613_;
-  assign _1615_ = _1614_ ? TDI_i : _1426_;
-  assign _1616_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1617_ = 32'd41 == _1616_;
-  assign _1618_ = _1617_ ? TDI_i : _1429_;
-  assign _1619_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1620_ = 32'd42 == _1619_;
-  assign _1621_ = _1620_ ? TDI_i : _1432_;
-  assign _1622_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1623_ = 32'd43 == _1622_;
-  assign _1624_ = _1623_ ? TDI_i : _1435_;
-  assign _1625_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1626_ = 32'd44 == _1625_;
-  assign _1627_ = _1626_ ? TDI_i : _1438_;
-  assign _1628_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1629_ = 32'd45 == _1628_;
-  assign _1630_ = _1629_ ? TDI_i : _1441_;
-  assign _1631_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1632_ = 32'd46 == _1631_;
-  assign _1633_ = _1632_ ? TDI_i : _1444_;
-  assign _1634_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1635_ = 32'd47 == _1634_;
-  assign _1636_ = _1635_ ? TDI_i : _1447_;
-  assign _1637_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1638_ = 32'd48 == _1637_;
-  assign _1639_ = _1638_ ? TDI_i : _1450_;
-  assign _1640_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1641_ = 32'd49 == _1640_;
-  assign _1642_ = _1641_ ? TDI_i : _1453_;
-  assign _1643_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1644_ = 32'd50 == _1643_;
-  assign _1645_ = _1644_ ? TDI_i : _1456_;
-  assign _1646_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1647_ = 32'd51 == _1646_;
-  assign _1648_ = _1647_ ? TDI_i : _1459_;
-  assign _1649_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1650_ = 32'd52 == _1649_;
-  assign _1651_ = _1650_ ? TDI_i : _1462_;
-  assign _1652_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1653_ = 32'd53 == _1652_;
-  assign _1654_ = _1653_ ? TDI_i : _1465_;
-  assign _1655_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1656_ = 32'd54 == _1655_;
-  assign _1657_ = _1656_ ? TDI_i : _1468_;
-  assign _1658_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1659_ = 32'd55 == _1658_;
-  assign _1660_ = _1659_ ? TDI_i : _1471_;
-  assign _1661_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1662_ = 32'd56 == _1661_;
-  assign _1663_ = _1662_ ? TDI_i : _1474_;
-  assign _1664_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1665_ = 32'd57 == _1664_;
-  assign _1666_ = _1665_ ? TDI_i : _1477_;
-  assign _1667_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1668_ = 32'd58 == _1667_;
-  assign _1669_ = _1668_ ? TDI_i : _1480_;
-  assign _1670_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1671_ = 32'd59 == _1670_;
-  assign _1672_ = _1671_ ? TDI_i : _1483_;
-  assign _1673_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1674_ = 32'd60 == _1673_;
-  assign _1675_ = _1674_ ? TDI_i : _1486_;
-  assign _1676_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1677_ = 32'd61 == _1676_;
-  assign _1678_ = _1677_ ? TDI_i : _1489_;
-  assign _1679_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1680_ = 32'd62 == _1679_;
-  assign _1681_ = _1680_ ? TDI_i : _1492_;
-  assign _1682_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
-  assign _1683_ = 32'd63 == _1682_;
-  assign _1684_ = _1683_ ? TDI_i : \u_tap.dr [63];
-  assign _1685_ = \u_tap.etat  == 4'h4;
-  assign _1686_ = ~ \u_debug.cmd_bascule_i ;
-  assign _1687_ = \u_tap.ir  == 4'h8;
-  assign _1688_ = \u_tap.ir  == 4'h9;
-  assign _1689_ = \u_tap.ir  == 4'ha;
-  function [31:0] \u_tap.4678 ;
+  assign _1733_ = \u_tap.3767 (\u_tap.dr [63:32], { \u_tap.dr [63:32], \u_debug.rdata [63:32], \u_tap.dr [63:32], \u_tap.dr [63:32], \u_tap.dr [63:32] }, { _1730_, _1729_, _1728_, _1727_, _1726_ });
+  assign _1734_ = \u_tap.etat  == 4'h3;
+  assign _1735_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1736_ = $signed(32'd0) < $signed(_1735_);
+  assign _1737_ = _1736_ ? \u_tap.dr [1] : \u_tap.dr [0];
+  assign _1738_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1739_ = $signed(32'd1) < $signed(_1738_);
+  assign _1740_ = _1739_ ? \u_tap.dr [2] : \u_tap.dr [1];
+  assign _1741_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1742_ = $signed(32'd2) < $signed(_1741_);
+  assign _1743_ = _1742_ ? \u_tap.dr [3] : \u_tap.dr [2];
+  assign _1744_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1745_ = $signed(32'd3) < $signed(_1744_);
+  assign _1746_ = _1745_ ? \u_tap.dr [4] : \u_tap.dr [3];
+  assign _1747_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1748_ = $signed(32'd4) < $signed(_1747_);
+  assign _1749_ = _1748_ ? \u_tap.dr [5] : \u_tap.dr [4];
+  assign _1750_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1751_ = $signed(32'd5) < $signed(_1750_);
+  assign _1752_ = _1751_ ? \u_tap.dr [6] : \u_tap.dr [5];
+  assign _1753_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1754_ = $signed(32'd6) < $signed(_1753_);
+  assign _1755_ = _1754_ ? \u_tap.dr [7] : \u_tap.dr [6];
+  assign _1756_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1757_ = $signed(32'd7) < $signed(_1756_);
+  assign _1758_ = _1757_ ? \u_tap.dr [8] : \u_tap.dr [7];
+  assign _1759_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1760_ = $signed(32'd8) < $signed(_1759_);
+  assign _1761_ = _1760_ ? \u_tap.dr [9] : \u_tap.dr [8];
+  assign _1762_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1763_ = $signed(32'd9) < $signed(_1762_);
+  assign _1764_ = _1763_ ? \u_tap.dr [10] : \u_tap.dr [9];
+  assign _1765_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1766_ = $signed(32'd10) < $signed(_1765_);
+  assign _1767_ = _1766_ ? \u_tap.dr [11] : \u_tap.dr [10];
+  assign _1768_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1769_ = $signed(32'd11) < $signed(_1768_);
+  assign _1770_ = _1769_ ? \u_tap.dr [12] : \u_tap.dr [11];
+  assign _1771_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1772_ = $signed(32'd12) < $signed(_1771_);
+  assign _1773_ = _1772_ ? \u_tap.dr [13] : \u_tap.dr [12];
+  assign _1774_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1775_ = $signed(32'd13) < $signed(_1774_);
+  assign _1776_ = _1775_ ? \u_tap.dr [14] : \u_tap.dr [13];
+  assign _1777_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1778_ = $signed(32'd14) < $signed(_1777_);
+  assign _1779_ = _1778_ ? \u_tap.dr [15] : \u_tap.dr [14];
+  assign _1780_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1781_ = $signed(32'd15) < $signed(_1780_);
+  assign _1782_ = _1781_ ? \u_tap.dr [16] : \u_tap.dr [15];
+  assign _1783_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1784_ = $signed(32'd16) < $signed(_1783_);
+  assign _1785_ = _1784_ ? \u_tap.dr [17] : \u_tap.dr [16];
+  assign _1786_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1787_ = $signed(32'd17) < $signed(_1786_);
+  assign _1788_ = _1787_ ? \u_tap.dr [18] : \u_tap.dr [17];
+  assign _1789_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1790_ = $signed(32'd18) < $signed(_1789_);
+  assign _1791_ = _1790_ ? \u_tap.dr [19] : \u_tap.dr [18];
+  assign _1792_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1793_ = $signed(32'd19) < $signed(_1792_);
+  assign _1794_ = _1793_ ? \u_tap.dr [20] : \u_tap.dr [19];
+  assign _1795_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1796_ = $signed(32'd20) < $signed(_1795_);
+  assign _1797_ = _1796_ ? \u_tap.dr [21] : \u_tap.dr [20];
+  assign _1798_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1799_ = $signed(32'd21) < $signed(_1798_);
+  assign _1800_ = _1799_ ? \u_tap.dr [22] : \u_tap.dr [21];
+  assign _1801_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1802_ = $signed(32'd22) < $signed(_1801_);
+  assign _1803_ = _1802_ ? \u_tap.dr [23] : \u_tap.dr [22];
+  assign _1804_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1805_ = $signed(32'd23) < $signed(_1804_);
+  assign _1806_ = _1805_ ? \u_tap.dr [24] : \u_tap.dr [23];
+  assign _1807_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1808_ = $signed(32'd24) < $signed(_1807_);
+  assign _1809_ = _1808_ ? \u_tap.dr [25] : \u_tap.dr [24];
+  assign _1810_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1811_ = $signed(32'd25) < $signed(_1810_);
+  assign _1812_ = _1811_ ? \u_tap.dr [26] : \u_tap.dr [25];
+  assign _1813_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1814_ = $signed(32'd26) < $signed(_1813_);
+  assign _1815_ = _1814_ ? \u_tap.dr [27] : \u_tap.dr [26];
+  assign _1816_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1817_ = $signed(32'd27) < $signed(_1816_);
+  assign _1818_ = _1817_ ? \u_tap.dr [28] : \u_tap.dr [27];
+  assign _1819_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1820_ = $signed(32'd28) < $signed(_1819_);
+  assign _1821_ = _1820_ ? \u_tap.dr [29] : \u_tap.dr [28];
+  assign _1822_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1823_ = $signed(32'd29) < $signed(_1822_);
+  assign _1824_ = _1823_ ? \u_tap.dr [30] : \u_tap.dr [29];
+  assign _1825_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1826_ = $signed(32'd30) < $signed(_1825_);
+  assign _1827_ = _1826_ ? \u_tap.dr [31] : \u_tap.dr [30];
+  assign _1828_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1829_ = $signed(32'd31) < $signed(_1828_);
+  assign _1830_ = _1829_ ? \u_tap.dr [32] : \u_tap.dr [31];
+  assign _1831_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1832_ = $signed(32'd32) < $signed(_1831_);
+  assign _1833_ = _1832_ ? \u_tap.dr [33] : \u_tap.dr [32];
+  assign _1834_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1835_ = $signed(32'd33) < $signed(_1834_);
+  assign _1836_ = _1835_ ? \u_tap.dr [34] : \u_tap.dr [33];
+  assign _1837_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1838_ = $signed(32'd34) < $signed(_1837_);
+  assign _1839_ = _1838_ ? \u_tap.dr [35] : \u_tap.dr [34];
+  assign _1840_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1841_ = $signed(32'd35) < $signed(_1840_);
+  assign _1842_ = _1841_ ? \u_tap.dr [36] : \u_tap.dr [35];
+  assign _1843_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1844_ = $signed(32'd36) < $signed(_1843_);
+  assign _1845_ = _1844_ ? \u_tap.dr [37] : \u_tap.dr [36];
+  assign _1846_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1847_ = $signed(32'd37) < $signed(_1846_);
+  assign _1848_ = _1847_ ? \u_tap.dr [38] : \u_tap.dr [37];
+  assign _1849_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1850_ = $signed(32'd38) < $signed(_1849_);
+  assign _1851_ = _1850_ ? \u_tap.dr [39] : \u_tap.dr [38];
+  assign _1852_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1853_ = $signed(32'd39) < $signed(_1852_);
+  assign _1854_ = _1853_ ? \u_tap.dr [40] : \u_tap.dr [39];
+  assign _1855_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1856_ = $signed(32'd40) < $signed(_1855_);
+  assign _1857_ = _1856_ ? \u_tap.dr [41] : \u_tap.dr [40];
+  assign _1858_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1859_ = $signed(32'd41) < $signed(_1858_);
+  assign _1860_ = _1859_ ? \u_tap.dr [42] : \u_tap.dr [41];
+  assign _1861_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1862_ = $signed(32'd42) < $signed(_1861_);
+  assign _1863_ = _1862_ ? \u_tap.dr [43] : \u_tap.dr [42];
+  assign _1864_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1865_ = $signed(32'd43) < $signed(_1864_);
+  assign _1866_ = _1865_ ? \u_tap.dr [44] : \u_tap.dr [43];
+  assign _1867_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1868_ = $signed(32'd44) < $signed(_1867_);
+  assign _1869_ = _1868_ ? \u_tap.dr [45] : \u_tap.dr [44];
+  assign _1870_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1871_ = $signed(32'd45) < $signed(_1870_);
+  assign _1872_ = _1871_ ? \u_tap.dr [46] : \u_tap.dr [45];
+  assign _1873_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1874_ = $signed(32'd46) < $signed(_1873_);
+  assign _1875_ = _1874_ ? \u_tap.dr [47] : \u_tap.dr [46];
+  assign _1876_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1877_ = $signed(32'd47) < $signed(_1876_);
+  assign _1878_ = _1877_ ? \u_tap.dr [48] : \u_tap.dr [47];
+  assign _1879_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1880_ = $signed(32'd48) < $signed(_1879_);
+  assign _1881_ = _1880_ ? \u_tap.dr [49] : \u_tap.dr [48];
+  assign _1882_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1883_ = $signed(32'd49) < $signed(_1882_);
+  assign _1884_ = _1883_ ? \u_tap.dr [50] : \u_tap.dr [49];
+  assign _1885_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1886_ = $signed(32'd50) < $signed(_1885_);
+  assign _1887_ = _1886_ ? \u_tap.dr [51] : \u_tap.dr [50];
+  assign _1888_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1889_ = $signed(32'd51) < $signed(_1888_);
+  assign _1890_ = _1889_ ? \u_tap.dr [52] : \u_tap.dr [51];
+  assign _1891_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1892_ = $signed(32'd52) < $signed(_1891_);
+  assign _1893_ = _1892_ ? \u_tap.dr [53] : \u_tap.dr [52];
+  assign _1894_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1895_ = $signed(32'd53) < $signed(_1894_);
+  assign _1896_ = _1895_ ? \u_tap.dr [54] : \u_tap.dr [53];
+  assign _1897_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1898_ = $signed(32'd54) < $signed(_1897_);
+  assign _1899_ = _1898_ ? \u_tap.dr [55] : \u_tap.dr [54];
+  assign _1900_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1901_ = $signed(32'd55) < $signed(_1900_);
+  assign _1902_ = _1901_ ? \u_tap.dr [56] : \u_tap.dr [55];
+  assign _1903_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1904_ = $signed(32'd56) < $signed(_1903_);
+  assign _1905_ = _1904_ ? \u_tap.dr [57] : \u_tap.dr [56];
+  assign _1906_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1907_ = $signed(32'd57) < $signed(_1906_);
+  assign _1908_ = _1907_ ? \u_tap.dr [58] : \u_tap.dr [57];
+  assign _1909_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1910_ = $signed(32'd58) < $signed(_1909_);
+  assign _1911_ = _1910_ ? \u_tap.dr [59] : \u_tap.dr [58];
+  assign _1912_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1913_ = $signed(32'd59) < $signed(_1912_);
+  assign _1914_ = _1913_ ? \u_tap.dr [60] : \u_tap.dr [59];
+  assign _1915_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1916_ = $signed(32'd60) < $signed(_1915_);
+  assign _1917_ = _1916_ ? \u_tap.dr [61] : \u_tap.dr [60];
+  assign _1918_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1919_ = $signed(32'd61) < $signed(_1918_);
+  assign _1920_ = _1919_ ? \u_tap.dr [62] : \u_tap.dr [61];
+  assign _1921_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1922_ = $signed(32'd62) < $signed(_1921_);
+  assign _1923_ = _1922_ ? \u_tap.dr [63] : \u_tap.dr [62];
+  assign _1924_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1925_ = ! _1924_;
+  assign _1926_ = _1925_ ? TDI_i : _1737_;
+  assign _1927_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1928_ = 32'd1 == _1927_;
+  assign _1929_ = _1928_ ? TDI_i : _1740_;
+  assign _1930_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1931_ = 32'd2 == _1930_;
+  assign _1932_ = _1931_ ? TDI_i : _1743_;
+  assign _1933_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1934_ = 32'd3 == _1933_;
+  assign _1935_ = _1934_ ? TDI_i : _1746_;
+  assign _1936_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1937_ = 32'd4 == _1936_;
+  assign _1938_ = _1937_ ? TDI_i : _1749_;
+  assign _1939_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1940_ = 32'd5 == _1939_;
+  assign _1941_ = _1940_ ? TDI_i : _1752_;
+  assign _1942_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1943_ = 32'd6 == _1942_;
+  assign _1944_ = _1943_ ? TDI_i : _1755_;
+  assign _1945_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1946_ = 32'd7 == _1945_;
+  assign _1947_ = _1946_ ? TDI_i : _1758_;
+  assign _1948_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1949_ = 32'd8 == _1948_;
+  assign _1950_ = _1949_ ? TDI_i : _1761_;
+  assign _1951_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1952_ = 32'd9 == _1951_;
+  assign _1953_ = _1952_ ? TDI_i : _1764_;
+  assign _1954_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1955_ = 32'd10 == _1954_;
+  assign _1956_ = _1955_ ? TDI_i : _1767_;
+  assign _1957_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1958_ = 32'd11 == _1957_;
+  assign _1959_ = _1958_ ? TDI_i : _1770_;
+  assign _1960_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1961_ = 32'd12 == _1960_;
+  assign _1962_ = _1961_ ? TDI_i : _1773_;
+  assign _1963_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1964_ = 32'd13 == _1963_;
+  assign _1965_ = _1964_ ? TDI_i : _1776_;
+  assign _1966_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1967_ = 32'd14 == _1966_;
+  assign _1968_ = _1967_ ? TDI_i : _1779_;
+  assign _1969_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1970_ = 32'd15 == _1969_;
+  assign _1971_ = _1970_ ? TDI_i : _1782_;
+  assign _1972_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1973_ = 32'd16 == _1972_;
+  assign _1974_ = _1973_ ? TDI_i : _1785_;
+  assign _1975_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1976_ = 32'd17 == _1975_;
+  assign _1977_ = _1976_ ? TDI_i : _1788_;
+  assign _1978_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1979_ = 32'd18 == _1978_;
+  assign _1980_ = _1979_ ? TDI_i : _1791_;
+  assign _1981_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1982_ = 32'd19 == _1981_;
+  assign _1983_ = _1982_ ? TDI_i : _1794_;
+  assign _1984_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1985_ = 32'd20 == _1984_;
+  assign _1986_ = _1985_ ? TDI_i : _1797_;
+  assign _1987_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1988_ = 32'd21 == _1987_;
+  assign _1989_ = _1988_ ? TDI_i : _1800_;
+  assign _1990_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1991_ = 32'd22 == _1990_;
+  assign _1992_ = _1991_ ? TDI_i : _1803_;
+  assign _1993_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1994_ = 32'd23 == _1993_;
+  assign _1995_ = _1994_ ? TDI_i : _1806_;
+  assign _1996_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _1997_ = 32'd24 == _1996_;
+  assign _1998_ = _1997_ ? TDI_i : _1809_;
+  assign _1999_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2000_ = 32'd25 == _1999_;
+  assign _2001_ = _2000_ ? TDI_i : _1812_;
+  assign _2002_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2003_ = 32'd26 == _2002_;
+  assign _2004_ = _2003_ ? TDI_i : _1815_;
+  assign _2005_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2006_ = 32'd27 == _2005_;
+  assign _2007_ = _2006_ ? TDI_i : _1818_;
+  assign _2008_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2009_ = 32'd28 == _2008_;
+  assign _2010_ = _2009_ ? TDI_i : _1821_;
+  assign _2011_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2012_ = 32'd29 == _2011_;
+  assign _2013_ = _2012_ ? TDI_i : _1824_;
+  assign _2014_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2015_ = 32'd30 == _2014_;
+  assign _2016_ = _2015_ ? TDI_i : _1827_;
+  assign _2017_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2018_ = 32'd31 == _2017_;
+  assign _2019_ = _2018_ ? TDI_i : _1830_;
+  assign _2020_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2021_ = 32'd32 == _2020_;
+  assign _2022_ = _2021_ ? TDI_i : _1833_;
+  assign _2023_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2024_ = 32'd33 == _2023_;
+  assign _2025_ = _2024_ ? TDI_i : _1836_;
+  assign _2026_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2027_ = 32'd34 == _2026_;
+  assign _2028_ = _2027_ ? TDI_i : _1839_;
+  assign _2029_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2030_ = 32'd35 == _2029_;
+  assign _2031_ = _2030_ ? TDI_i : _1842_;
+  assign _2032_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2033_ = 32'd36 == _2032_;
+  assign _2034_ = _2033_ ? TDI_i : _1845_;
+  assign _2035_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2036_ = 32'd37 == _2035_;
+  assign _2037_ = _2036_ ? TDI_i : _1848_;
+  assign _2038_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2039_ = 32'd38 == _2038_;
+  assign _2040_ = _2039_ ? TDI_i : _1851_;
+  assign _2041_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2042_ = 32'd39 == _2041_;
+  assign _2043_ = _2042_ ? TDI_i : _1854_;
+  assign _2044_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2045_ = 32'd40 == _2044_;
+  assign _2046_ = _2045_ ? TDI_i : _1857_;
+  assign _2047_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2048_ = 32'd41 == _2047_;
+  assign _2049_ = _2048_ ? TDI_i : _1860_;
+  assign _2050_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2051_ = 32'd42 == _2050_;
+  assign _2052_ = _2051_ ? TDI_i : _1863_;
+  assign _2053_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2054_ = 32'd43 == _2053_;
+  assign _2055_ = _2054_ ? TDI_i : _1866_;
+  assign _2056_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2057_ = 32'd44 == _2056_;
+  assign _2058_ = _2057_ ? TDI_i : _1869_;
+  assign _2059_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2060_ = 32'd45 == _2059_;
+  assign _2061_ = _2060_ ? TDI_i : _1872_;
+  assign _2062_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2063_ = 32'd46 == _2062_;
+  assign _2064_ = _2063_ ? TDI_i : _1875_;
+  assign _2065_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2066_ = 32'd47 == _2065_;
+  assign _2067_ = _2066_ ? TDI_i : _1878_;
+  assign _2068_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2069_ = 32'd48 == _2068_;
+  assign _2070_ = _2069_ ? TDI_i : _1881_;
+  assign _2071_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2072_ = 32'd49 == _2071_;
+  assign _2073_ = _2072_ ? TDI_i : _1884_;
+  assign _2074_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2075_ = 32'd50 == _2074_;
+  assign _2076_ = _2075_ ? TDI_i : _1887_;
+  assign _2077_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2078_ = 32'd51 == _2077_;
+  assign _2079_ = _2078_ ? TDI_i : _1890_;
+  assign _2080_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2081_ = 32'd52 == _2080_;
+  assign _2082_ = _2081_ ? TDI_i : _1893_;
+  assign _2083_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2084_ = 32'd53 == _2083_;
+  assign _2085_ = _2084_ ? TDI_i : _1896_;
+  assign _2086_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2087_ = 32'd54 == _2086_;
+  assign _2088_ = _2087_ ? TDI_i : _1899_;
+  assign _2089_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2090_ = 32'd55 == _2089_;
+  assign _2091_ = _2090_ ? TDI_i : _1902_;
+  assign _2092_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2093_ = 32'd56 == _2092_;
+  assign _2094_ = _2093_ ? TDI_i : _1905_;
+  assign _2095_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2096_ = 32'd57 == _2095_;
+  assign _2097_ = _2096_ ? TDI_i : _1908_;
+  assign _2098_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2099_ = 32'd58 == _2098_;
+  assign _2100_ = _2099_ ? TDI_i : _1911_;
+  assign _2101_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2102_ = 32'd59 == _2101_;
+  assign _2103_ = _2102_ ? TDI_i : _1914_;
+  assign _2104_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2105_ = 32'd60 == _2104_;
+  assign _2106_ = _2105_ ? TDI_i : _1917_;
+  assign _2107_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2108_ = 32'd61 == _2107_;
+  assign _2109_ = _2108_ ? TDI_i : _1920_;
+  assign _2110_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2111_ = 32'd62 == _2110_;
+  assign _2112_ = _2111_ ? TDI_i : _1923_;
+  assign _2113_ = { 25'h0000000, \u_tap.lg  } - 32'd1;
+  assign _2114_ = 32'd63 == _2113_;
+  assign _2115_ = _2114_ ? TDI_i : \u_tap.dr [63];
+  assign _2116_ = \u_tap.etat  == 4'h4;
+  assign _2117_ = ~ \u_debug.cmd_bascule_i ;
+  assign _2118_ = \u_tap.ir  == 4'h8;
+  assign _2119_ = \u_tap.ir  == 4'h9;
+  assign _2120_ = \u_tap.ir  == 4'ha;
+  function [31:0] \u_tap.4671 ;
     input [31:0] a;
     input [95:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_tap.4678  = b[31:0];
+        \u_tap.4671  = b[31:0];
       3'b?1?:
-        \u_tap.4678  = b[63:32];
+        \u_tap.4671  = b[63:32];
       3'b1??:
-        \u_tap.4678  = b[95:64];
+        \u_tap.4671  = b[95:64];
       default:
-        \u_tap.4678  = a;
+        \u_tap.4671  = a;
     endcase
   endfunction
-  assign _1690_ = \u_tap.4678 (\u_debug.ctl_i , { \u_debug.ctl_i , \u_debug.ctl_i , \u_tap.dr [31:0] }, { _1689_, _1688_, _1687_ });
-  function [31:0] \u_tap.4679 ;
+  assign _2121_ = \u_tap.4671 (\u_debug.ctl_i , { \u_debug.ctl_i , \u_debug.ctl_i , \u_tap.dr [31:0] }, { _2120_, _2119_, _2118_ });
+  function [31:0] \u_tap.4672 ;
     input [31:0] a;
     input [95:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_tap.4679  = b[31:0];
+        \u_tap.4672  = b[31:0];
       3'b?1?:
-        \u_tap.4679  = b[63:32];
+        \u_tap.4672  = b[63:32];
       3'b1??:
-        \u_tap.4679  = b[95:64];
+        \u_tap.4672  = b[95:64];
       default:
-        \u_tap.4679  = a;
+        \u_tap.4672  = a;
     endcase
   endfunction
-  assign _1691_ = \u_tap.4679 (\u_debug.adr_i , { \u_debug.adr_i , \u_tap.dr [31:0], \u_debug.adr_i  }, { _1689_, _1688_, _1687_ });
-  function [63:0] \u_tap.4680 ;
+  assign _2122_ = \u_tap.4672 (\u_debug.adr_i , { \u_debug.adr_i , \u_tap.dr [31:0], \u_debug.adr_i  }, { _2120_, _2119_, _2118_ });
+  function [63:0] \u_tap.4673 ;
     input [63:0] a;
     input [191:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_tap.4680  = b[63:0];
+        \u_tap.4673  = b[63:0];
       3'b?1?:
-        \u_tap.4680  = b[127:64];
+        \u_tap.4673  = b[127:64];
       3'b1??:
-        \u_tap.4680  = b[191:128];
+        \u_tap.4673  = b[191:128];
       default:
-        \u_tap.4680  = a;
+        \u_tap.4673  = a;
     endcase
   endfunction
-  assign _1692_ = \u_tap.4680 ({ \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { \u_tap.dr , \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { _1689_, _1688_, _1687_ });
-  function [0:0] \u_tap.4681 ;
+  assign _2123_ = \u_tap.4673 ({ \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { \u_tap.dr , \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { _2120_, _2119_, _2118_ });
+  function [0:0] \u_tap.4674 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_tap.4681  = b[0:0];
+        \u_tap.4674  = b[0:0];
       3'b?1?:
-        \u_tap.4681  = b[1:1];
+        \u_tap.4674  = b[1:1];
       3'b1??:
-        \u_tap.4681  = b[2:2];
+        \u_tap.4674  = b[2:2];
+      default:
+        \u_tap.4674  = a;
+    endcase
+  endfunction
+  assign _2124_ = \u_tap.4674 (\u_debug.cmd_bascule_i , { \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , _2117_ }, { _2120_, _2119_, _2118_ });
+  assign _2125_ = \u_tap.etat  == 4'h8;
+  function [3:0] \u_tap.4679 ;
+    input [3:0] a;
+    input [27:0] b;
+    input [6:0] s;
+    casez (s) // synopsys parallel_case
+      7'b??????1:
+        \u_tap.4679  = b[3:0];
+      7'b?????1?:
+        \u_tap.4679  = b[7:4];
+      7'b????1??:
+        \u_tap.4679  = b[11:8];
+      7'b???1???:
+        \u_tap.4679  = b[15:12];
+      7'b??1????:
+        \u_tap.4679  = b[19:16];
+      7'b?1?????:
+        \u_tap.4679  = b[23:20];
+      7'b1??????:
+        \u_tap.4679  = b[27:24];
+      default:
+        \u_tap.4679  = a;
+    endcase
+  endfunction
+  assign _2126_ = \u_tap.4679 (\u_tap.ir , { \u_tap.ir , \u_tap.ir , \u_tap.ir , \u_tap.ir_sh , \u_tap.ir , \u_tap.ir , 4'h1 }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [3:0] \u_tap.4681 ;
+    input [3:0] a;
+    input [27:0] b;
+    input [6:0] s;
+    casez (s) // synopsys parallel_case
+      7'b??????1:
+        \u_tap.4681  = b[3:0];
+      7'b?????1?:
+        \u_tap.4681  = b[7:4];
+      7'b????1??:
+        \u_tap.4681  = b[11:8];
+      7'b???1???:
+        \u_tap.4681  = b[15:12];
+      7'b??1????:
+        \u_tap.4681  = b[19:16];
+      7'b?1?????:
+        \u_tap.4681  = b[23:20];
+      7'b1??????:
+        \u_tap.4681  = b[27:24];
       default:
         \u_tap.4681  = a;
     endcase
   endfunction
-  assign _1693_ = \u_tap.4681 (\u_debug.cmd_bascule_i , { \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , _1686_ }, { _1689_, _1688_, _1687_ });
-  assign _1694_ = \u_tap.etat  == 4'h8;
-  function [3:0] \u_tap.4686 ;
-    input [3:0] a;
-    input [27:0] b;
+  assign _2127_ = \u_tap.4681 (\u_tap.ir_sh , { \u_tap.ir_sh , \u_tap.ir_sh , \u_tap.ir_sh , \u_tap.ir_sh , TDI_i, \u_tap.ir_sh [3:1], 4'h1, \u_tap.ir_sh  }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4683 ;
+    input [0:0] a;
+    input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4686  = b[3:0];
+        \u_tap.4683  = b[0:0];
       7'b?????1?:
-        \u_tap.4686  = b[7:4];
+        \u_tap.4683  = b[1:1];
       7'b????1??:
-        \u_tap.4686  = b[11:8];
+        \u_tap.4683  = b[2:2];
       7'b???1???:
-        \u_tap.4686  = b[15:12];
+        \u_tap.4683  = b[3:3];
       7'b??1????:
-        \u_tap.4686  = b[19:16];
+        \u_tap.4683  = b[4:4];
       7'b?1?????:
-        \u_tap.4686  = b[23:20];
+        \u_tap.4683  = b[5:5];
       7'b1??????:
-        \u_tap.4686  = b[27:24];
+        \u_tap.4683  = b[6:6];
+      default:
+        \u_tap.4683  = a;
+    endcase
+  endfunction
+  assign _2128_ = \u_tap.4683 (\u_tap.dr [0], { \u_tap.dr [0], _1926_, _1731_, \u_tap.dr [0], \u_tap.dr [0], \u_tap.dr [0], \u_tap.dr [0] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4686 ;
+    input [0:0] a;
+    input [6:0] b;
+    input [6:0] s;
+    casez (s) // synopsys parallel_case
+      7'b??????1:
+        \u_tap.4686  = b[0:0];
+      7'b?????1?:
+        \u_tap.4686  = b[1:1];
+      7'b????1??:
+        \u_tap.4686  = b[2:2];
+      7'b???1???:
+        \u_tap.4686  = b[3:3];
+      7'b??1????:
+        \u_tap.4686  = b[4:4];
+      7'b?1?????:
+        \u_tap.4686  = b[5:5];
+      7'b1??????:
+        \u_tap.4686  = b[6:6];
       default:
         \u_tap.4686  = a;
     endcase
   endfunction
-  assign _1695_ = \u_tap.4686 (\u_tap.ir , { \u_tap.ir , \u_tap.ir , \u_tap.ir , \u_tap.ir_sh , \u_tap.ir , \u_tap.ir , 4'h1 }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [3:0] \u_tap.4688 ;
-    input [3:0] a;
-    input [27:0] b;
-    input [6:0] s;
-    casez (s) // synopsys parallel_case
-      7'b??????1:
-        \u_tap.4688  = b[3:0];
-      7'b?????1?:
-        \u_tap.4688  = b[7:4];
-      7'b????1??:
-        \u_tap.4688  = b[11:8];
-      7'b???1???:
-        \u_tap.4688  = b[15:12];
-      7'b??1????:
-        \u_tap.4688  = b[19:16];
-      7'b?1?????:
-        \u_tap.4688  = b[23:20];
-      7'b1??????:
-        \u_tap.4688  = b[27:24];
-      default:
-        \u_tap.4688  = a;
-    endcase
-  endfunction
-  assign _1696_ = \u_tap.4688 (\u_tap.ir_sh , { \u_tap.ir_sh , \u_tap.ir_sh , \u_tap.ir_sh , \u_tap.ir_sh , TDI_i, \u_tap.ir_sh [3:1], 4'h1, \u_tap.ir_sh  }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4690 ;
+  assign _2129_ = \u_tap.4686 (\u_tap.dr [1], { \u_tap.dr [1], _1929_, _1732_[0], \u_tap.dr [1], \u_tap.dr [1], \u_tap.dr [1], \u_tap.dr [1] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4689 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4690  = b[0:0];
+        \u_tap.4689  = b[0:0];
       7'b?????1?:
-        \u_tap.4690  = b[1:1];
+        \u_tap.4689  = b[1:1];
       7'b????1??:
-        \u_tap.4690  = b[2:2];
+        \u_tap.4689  = b[2:2];
       7'b???1???:
-        \u_tap.4690  = b[3:3];
+        \u_tap.4689  = b[3:3];
       7'b??1????:
-        \u_tap.4690  = b[4:4];
+        \u_tap.4689  = b[4:4];
       7'b?1?????:
-        \u_tap.4690  = b[5:5];
+        \u_tap.4689  = b[5:5];
       7'b1??????:
-        \u_tap.4690  = b[6:6];
+        \u_tap.4689  = b[6:6];
       default:
-        \u_tap.4690  = a;
+        \u_tap.4689  = a;
     endcase
   endfunction
-  assign _1697_ = \u_tap.4690 (\u_tap.dr [0], { \u_tap.dr [0], _1495_, _1300_, \u_tap.dr [0], \u_tap.dr [0], \u_tap.dr [0], \u_tap.dr [0] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4693 ;
+  assign _2130_ = \u_tap.4689 (\u_tap.dr [2], { \u_tap.dr [2], _1932_, _1732_[1], \u_tap.dr [2], \u_tap.dr [2], \u_tap.dr [2], \u_tap.dr [2] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4692 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4693  = b[0:0];
+        \u_tap.4692  = b[0:0];
       7'b?????1?:
-        \u_tap.4693  = b[1:1];
+        \u_tap.4692  = b[1:1];
       7'b????1??:
-        \u_tap.4693  = b[2:2];
+        \u_tap.4692  = b[2:2];
       7'b???1???:
-        \u_tap.4693  = b[3:3];
+        \u_tap.4692  = b[3:3];
       7'b??1????:
-        \u_tap.4693  = b[4:4];
+        \u_tap.4692  = b[4:4];
       7'b?1?????:
-        \u_tap.4693  = b[5:5];
+        \u_tap.4692  = b[5:5];
       7'b1??????:
-        \u_tap.4693  = b[6:6];
+        \u_tap.4692  = b[6:6];
       default:
-        \u_tap.4693  = a;
+        \u_tap.4692  = a;
     endcase
   endfunction
-  assign _1698_ = \u_tap.4693 (\u_tap.dr [1], { \u_tap.dr [1], _1498_, _1301_[0], \u_tap.dr [1], \u_tap.dr [1], \u_tap.dr [1], \u_tap.dr [1] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4696 ;
+  assign _2131_ = \u_tap.4692 (\u_tap.dr [3], { \u_tap.dr [3], _1935_, _1732_[2], \u_tap.dr [3], \u_tap.dr [3], \u_tap.dr [3], \u_tap.dr [3] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4695 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4696  = b[0:0];
+        \u_tap.4695  = b[0:0];
       7'b?????1?:
-        \u_tap.4696  = b[1:1];
+        \u_tap.4695  = b[1:1];
       7'b????1??:
-        \u_tap.4696  = b[2:2];
+        \u_tap.4695  = b[2:2];
       7'b???1???:
-        \u_tap.4696  = b[3:3];
+        \u_tap.4695  = b[3:3];
       7'b??1????:
-        \u_tap.4696  = b[4:4];
+        \u_tap.4695  = b[4:4];
       7'b?1?????:
-        \u_tap.4696  = b[5:5];
+        \u_tap.4695  = b[5:5];
       7'b1??????:
-        \u_tap.4696  = b[6:6];
+        \u_tap.4695  = b[6:6];
       default:
-        \u_tap.4696  = a;
+        \u_tap.4695  = a;
     endcase
   endfunction
-  assign _1699_ = \u_tap.4696 (\u_tap.dr [2], { \u_tap.dr [2], _1501_, _1301_[1], \u_tap.dr [2], \u_tap.dr [2], \u_tap.dr [2], \u_tap.dr [2] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4699 ;
+  assign _2132_ = \u_tap.4695 (\u_tap.dr [4], { \u_tap.dr [4], _1938_, _1732_[3], \u_tap.dr [4], \u_tap.dr [4], \u_tap.dr [4], \u_tap.dr [4] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4698 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4699  = b[0:0];
+        \u_tap.4698  = b[0:0];
       7'b?????1?:
-        \u_tap.4699  = b[1:1];
+        \u_tap.4698  = b[1:1];
       7'b????1??:
-        \u_tap.4699  = b[2:2];
+        \u_tap.4698  = b[2:2];
       7'b???1???:
-        \u_tap.4699  = b[3:3];
+        \u_tap.4698  = b[3:3];
       7'b??1????:
-        \u_tap.4699  = b[4:4];
+        \u_tap.4698  = b[4:4];
       7'b?1?????:
-        \u_tap.4699  = b[5:5];
+        \u_tap.4698  = b[5:5];
       7'b1??????:
-        \u_tap.4699  = b[6:6];
+        \u_tap.4698  = b[6:6];
       default:
-        \u_tap.4699  = a;
+        \u_tap.4698  = a;
     endcase
   endfunction
-  assign _1700_ = \u_tap.4699 (\u_tap.dr [3], { \u_tap.dr [3], _1504_, _1301_[2], \u_tap.dr [3], \u_tap.dr [3], \u_tap.dr [3], \u_tap.dr [3] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4702 ;
+  assign _2133_ = \u_tap.4698 (\u_tap.dr [5], { \u_tap.dr [5], _1941_, _1732_[4], \u_tap.dr [5], \u_tap.dr [5], \u_tap.dr [5], \u_tap.dr [5] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4701 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4702  = b[0:0];
+        \u_tap.4701  = b[0:0];
       7'b?????1?:
-        \u_tap.4702  = b[1:1];
+        \u_tap.4701  = b[1:1];
       7'b????1??:
-        \u_tap.4702  = b[2:2];
+        \u_tap.4701  = b[2:2];
       7'b???1???:
-        \u_tap.4702  = b[3:3];
+        \u_tap.4701  = b[3:3];
       7'b??1????:
-        \u_tap.4702  = b[4:4];
+        \u_tap.4701  = b[4:4];
       7'b?1?????:
-        \u_tap.4702  = b[5:5];
+        \u_tap.4701  = b[5:5];
       7'b1??????:
-        \u_tap.4702  = b[6:6];
+        \u_tap.4701  = b[6:6];
       default:
-        \u_tap.4702  = a;
+        \u_tap.4701  = a;
     endcase
   endfunction
-  assign _1701_ = \u_tap.4702 (\u_tap.dr [4], { \u_tap.dr [4], _1507_, _1301_[3], \u_tap.dr [4], \u_tap.dr [4], \u_tap.dr [4], \u_tap.dr [4] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4705 ;
+  assign _2134_ = \u_tap.4701 (\u_tap.dr [6], { \u_tap.dr [6], _1944_, _1732_[5], \u_tap.dr [6], \u_tap.dr [6], \u_tap.dr [6], \u_tap.dr [6] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4704 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4705  = b[0:0];
+        \u_tap.4704  = b[0:0];
       7'b?????1?:
-        \u_tap.4705  = b[1:1];
+        \u_tap.4704  = b[1:1];
       7'b????1??:
-        \u_tap.4705  = b[2:2];
+        \u_tap.4704  = b[2:2];
       7'b???1???:
-        \u_tap.4705  = b[3:3];
+        \u_tap.4704  = b[3:3];
       7'b??1????:
-        \u_tap.4705  = b[4:4];
+        \u_tap.4704  = b[4:4];
       7'b?1?????:
-        \u_tap.4705  = b[5:5];
+        \u_tap.4704  = b[5:5];
       7'b1??????:
-        \u_tap.4705  = b[6:6];
+        \u_tap.4704  = b[6:6];
       default:
-        \u_tap.4705  = a;
+        \u_tap.4704  = a;
     endcase
   endfunction
-  assign _1702_ = \u_tap.4705 (\u_tap.dr [5], { \u_tap.dr [5], _1510_, _1301_[4], \u_tap.dr [5], \u_tap.dr [5], \u_tap.dr [5], \u_tap.dr [5] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4708 ;
+  assign _2135_ = \u_tap.4704 (\u_tap.dr [7], { \u_tap.dr [7], _1947_, _1732_[6], \u_tap.dr [7], \u_tap.dr [7], \u_tap.dr [7], \u_tap.dr [7] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4707 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4708  = b[0:0];
+        \u_tap.4707  = b[0:0];
       7'b?????1?:
-        \u_tap.4708  = b[1:1];
+        \u_tap.4707  = b[1:1];
       7'b????1??:
-        \u_tap.4708  = b[2:2];
+        \u_tap.4707  = b[2:2];
       7'b???1???:
-        \u_tap.4708  = b[3:3];
+        \u_tap.4707  = b[3:3];
       7'b??1????:
-        \u_tap.4708  = b[4:4];
+        \u_tap.4707  = b[4:4];
       7'b?1?????:
-        \u_tap.4708  = b[5:5];
+        \u_tap.4707  = b[5:5];
       7'b1??????:
-        \u_tap.4708  = b[6:6];
+        \u_tap.4707  = b[6:6];
       default:
-        \u_tap.4708  = a;
+        \u_tap.4707  = a;
     endcase
   endfunction
-  assign _1703_ = \u_tap.4708 (\u_tap.dr [6], { \u_tap.dr [6], _1513_, _1301_[5], \u_tap.dr [6], \u_tap.dr [6], \u_tap.dr [6], \u_tap.dr [6] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4711 ;
+  assign _2136_ = \u_tap.4707 (\u_tap.dr [8], { \u_tap.dr [8], _1950_, _1732_[7], \u_tap.dr [8], \u_tap.dr [8], \u_tap.dr [8], \u_tap.dr [8] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4710 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4711  = b[0:0];
+        \u_tap.4710  = b[0:0];
       7'b?????1?:
-        \u_tap.4711  = b[1:1];
+        \u_tap.4710  = b[1:1];
       7'b????1??:
-        \u_tap.4711  = b[2:2];
+        \u_tap.4710  = b[2:2];
       7'b???1???:
-        \u_tap.4711  = b[3:3];
+        \u_tap.4710  = b[3:3];
       7'b??1????:
-        \u_tap.4711  = b[4:4];
+        \u_tap.4710  = b[4:4];
       7'b?1?????:
-        \u_tap.4711  = b[5:5];
+        \u_tap.4710  = b[5:5];
       7'b1??????:
-        \u_tap.4711  = b[6:6];
+        \u_tap.4710  = b[6:6];
       default:
-        \u_tap.4711  = a;
+        \u_tap.4710  = a;
     endcase
   endfunction
-  assign _1704_ = \u_tap.4711 (\u_tap.dr [7], { \u_tap.dr [7], _1516_, _1301_[6], \u_tap.dr [7], \u_tap.dr [7], \u_tap.dr [7], \u_tap.dr [7] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4714 ;
+  assign _2137_ = \u_tap.4710 (\u_tap.dr [9], { \u_tap.dr [9], _1953_, _1732_[8], \u_tap.dr [9], \u_tap.dr [9], \u_tap.dr [9], \u_tap.dr [9] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4713 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4714  = b[0:0];
+        \u_tap.4713  = b[0:0];
       7'b?????1?:
-        \u_tap.4714  = b[1:1];
+        \u_tap.4713  = b[1:1];
       7'b????1??:
-        \u_tap.4714  = b[2:2];
+        \u_tap.4713  = b[2:2];
       7'b???1???:
-        \u_tap.4714  = b[3:3];
+        \u_tap.4713  = b[3:3];
       7'b??1????:
-        \u_tap.4714  = b[4:4];
+        \u_tap.4713  = b[4:4];
       7'b?1?????:
-        \u_tap.4714  = b[5:5];
+        \u_tap.4713  = b[5:5];
       7'b1??????:
-        \u_tap.4714  = b[6:6];
+        \u_tap.4713  = b[6:6];
       default:
-        \u_tap.4714  = a;
+        \u_tap.4713  = a;
     endcase
   endfunction
-  assign _1705_ = \u_tap.4714 (\u_tap.dr [8], { \u_tap.dr [8], _1519_, _1301_[7], \u_tap.dr [8], \u_tap.dr [8], \u_tap.dr [8], \u_tap.dr [8] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4717 ;
+  assign _2138_ = \u_tap.4713 (\u_tap.dr [10], { \u_tap.dr [10], _1956_, _1732_[9], \u_tap.dr [10], \u_tap.dr [10], \u_tap.dr [10], \u_tap.dr [10] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4716 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4717  = b[0:0];
+        \u_tap.4716  = b[0:0];
       7'b?????1?:
-        \u_tap.4717  = b[1:1];
+        \u_tap.4716  = b[1:1];
       7'b????1??:
-        \u_tap.4717  = b[2:2];
+        \u_tap.4716  = b[2:2];
       7'b???1???:
-        \u_tap.4717  = b[3:3];
+        \u_tap.4716  = b[3:3];
       7'b??1????:
-        \u_tap.4717  = b[4:4];
+        \u_tap.4716  = b[4:4];
       7'b?1?????:
-        \u_tap.4717  = b[5:5];
+        \u_tap.4716  = b[5:5];
       7'b1??????:
-        \u_tap.4717  = b[6:6];
+        \u_tap.4716  = b[6:6];
       default:
-        \u_tap.4717  = a;
+        \u_tap.4716  = a;
     endcase
   endfunction
-  assign _1706_ = \u_tap.4717 (\u_tap.dr [9], { \u_tap.dr [9], _1522_, _1301_[8], \u_tap.dr [9], \u_tap.dr [9], \u_tap.dr [9], \u_tap.dr [9] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4720 ;
+  assign _2139_ = \u_tap.4716 (\u_tap.dr [11], { \u_tap.dr [11], _1959_, _1732_[10], \u_tap.dr [11], \u_tap.dr [11], \u_tap.dr [11], \u_tap.dr [11] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4719 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4720  = b[0:0];
+        \u_tap.4719  = b[0:0];
       7'b?????1?:
-        \u_tap.4720  = b[1:1];
+        \u_tap.4719  = b[1:1];
       7'b????1??:
-        \u_tap.4720  = b[2:2];
+        \u_tap.4719  = b[2:2];
       7'b???1???:
-        \u_tap.4720  = b[3:3];
+        \u_tap.4719  = b[3:3];
       7'b??1????:
-        \u_tap.4720  = b[4:4];
+        \u_tap.4719  = b[4:4];
       7'b?1?????:
-        \u_tap.4720  = b[5:5];
+        \u_tap.4719  = b[5:5];
       7'b1??????:
-        \u_tap.4720  = b[6:6];
+        \u_tap.4719  = b[6:6];
       default:
-        \u_tap.4720  = a;
+        \u_tap.4719  = a;
     endcase
   endfunction
-  assign _1707_ = \u_tap.4720 (\u_tap.dr [10], { \u_tap.dr [10], _1525_, _1301_[9], \u_tap.dr [10], \u_tap.dr [10], \u_tap.dr [10], \u_tap.dr [10] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4723 ;
+  assign _2140_ = \u_tap.4719 (\u_tap.dr [12], { \u_tap.dr [12], _1962_, _1732_[11], \u_tap.dr [12], \u_tap.dr [12], \u_tap.dr [12], \u_tap.dr [12] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4722 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4723  = b[0:0];
+        \u_tap.4722  = b[0:0];
       7'b?????1?:
-        \u_tap.4723  = b[1:1];
+        \u_tap.4722  = b[1:1];
       7'b????1??:
-        \u_tap.4723  = b[2:2];
+        \u_tap.4722  = b[2:2];
       7'b???1???:
-        \u_tap.4723  = b[3:3];
+        \u_tap.4722  = b[3:3];
       7'b??1????:
-        \u_tap.4723  = b[4:4];
+        \u_tap.4722  = b[4:4];
       7'b?1?????:
-        \u_tap.4723  = b[5:5];
+        \u_tap.4722  = b[5:5];
       7'b1??????:
-        \u_tap.4723  = b[6:6];
+        \u_tap.4722  = b[6:6];
       default:
-        \u_tap.4723  = a;
+        \u_tap.4722  = a;
     endcase
   endfunction
-  assign _1708_ = \u_tap.4723 (\u_tap.dr [11], { \u_tap.dr [11], _1528_, _1301_[10], \u_tap.dr [11], \u_tap.dr [11], \u_tap.dr [11], \u_tap.dr [11] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4726 ;
+  assign _2141_ = \u_tap.4722 (\u_tap.dr [13], { \u_tap.dr [13], _1965_, _1732_[12], \u_tap.dr [13], \u_tap.dr [13], \u_tap.dr [13], \u_tap.dr [13] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4725 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4726  = b[0:0];
+        \u_tap.4725  = b[0:0];
       7'b?????1?:
-        \u_tap.4726  = b[1:1];
+        \u_tap.4725  = b[1:1];
       7'b????1??:
-        \u_tap.4726  = b[2:2];
+        \u_tap.4725  = b[2:2];
       7'b???1???:
-        \u_tap.4726  = b[3:3];
+        \u_tap.4725  = b[3:3];
       7'b??1????:
-        \u_tap.4726  = b[4:4];
+        \u_tap.4725  = b[4:4];
       7'b?1?????:
-        \u_tap.4726  = b[5:5];
+        \u_tap.4725  = b[5:5];
       7'b1??????:
-        \u_tap.4726  = b[6:6];
+        \u_tap.4725  = b[6:6];
       default:
-        \u_tap.4726  = a;
+        \u_tap.4725  = a;
     endcase
   endfunction
-  assign _1709_ = \u_tap.4726 (\u_tap.dr [12], { \u_tap.dr [12], _1531_, _1301_[11], \u_tap.dr [12], \u_tap.dr [12], \u_tap.dr [12], \u_tap.dr [12] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4729 ;
+  assign _2142_ = \u_tap.4725 (\u_tap.dr [14], { \u_tap.dr [14], _1968_, _1732_[13], \u_tap.dr [14], \u_tap.dr [14], \u_tap.dr [14], \u_tap.dr [14] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4728 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4729  = b[0:0];
+        \u_tap.4728  = b[0:0];
       7'b?????1?:
-        \u_tap.4729  = b[1:1];
+        \u_tap.4728  = b[1:1];
       7'b????1??:
-        \u_tap.4729  = b[2:2];
+        \u_tap.4728  = b[2:2];
       7'b???1???:
-        \u_tap.4729  = b[3:3];
+        \u_tap.4728  = b[3:3];
       7'b??1????:
-        \u_tap.4729  = b[4:4];
+        \u_tap.4728  = b[4:4];
       7'b?1?????:
-        \u_tap.4729  = b[5:5];
+        \u_tap.4728  = b[5:5];
       7'b1??????:
-        \u_tap.4729  = b[6:6];
+        \u_tap.4728  = b[6:6];
       default:
-        \u_tap.4729  = a;
+        \u_tap.4728  = a;
     endcase
   endfunction
-  assign _1710_ = \u_tap.4729 (\u_tap.dr [13], { \u_tap.dr [13], _1534_, _1301_[12], \u_tap.dr [13], \u_tap.dr [13], \u_tap.dr [13], \u_tap.dr [13] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4732 ;
+  assign _2143_ = \u_tap.4728 (\u_tap.dr [15], { \u_tap.dr [15], _1971_, _1732_[14], \u_tap.dr [15], \u_tap.dr [15], \u_tap.dr [15], \u_tap.dr [15] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4731 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4732  = b[0:0];
+        \u_tap.4731  = b[0:0];
       7'b?????1?:
-        \u_tap.4732  = b[1:1];
+        \u_tap.4731  = b[1:1];
       7'b????1??:
-        \u_tap.4732  = b[2:2];
+        \u_tap.4731  = b[2:2];
       7'b???1???:
-        \u_tap.4732  = b[3:3];
+        \u_tap.4731  = b[3:3];
       7'b??1????:
-        \u_tap.4732  = b[4:4];
+        \u_tap.4731  = b[4:4];
       7'b?1?????:
-        \u_tap.4732  = b[5:5];
+        \u_tap.4731  = b[5:5];
       7'b1??????:
-        \u_tap.4732  = b[6:6];
+        \u_tap.4731  = b[6:6];
       default:
-        \u_tap.4732  = a;
+        \u_tap.4731  = a;
     endcase
   endfunction
-  assign _1711_ = \u_tap.4732 (\u_tap.dr [14], { \u_tap.dr [14], _1537_, _1301_[13], \u_tap.dr [14], \u_tap.dr [14], \u_tap.dr [14], \u_tap.dr [14] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4735 ;
+  assign _2144_ = \u_tap.4731 (\u_tap.dr [16], { \u_tap.dr [16], _1974_, _1732_[15], \u_tap.dr [16], \u_tap.dr [16], \u_tap.dr [16], \u_tap.dr [16] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4734 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4735  = b[0:0];
+        \u_tap.4734  = b[0:0];
       7'b?????1?:
-        \u_tap.4735  = b[1:1];
+        \u_tap.4734  = b[1:1];
       7'b????1??:
-        \u_tap.4735  = b[2:2];
+        \u_tap.4734  = b[2:2];
       7'b???1???:
-        \u_tap.4735  = b[3:3];
+        \u_tap.4734  = b[3:3];
       7'b??1????:
-        \u_tap.4735  = b[4:4];
+        \u_tap.4734  = b[4:4];
       7'b?1?????:
-        \u_tap.4735  = b[5:5];
+        \u_tap.4734  = b[5:5];
       7'b1??????:
-        \u_tap.4735  = b[6:6];
+        \u_tap.4734  = b[6:6];
       default:
-        \u_tap.4735  = a;
+        \u_tap.4734  = a;
     endcase
   endfunction
-  assign _1712_ = \u_tap.4735 (\u_tap.dr [15], { \u_tap.dr [15], _1540_, _1301_[14], \u_tap.dr [15], \u_tap.dr [15], \u_tap.dr [15], \u_tap.dr [15] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4738 ;
+  assign _2145_ = \u_tap.4734 (\u_tap.dr [17], { \u_tap.dr [17], _1977_, _1732_[16], \u_tap.dr [17], \u_tap.dr [17], \u_tap.dr [17], \u_tap.dr [17] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4737 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4738  = b[0:0];
+        \u_tap.4737  = b[0:0];
       7'b?????1?:
-        \u_tap.4738  = b[1:1];
+        \u_tap.4737  = b[1:1];
       7'b????1??:
-        \u_tap.4738  = b[2:2];
+        \u_tap.4737  = b[2:2];
       7'b???1???:
-        \u_tap.4738  = b[3:3];
+        \u_tap.4737  = b[3:3];
       7'b??1????:
-        \u_tap.4738  = b[4:4];
+        \u_tap.4737  = b[4:4];
       7'b?1?????:
-        \u_tap.4738  = b[5:5];
+        \u_tap.4737  = b[5:5];
       7'b1??????:
-        \u_tap.4738  = b[6:6];
+        \u_tap.4737  = b[6:6];
       default:
-        \u_tap.4738  = a;
+        \u_tap.4737  = a;
     endcase
   endfunction
-  assign _1713_ = \u_tap.4738 (\u_tap.dr [16], { \u_tap.dr [16], _1543_, _1301_[15], \u_tap.dr [16], \u_tap.dr [16], \u_tap.dr [16], \u_tap.dr [16] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4741 ;
+  assign _2146_ = \u_tap.4737 (\u_tap.dr [18], { \u_tap.dr [18], _1980_, _1732_[17], \u_tap.dr [18], \u_tap.dr [18], \u_tap.dr [18], \u_tap.dr [18] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4740 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4741  = b[0:0];
+        \u_tap.4740  = b[0:0];
       7'b?????1?:
-        \u_tap.4741  = b[1:1];
+        \u_tap.4740  = b[1:1];
       7'b????1??:
-        \u_tap.4741  = b[2:2];
+        \u_tap.4740  = b[2:2];
       7'b???1???:
-        \u_tap.4741  = b[3:3];
+        \u_tap.4740  = b[3:3];
       7'b??1????:
-        \u_tap.4741  = b[4:4];
+        \u_tap.4740  = b[4:4];
       7'b?1?????:
-        \u_tap.4741  = b[5:5];
+        \u_tap.4740  = b[5:5];
       7'b1??????:
-        \u_tap.4741  = b[6:6];
+        \u_tap.4740  = b[6:6];
       default:
-        \u_tap.4741  = a;
+        \u_tap.4740  = a;
     endcase
   endfunction
-  assign _1714_ = \u_tap.4741 (\u_tap.dr [17], { \u_tap.dr [17], _1546_, _1301_[16], \u_tap.dr [17], \u_tap.dr [17], \u_tap.dr [17], \u_tap.dr [17] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4744 ;
+  assign _2147_ = \u_tap.4740 (\u_tap.dr [19], { \u_tap.dr [19], _1983_, _1732_[18], \u_tap.dr [19], \u_tap.dr [19], \u_tap.dr [19], \u_tap.dr [19] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4743 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4744  = b[0:0];
+        \u_tap.4743  = b[0:0];
       7'b?????1?:
-        \u_tap.4744  = b[1:1];
+        \u_tap.4743  = b[1:1];
       7'b????1??:
-        \u_tap.4744  = b[2:2];
+        \u_tap.4743  = b[2:2];
       7'b???1???:
-        \u_tap.4744  = b[3:3];
+        \u_tap.4743  = b[3:3];
       7'b??1????:
-        \u_tap.4744  = b[4:4];
+        \u_tap.4743  = b[4:4];
       7'b?1?????:
-        \u_tap.4744  = b[5:5];
+        \u_tap.4743  = b[5:5];
       7'b1??????:
-        \u_tap.4744  = b[6:6];
+        \u_tap.4743  = b[6:6];
       default:
-        \u_tap.4744  = a;
+        \u_tap.4743  = a;
     endcase
   endfunction
-  assign _1715_ = \u_tap.4744 (\u_tap.dr [18], { \u_tap.dr [18], _1549_, _1301_[17], \u_tap.dr [18], \u_tap.dr [18], \u_tap.dr [18], \u_tap.dr [18] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4747 ;
+  assign _2148_ = \u_tap.4743 (\u_tap.dr [20], { \u_tap.dr [20], _1986_, _1732_[19], \u_tap.dr [20], \u_tap.dr [20], \u_tap.dr [20], \u_tap.dr [20] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4746 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4747  = b[0:0];
+        \u_tap.4746  = b[0:0];
       7'b?????1?:
-        \u_tap.4747  = b[1:1];
+        \u_tap.4746  = b[1:1];
       7'b????1??:
-        \u_tap.4747  = b[2:2];
+        \u_tap.4746  = b[2:2];
       7'b???1???:
-        \u_tap.4747  = b[3:3];
+        \u_tap.4746  = b[3:3];
       7'b??1????:
-        \u_tap.4747  = b[4:4];
+        \u_tap.4746  = b[4:4];
       7'b?1?????:
-        \u_tap.4747  = b[5:5];
+        \u_tap.4746  = b[5:5];
       7'b1??????:
-        \u_tap.4747  = b[6:6];
+        \u_tap.4746  = b[6:6];
       default:
-        \u_tap.4747  = a;
+        \u_tap.4746  = a;
     endcase
   endfunction
-  assign _1716_ = \u_tap.4747 (\u_tap.dr [19], { \u_tap.dr [19], _1552_, _1301_[18], \u_tap.dr [19], \u_tap.dr [19], \u_tap.dr [19], \u_tap.dr [19] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4750 ;
+  assign _2149_ = \u_tap.4746 (\u_tap.dr [21], { \u_tap.dr [21], _1989_, _1732_[20], \u_tap.dr [21], \u_tap.dr [21], \u_tap.dr [21], \u_tap.dr [21] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4749 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4750  = b[0:0];
+        \u_tap.4749  = b[0:0];
       7'b?????1?:
-        \u_tap.4750  = b[1:1];
+        \u_tap.4749  = b[1:1];
       7'b????1??:
-        \u_tap.4750  = b[2:2];
+        \u_tap.4749  = b[2:2];
       7'b???1???:
-        \u_tap.4750  = b[3:3];
+        \u_tap.4749  = b[3:3];
       7'b??1????:
-        \u_tap.4750  = b[4:4];
+        \u_tap.4749  = b[4:4];
       7'b?1?????:
-        \u_tap.4750  = b[5:5];
+        \u_tap.4749  = b[5:5];
       7'b1??????:
-        \u_tap.4750  = b[6:6];
+        \u_tap.4749  = b[6:6];
       default:
-        \u_tap.4750  = a;
+        \u_tap.4749  = a;
     endcase
   endfunction
-  assign _1717_ = \u_tap.4750 (\u_tap.dr [20], { \u_tap.dr [20], _1555_, _1301_[19], \u_tap.dr [20], \u_tap.dr [20], \u_tap.dr [20], \u_tap.dr [20] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4753 ;
+  assign _2150_ = \u_tap.4749 (\u_tap.dr [22], { \u_tap.dr [22], _1992_, _1732_[21], \u_tap.dr [22], \u_tap.dr [22], \u_tap.dr [22], \u_tap.dr [22] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4752 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4753  = b[0:0];
+        \u_tap.4752  = b[0:0];
       7'b?????1?:
-        \u_tap.4753  = b[1:1];
+        \u_tap.4752  = b[1:1];
       7'b????1??:
-        \u_tap.4753  = b[2:2];
+        \u_tap.4752  = b[2:2];
       7'b???1???:
-        \u_tap.4753  = b[3:3];
+        \u_tap.4752  = b[3:3];
       7'b??1????:
-        \u_tap.4753  = b[4:4];
+        \u_tap.4752  = b[4:4];
       7'b?1?????:
-        \u_tap.4753  = b[5:5];
+        \u_tap.4752  = b[5:5];
       7'b1??????:
-        \u_tap.4753  = b[6:6];
+        \u_tap.4752  = b[6:6];
       default:
-        \u_tap.4753  = a;
+        \u_tap.4752  = a;
     endcase
   endfunction
-  assign _1718_ = \u_tap.4753 (\u_tap.dr [21], { \u_tap.dr [21], _1558_, _1301_[20], \u_tap.dr [21], \u_tap.dr [21], \u_tap.dr [21], \u_tap.dr [21] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4756 ;
+  assign _2151_ = \u_tap.4752 (\u_tap.dr [23], { \u_tap.dr [23], _1995_, _1732_[22], \u_tap.dr [23], \u_tap.dr [23], \u_tap.dr [23], \u_tap.dr [23] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4755 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4756  = b[0:0];
+        \u_tap.4755  = b[0:0];
       7'b?????1?:
-        \u_tap.4756  = b[1:1];
+        \u_tap.4755  = b[1:1];
       7'b????1??:
-        \u_tap.4756  = b[2:2];
+        \u_tap.4755  = b[2:2];
       7'b???1???:
-        \u_tap.4756  = b[3:3];
+        \u_tap.4755  = b[3:3];
       7'b??1????:
-        \u_tap.4756  = b[4:4];
+        \u_tap.4755  = b[4:4];
       7'b?1?????:
-        \u_tap.4756  = b[5:5];
+        \u_tap.4755  = b[5:5];
       7'b1??????:
-        \u_tap.4756  = b[6:6];
+        \u_tap.4755  = b[6:6];
       default:
-        \u_tap.4756  = a;
+        \u_tap.4755  = a;
     endcase
   endfunction
-  assign _1719_ = \u_tap.4756 (\u_tap.dr [22], { \u_tap.dr [22], _1561_, _1301_[21], \u_tap.dr [22], \u_tap.dr [22], \u_tap.dr [22], \u_tap.dr [22] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4759 ;
+  assign _2152_ = \u_tap.4755 (\u_tap.dr [24], { \u_tap.dr [24], _1998_, _1732_[23], \u_tap.dr [24], \u_tap.dr [24], \u_tap.dr [24], \u_tap.dr [24] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4758 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4759  = b[0:0];
+        \u_tap.4758  = b[0:0];
       7'b?????1?:
-        \u_tap.4759  = b[1:1];
+        \u_tap.4758  = b[1:1];
       7'b????1??:
-        \u_tap.4759  = b[2:2];
+        \u_tap.4758  = b[2:2];
       7'b???1???:
-        \u_tap.4759  = b[3:3];
+        \u_tap.4758  = b[3:3];
       7'b??1????:
-        \u_tap.4759  = b[4:4];
+        \u_tap.4758  = b[4:4];
       7'b?1?????:
-        \u_tap.4759  = b[5:5];
+        \u_tap.4758  = b[5:5];
       7'b1??????:
-        \u_tap.4759  = b[6:6];
+        \u_tap.4758  = b[6:6];
       default:
-        \u_tap.4759  = a;
+        \u_tap.4758  = a;
     endcase
   endfunction
-  assign _1720_ = \u_tap.4759 (\u_tap.dr [23], { \u_tap.dr [23], _1564_, _1301_[22], \u_tap.dr [23], \u_tap.dr [23], \u_tap.dr [23], \u_tap.dr [23] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4762 ;
+  assign _2153_ = \u_tap.4758 (\u_tap.dr [25], { \u_tap.dr [25], _2001_, _1732_[24], \u_tap.dr [25], \u_tap.dr [25], \u_tap.dr [25], \u_tap.dr [25] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4761 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4762  = b[0:0];
+        \u_tap.4761  = b[0:0];
       7'b?????1?:
-        \u_tap.4762  = b[1:1];
+        \u_tap.4761  = b[1:1];
       7'b????1??:
-        \u_tap.4762  = b[2:2];
+        \u_tap.4761  = b[2:2];
       7'b???1???:
-        \u_tap.4762  = b[3:3];
+        \u_tap.4761  = b[3:3];
       7'b??1????:
-        \u_tap.4762  = b[4:4];
+        \u_tap.4761  = b[4:4];
       7'b?1?????:
-        \u_tap.4762  = b[5:5];
+        \u_tap.4761  = b[5:5];
       7'b1??????:
-        \u_tap.4762  = b[6:6];
+        \u_tap.4761  = b[6:6];
       default:
-        \u_tap.4762  = a;
+        \u_tap.4761  = a;
     endcase
   endfunction
-  assign _1721_ = \u_tap.4762 (\u_tap.dr [24], { \u_tap.dr [24], _1567_, _1301_[23], \u_tap.dr [24], \u_tap.dr [24], \u_tap.dr [24], \u_tap.dr [24] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4765 ;
+  assign _2154_ = \u_tap.4761 (\u_tap.dr [26], { \u_tap.dr [26], _2004_, _1732_[25], \u_tap.dr [26], \u_tap.dr [26], \u_tap.dr [26], \u_tap.dr [26] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4764 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4765  = b[0:0];
+        \u_tap.4764  = b[0:0];
       7'b?????1?:
-        \u_tap.4765  = b[1:1];
+        \u_tap.4764  = b[1:1];
       7'b????1??:
-        \u_tap.4765  = b[2:2];
+        \u_tap.4764  = b[2:2];
       7'b???1???:
-        \u_tap.4765  = b[3:3];
+        \u_tap.4764  = b[3:3];
       7'b??1????:
-        \u_tap.4765  = b[4:4];
+        \u_tap.4764  = b[4:4];
       7'b?1?????:
-        \u_tap.4765  = b[5:5];
+        \u_tap.4764  = b[5:5];
       7'b1??????:
-        \u_tap.4765  = b[6:6];
+        \u_tap.4764  = b[6:6];
       default:
-        \u_tap.4765  = a;
+        \u_tap.4764  = a;
     endcase
   endfunction
-  assign _1722_ = \u_tap.4765 (\u_tap.dr [25], { \u_tap.dr [25], _1570_, _1301_[24], \u_tap.dr [25], \u_tap.dr [25], \u_tap.dr [25], \u_tap.dr [25] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4768 ;
+  assign _2155_ = \u_tap.4764 (\u_tap.dr [27], { \u_tap.dr [27], _2007_, _1732_[26], \u_tap.dr [27], \u_tap.dr [27], \u_tap.dr [27], \u_tap.dr [27] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4767 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4768  = b[0:0];
+        \u_tap.4767  = b[0:0];
       7'b?????1?:
-        \u_tap.4768  = b[1:1];
+        \u_tap.4767  = b[1:1];
       7'b????1??:
-        \u_tap.4768  = b[2:2];
+        \u_tap.4767  = b[2:2];
       7'b???1???:
-        \u_tap.4768  = b[3:3];
+        \u_tap.4767  = b[3:3];
       7'b??1????:
-        \u_tap.4768  = b[4:4];
+        \u_tap.4767  = b[4:4];
       7'b?1?????:
-        \u_tap.4768  = b[5:5];
+        \u_tap.4767  = b[5:5];
       7'b1??????:
-        \u_tap.4768  = b[6:6];
+        \u_tap.4767  = b[6:6];
       default:
-        \u_tap.4768  = a;
+        \u_tap.4767  = a;
     endcase
   endfunction
-  assign _1723_ = \u_tap.4768 (\u_tap.dr [26], { \u_tap.dr [26], _1573_, _1301_[25], \u_tap.dr [26], \u_tap.dr [26], \u_tap.dr [26], \u_tap.dr [26] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4771 ;
+  assign _2156_ = \u_tap.4767 (\u_tap.dr [28], { \u_tap.dr [28], _2010_, _1732_[27], \u_tap.dr [28], \u_tap.dr [28], \u_tap.dr [28], \u_tap.dr [28] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4770 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4771  = b[0:0];
+        \u_tap.4770  = b[0:0];
       7'b?????1?:
-        \u_tap.4771  = b[1:1];
+        \u_tap.4770  = b[1:1];
       7'b????1??:
-        \u_tap.4771  = b[2:2];
+        \u_tap.4770  = b[2:2];
       7'b???1???:
-        \u_tap.4771  = b[3:3];
+        \u_tap.4770  = b[3:3];
       7'b??1????:
-        \u_tap.4771  = b[4:4];
+        \u_tap.4770  = b[4:4];
       7'b?1?????:
-        \u_tap.4771  = b[5:5];
+        \u_tap.4770  = b[5:5];
       7'b1??????:
-        \u_tap.4771  = b[6:6];
+        \u_tap.4770  = b[6:6];
       default:
-        \u_tap.4771  = a;
+        \u_tap.4770  = a;
     endcase
   endfunction
-  assign _1724_ = \u_tap.4771 (\u_tap.dr [27], { \u_tap.dr [27], _1576_, _1301_[26], \u_tap.dr [27], \u_tap.dr [27], \u_tap.dr [27], \u_tap.dr [27] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4774 ;
+  assign _2157_ = \u_tap.4770 (\u_tap.dr [29], { \u_tap.dr [29], _2013_, _1732_[28], \u_tap.dr [29], \u_tap.dr [29], \u_tap.dr [29], \u_tap.dr [29] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4773 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4774  = b[0:0];
+        \u_tap.4773  = b[0:0];
       7'b?????1?:
-        \u_tap.4774  = b[1:1];
+        \u_tap.4773  = b[1:1];
       7'b????1??:
-        \u_tap.4774  = b[2:2];
+        \u_tap.4773  = b[2:2];
       7'b???1???:
-        \u_tap.4774  = b[3:3];
+        \u_tap.4773  = b[3:3];
       7'b??1????:
-        \u_tap.4774  = b[4:4];
+        \u_tap.4773  = b[4:4];
       7'b?1?????:
-        \u_tap.4774  = b[5:5];
+        \u_tap.4773  = b[5:5];
       7'b1??????:
-        \u_tap.4774  = b[6:6];
+        \u_tap.4773  = b[6:6];
       default:
-        \u_tap.4774  = a;
+        \u_tap.4773  = a;
     endcase
   endfunction
-  assign _1725_ = \u_tap.4774 (\u_tap.dr [28], { \u_tap.dr [28], _1579_, _1301_[27], \u_tap.dr [28], \u_tap.dr [28], \u_tap.dr [28], \u_tap.dr [28] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4777 ;
+  assign _2158_ = \u_tap.4773 (\u_tap.dr [30], { \u_tap.dr [30], _2016_, _1732_[29], \u_tap.dr [30], \u_tap.dr [30], \u_tap.dr [30], \u_tap.dr [30] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4776 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4777  = b[0:0];
+        \u_tap.4776  = b[0:0];
       7'b?????1?:
-        \u_tap.4777  = b[1:1];
+        \u_tap.4776  = b[1:1];
       7'b????1??:
-        \u_tap.4777  = b[2:2];
+        \u_tap.4776  = b[2:2];
       7'b???1???:
-        \u_tap.4777  = b[3:3];
+        \u_tap.4776  = b[3:3];
       7'b??1????:
-        \u_tap.4777  = b[4:4];
+        \u_tap.4776  = b[4:4];
       7'b?1?????:
-        \u_tap.4777  = b[5:5];
+        \u_tap.4776  = b[5:5];
       7'b1??????:
-        \u_tap.4777  = b[6:6];
+        \u_tap.4776  = b[6:6];
       default:
-        \u_tap.4777  = a;
+        \u_tap.4776  = a;
     endcase
   endfunction
-  assign _1726_ = \u_tap.4777 (\u_tap.dr [29], { \u_tap.dr [29], _1582_, _1301_[28], \u_tap.dr [29], \u_tap.dr [29], \u_tap.dr [29], \u_tap.dr [29] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4780 ;
+  assign _2159_ = \u_tap.4776 (\u_tap.dr [31], { \u_tap.dr [31], _2019_, _1732_[30], \u_tap.dr [31], \u_tap.dr [31], \u_tap.dr [31], \u_tap.dr [31] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4779 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4780  = b[0:0];
+        \u_tap.4779  = b[0:0];
       7'b?????1?:
-        \u_tap.4780  = b[1:1];
+        \u_tap.4779  = b[1:1];
       7'b????1??:
-        \u_tap.4780  = b[2:2];
+        \u_tap.4779  = b[2:2];
       7'b???1???:
-        \u_tap.4780  = b[3:3];
+        \u_tap.4779  = b[3:3];
       7'b??1????:
-        \u_tap.4780  = b[4:4];
+        \u_tap.4779  = b[4:4];
       7'b?1?????:
-        \u_tap.4780  = b[5:5];
+        \u_tap.4779  = b[5:5];
       7'b1??????:
-        \u_tap.4780  = b[6:6];
+        \u_tap.4779  = b[6:6];
       default:
-        \u_tap.4780  = a;
+        \u_tap.4779  = a;
     endcase
   endfunction
-  assign _1727_ = \u_tap.4780 (\u_tap.dr [30], { \u_tap.dr [30], _1585_, _1301_[29], \u_tap.dr [30], \u_tap.dr [30], \u_tap.dr [30], \u_tap.dr [30] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4783 ;
+  assign _2160_ = \u_tap.4779 (\u_tap.dr [32], { \u_tap.dr [32], _2022_, _1733_[0], \u_tap.dr [32], \u_tap.dr [32], \u_tap.dr [32], \u_tap.dr [32] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4782 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4783  = b[0:0];
+        \u_tap.4782  = b[0:0];
       7'b?????1?:
-        \u_tap.4783  = b[1:1];
+        \u_tap.4782  = b[1:1];
       7'b????1??:
-        \u_tap.4783  = b[2:2];
+        \u_tap.4782  = b[2:2];
       7'b???1???:
-        \u_tap.4783  = b[3:3];
+        \u_tap.4782  = b[3:3];
       7'b??1????:
-        \u_tap.4783  = b[4:4];
+        \u_tap.4782  = b[4:4];
       7'b?1?????:
-        \u_tap.4783  = b[5:5];
+        \u_tap.4782  = b[5:5];
       7'b1??????:
-        \u_tap.4783  = b[6:6];
+        \u_tap.4782  = b[6:6];
       default:
-        \u_tap.4783  = a;
+        \u_tap.4782  = a;
     endcase
   endfunction
-  assign _1728_ = \u_tap.4783 (\u_tap.dr [31], { \u_tap.dr [31], _1588_, _1301_[30], \u_tap.dr [31], \u_tap.dr [31], \u_tap.dr [31], \u_tap.dr [31] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4786 ;
+  assign _2161_ = \u_tap.4782 (\u_tap.dr [33], { \u_tap.dr [33], _2025_, _1733_[1], \u_tap.dr [33], \u_tap.dr [33], \u_tap.dr [33], \u_tap.dr [33] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4785 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4786  = b[0:0];
+        \u_tap.4785  = b[0:0];
       7'b?????1?:
-        \u_tap.4786  = b[1:1];
+        \u_tap.4785  = b[1:1];
       7'b????1??:
-        \u_tap.4786  = b[2:2];
+        \u_tap.4785  = b[2:2];
       7'b???1???:
-        \u_tap.4786  = b[3:3];
+        \u_tap.4785  = b[3:3];
       7'b??1????:
-        \u_tap.4786  = b[4:4];
+        \u_tap.4785  = b[4:4];
       7'b?1?????:
-        \u_tap.4786  = b[5:5];
+        \u_tap.4785  = b[5:5];
       7'b1??????:
-        \u_tap.4786  = b[6:6];
+        \u_tap.4785  = b[6:6];
       default:
-        \u_tap.4786  = a;
+        \u_tap.4785  = a;
     endcase
   endfunction
-  assign _1729_ = \u_tap.4786 (\u_tap.dr [32], { \u_tap.dr [32], _1591_, _1302_[0], \u_tap.dr [32], \u_tap.dr [32], \u_tap.dr [32], \u_tap.dr [32] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4789 ;
+  assign _2162_ = \u_tap.4785 (\u_tap.dr [34], { \u_tap.dr [34], _2028_, _1733_[2], \u_tap.dr [34], \u_tap.dr [34], \u_tap.dr [34], \u_tap.dr [34] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4788 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4789  = b[0:0];
+        \u_tap.4788  = b[0:0];
       7'b?????1?:
-        \u_tap.4789  = b[1:1];
+        \u_tap.4788  = b[1:1];
       7'b????1??:
-        \u_tap.4789  = b[2:2];
+        \u_tap.4788  = b[2:2];
       7'b???1???:
-        \u_tap.4789  = b[3:3];
+        \u_tap.4788  = b[3:3];
       7'b??1????:
-        \u_tap.4789  = b[4:4];
+        \u_tap.4788  = b[4:4];
       7'b?1?????:
-        \u_tap.4789  = b[5:5];
+        \u_tap.4788  = b[5:5];
       7'b1??????:
-        \u_tap.4789  = b[6:6];
+        \u_tap.4788  = b[6:6];
       default:
-        \u_tap.4789  = a;
+        \u_tap.4788  = a;
     endcase
   endfunction
-  assign _1730_ = \u_tap.4789 (\u_tap.dr [33], { \u_tap.dr [33], _1594_, _1302_[1], \u_tap.dr [33], \u_tap.dr [33], \u_tap.dr [33], \u_tap.dr [33] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4792 ;
+  assign _2163_ = \u_tap.4788 (\u_tap.dr [35], { \u_tap.dr [35], _2031_, _1733_[3], \u_tap.dr [35], \u_tap.dr [35], \u_tap.dr [35], \u_tap.dr [35] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4791 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4792  = b[0:0];
+        \u_tap.4791  = b[0:0];
       7'b?????1?:
-        \u_tap.4792  = b[1:1];
+        \u_tap.4791  = b[1:1];
       7'b????1??:
-        \u_tap.4792  = b[2:2];
+        \u_tap.4791  = b[2:2];
       7'b???1???:
-        \u_tap.4792  = b[3:3];
+        \u_tap.4791  = b[3:3];
       7'b??1????:
-        \u_tap.4792  = b[4:4];
+        \u_tap.4791  = b[4:4];
       7'b?1?????:
-        \u_tap.4792  = b[5:5];
+        \u_tap.4791  = b[5:5];
       7'b1??????:
-        \u_tap.4792  = b[6:6];
+        \u_tap.4791  = b[6:6];
       default:
-        \u_tap.4792  = a;
+        \u_tap.4791  = a;
     endcase
   endfunction
-  assign _1731_ = \u_tap.4792 (\u_tap.dr [34], { \u_tap.dr [34], _1597_, _1302_[2], \u_tap.dr [34], \u_tap.dr [34], \u_tap.dr [34], \u_tap.dr [34] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4795 ;
+  assign _2164_ = \u_tap.4791 (\u_tap.dr [36], { \u_tap.dr [36], _2034_, _1733_[4], \u_tap.dr [36], \u_tap.dr [36], \u_tap.dr [36], \u_tap.dr [36] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4794 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4795  = b[0:0];
+        \u_tap.4794  = b[0:0];
       7'b?????1?:
-        \u_tap.4795  = b[1:1];
+        \u_tap.4794  = b[1:1];
       7'b????1??:
-        \u_tap.4795  = b[2:2];
+        \u_tap.4794  = b[2:2];
       7'b???1???:
-        \u_tap.4795  = b[3:3];
+        \u_tap.4794  = b[3:3];
       7'b??1????:
-        \u_tap.4795  = b[4:4];
+        \u_tap.4794  = b[4:4];
       7'b?1?????:
-        \u_tap.4795  = b[5:5];
+        \u_tap.4794  = b[5:5];
       7'b1??????:
-        \u_tap.4795  = b[6:6];
+        \u_tap.4794  = b[6:6];
       default:
-        \u_tap.4795  = a;
+        \u_tap.4794  = a;
     endcase
   endfunction
-  assign _1732_ = \u_tap.4795 (\u_tap.dr [35], { \u_tap.dr [35], _1600_, _1302_[3], \u_tap.dr [35], \u_tap.dr [35], \u_tap.dr [35], \u_tap.dr [35] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4798 ;
+  assign _2165_ = \u_tap.4794 (\u_tap.dr [37], { \u_tap.dr [37], _2037_, _1733_[5], \u_tap.dr [37], \u_tap.dr [37], \u_tap.dr [37], \u_tap.dr [37] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4797 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4798  = b[0:0];
+        \u_tap.4797  = b[0:0];
       7'b?????1?:
-        \u_tap.4798  = b[1:1];
+        \u_tap.4797  = b[1:1];
       7'b????1??:
-        \u_tap.4798  = b[2:2];
+        \u_tap.4797  = b[2:2];
       7'b???1???:
-        \u_tap.4798  = b[3:3];
+        \u_tap.4797  = b[3:3];
       7'b??1????:
-        \u_tap.4798  = b[4:4];
+        \u_tap.4797  = b[4:4];
       7'b?1?????:
-        \u_tap.4798  = b[5:5];
+        \u_tap.4797  = b[5:5];
       7'b1??????:
-        \u_tap.4798  = b[6:6];
+        \u_tap.4797  = b[6:6];
       default:
-        \u_tap.4798  = a;
+        \u_tap.4797  = a;
     endcase
   endfunction
-  assign _1733_ = \u_tap.4798 (\u_tap.dr [36], { \u_tap.dr [36], _1603_, _1302_[4], \u_tap.dr [36], \u_tap.dr [36], \u_tap.dr [36], \u_tap.dr [36] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4801 ;
+  assign _2166_ = \u_tap.4797 (\u_tap.dr [38], { \u_tap.dr [38], _2040_, _1733_[6], \u_tap.dr [38], \u_tap.dr [38], \u_tap.dr [38], \u_tap.dr [38] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4800 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4801  = b[0:0];
+        \u_tap.4800  = b[0:0];
       7'b?????1?:
-        \u_tap.4801  = b[1:1];
+        \u_tap.4800  = b[1:1];
       7'b????1??:
-        \u_tap.4801  = b[2:2];
+        \u_tap.4800  = b[2:2];
       7'b???1???:
-        \u_tap.4801  = b[3:3];
+        \u_tap.4800  = b[3:3];
       7'b??1????:
-        \u_tap.4801  = b[4:4];
+        \u_tap.4800  = b[4:4];
       7'b?1?????:
-        \u_tap.4801  = b[5:5];
+        \u_tap.4800  = b[5:5];
       7'b1??????:
-        \u_tap.4801  = b[6:6];
+        \u_tap.4800  = b[6:6];
       default:
-        \u_tap.4801  = a;
+        \u_tap.4800  = a;
     endcase
   endfunction
-  assign _1734_ = \u_tap.4801 (\u_tap.dr [37], { \u_tap.dr [37], _1606_, _1302_[5], \u_tap.dr [37], \u_tap.dr [37], \u_tap.dr [37], \u_tap.dr [37] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4804 ;
+  assign _2167_ = \u_tap.4800 (\u_tap.dr [39], { \u_tap.dr [39], _2043_, _1733_[7], \u_tap.dr [39], \u_tap.dr [39], \u_tap.dr [39], \u_tap.dr [39] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4803 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4804  = b[0:0];
+        \u_tap.4803  = b[0:0];
       7'b?????1?:
-        \u_tap.4804  = b[1:1];
+        \u_tap.4803  = b[1:1];
       7'b????1??:
-        \u_tap.4804  = b[2:2];
+        \u_tap.4803  = b[2:2];
       7'b???1???:
-        \u_tap.4804  = b[3:3];
+        \u_tap.4803  = b[3:3];
       7'b??1????:
-        \u_tap.4804  = b[4:4];
+        \u_tap.4803  = b[4:4];
       7'b?1?????:
-        \u_tap.4804  = b[5:5];
+        \u_tap.4803  = b[5:5];
       7'b1??????:
-        \u_tap.4804  = b[6:6];
+        \u_tap.4803  = b[6:6];
       default:
-        \u_tap.4804  = a;
+        \u_tap.4803  = a;
     endcase
   endfunction
-  assign _1735_ = \u_tap.4804 (\u_tap.dr [38], { \u_tap.dr [38], _1609_, _1302_[6], \u_tap.dr [38], \u_tap.dr [38], \u_tap.dr [38], \u_tap.dr [38] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4807 ;
+  assign _2168_ = \u_tap.4803 (\u_tap.dr [40], { \u_tap.dr [40], _2046_, _1733_[8], \u_tap.dr [40], \u_tap.dr [40], \u_tap.dr [40], \u_tap.dr [40] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4806 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4807  = b[0:0];
+        \u_tap.4806  = b[0:0];
       7'b?????1?:
-        \u_tap.4807  = b[1:1];
+        \u_tap.4806  = b[1:1];
       7'b????1??:
-        \u_tap.4807  = b[2:2];
+        \u_tap.4806  = b[2:2];
       7'b???1???:
-        \u_tap.4807  = b[3:3];
+        \u_tap.4806  = b[3:3];
       7'b??1????:
-        \u_tap.4807  = b[4:4];
+        \u_tap.4806  = b[4:4];
       7'b?1?????:
-        \u_tap.4807  = b[5:5];
+        \u_tap.4806  = b[5:5];
       7'b1??????:
-        \u_tap.4807  = b[6:6];
+        \u_tap.4806  = b[6:6];
       default:
-        \u_tap.4807  = a;
+        \u_tap.4806  = a;
     endcase
   endfunction
-  assign _1736_ = \u_tap.4807 (\u_tap.dr [39], { \u_tap.dr [39], _1612_, _1302_[7], \u_tap.dr [39], \u_tap.dr [39], \u_tap.dr [39], \u_tap.dr [39] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4810 ;
+  assign _2169_ = \u_tap.4806 (\u_tap.dr [41], { \u_tap.dr [41], _2049_, _1733_[9], \u_tap.dr [41], \u_tap.dr [41], \u_tap.dr [41], \u_tap.dr [41] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4809 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4810  = b[0:0];
+        \u_tap.4809  = b[0:0];
       7'b?????1?:
-        \u_tap.4810  = b[1:1];
+        \u_tap.4809  = b[1:1];
       7'b????1??:
-        \u_tap.4810  = b[2:2];
+        \u_tap.4809  = b[2:2];
       7'b???1???:
-        \u_tap.4810  = b[3:3];
+        \u_tap.4809  = b[3:3];
       7'b??1????:
-        \u_tap.4810  = b[4:4];
+        \u_tap.4809  = b[4:4];
       7'b?1?????:
-        \u_tap.4810  = b[5:5];
+        \u_tap.4809  = b[5:5];
       7'b1??????:
-        \u_tap.4810  = b[6:6];
+        \u_tap.4809  = b[6:6];
       default:
-        \u_tap.4810  = a;
+        \u_tap.4809  = a;
     endcase
   endfunction
-  assign _1737_ = \u_tap.4810 (\u_tap.dr [40], { \u_tap.dr [40], _1615_, _1302_[8], \u_tap.dr [40], \u_tap.dr [40], \u_tap.dr [40], \u_tap.dr [40] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4813 ;
+  assign _2170_ = \u_tap.4809 (\u_tap.dr [42], { \u_tap.dr [42], _2052_, _1733_[10], \u_tap.dr [42], \u_tap.dr [42], \u_tap.dr [42], \u_tap.dr [42] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4812 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4813  = b[0:0];
+        \u_tap.4812  = b[0:0];
       7'b?????1?:
-        \u_tap.4813  = b[1:1];
+        \u_tap.4812  = b[1:1];
       7'b????1??:
-        \u_tap.4813  = b[2:2];
+        \u_tap.4812  = b[2:2];
       7'b???1???:
-        \u_tap.4813  = b[3:3];
+        \u_tap.4812  = b[3:3];
       7'b??1????:
-        \u_tap.4813  = b[4:4];
+        \u_tap.4812  = b[4:4];
       7'b?1?????:
-        \u_tap.4813  = b[5:5];
+        \u_tap.4812  = b[5:5];
       7'b1??????:
-        \u_tap.4813  = b[6:6];
+        \u_tap.4812  = b[6:6];
       default:
-        \u_tap.4813  = a;
+        \u_tap.4812  = a;
     endcase
   endfunction
-  assign _1738_ = \u_tap.4813 (\u_tap.dr [41], { \u_tap.dr [41], _1618_, _1302_[9], \u_tap.dr [41], \u_tap.dr [41], \u_tap.dr [41], \u_tap.dr [41] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4816 ;
+  assign _2171_ = \u_tap.4812 (\u_tap.dr [43], { \u_tap.dr [43], _2055_, _1733_[11], \u_tap.dr [43], \u_tap.dr [43], \u_tap.dr [43], \u_tap.dr [43] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4815 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4816  = b[0:0];
+        \u_tap.4815  = b[0:0];
       7'b?????1?:
-        \u_tap.4816  = b[1:1];
+        \u_tap.4815  = b[1:1];
       7'b????1??:
-        \u_tap.4816  = b[2:2];
+        \u_tap.4815  = b[2:2];
       7'b???1???:
-        \u_tap.4816  = b[3:3];
+        \u_tap.4815  = b[3:3];
       7'b??1????:
-        \u_tap.4816  = b[4:4];
+        \u_tap.4815  = b[4:4];
       7'b?1?????:
-        \u_tap.4816  = b[5:5];
+        \u_tap.4815  = b[5:5];
       7'b1??????:
-        \u_tap.4816  = b[6:6];
+        \u_tap.4815  = b[6:6];
       default:
-        \u_tap.4816  = a;
+        \u_tap.4815  = a;
     endcase
   endfunction
-  assign _1739_ = \u_tap.4816 (\u_tap.dr [42], { \u_tap.dr [42], _1621_, _1302_[10], \u_tap.dr [42], \u_tap.dr [42], \u_tap.dr [42], \u_tap.dr [42] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4819 ;
+  assign _2172_ = \u_tap.4815 (\u_tap.dr [44], { \u_tap.dr [44], _2058_, _1733_[12], \u_tap.dr [44], \u_tap.dr [44], \u_tap.dr [44], \u_tap.dr [44] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4818 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4819  = b[0:0];
+        \u_tap.4818  = b[0:0];
       7'b?????1?:
-        \u_tap.4819  = b[1:1];
+        \u_tap.4818  = b[1:1];
       7'b????1??:
-        \u_tap.4819  = b[2:2];
+        \u_tap.4818  = b[2:2];
       7'b???1???:
-        \u_tap.4819  = b[3:3];
+        \u_tap.4818  = b[3:3];
       7'b??1????:
-        \u_tap.4819  = b[4:4];
+        \u_tap.4818  = b[4:4];
       7'b?1?????:
-        \u_tap.4819  = b[5:5];
+        \u_tap.4818  = b[5:5];
       7'b1??????:
-        \u_tap.4819  = b[6:6];
+        \u_tap.4818  = b[6:6];
       default:
-        \u_tap.4819  = a;
+        \u_tap.4818  = a;
     endcase
   endfunction
-  assign _1740_ = \u_tap.4819 (\u_tap.dr [43], { \u_tap.dr [43], _1624_, _1302_[11], \u_tap.dr [43], \u_tap.dr [43], \u_tap.dr [43], \u_tap.dr [43] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4822 ;
+  assign _2173_ = \u_tap.4818 (\u_tap.dr [45], { \u_tap.dr [45], _2061_, _1733_[13], \u_tap.dr [45], \u_tap.dr [45], \u_tap.dr [45], \u_tap.dr [45] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4821 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4822  = b[0:0];
+        \u_tap.4821  = b[0:0];
       7'b?????1?:
-        \u_tap.4822  = b[1:1];
+        \u_tap.4821  = b[1:1];
       7'b????1??:
-        \u_tap.4822  = b[2:2];
+        \u_tap.4821  = b[2:2];
       7'b???1???:
-        \u_tap.4822  = b[3:3];
+        \u_tap.4821  = b[3:3];
       7'b??1????:
-        \u_tap.4822  = b[4:4];
+        \u_tap.4821  = b[4:4];
       7'b?1?????:
-        \u_tap.4822  = b[5:5];
+        \u_tap.4821  = b[5:5];
       7'b1??????:
-        \u_tap.4822  = b[6:6];
+        \u_tap.4821  = b[6:6];
       default:
-        \u_tap.4822  = a;
+        \u_tap.4821  = a;
     endcase
   endfunction
-  assign _1741_ = \u_tap.4822 (\u_tap.dr [44], { \u_tap.dr [44], _1627_, _1302_[12], \u_tap.dr [44], \u_tap.dr [44], \u_tap.dr [44], \u_tap.dr [44] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4825 ;
+  assign _2174_ = \u_tap.4821 (\u_tap.dr [46], { \u_tap.dr [46], _2064_, _1733_[14], \u_tap.dr [46], \u_tap.dr [46], \u_tap.dr [46], \u_tap.dr [46] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4824 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4825  = b[0:0];
+        \u_tap.4824  = b[0:0];
       7'b?????1?:
-        \u_tap.4825  = b[1:1];
+        \u_tap.4824  = b[1:1];
       7'b????1??:
-        \u_tap.4825  = b[2:2];
+        \u_tap.4824  = b[2:2];
       7'b???1???:
-        \u_tap.4825  = b[3:3];
+        \u_tap.4824  = b[3:3];
       7'b??1????:
-        \u_tap.4825  = b[4:4];
+        \u_tap.4824  = b[4:4];
       7'b?1?????:
-        \u_tap.4825  = b[5:5];
+        \u_tap.4824  = b[5:5];
       7'b1??????:
-        \u_tap.4825  = b[6:6];
+        \u_tap.4824  = b[6:6];
       default:
-        \u_tap.4825  = a;
+        \u_tap.4824  = a;
     endcase
   endfunction
-  assign _1742_ = \u_tap.4825 (\u_tap.dr [45], { \u_tap.dr [45], _1630_, _1302_[13], \u_tap.dr [45], \u_tap.dr [45], \u_tap.dr [45], \u_tap.dr [45] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4828 ;
+  assign _2175_ = \u_tap.4824 (\u_tap.dr [47], { \u_tap.dr [47], _2067_, _1733_[15], \u_tap.dr [47], \u_tap.dr [47], \u_tap.dr [47], \u_tap.dr [47] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4827 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4828  = b[0:0];
+        \u_tap.4827  = b[0:0];
       7'b?????1?:
-        \u_tap.4828  = b[1:1];
+        \u_tap.4827  = b[1:1];
       7'b????1??:
-        \u_tap.4828  = b[2:2];
+        \u_tap.4827  = b[2:2];
       7'b???1???:
-        \u_tap.4828  = b[3:3];
+        \u_tap.4827  = b[3:3];
       7'b??1????:
-        \u_tap.4828  = b[4:4];
+        \u_tap.4827  = b[4:4];
       7'b?1?????:
-        \u_tap.4828  = b[5:5];
+        \u_tap.4827  = b[5:5];
       7'b1??????:
-        \u_tap.4828  = b[6:6];
+        \u_tap.4827  = b[6:6];
       default:
-        \u_tap.4828  = a;
+        \u_tap.4827  = a;
     endcase
   endfunction
-  assign _1743_ = \u_tap.4828 (\u_tap.dr [46], { \u_tap.dr [46], _1633_, _1302_[14], \u_tap.dr [46], \u_tap.dr [46], \u_tap.dr [46], \u_tap.dr [46] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4831 ;
+  assign _2176_ = \u_tap.4827 (\u_tap.dr [48], { \u_tap.dr [48], _2070_, _1733_[16], \u_tap.dr [48], \u_tap.dr [48], \u_tap.dr [48], \u_tap.dr [48] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4830 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4831  = b[0:0];
+        \u_tap.4830  = b[0:0];
       7'b?????1?:
-        \u_tap.4831  = b[1:1];
+        \u_tap.4830  = b[1:1];
       7'b????1??:
-        \u_tap.4831  = b[2:2];
+        \u_tap.4830  = b[2:2];
       7'b???1???:
-        \u_tap.4831  = b[3:3];
+        \u_tap.4830  = b[3:3];
       7'b??1????:
-        \u_tap.4831  = b[4:4];
+        \u_tap.4830  = b[4:4];
       7'b?1?????:
-        \u_tap.4831  = b[5:5];
+        \u_tap.4830  = b[5:5];
       7'b1??????:
-        \u_tap.4831  = b[6:6];
+        \u_tap.4830  = b[6:6];
       default:
-        \u_tap.4831  = a;
+        \u_tap.4830  = a;
     endcase
   endfunction
-  assign _1744_ = \u_tap.4831 (\u_tap.dr [47], { \u_tap.dr [47], _1636_, _1302_[15], \u_tap.dr [47], \u_tap.dr [47], \u_tap.dr [47], \u_tap.dr [47] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4834 ;
+  assign _2177_ = \u_tap.4830 (\u_tap.dr [49], { \u_tap.dr [49], _2073_, _1733_[17], \u_tap.dr [49], \u_tap.dr [49], \u_tap.dr [49], \u_tap.dr [49] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4833 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4834  = b[0:0];
+        \u_tap.4833  = b[0:0];
       7'b?????1?:
-        \u_tap.4834  = b[1:1];
+        \u_tap.4833  = b[1:1];
       7'b????1??:
-        \u_tap.4834  = b[2:2];
+        \u_tap.4833  = b[2:2];
       7'b???1???:
-        \u_tap.4834  = b[3:3];
+        \u_tap.4833  = b[3:3];
       7'b??1????:
-        \u_tap.4834  = b[4:4];
+        \u_tap.4833  = b[4:4];
       7'b?1?????:
-        \u_tap.4834  = b[5:5];
+        \u_tap.4833  = b[5:5];
       7'b1??????:
-        \u_tap.4834  = b[6:6];
+        \u_tap.4833  = b[6:6];
       default:
-        \u_tap.4834  = a;
+        \u_tap.4833  = a;
     endcase
   endfunction
-  assign _1745_ = \u_tap.4834 (\u_tap.dr [48], { \u_tap.dr [48], _1639_, _1302_[16], \u_tap.dr [48], \u_tap.dr [48], \u_tap.dr [48], \u_tap.dr [48] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4837 ;
+  assign _2178_ = \u_tap.4833 (\u_tap.dr [50], { \u_tap.dr [50], _2076_, _1733_[18], \u_tap.dr [50], \u_tap.dr [50], \u_tap.dr [50], \u_tap.dr [50] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4836 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4837  = b[0:0];
+        \u_tap.4836  = b[0:0];
       7'b?????1?:
-        \u_tap.4837  = b[1:1];
+        \u_tap.4836  = b[1:1];
       7'b????1??:
-        \u_tap.4837  = b[2:2];
+        \u_tap.4836  = b[2:2];
       7'b???1???:
-        \u_tap.4837  = b[3:3];
+        \u_tap.4836  = b[3:3];
       7'b??1????:
-        \u_tap.4837  = b[4:4];
+        \u_tap.4836  = b[4:4];
       7'b?1?????:
-        \u_tap.4837  = b[5:5];
+        \u_tap.4836  = b[5:5];
       7'b1??????:
-        \u_tap.4837  = b[6:6];
+        \u_tap.4836  = b[6:6];
       default:
-        \u_tap.4837  = a;
+        \u_tap.4836  = a;
     endcase
   endfunction
-  assign _1746_ = \u_tap.4837 (\u_tap.dr [49], { \u_tap.dr [49], _1642_, _1302_[17], \u_tap.dr [49], \u_tap.dr [49], \u_tap.dr [49], \u_tap.dr [49] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4840 ;
+  assign _2179_ = \u_tap.4836 (\u_tap.dr [51], { \u_tap.dr [51], _2079_, _1733_[19], \u_tap.dr [51], \u_tap.dr [51], \u_tap.dr [51], \u_tap.dr [51] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4839 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4840  = b[0:0];
+        \u_tap.4839  = b[0:0];
       7'b?????1?:
-        \u_tap.4840  = b[1:1];
+        \u_tap.4839  = b[1:1];
       7'b????1??:
-        \u_tap.4840  = b[2:2];
+        \u_tap.4839  = b[2:2];
       7'b???1???:
-        \u_tap.4840  = b[3:3];
+        \u_tap.4839  = b[3:3];
       7'b??1????:
-        \u_tap.4840  = b[4:4];
+        \u_tap.4839  = b[4:4];
       7'b?1?????:
-        \u_tap.4840  = b[5:5];
+        \u_tap.4839  = b[5:5];
       7'b1??????:
-        \u_tap.4840  = b[6:6];
+        \u_tap.4839  = b[6:6];
       default:
-        \u_tap.4840  = a;
+        \u_tap.4839  = a;
     endcase
   endfunction
-  assign _1747_ = \u_tap.4840 (\u_tap.dr [50], { \u_tap.dr [50], _1645_, _1302_[18], \u_tap.dr [50], \u_tap.dr [50], \u_tap.dr [50], \u_tap.dr [50] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4843 ;
+  assign _2180_ = \u_tap.4839 (\u_tap.dr [52], { \u_tap.dr [52], _2082_, _1733_[20], \u_tap.dr [52], \u_tap.dr [52], \u_tap.dr [52], \u_tap.dr [52] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4842 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4843  = b[0:0];
+        \u_tap.4842  = b[0:0];
       7'b?????1?:
-        \u_tap.4843  = b[1:1];
+        \u_tap.4842  = b[1:1];
       7'b????1??:
-        \u_tap.4843  = b[2:2];
+        \u_tap.4842  = b[2:2];
       7'b???1???:
-        \u_tap.4843  = b[3:3];
+        \u_tap.4842  = b[3:3];
       7'b??1????:
-        \u_tap.4843  = b[4:4];
+        \u_tap.4842  = b[4:4];
       7'b?1?????:
-        \u_tap.4843  = b[5:5];
+        \u_tap.4842  = b[5:5];
       7'b1??????:
-        \u_tap.4843  = b[6:6];
+        \u_tap.4842  = b[6:6];
       default:
-        \u_tap.4843  = a;
+        \u_tap.4842  = a;
     endcase
   endfunction
-  assign _1748_ = \u_tap.4843 (\u_tap.dr [51], { \u_tap.dr [51], _1648_, _1302_[19], \u_tap.dr [51], \u_tap.dr [51], \u_tap.dr [51], \u_tap.dr [51] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4846 ;
+  assign _2181_ = \u_tap.4842 (\u_tap.dr [53], { \u_tap.dr [53], _2085_, _1733_[21], \u_tap.dr [53], \u_tap.dr [53], \u_tap.dr [53], \u_tap.dr [53] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4845 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4846  = b[0:0];
+        \u_tap.4845  = b[0:0];
       7'b?????1?:
-        \u_tap.4846  = b[1:1];
+        \u_tap.4845  = b[1:1];
       7'b????1??:
-        \u_tap.4846  = b[2:2];
+        \u_tap.4845  = b[2:2];
       7'b???1???:
-        \u_tap.4846  = b[3:3];
+        \u_tap.4845  = b[3:3];
       7'b??1????:
-        \u_tap.4846  = b[4:4];
+        \u_tap.4845  = b[4:4];
       7'b?1?????:
-        \u_tap.4846  = b[5:5];
+        \u_tap.4845  = b[5:5];
       7'b1??????:
-        \u_tap.4846  = b[6:6];
+        \u_tap.4845  = b[6:6];
       default:
-        \u_tap.4846  = a;
+        \u_tap.4845  = a;
     endcase
   endfunction
-  assign _1749_ = \u_tap.4846 (\u_tap.dr [52], { \u_tap.dr [52], _1651_, _1302_[20], \u_tap.dr [52], \u_tap.dr [52], \u_tap.dr [52], \u_tap.dr [52] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4849 ;
+  assign _2182_ = \u_tap.4845 (\u_tap.dr [54], { \u_tap.dr [54], _2088_, _1733_[22], \u_tap.dr [54], \u_tap.dr [54], \u_tap.dr [54], \u_tap.dr [54] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4848 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4849  = b[0:0];
+        \u_tap.4848  = b[0:0];
       7'b?????1?:
-        \u_tap.4849  = b[1:1];
+        \u_tap.4848  = b[1:1];
       7'b????1??:
-        \u_tap.4849  = b[2:2];
+        \u_tap.4848  = b[2:2];
       7'b???1???:
-        \u_tap.4849  = b[3:3];
+        \u_tap.4848  = b[3:3];
       7'b??1????:
-        \u_tap.4849  = b[4:4];
+        \u_tap.4848  = b[4:4];
       7'b?1?????:
-        \u_tap.4849  = b[5:5];
+        \u_tap.4848  = b[5:5];
       7'b1??????:
-        \u_tap.4849  = b[6:6];
+        \u_tap.4848  = b[6:6];
       default:
-        \u_tap.4849  = a;
+        \u_tap.4848  = a;
     endcase
   endfunction
-  assign _1750_ = \u_tap.4849 (\u_tap.dr [53], { \u_tap.dr [53], _1654_, _1302_[21], \u_tap.dr [53], \u_tap.dr [53], \u_tap.dr [53], \u_tap.dr [53] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4852 ;
+  assign _2183_ = \u_tap.4848 (\u_tap.dr [55], { \u_tap.dr [55], _2091_, _1733_[23], \u_tap.dr [55], \u_tap.dr [55], \u_tap.dr [55], \u_tap.dr [55] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4851 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4852  = b[0:0];
+        \u_tap.4851  = b[0:0];
       7'b?????1?:
-        \u_tap.4852  = b[1:1];
+        \u_tap.4851  = b[1:1];
       7'b????1??:
-        \u_tap.4852  = b[2:2];
+        \u_tap.4851  = b[2:2];
       7'b???1???:
-        \u_tap.4852  = b[3:3];
+        \u_tap.4851  = b[3:3];
       7'b??1????:
-        \u_tap.4852  = b[4:4];
+        \u_tap.4851  = b[4:4];
       7'b?1?????:
-        \u_tap.4852  = b[5:5];
+        \u_tap.4851  = b[5:5];
       7'b1??????:
-        \u_tap.4852  = b[6:6];
+        \u_tap.4851  = b[6:6];
       default:
-        \u_tap.4852  = a;
+        \u_tap.4851  = a;
     endcase
   endfunction
-  assign _1751_ = \u_tap.4852 (\u_tap.dr [54], { \u_tap.dr [54], _1657_, _1302_[22], \u_tap.dr [54], \u_tap.dr [54], \u_tap.dr [54], \u_tap.dr [54] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4855 ;
+  assign _2184_ = \u_tap.4851 (\u_tap.dr [56], { \u_tap.dr [56], _2094_, _1733_[24], \u_tap.dr [56], \u_tap.dr [56], \u_tap.dr [56], \u_tap.dr [56] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4854 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4855  = b[0:0];
+        \u_tap.4854  = b[0:0];
       7'b?????1?:
-        \u_tap.4855  = b[1:1];
+        \u_tap.4854  = b[1:1];
       7'b????1??:
-        \u_tap.4855  = b[2:2];
+        \u_tap.4854  = b[2:2];
       7'b???1???:
-        \u_tap.4855  = b[3:3];
+        \u_tap.4854  = b[3:3];
       7'b??1????:
-        \u_tap.4855  = b[4:4];
+        \u_tap.4854  = b[4:4];
       7'b?1?????:
-        \u_tap.4855  = b[5:5];
+        \u_tap.4854  = b[5:5];
       7'b1??????:
-        \u_tap.4855  = b[6:6];
+        \u_tap.4854  = b[6:6];
       default:
-        \u_tap.4855  = a;
+        \u_tap.4854  = a;
     endcase
   endfunction
-  assign _1752_ = \u_tap.4855 (\u_tap.dr [55], { \u_tap.dr [55], _1660_, _1302_[23], \u_tap.dr [55], \u_tap.dr [55], \u_tap.dr [55], \u_tap.dr [55] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4858 ;
+  assign _2185_ = \u_tap.4854 (\u_tap.dr [57], { \u_tap.dr [57], _2097_, _1733_[25], \u_tap.dr [57], \u_tap.dr [57], \u_tap.dr [57], \u_tap.dr [57] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4857 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4858  = b[0:0];
+        \u_tap.4857  = b[0:0];
       7'b?????1?:
-        \u_tap.4858  = b[1:1];
+        \u_tap.4857  = b[1:1];
       7'b????1??:
-        \u_tap.4858  = b[2:2];
+        \u_tap.4857  = b[2:2];
       7'b???1???:
-        \u_tap.4858  = b[3:3];
+        \u_tap.4857  = b[3:3];
       7'b??1????:
-        \u_tap.4858  = b[4:4];
+        \u_tap.4857  = b[4:4];
       7'b?1?????:
-        \u_tap.4858  = b[5:5];
+        \u_tap.4857  = b[5:5];
       7'b1??????:
-        \u_tap.4858  = b[6:6];
+        \u_tap.4857  = b[6:6];
       default:
-        \u_tap.4858  = a;
+        \u_tap.4857  = a;
     endcase
   endfunction
-  assign _1753_ = \u_tap.4858 (\u_tap.dr [56], { \u_tap.dr [56], _1663_, _1302_[24], \u_tap.dr [56], \u_tap.dr [56], \u_tap.dr [56], \u_tap.dr [56] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4861 ;
+  assign _2186_ = \u_tap.4857 (\u_tap.dr [58], { \u_tap.dr [58], _2100_, _1733_[26], \u_tap.dr [58], \u_tap.dr [58], \u_tap.dr [58], \u_tap.dr [58] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4860 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4861  = b[0:0];
+        \u_tap.4860  = b[0:0];
       7'b?????1?:
-        \u_tap.4861  = b[1:1];
+        \u_tap.4860  = b[1:1];
       7'b????1??:
-        \u_tap.4861  = b[2:2];
+        \u_tap.4860  = b[2:2];
       7'b???1???:
-        \u_tap.4861  = b[3:3];
+        \u_tap.4860  = b[3:3];
       7'b??1????:
-        \u_tap.4861  = b[4:4];
+        \u_tap.4860  = b[4:4];
       7'b?1?????:
-        \u_tap.4861  = b[5:5];
+        \u_tap.4860  = b[5:5];
       7'b1??????:
-        \u_tap.4861  = b[6:6];
+        \u_tap.4860  = b[6:6];
       default:
-        \u_tap.4861  = a;
+        \u_tap.4860  = a;
     endcase
   endfunction
-  assign _1754_ = \u_tap.4861 (\u_tap.dr [57], { \u_tap.dr [57], _1666_, _1302_[25], \u_tap.dr [57], \u_tap.dr [57], \u_tap.dr [57], \u_tap.dr [57] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4864 ;
+  assign _2187_ = \u_tap.4860 (\u_tap.dr [59], { \u_tap.dr [59], _2103_, _1733_[27], \u_tap.dr [59], \u_tap.dr [59], \u_tap.dr [59], \u_tap.dr [59] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4863 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4864  = b[0:0];
+        \u_tap.4863  = b[0:0];
       7'b?????1?:
-        \u_tap.4864  = b[1:1];
+        \u_tap.4863  = b[1:1];
       7'b????1??:
-        \u_tap.4864  = b[2:2];
+        \u_tap.4863  = b[2:2];
       7'b???1???:
-        \u_tap.4864  = b[3:3];
+        \u_tap.4863  = b[3:3];
       7'b??1????:
-        \u_tap.4864  = b[4:4];
+        \u_tap.4863  = b[4:4];
       7'b?1?????:
-        \u_tap.4864  = b[5:5];
+        \u_tap.4863  = b[5:5];
       7'b1??????:
-        \u_tap.4864  = b[6:6];
+        \u_tap.4863  = b[6:6];
       default:
-        \u_tap.4864  = a;
+        \u_tap.4863  = a;
     endcase
   endfunction
-  assign _1755_ = \u_tap.4864 (\u_tap.dr [58], { \u_tap.dr [58], _1669_, _1302_[26], \u_tap.dr [58], \u_tap.dr [58], \u_tap.dr [58], \u_tap.dr [58] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4867 ;
+  assign _2188_ = \u_tap.4863 (\u_tap.dr [60], { \u_tap.dr [60], _2106_, _1733_[28], \u_tap.dr [60], \u_tap.dr [60], \u_tap.dr [60], \u_tap.dr [60] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4866 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4867  = b[0:0];
+        \u_tap.4866  = b[0:0];
       7'b?????1?:
-        \u_tap.4867  = b[1:1];
+        \u_tap.4866  = b[1:1];
       7'b????1??:
-        \u_tap.4867  = b[2:2];
+        \u_tap.4866  = b[2:2];
       7'b???1???:
-        \u_tap.4867  = b[3:3];
+        \u_tap.4866  = b[3:3];
       7'b??1????:
-        \u_tap.4867  = b[4:4];
+        \u_tap.4866  = b[4:4];
       7'b?1?????:
-        \u_tap.4867  = b[5:5];
+        \u_tap.4866  = b[5:5];
       7'b1??????:
-        \u_tap.4867  = b[6:6];
+        \u_tap.4866  = b[6:6];
       default:
-        \u_tap.4867  = a;
+        \u_tap.4866  = a;
     endcase
   endfunction
-  assign _1756_ = \u_tap.4867 (\u_tap.dr [59], { \u_tap.dr [59], _1672_, _1302_[27], \u_tap.dr [59], \u_tap.dr [59], \u_tap.dr [59], \u_tap.dr [59] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4870 ;
+  assign _2189_ = \u_tap.4866 (\u_tap.dr [61], { \u_tap.dr [61], _2109_, _1733_[29], \u_tap.dr [61], \u_tap.dr [61], \u_tap.dr [61], \u_tap.dr [61] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4869 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4870  = b[0:0];
+        \u_tap.4869  = b[0:0];
       7'b?????1?:
-        \u_tap.4870  = b[1:1];
+        \u_tap.4869  = b[1:1];
       7'b????1??:
-        \u_tap.4870  = b[2:2];
+        \u_tap.4869  = b[2:2];
       7'b???1???:
-        \u_tap.4870  = b[3:3];
+        \u_tap.4869  = b[3:3];
       7'b??1????:
-        \u_tap.4870  = b[4:4];
+        \u_tap.4869  = b[4:4];
       7'b?1?????:
-        \u_tap.4870  = b[5:5];
+        \u_tap.4869  = b[5:5];
       7'b1??????:
-        \u_tap.4870  = b[6:6];
+        \u_tap.4869  = b[6:6];
       default:
-        \u_tap.4870  = a;
+        \u_tap.4869  = a;
     endcase
   endfunction
-  assign _1757_ = \u_tap.4870 (\u_tap.dr [60], { \u_tap.dr [60], _1675_, _1302_[28], \u_tap.dr [60], \u_tap.dr [60], \u_tap.dr [60], \u_tap.dr [60] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4873 ;
+  assign _2190_ = \u_tap.4869 (\u_tap.dr [62], { \u_tap.dr [62], _2112_, _1733_[30], \u_tap.dr [62], \u_tap.dr [62], \u_tap.dr [62], \u_tap.dr [62] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [0:0] \u_tap.4872 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_tap.4873  = b[0:0];
+        \u_tap.4872  = b[0:0];
       7'b?????1?:
-        \u_tap.4873  = b[1:1];
+        \u_tap.4872  = b[1:1];
       7'b????1??:
-        \u_tap.4873  = b[2:2];
+        \u_tap.4872  = b[2:2];
       7'b???1???:
-        \u_tap.4873  = b[3:3];
+        \u_tap.4872  = b[3:3];
       7'b??1????:
-        \u_tap.4873  = b[4:4];
+        \u_tap.4872  = b[4:4];
       7'b?1?????:
-        \u_tap.4873  = b[5:5];
+        \u_tap.4872  = b[5:5];
       7'b1??????:
-        \u_tap.4873  = b[6:6];
+        \u_tap.4872  = b[6:6];
+      default:
+        \u_tap.4872  = a;
+    endcase
+  endfunction
+  assign _2191_ = \u_tap.4872 (\u_tap.dr [63], { \u_tap.dr [63], _2115_, _1733_[31], \u_tap.dr [63], \u_tap.dr [63], \u_tap.dr [63], \u_tap.dr [63] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [31:0] \u_tap.4873 ;
+    input [31:0] a;
+    input [223:0] b;
+    input [6:0] s;
+    casez (s) // synopsys parallel_case
+      7'b??????1:
+        \u_tap.4873  = b[31:0];
+      7'b?????1?:
+        \u_tap.4873  = b[63:32];
+      7'b????1??:
+        \u_tap.4873  = b[95:64];
+      7'b???1???:
+        \u_tap.4873  = b[127:96];
+      7'b??1????:
+        \u_tap.4873  = b[159:128];
+      7'b?1?????:
+        \u_tap.4873  = b[191:160];
+      7'b1??????:
+        \u_tap.4873  = b[223:192];
       default:
         \u_tap.4873  = a;
     endcase
   endfunction
-  assign _1758_ = \u_tap.4873 (\u_tap.dr [61], { \u_tap.dr [61], _1678_, _1302_[29], \u_tap.dr [61], \u_tap.dr [61], \u_tap.dr [61], \u_tap.dr [61] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
+  assign _2192_ = \u_tap.4873 (\u_debug.ctl_i , { _2121_, \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i  }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [31:0] \u_tap.4874 ;
+    input [31:0] a;
+    input [223:0] b;
+    input [6:0] s;
+    casez (s) // synopsys parallel_case
+      7'b??????1:
+        \u_tap.4874  = b[31:0];
+      7'b?????1?:
+        \u_tap.4874  = b[63:32];
+      7'b????1??:
+        \u_tap.4874  = b[95:64];
+      7'b???1???:
+        \u_tap.4874  = b[127:96];
+      7'b??1????:
+        \u_tap.4874  = b[159:128];
+      7'b?1?????:
+        \u_tap.4874  = b[191:160];
+      7'b1??????:
+        \u_tap.4874  = b[223:192];
+      default:
+        \u_tap.4874  = a;
+    endcase
+  endfunction
+  assign _2193_ = \u_tap.4874 (\u_debug.adr_i , { _2122_, \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i  }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  function [63:0] \u_tap.4875 ;
+    input [63:0] a;
+    input [447:0] b;
+    input [6:0] s;
+    casez (s) // synopsys parallel_case
+      7'b??????1:
+        \u_tap.4875  = b[63:0];
+      7'b?????1?:
+        \u_tap.4875  = b[127:64];
+      7'b????1??:
+        \u_tap.4875  = b[191:128];
+      7'b???1???:
+        \u_tap.4875  = b[255:192];
+      7'b??1????:
+        \u_tap.4875  = b[319:256];
+      7'b?1?????:
+        \u_tap.4875  = b[383:320];
+      7'b1??????:
+        \u_tap.4875  = b[447:384];
+      default:
+        \u_tap.4875  = a;
+    endcase
+  endfunction
+  assign _2194_ = \u_tap.4875 ({ \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { _2123_, \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
   function [0:0] \u_tap.4876 ;
     input [0:0] a;
     input [6:0] b;
@@ -11833,346 +12945,330 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
         \u_tap.4876  = a;
     endcase
   endfunction
-  assign _1759_ = \u_tap.4876 (\u_tap.dr [62], { \u_tap.dr [62], _1681_, _1302_[30], \u_tap.dr [62], \u_tap.dr [62], \u_tap.dr [62], \u_tap.dr [62] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4879 ;
-    input [0:0] a;
-    input [6:0] b;
-    input [6:0] s;
-    casez (s) // synopsys parallel_case
-      7'b??????1:
-        \u_tap.4879  = b[0:0];
-      7'b?????1?:
-        \u_tap.4879  = b[1:1];
-      7'b????1??:
-        \u_tap.4879  = b[2:2];
-      7'b???1???:
-        \u_tap.4879  = b[3:3];
-      7'b??1????:
-        \u_tap.4879  = b[4:4];
-      7'b?1?????:
-        \u_tap.4879  = b[5:5];
-      7'b1??????:
-        \u_tap.4879  = b[6:6];
-      default:
-        \u_tap.4879  = a;
-    endcase
-  endfunction
-  assign _1760_ = \u_tap.4879 (\u_tap.dr [63], { \u_tap.dr [63], _1684_, _1302_[31], \u_tap.dr [63], \u_tap.dr [63], \u_tap.dr [63], \u_tap.dr [63] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [31:0] \u_tap.4880 ;
-    input [31:0] a;
-    input [223:0] b;
-    input [6:0] s;
-    casez (s) // synopsys parallel_case
-      7'b??????1:
-        \u_tap.4880  = b[31:0];
-      7'b?????1?:
-        \u_tap.4880  = b[63:32];
-      7'b????1??:
-        \u_tap.4880  = b[95:64];
-      7'b???1???:
-        \u_tap.4880  = b[127:96];
-      7'b??1????:
-        \u_tap.4880  = b[159:128];
-      7'b?1?????:
-        \u_tap.4880  = b[191:160];
-      7'b1??????:
-        \u_tap.4880  = b[223:192];
-      default:
-        \u_tap.4880  = a;
-    endcase
-  endfunction
-  assign _1761_ = \u_tap.4880 (\u_debug.ctl_i , { _1690_, \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i , \u_debug.ctl_i  }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [31:0] \u_tap.4881 ;
-    input [31:0] a;
-    input [223:0] b;
-    input [6:0] s;
-    casez (s) // synopsys parallel_case
-      7'b??????1:
-        \u_tap.4881  = b[31:0];
-      7'b?????1?:
-        \u_tap.4881  = b[63:32];
-      7'b????1??:
-        \u_tap.4881  = b[95:64];
-      7'b???1???:
-        \u_tap.4881  = b[127:96];
-      7'b??1????:
-        \u_tap.4881  = b[159:128];
-      7'b?1?????:
-        \u_tap.4881  = b[191:160];
-      7'b1??????:
-        \u_tap.4881  = b[223:192];
-      default:
-        \u_tap.4881  = a;
-    endcase
-  endfunction
-  assign _1762_ = \u_tap.4881 (\u_debug.adr_i , { _1691_, \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i , \u_debug.adr_i  }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [63:0] \u_tap.4882 ;
-    input [63:0] a;
-    input [447:0] b;
-    input [6:0] s;
-    casez (s) // synopsys parallel_case
-      7'b??????1:
-        \u_tap.4882  = b[63:0];
-      7'b?????1?:
-        \u_tap.4882  = b[127:64];
-      7'b????1??:
-        \u_tap.4882  = b[191:128];
-      7'b???1???:
-        \u_tap.4882  = b[255:192];
-      7'b??1????:
-        \u_tap.4882  = b[319:256];
-      7'b?1?????:
-        \u_tap.4882  = b[383:320];
-      7'b1??????:
-        \u_tap.4882  = b[447:384];
-      default:
-        \u_tap.4882  = a;
-    endcase
-  endfunction
-  assign _1763_ = \u_tap.4882 ({ \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { _1692_, \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0], \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  function [0:0] \u_tap.4883 ;
-    input [0:0] a;
-    input [6:0] b;
-    input [6:0] s;
-    casez (s) // synopsys parallel_case
-      7'b??????1:
-        \u_tap.4883  = b[0:0];
-      7'b?????1?:
-        \u_tap.4883  = b[1:1];
-      7'b????1??:
-        \u_tap.4883  = b[2:2];
-      7'b???1???:
-        \u_tap.4883  = b[3:3];
-      7'b??1????:
-        \u_tap.4883  = b[4:4];
-      7'b?1?????:
-        \u_tap.4883  = b[5:5];
-      7'b1??????:
-        \u_tap.4883  = b[6:6];
-      default:
-        \u_tap.4883  = a;
-    endcase
-  endfunction
-  assign _1764_ = \u_tap.4883 (\u_debug.cmd_bascule_i , { _1693_, \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i  }, { _1694_, _1685_, _1303_, _1294_, _1293_, _1292_, _1291_ });
-  assign _1765_ = \u_tap.etat  == 4'hb;
-  assign _1766_ = \u_tap.etat  == 4'h4;
-  assign _1767_ = \u_tap.bsr_choisi  ? 1'h0 : \u_tap.dr [0];
-  assign _1768_ = _1766_ ? _1767_ : \u_tap.tdo_r ;
-  assign _1769_ = _1766_ ? 1'h1 : 1'h0;
-  assign _1770_ = _1765_ ? \u_tap.ir_sh [0] : _1768_;
-  assign _1771_ = _1765_ ? 1'h1 : _1769_;
+  assign _2195_ = \u_tap.4876 (\u_debug.cmd_bascule_i , { _2124_, \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i , \u_debug.cmd_bascule_i  }, { _2125_, _2116_, _1734_, _1725_, _1724_, _1723_, _1722_ });
+  assign _2196_ = \u_tap.etat  == 4'hb;
+  assign _2197_ = \u_tap.etat  == 4'h4;
+  assign _2198_ = \u_tap.bsr_choisi  ? 1'h0 : \u_tap.dr [0];
+  assign _2199_ = _2197_ ? _2198_ : \u_tap.tdo_r ;
+  assign _2200_ = _2197_ ? 1'h1 : 1'h0;
+  assign _2201_ = _2196_ ? \u_tap.ir_sh [0] : _2199_;
+  assign _2202_ = _2196_ ? 1'h1 : _2200_;
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_tap.etat  <= 4'h0;
-    else \u_tap.etat  <= _1290_;
+    else \u_tap.etat  <= _1721_;
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_tap.ir  <= 4'h1;
-    else \u_tap.ir  <= _1695_;
+    else \u_tap.ir  <= _2126_;
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_tap.ir_sh  <= 4'h0;
-    else \u_tap.ir_sh  <= _1696_;
-  assign _1772_ = RESET_i ? \u_tap.dr  : { _1760_, _1759_, _1758_, _1757_, _1756_, _1755_, _1754_, _1753_, _1752_, _1751_, _1750_, _1749_, _1748_, _1747_, _1746_, _1745_, _1744_, _1743_, _1742_, _1741_, _1740_, _1739_, _1738_, _1737_, _1736_, _1735_, _1734_, _1733_, _1732_, _1731_, _1730_, _1729_, _1728_, _1727_, _1726_, _1725_, _1724_, _1723_, _1722_, _1721_, _1720_, _1719_, _1718_, _1717_, _1716_, _1715_, _1714_, _1713_, _1712_, _1711_, _1710_, _1709_, _1708_, _1707_, _1706_, _1705_, _1704_, _1703_, _1702_, _1701_, _1700_, _1699_, _1698_, _1697_ };
+    else \u_tap.ir_sh  <= _2127_;
+  assign _2203_ = RESET_i ? \u_tap.dr  : { _2191_, _2190_, _2189_, _2188_, _2187_, _2186_, _2185_, _2184_, _2183_, _2182_, _2181_, _2180_, _2179_, _2178_, _2177_, _2176_, _2175_, _2174_, _2173_, _2172_, _2171_, _2170_, _2169_, _2168_, _2167_, _2166_, _2165_, _2164_, _2163_, _2162_, _2161_, _2160_, _2159_, _2158_, _2157_, _2156_, _2155_, _2154_, _2153_, _2152_, _2151_, _2150_, _2149_, _2148_, _2147_, _2146_, _2145_, _2144_, _2143_, _2142_, _2141_, _2140_, _2139_, _2138_, _2137_, _2136_, _2135_, _2134_, _2133_, _2132_, _2131_, _2130_, _2129_, _2128_ };
   always @(posedge TCK_i)
-    \u_tap.dr  <= _1772_;
+    \u_tap.dr  <= _2203_;
   always @(negedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_tap.tdo_r  <= 1'h0;
-    else \u_tap.tdo_r  <= _1770_;
+    else \u_tap.tdo_r  <= _2201_;
   always @(negedge TCK_i, posedge RESET_i)
     if (RESET_i) TDO_OE_o <= 1'h0;
-    else TDO_OE_o <= _1771_;
+    else TDO_OE_o <= _2202_;
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_debug.ctl_i  <= 32'd0;
-    else \u_debug.ctl_i  <= _1761_;
+    else \u_debug.ctl_i  <= _2192_;
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_debug.adr_i  <= 32'd0;
-    else \u_debug.adr_i  <= _1762_;
-  reg [63:0] \u_tap.4946 ;
+    else \u_debug.adr_i  <= _2193_;
+  reg [63:0] \u_tap.4939 ;
   always @(posedge TCK_i, posedge RESET_i)
-    if (RESET_i) \u_tap.4946  <= 64'h0000000000000000;
-    else \u_tap.4946  <= _1763_;
-  assign { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] } = \u_tap.4946 ;
+    if (RESET_i) \u_tap.4939  <= 64'h0000000000000000;
+    else \u_tap.4939  <= _2194_;
+  assign { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] } = \u_tap.4939 ;
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_debug.cmd_bascule_i  <= 1'h0;
-    else \u_debug.cmd_bascule_i  <= _1764_;
+    else \u_debug.cmd_bascule_i  <= _2195_;
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_tap.st1  <= 32'd0;
     else \u_tap.st1  <= { 14'h0040, \u_tap.status_i [17], \u_debug.core_reset , 5'h00, \u_systeme.halt_cause_i , 3'h0, \u_debug.refuse , \u_debug.faute , \u_debug.fait , \u_debug.occupe , \u_debug.halted_i  };
   always @(posedge TCK_i, posedge RESET_i)
     if (RESET_i) \u_tap.st2  <= 32'd0;
     else \u_tap.st2  <= \u_tap.st1 ;
-  assign _1773_ = \u_temporisateur.cpt  >= \u_temporisateur.cmp0 ;
-  assign \u_temporisateur.ge0  = _1773_ ? 1'h1 : 1'h0;
-  assign _1774_ = \u_temporisateur.cpt  >= \u_temporisateur.cmp1 ;
-  assign \u_temporisateur.ge1  = _1774_ ? 1'h1 : 1'h0;
+  assign _2204_ = \u_temporisateur.cpt  >= \u_temporisateur.cmp0 ;
+  assign \u_temporisateur.ge0  = _2204_ ? 1'h1 : 1'h0;
+  assign _2205_ = \u_temporisateur.cpt  >= \u_temporisateur.cmp1 ;
+  assign \u_temporisateur.ge1  = _2205_ ? 1'h1 : 1'h0;
   assign \u_systeme.irq_sources_i [1] = \u_temporisateur.ie1  & \u_temporisateur.ge1 ;
   assign \u_systeme.irq_sources_i [0] = \u_temporisateur.ie0  & \u_temporisateur.ge0 ;
-  assign _1775_ = ! \u_registres.num [3:0];
-  assign _1776_ = \u_registres.num [3:0] == 4'h1;
-  assign _1777_ = \u_registres.num [3:0] == 4'h2;
-  assign _1778_ = \u_registres.num [3:0] == 4'h3;
-  assign _1779_ = \u_registres.num [3:0] == 4'h4;
-  assign _1780_ = \u_registres.num [3:0] == 4'h5;
-  assign _1781_ = \u_registres.num [3:0] == 4'h6;
-  assign _1782_ = \u_registres.num [3:0] == 4'h7;
-  assign _1783_ = \u_registres.num [3:0] == 4'h8;
-  function [1:0] \u_temporisateur.1937 ;
+  assign _2206_ = ! \u_registres.num [3:0];
+  assign _2207_ = \u_registres.num [3:0] == 4'h1;
+  assign _2208_ = \u_registres.num [3:0] == 4'h2;
+  assign _2209_ = \u_registres.num [3:0] == 4'h3;
+  assign _2210_ = \u_registres.num [3:0] == 4'h4;
+  assign _2211_ = \u_registres.num [3:0] == 4'h5;
+  assign _2212_ = \u_registres.num [3:0] == 4'h6;
+  assign _2213_ = \u_registres.num [3:0] == 4'h7;
+  assign _2214_ = \u_registres.num [3:0] == 4'h8;
+  function [1:0] \u_temporisateur.1930 ;
     input [1:0] a;
     input [17:0] b;
     input [8:0] s;
     casez (s) // synopsys parallel_case
       9'b????????1:
-        \u_temporisateur.1937  = b[1:0];
+        \u_temporisateur.1930  = b[1:0];
       9'b???????1?:
-        \u_temporisateur.1937  = b[3:2];
+        \u_temporisateur.1930  = b[3:2];
       9'b??????1??:
-        \u_temporisateur.1937  = b[5:4];
+        \u_temporisateur.1930  = b[5:4];
       9'b?????1???:
-        \u_temporisateur.1937  = b[7:6];
+        \u_temporisateur.1930  = b[7:6];
       9'b????1????:
-        \u_temporisateur.1937  = b[9:8];
+        \u_temporisateur.1930  = b[9:8];
       9'b???1?????:
-        \u_temporisateur.1937  = b[11:10];
+        \u_temporisateur.1930  = b[11:10];
       9'b??1??????:
-        \u_temporisateur.1937  = b[13:12];
+        \u_temporisateur.1930  = b[13:12];
       9'b?1???????:
-        \u_temporisateur.1937  = b[15:14];
+        \u_temporisateur.1930  = b[15:14];
       9'b1????????:
-        \u_temporisateur.1937  = b[17:16];
+        \u_temporisateur.1930  = b[17:16];
       default:
-        \u_temporisateur.1937  = a;
+        \u_temporisateur.1930  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [33:32] = \u_temporisateur.1937 (2'h0, { \u_temporisateur.ge1 , \u_temporisateur.ge0 , \u_temporisateur.cmp1 [33:32], \u_temporisateur.cmp1 [1:0], \u_temporisateur.cmp0 [33:32], \u_temporisateur.cmp0 [1:0], \u_temporisateur.pre [1:0], \u_temporisateur.ie0 , \u_temporisateur.actif , \u_temporisateur.haut_fige [1:0], \u_temporisateur.cpt [1:0] }, { _1783_, _1782_, _1781_, _1780_, _1779_, _1778_, _1777_, _1776_, _1775_ });
-  function [0:0] \u_temporisateur.1947 ;
+  assign \u_registres.rdata_i [33:32] = \u_temporisateur.1930 (2'h0, { \u_temporisateur.ge1 , \u_temporisateur.ge0 , \u_temporisateur.cmp1 [33:32], \u_temporisateur.cmp1 [1:0], \u_temporisateur.cmp0 [33:32], \u_temporisateur.cmp0 [1:0], \u_temporisateur.pre [1:0], \u_temporisateur.ie0 , \u_temporisateur.actif , \u_temporisateur.haut_fige [1:0], \u_temporisateur.cpt [1:0] }, { _2214_, _2213_, _2212_, _2211_, _2210_, _2209_, _2208_, _2207_, _2206_ });
+  function [0:0] \u_temporisateur.1940 ;
     input [0:0] a;
     input [8:0] b;
     input [8:0] s;
     casez (s) // synopsys parallel_case
       9'b????????1:
-        \u_temporisateur.1947  = b[0:0];
+        \u_temporisateur.1940  = b[0:0];
       9'b???????1?:
-        \u_temporisateur.1947  = b[1:1];
+        \u_temporisateur.1940  = b[1:1];
       9'b??????1??:
-        \u_temporisateur.1947  = b[2:2];
+        \u_temporisateur.1940  = b[2:2];
       9'b?????1???:
-        \u_temporisateur.1947  = b[3:3];
+        \u_temporisateur.1940  = b[3:3];
       9'b????1????:
-        \u_temporisateur.1947  = b[4:4];
+        \u_temporisateur.1940  = b[4:4];
       9'b???1?????:
-        \u_temporisateur.1947  = b[5:5];
+        \u_temporisateur.1940  = b[5:5];
       9'b??1??????:
-        \u_temporisateur.1947  = b[6:6];
+        \u_temporisateur.1940  = b[6:6];
       9'b?1???????:
-        \u_temporisateur.1947  = b[7:7];
+        \u_temporisateur.1940  = b[7:7];
       9'b1????????:
-        \u_temporisateur.1947  = b[8:8];
+        \u_temporisateur.1940  = b[8:8];
       default:
-        \u_temporisateur.1947  = a;
+        \u_temporisateur.1940  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [34] = \u_temporisateur.1947 (1'h0, { 1'h0, \u_temporisateur.cmp1 [34], \u_temporisateur.cmp1 [2], \u_temporisateur.cmp0 [34], \u_temporisateur.cmp0 [2], \u_temporisateur.pre [2], \u_temporisateur.ie1 , \u_temporisateur.haut_fige [2], \u_temporisateur.cpt [2] }, { _1783_, _1782_, _1781_, _1780_, _1779_, _1778_, _1777_, _1776_, _1775_ });
-  function [28:0] \u_temporisateur.1956 ;
+  assign \u_registres.rdata_i [34] = \u_temporisateur.1940 (1'h0, { 1'h0, \u_temporisateur.cmp1 [34], \u_temporisateur.cmp1 [2], \u_temporisateur.cmp0 [34], \u_temporisateur.cmp0 [2], \u_temporisateur.pre [2], \u_temporisateur.ie1 , \u_temporisateur.haut_fige [2], \u_temporisateur.cpt [2] }, { _2214_, _2213_, _2212_, _2211_, _2210_, _2209_, _2208_, _2207_, _2206_ });
+  function [28:0] \u_temporisateur.1949 ;
     input [28:0] a;
     input [260:0] b;
     input [8:0] s;
     casez (s) // synopsys parallel_case
       9'b????????1:
-        \u_temporisateur.1956  = b[28:0];
+        \u_temporisateur.1949  = b[28:0];
       9'b???????1?:
-        \u_temporisateur.1956  = b[57:29];
+        \u_temporisateur.1949  = b[57:29];
       9'b??????1??:
-        \u_temporisateur.1956  = b[86:58];
+        \u_temporisateur.1949  = b[86:58];
       9'b?????1???:
-        \u_temporisateur.1956  = b[115:87];
+        \u_temporisateur.1949  = b[115:87];
       9'b????1????:
-        \u_temporisateur.1956  = b[144:116];
+        \u_temporisateur.1949  = b[144:116];
       9'b???1?????:
-        \u_temporisateur.1956  = b[173:145];
+        \u_temporisateur.1949  = b[173:145];
       9'b??1??????:
-        \u_temporisateur.1956  = b[202:174];
+        \u_temporisateur.1949  = b[202:174];
       9'b?1???????:
-        \u_temporisateur.1956  = b[231:203];
+        \u_temporisateur.1949  = b[231:203];
       9'b1????????:
-        \u_temporisateur.1956  = b[260:232];
+        \u_temporisateur.1949  = b[260:232];
       default:
-        \u_temporisateur.1956  = a;
+        \u_temporisateur.1949  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [63:35] = \u_temporisateur.1956 (29'h00000000, { 29'h00000000, \u_temporisateur.cmp1 [63:35], \u_temporisateur.cmp1 [31:3], \u_temporisateur.cmp0 [63:35], \u_temporisateur.cmp0 [31:3], \u_temporisateur.pre [31:3], 29'h00000000, \u_temporisateur.haut_fige [31:3], \u_temporisateur.cpt [31:3] }, { _1783_, _1782_, _1781_, _1780_, _1779_, _1778_, _1777_, _1776_, _1775_ });
-  assign _1784_ = \u_temporisateur.div  >= \u_temporisateur.pre ;
-  assign _1785_ = \u_temporisateur.cpt  + 64'h0000000000000001;
-  assign _1786_ = \u_temporisateur.div  + 32'd1;
-  assign _1787_ = _1789_ ? _1785_ : \u_temporisateur.cpt ;
-  assign _1788_ = _1784_ ? 32'd0 : _1786_;
-  assign _1789_ = _1784_ & \u_temporisateur.actif ;
-  assign _1790_ = \u_temporisateur.actif  ? _1788_ : \u_temporisateur.div ;
-  assign _1791_ = ~ \u_i2c.we_i ;
-  assign _1792_ = _1791_ & \u_registres.sel_o [1];
-  assign _1793_ = ! \u_registres.num [3:0];
-  assign _1794_ = _1793_ & _1792_;
-  assign _1795_ = _1794_ ? \u_temporisateur.cpt [63:32] : \u_temporisateur.haut_fige ;
-  assign _1796_ = \u_i2c.we_i  & \u_registres.sel_o [1];
-  assign _1797_ = ! \u_registres.num [3:0];
-  assign _1798_ = \u_registres.num [3:0] == 4'h1;
-  assign _1799_ = \u_registres.num [3:0] == 4'h2;
-  assign _1800_ = \u_registres.num [3:0] == 4'h3;
-  assign _1801_ = \u_registres.num [3:0] == 4'h4;
-  assign _1802_ = \u_registres.num [3:0] == 4'h5;
-  assign _1803_ = \u_registres.num [3:0] == 4'h6;
-  assign _1804_ = \u_registres.num [3:0] == 4'h7;
-  assign _1805_ = _1789_ ? _1785_[31:0] : \u_temporisateur.cpt [31:0];
-  function [31:0] \u_temporisateur.2006 ;
+  assign \u_registres.rdata_i [63:35] = \u_temporisateur.1949 (29'h00000000, { 29'h00000000, \u_temporisateur.cmp1 [63:35], \u_temporisateur.cmp1 [31:3], \u_temporisateur.cmp0 [63:35], \u_temporisateur.cmp0 [31:3], \u_temporisateur.pre [31:3], 29'h00000000, \u_temporisateur.haut_fige [31:3], \u_temporisateur.cpt [31:3] }, { _2214_, _2213_, _2212_, _2211_, _2210_, _2209_, _2208_, _2207_, _2206_ });
+  assign _2215_ = \u_temporisateur.div  >= \u_temporisateur.pre ;
+  assign _2216_ = \u_temporisateur.cpt  + 64'h0000000000000001;
+  assign _2217_ = \u_temporisateur.div  + 32'd1;
+  assign _2218_ = _2220_ ? _2216_ : \u_temporisateur.cpt ;
+  assign _2219_ = _2215_ ? 32'd0 : _2217_;
+  assign _2220_ = _2215_ & \u_temporisateur.actif ;
+  assign _2221_ = \u_temporisateur.actif  ? _2219_ : \u_temporisateur.div ;
+  assign _2222_ = ~ \u_i2c.we_i ;
+  assign _2223_ = _2222_ & \u_registres.sel_o [1];
+  assign _2224_ = ! \u_registres.num [3:0];
+  assign _2225_ = _2224_ & _2223_;
+  assign _2226_ = _2225_ ? \u_temporisateur.cpt [63:32] : \u_temporisateur.haut_fige ;
+  assign _2227_ = \u_i2c.we_i  & \u_registres.sel_o [1];
+  assign _2228_ = ! \u_registres.num [3:0];
+  assign _2229_ = \u_registres.num [3:0] == 4'h1;
+  assign _2230_ = \u_registres.num [3:0] == 4'h2;
+  assign _2231_ = \u_registres.num [3:0] == 4'h3;
+  assign _2232_ = \u_registres.num [3:0] == 4'h4;
+  assign _2233_ = \u_registres.num [3:0] == 4'h5;
+  assign _2234_ = \u_registres.num [3:0] == 4'h6;
+  assign _2235_ = \u_registres.num [3:0] == 4'h7;
+  assign _2236_ = _2220_ ? _2216_[31:0] : \u_temporisateur.cpt [31:0];
+  function [31:0] \u_temporisateur.1999 ;
     input [31:0] a;
     input [255:0] b;
     input [7:0] s;
     casez (s) // synopsys parallel_case
       8'b???????1:
-        \u_temporisateur.2006  = b[31:0];
+        \u_temporisateur.1999  = b[31:0];
       8'b??????1?:
-        \u_temporisateur.2006  = b[63:32];
+        \u_temporisateur.1999  = b[63:32];
       8'b?????1??:
-        \u_temporisateur.2006  = b[95:64];
+        \u_temporisateur.1999  = b[95:64];
       8'b????1???:
-        \u_temporisateur.2006  = b[127:96];
+        \u_temporisateur.1999  = b[127:96];
       8'b???1????:
-        \u_temporisateur.2006  = b[159:128];
+        \u_temporisateur.1999  = b[159:128];
       8'b??1?????:
-        \u_temporisateur.2006  = b[191:160];
+        \u_temporisateur.1999  = b[191:160];
       8'b?1??????:
-        \u_temporisateur.2006  = b[223:192];
+        \u_temporisateur.1999  = b[223:192];
       8'b1???????:
-        \u_temporisateur.2006  = b[255:224];
+        \u_temporisateur.1999  = b[255:224];
       default:
-        \u_temporisateur.2006  = a;
+        \u_temporisateur.1999  = a;
     endcase
   endfunction
-  assign _1806_ = \u_temporisateur.2006 (_1805_, { _1805_, _1805_, _1805_, _1805_, _1805_, _1805_, _1805_, \u_i2c.wdata_i  }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  assign _1807_ = _1789_ ? _1785_[63:32] : \u_temporisateur.cpt [63:32];
-  function [31:0] \u_temporisateur.2010 ;
+  assign _2237_ = \u_temporisateur.1999 (_2236_, { _2236_, _2236_, _2236_, _2236_, _2236_, _2236_, _2236_, \u_i2c.wdata_i  }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  assign _2238_ = _2220_ ? _2216_[63:32] : \u_temporisateur.cpt [63:32];
+  function [31:0] \u_temporisateur.2003 ;
     input [31:0] a;
     input [255:0] b;
     input [7:0] s;
     casez (s) // synopsys parallel_case
       8'b???????1:
-        \u_temporisateur.2010  = b[31:0];
+        \u_temporisateur.2003  = b[31:0];
       8'b??????1?:
-        \u_temporisateur.2010  = b[63:32];
+        \u_temporisateur.2003  = b[63:32];
       8'b?????1??:
-        \u_temporisateur.2010  = b[95:64];
+        \u_temporisateur.2003  = b[95:64];
       8'b????1???:
-        \u_temporisateur.2010  = b[127:96];
+        \u_temporisateur.2003  = b[127:96];
       8'b???1????:
-        \u_temporisateur.2010  = b[159:128];
+        \u_temporisateur.2003  = b[159:128];
       8'b??1?????:
-        \u_temporisateur.2010  = b[191:160];
+        \u_temporisateur.2003  = b[191:160];
       8'b?1??????:
-        \u_temporisateur.2010  = b[223:192];
+        \u_temporisateur.2003  = b[223:192];
       8'b1???????:
-        \u_temporisateur.2010  = b[255:224];
+        \u_temporisateur.2003  = b[255:224];
       default:
-        \u_temporisateur.2010  = a;
+        \u_temporisateur.2003  = a;
     endcase
   endfunction
-  assign _1808_ = \u_temporisateur.2010 (_1807_, { _1807_, _1807_, _1807_, _1807_, _1807_, _1807_, \u_i2c.wdata_i , _1807_ }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
+  assign _2239_ = \u_temporisateur.2003 (_2238_, { _2238_, _2238_, _2238_, _2238_, _2238_, _2238_, \u_i2c.wdata_i , _2238_ }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [31:0] \u_temporisateur.2005 ;
+    input [31:0] a;
+    input [255:0] b;
+    input [7:0] s;
+    casez (s) // synopsys parallel_case
+      8'b???????1:
+        \u_temporisateur.2005  = b[31:0];
+      8'b??????1?:
+        \u_temporisateur.2005  = b[63:32];
+      8'b?????1??:
+        \u_temporisateur.2005  = b[95:64];
+      8'b????1???:
+        \u_temporisateur.2005  = b[127:96];
+      8'b???1????:
+        \u_temporisateur.2005  = b[159:128];
+      8'b??1?????:
+        \u_temporisateur.2005  = b[191:160];
+      8'b?1??????:
+        \u_temporisateur.2005  = b[223:192];
+      8'b1???????:
+        \u_temporisateur.2005  = b[255:224];
+      default:
+        \u_temporisateur.2005  = a;
+    endcase
+  endfunction
+  assign _2240_ = \u_temporisateur.2005 (\u_temporisateur.cmp0 [31:0], { \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_i2c.wdata_i , \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0] }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [31:0] \u_temporisateur.2007 ;
+    input [31:0] a;
+    input [255:0] b;
+    input [7:0] s;
+    casez (s) // synopsys parallel_case
+      8'b???????1:
+        \u_temporisateur.2007  = b[31:0];
+      8'b??????1?:
+        \u_temporisateur.2007  = b[63:32];
+      8'b?????1??:
+        \u_temporisateur.2007  = b[95:64];
+      8'b????1???:
+        \u_temporisateur.2007  = b[127:96];
+      8'b???1????:
+        \u_temporisateur.2007  = b[159:128];
+      8'b??1?????:
+        \u_temporisateur.2007  = b[191:160];
+      8'b?1??????:
+        \u_temporisateur.2007  = b[223:192];
+      8'b1???????:
+        \u_temporisateur.2007  = b[255:224];
+      default:
+        \u_temporisateur.2007  = a;
+    endcase
+  endfunction
+  assign _2241_ = \u_temporisateur.2007 (\u_temporisateur.cmp0 [63:32], { \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_i2c.wdata_i , \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32] }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [31:0] \u_temporisateur.2009 ;
+    input [31:0] a;
+    input [255:0] b;
+    input [7:0] s;
+    casez (s) // synopsys parallel_case
+      8'b???????1:
+        \u_temporisateur.2009  = b[31:0];
+      8'b??????1?:
+        \u_temporisateur.2009  = b[63:32];
+      8'b?????1??:
+        \u_temporisateur.2009  = b[95:64];
+      8'b????1???:
+        \u_temporisateur.2009  = b[127:96];
+      8'b???1????:
+        \u_temporisateur.2009  = b[159:128];
+      8'b??1?????:
+        \u_temporisateur.2009  = b[191:160];
+      8'b?1??????:
+        \u_temporisateur.2009  = b[223:192];
+      8'b1???????:
+        \u_temporisateur.2009  = b[255:224];
+      default:
+        \u_temporisateur.2009  = a;
+    endcase
+  endfunction
+  assign _2242_ = \u_temporisateur.2009 (\u_temporisateur.cmp1 [31:0], { \u_temporisateur.cmp1 [31:0], \u_i2c.wdata_i , \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0] }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [31:0] \u_temporisateur.2011 ;
+    input [31:0] a;
+    input [255:0] b;
+    input [7:0] s;
+    casez (s) // synopsys parallel_case
+      8'b???????1:
+        \u_temporisateur.2011  = b[31:0];
+      8'b??????1?:
+        \u_temporisateur.2011  = b[63:32];
+      8'b?????1??:
+        \u_temporisateur.2011  = b[95:64];
+      8'b????1???:
+        \u_temporisateur.2011  = b[127:96];
+      8'b???1????:
+        \u_temporisateur.2011  = b[159:128];
+      8'b??1?????:
+        \u_temporisateur.2011  = b[191:160];
+      8'b?1??????:
+        \u_temporisateur.2011  = b[223:192];
+      8'b1???????:
+        \u_temporisateur.2011  = b[255:224];
+      default:
+        \u_temporisateur.2011  = a;
+    endcase
+  endfunction
+  assign _2243_ = \u_temporisateur.2011 (\u_temporisateur.cmp1 [63:32], { \u_i2c.wdata_i , \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32] }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
   function [31:0] \u_temporisateur.2012 ;
     input [31:0] a;
     input [255:0] b;
@@ -12198,2790 +13294,2686 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
         \u_temporisateur.2012  = a;
     endcase
   endfunction
-  assign _1809_ = \u_temporisateur.2012 (\u_temporisateur.cmp0 [31:0], { \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_i2c.wdata_i , \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0], \u_temporisateur.cmp0 [31:0] }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [31:0] \u_temporisateur.2014 ;
+  assign _2244_ = \u_temporisateur.2012 (\u_temporisateur.pre , { \u_temporisateur.pre , \u_temporisateur.pre , \u_temporisateur.pre , \u_temporisateur.pre , \u_i2c.wdata_i , \u_temporisateur.pre , \u_temporisateur.pre , \u_temporisateur.pre  }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [31:0] \u_temporisateur.2015 ;
     input [31:0] a;
     input [255:0] b;
     input [7:0] s;
     casez (s) // synopsys parallel_case
       8'b???????1:
-        \u_temporisateur.2014  = b[31:0];
+        \u_temporisateur.2015  = b[31:0];
       8'b??????1?:
-        \u_temporisateur.2014  = b[63:32];
+        \u_temporisateur.2015  = b[63:32];
       8'b?????1??:
-        \u_temporisateur.2014  = b[95:64];
+        \u_temporisateur.2015  = b[95:64];
       8'b????1???:
-        \u_temporisateur.2014  = b[127:96];
+        \u_temporisateur.2015  = b[127:96];
       8'b???1????:
-        \u_temporisateur.2014  = b[159:128];
+        \u_temporisateur.2015  = b[159:128];
       8'b??1?????:
-        \u_temporisateur.2014  = b[191:160];
+        \u_temporisateur.2015  = b[191:160];
       8'b?1??????:
-        \u_temporisateur.2014  = b[223:192];
+        \u_temporisateur.2015  = b[223:192];
       8'b1???????:
-        \u_temporisateur.2014  = b[255:224];
+        \u_temporisateur.2015  = b[255:224];
       default:
-        \u_temporisateur.2014  = a;
+        \u_temporisateur.2015  = a;
     endcase
   endfunction
-  assign _1810_ = \u_temporisateur.2014 (\u_temporisateur.cmp0 [63:32], { \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_i2c.wdata_i , \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32], \u_temporisateur.cmp0 [63:32] }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [31:0] \u_temporisateur.2016 ;
-    input [31:0] a;
-    input [255:0] b;
+  assign _2245_ = \u_temporisateur.2015 (_2221_, { _2221_, _2221_, _2221_, _2221_, _2221_, _2221_, 64'h0000000000000000 }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [0:0] \u_temporisateur.2016 ;
+    input [0:0] a;
+    input [7:0] b;
     input [7:0] s;
     casez (s) // synopsys parallel_case
       8'b???????1:
-        \u_temporisateur.2016  = b[31:0];
+        \u_temporisateur.2016  = b[0:0];
       8'b??????1?:
-        \u_temporisateur.2016  = b[63:32];
+        \u_temporisateur.2016  = b[1:1];
       8'b?????1??:
-        \u_temporisateur.2016  = b[95:64];
+        \u_temporisateur.2016  = b[2:2];
       8'b????1???:
-        \u_temporisateur.2016  = b[127:96];
+        \u_temporisateur.2016  = b[3:3];
       8'b???1????:
-        \u_temporisateur.2016  = b[159:128];
+        \u_temporisateur.2016  = b[4:4];
       8'b??1?????:
-        \u_temporisateur.2016  = b[191:160];
+        \u_temporisateur.2016  = b[5:5];
       8'b?1??????:
-        \u_temporisateur.2016  = b[223:192];
+        \u_temporisateur.2016  = b[6:6];
       8'b1???????:
-        \u_temporisateur.2016  = b[255:224];
+        \u_temporisateur.2016  = b[7:7];
       default:
         \u_temporisateur.2016  = a;
     endcase
   endfunction
-  assign _1811_ = \u_temporisateur.2016 (\u_temporisateur.cmp1 [31:0], { \u_temporisateur.cmp1 [31:0], \u_i2c.wdata_i , \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0], \u_temporisateur.cmp1 [31:0] }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [31:0] \u_temporisateur.2018 ;
-    input [31:0] a;
-    input [255:0] b;
+  assign _2246_ = \u_temporisateur.2016 (\u_temporisateur.actif , { \u_temporisateur.actif , \u_temporisateur.actif , \u_temporisateur.actif , \u_temporisateur.actif , \u_temporisateur.actif , \u_i2c.wdata_i [0], \u_temporisateur.actif , \u_temporisateur.actif  }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [0:0] \u_temporisateur.2017 ;
+    input [0:0] a;
+    input [7:0] b;
     input [7:0] s;
     casez (s) // synopsys parallel_case
       8'b???????1:
-        \u_temporisateur.2018  = b[31:0];
+        \u_temporisateur.2017  = b[0:0];
       8'b??????1?:
-        \u_temporisateur.2018  = b[63:32];
+        \u_temporisateur.2017  = b[1:1];
       8'b?????1??:
-        \u_temporisateur.2018  = b[95:64];
+        \u_temporisateur.2017  = b[2:2];
       8'b????1???:
-        \u_temporisateur.2018  = b[127:96];
+        \u_temporisateur.2017  = b[3:3];
       8'b???1????:
-        \u_temporisateur.2018  = b[159:128];
+        \u_temporisateur.2017  = b[4:4];
       8'b??1?????:
-        \u_temporisateur.2018  = b[191:160];
+        \u_temporisateur.2017  = b[5:5];
       8'b?1??????:
-        \u_temporisateur.2018  = b[223:192];
+        \u_temporisateur.2017  = b[6:6];
       8'b1???????:
-        \u_temporisateur.2018  = b[255:224];
+        \u_temporisateur.2017  = b[7:7];
+      default:
+        \u_temporisateur.2017  = a;
+    endcase
+  endfunction
+  assign _2247_ = \u_temporisateur.2017 (\u_temporisateur.ie0 , { \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_i2c.wdata_i [1], \u_temporisateur.ie0 , \u_temporisateur.ie0  }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  function [0:0] \u_temporisateur.2018 ;
+    input [0:0] a;
+    input [7:0] b;
+    input [7:0] s;
+    casez (s) // synopsys parallel_case
+      8'b???????1:
+        \u_temporisateur.2018  = b[0:0];
+      8'b??????1?:
+        \u_temporisateur.2018  = b[1:1];
+      8'b?????1??:
+        \u_temporisateur.2018  = b[2:2];
+      8'b????1???:
+        \u_temporisateur.2018  = b[3:3];
+      8'b???1????:
+        \u_temporisateur.2018  = b[4:4];
+      8'b??1?????:
+        \u_temporisateur.2018  = b[5:5];
+      8'b?1??????:
+        \u_temporisateur.2018  = b[6:6];
+      8'b1???????:
+        \u_temporisateur.2018  = b[7:7];
       default:
         \u_temporisateur.2018  = a;
     endcase
   endfunction
-  assign _1812_ = \u_temporisateur.2018 (\u_temporisateur.cmp1 [63:32], { \u_i2c.wdata_i , \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32], \u_temporisateur.cmp1 [63:32] }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [31:0] \u_temporisateur.2019 ;
-    input [31:0] a;
-    input [255:0] b;
-    input [7:0] s;
-    casez (s) // synopsys parallel_case
-      8'b???????1:
-        \u_temporisateur.2019  = b[31:0];
-      8'b??????1?:
-        \u_temporisateur.2019  = b[63:32];
-      8'b?????1??:
-        \u_temporisateur.2019  = b[95:64];
-      8'b????1???:
-        \u_temporisateur.2019  = b[127:96];
-      8'b???1????:
-        \u_temporisateur.2019  = b[159:128];
-      8'b??1?????:
-        \u_temporisateur.2019  = b[191:160];
-      8'b?1??????:
-        \u_temporisateur.2019  = b[223:192];
-      8'b1???????:
-        \u_temporisateur.2019  = b[255:224];
-      default:
-        \u_temporisateur.2019  = a;
-    endcase
-  endfunction
-  assign _1813_ = \u_temporisateur.2019 (\u_temporisateur.pre , { \u_temporisateur.pre , \u_temporisateur.pre , \u_temporisateur.pre , \u_temporisateur.pre , \u_i2c.wdata_i , \u_temporisateur.pre , \u_temporisateur.pre , \u_temporisateur.pre  }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [31:0] \u_temporisateur.2022 ;
-    input [31:0] a;
-    input [255:0] b;
-    input [7:0] s;
-    casez (s) // synopsys parallel_case
-      8'b???????1:
-        \u_temporisateur.2022  = b[31:0];
-      8'b??????1?:
-        \u_temporisateur.2022  = b[63:32];
-      8'b?????1??:
-        \u_temporisateur.2022  = b[95:64];
-      8'b????1???:
-        \u_temporisateur.2022  = b[127:96];
-      8'b???1????:
-        \u_temporisateur.2022  = b[159:128];
-      8'b??1?????:
-        \u_temporisateur.2022  = b[191:160];
-      8'b?1??????:
-        \u_temporisateur.2022  = b[223:192];
-      8'b1???????:
-        \u_temporisateur.2022  = b[255:224];
-      default:
-        \u_temporisateur.2022  = a;
-    endcase
-  endfunction
-  assign _1814_ = \u_temporisateur.2022 (_1790_, { _1790_, _1790_, _1790_, _1790_, _1790_, _1790_, 64'h0000000000000000 }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [0:0] \u_temporisateur.2023 ;
-    input [0:0] a;
-    input [7:0] b;
-    input [7:0] s;
-    casez (s) // synopsys parallel_case
-      8'b???????1:
-        \u_temporisateur.2023  = b[0:0];
-      8'b??????1?:
-        \u_temporisateur.2023  = b[1:1];
-      8'b?????1??:
-        \u_temporisateur.2023  = b[2:2];
-      8'b????1???:
-        \u_temporisateur.2023  = b[3:3];
-      8'b???1????:
-        \u_temporisateur.2023  = b[4:4];
-      8'b??1?????:
-        \u_temporisateur.2023  = b[5:5];
-      8'b?1??????:
-        \u_temporisateur.2023  = b[6:6];
-      8'b1???????:
-        \u_temporisateur.2023  = b[7:7];
-      default:
-        \u_temporisateur.2023  = a;
-    endcase
-  endfunction
-  assign _1815_ = \u_temporisateur.2023 (\u_temporisateur.actif , { \u_temporisateur.actif , \u_temporisateur.actif , \u_temporisateur.actif , \u_temporisateur.actif , \u_temporisateur.actif , \u_i2c.wdata_i [0], \u_temporisateur.actif , \u_temporisateur.actif  }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [0:0] \u_temporisateur.2024 ;
-    input [0:0] a;
-    input [7:0] b;
-    input [7:0] s;
-    casez (s) // synopsys parallel_case
-      8'b???????1:
-        \u_temporisateur.2024  = b[0:0];
-      8'b??????1?:
-        \u_temporisateur.2024  = b[1:1];
-      8'b?????1??:
-        \u_temporisateur.2024  = b[2:2];
-      8'b????1???:
-        \u_temporisateur.2024  = b[3:3];
-      8'b???1????:
-        \u_temporisateur.2024  = b[4:4];
-      8'b??1?????:
-        \u_temporisateur.2024  = b[5:5];
-      8'b?1??????:
-        \u_temporisateur.2024  = b[6:6];
-      8'b1???????:
-        \u_temporisateur.2024  = b[7:7];
-      default:
-        \u_temporisateur.2024  = a;
-    endcase
-  endfunction
-  assign _1816_ = \u_temporisateur.2024 (\u_temporisateur.ie0 , { \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_temporisateur.ie0 , \u_i2c.wdata_i [1], \u_temporisateur.ie0 , \u_temporisateur.ie0  }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  function [0:0] \u_temporisateur.2025 ;
-    input [0:0] a;
-    input [7:0] b;
-    input [7:0] s;
-    casez (s) // synopsys parallel_case
-      8'b???????1:
-        \u_temporisateur.2025  = b[0:0];
-      8'b??????1?:
-        \u_temporisateur.2025  = b[1:1];
-      8'b?????1??:
-        \u_temporisateur.2025  = b[2:2];
-      8'b????1???:
-        \u_temporisateur.2025  = b[3:3];
-      8'b???1????:
-        \u_temporisateur.2025  = b[4:4];
-      8'b??1?????:
-        \u_temporisateur.2025  = b[5:5];
-      8'b?1??????:
-        \u_temporisateur.2025  = b[6:6];
-      8'b1???????:
-        \u_temporisateur.2025  = b[7:7];
-      default:
-        \u_temporisateur.2025  = a;
-    endcase
-  endfunction
-  assign _1817_ = \u_temporisateur.2025 (\u_temporisateur.ie1 , { \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_i2c.wdata_i [2], \u_temporisateur.ie1 , \u_temporisateur.ie1  }, { _1804_, _1803_, _1802_, _1801_, _1800_, _1799_, _1798_, _1797_ });
-  assign _1818_ = _1796_ ? { _1808_, _1806_ } : _1787_;
-  assign _1819_ = _1796_ ? { _1810_, _1809_ } : \u_temporisateur.cmp0 ;
-  assign _1820_ = _1796_ ? { _1812_, _1811_ } : \u_temporisateur.cmp1 ;
-  assign _1821_ = _1796_ ? _1813_ : \u_temporisateur.pre ;
-  assign _1822_ = _1796_ ? _1814_ : _1790_;
-  assign _1823_ = _1796_ ? _1815_ : \u_temporisateur.actif ;
-  assign _1824_ = _1796_ ? _1816_ : \u_temporisateur.ie0 ;
-  assign _1825_ = _1796_ ? _1817_ : \u_temporisateur.ie1 ;
-  assign _1826_ = \u_i2c.bits.reset_i  ? 64'h0000000000000000 : _1818_;
-  assign _1827_ = \u_i2c.bits.reset_i  ? 64'hffffffffffffffff : _1819_;
-  assign _1828_ = \u_i2c.bits.reset_i  ? 64'hffffffffffffffff : _1820_;
-  assign _1829_ = \u_i2c.bits.reset_i  ? 32'd0 : _1795_;
-  assign _1830_ = \u_i2c.bits.reset_i  ? 32'd0 : _1821_;
-  assign _1831_ = \u_i2c.bits.reset_i  ? 32'd0 : _1822_;
-  assign _1832_ = \u_i2c.bits.reset_i  ? 1'h0 : _1823_;
-  assign _1833_ = \u_i2c.bits.reset_i  ? 1'h0 : _1824_;
-  assign _1834_ = \u_i2c.bits.reset_i  ? 1'h0 : _1825_;
+  assign _2248_ = \u_temporisateur.2018 (\u_temporisateur.ie1 , { \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_temporisateur.ie1 , \u_i2c.wdata_i [2], \u_temporisateur.ie1 , \u_temporisateur.ie1  }, { _2235_, _2234_, _2233_, _2232_, _2231_, _2230_, _2229_, _2228_ });
+  assign _2249_ = _2227_ ? { _2239_, _2237_ } : _2218_;
+  assign _2250_ = _2227_ ? { _2241_, _2240_ } : \u_temporisateur.cmp0 ;
+  assign _2251_ = _2227_ ? { _2243_, _2242_ } : \u_temporisateur.cmp1 ;
+  assign _2252_ = _2227_ ? _2244_ : \u_temporisateur.pre ;
+  assign _2253_ = _2227_ ? _2245_ : _2221_;
+  assign _2254_ = _2227_ ? _2246_ : \u_temporisateur.actif ;
+  assign _2255_ = _2227_ ? _2247_ : \u_temporisateur.ie0 ;
+  assign _2256_ = _2227_ ? _2248_ : \u_temporisateur.ie1 ;
+  assign _2257_ = \u_i2c.bits.reset_i  ? 64'h0000000000000000 : _2249_;
+  assign _2258_ = \u_i2c.bits.reset_i  ? 64'hffffffffffffffff : _2250_;
+  assign _2259_ = \u_i2c.bits.reset_i  ? 64'hffffffffffffffff : _2251_;
+  assign _2260_ = \u_i2c.bits.reset_i  ? 32'd0 : _2226_;
+  assign _2261_ = \u_i2c.bits.reset_i  ? 32'd0 : _2252_;
+  assign _2262_ = \u_i2c.bits.reset_i  ? 32'd0 : _2253_;
+  assign _2263_ = \u_i2c.bits.reset_i  ? 1'h0 : _2254_;
+  assign _2264_ = \u_i2c.bits.reset_i  ? 1'h0 : _2255_;
+  assign _2265_ = \u_i2c.bits.reset_i  ? 1'h0 : _2256_;
   always @(posedge CLK_i)
-    \u_temporisateur.cpt  <= _1826_;
+    \u_temporisateur.cpt  <= _2257_;
   always @(posedge CLK_i)
-    \u_temporisateur.cmp0  <= _1827_;
+    \u_temporisateur.cmp0  <= _2258_;
   always @(posedge CLK_i)
-    \u_temporisateur.cmp1  <= _1828_;
+    \u_temporisateur.cmp1  <= _2259_;
   always @(posedge CLK_i)
-    \u_temporisateur.haut_fige  <= _1829_;
+    \u_temporisateur.haut_fige  <= _2260_;
   always @(posedge CLK_i)
-    \u_temporisateur.pre  <= _1830_;
+    \u_temporisateur.pre  <= _2261_;
   always @(posedge CLK_i)
-    \u_temporisateur.div  <= _1831_;
+    \u_temporisateur.div  <= _2262_;
   always @(posedge CLK_i)
-    \u_temporisateur.actif  <= _1832_;
+    \u_temporisateur.actif  <= _2263_;
   always @(posedge CLK_i)
-    \u_temporisateur.ie0  <= _1833_;
+    \u_temporisateur.ie0  <= _2264_;
   always @(posedge CLK_i)
-    \u_temporisateur.ie1  <= _1834_;
-  assign _1905_ = ! \u_uart.tx_n ;
-  assign _1906_ = ~ \u_uart.tx_occ ;
-  assign _1907_ = _1906_ & _1905_;
-  assign \u_uart.tx_vide  = _1907_ ? 1'h1 : 1'h0;
-  assign _1908_ = | \u_uart.rx_n ;
-  assign \u_uart.rx_nv  = _1908_ ? 1'h1 : 1'h0;
-  assign _1909_ = \u_uart.ie_rx  & \u_uart.rx_nv ;
-  assign _1910_ = \u_uart.ie_tx  & \u_uart.tx_vide ;
-  assign \u_uart.irq_o  = _1909_ | _1910_;
+    \u_temporisateur.ie1  <= _2265_;
+  assign _2331_ = ! \u_uart.tx_n ;
+  assign _2332_ = ~ \u_uart.tx_occ ;
+  assign _2333_ = _2332_ & _2331_;
+  assign \u_uart.tx_vide  = _2333_ ? 1'h1 : 1'h0;
+  assign _2334_ = | \u_uart.rx_n ;
+  assign \u_uart.rx_nv  = _2334_ ? 1'h1 : 1'h0;
+  assign _2335_ = \u_uart.ie_rx  & \u_uart.rx_nv ;
+  assign _2336_ = \u_uart.ie_tx  & \u_uart.tx_vide ;
+  assign \u_uart.irq_o  = _2335_ | _2336_;
   assign UART_TX_o = \u_uart.boucle  ? 1'h1 : \u_uart.tx_ligne ;
   assign \u_uart.rx_l  = \u_uart.boucle  ? \u_uart.tx_ligne  : \u_uart.rx_s2 ;
-  assign _1911_ = ~ \u_i2c.we_i ;
-  assign _1912_ = _1911_ & \u_registres.sel_o [2];
-  assign _1913_ = ! \u_registres.num [1:0];
-  assign _1914_ = _1913_ & _1912_;
-  assign \u_uart.lec_don  = _1914_ ? 1'h1 : 1'h0;
-  assign _1915_ = \u_i2c.we_i  & \u_registres.sel_o [2];
-  assign _1916_ = ! \u_registres.num [1:0];
-  assign _1917_ = _1916_ & _1915_;
-  assign \u_uart.ecr_don  = _1917_ ? 1'h1 : 1'h0;
-  assign _1918_ = | \u_uart.rx_n ;
-  assign _1919_ = 3'h7 - \u_uart.rx_lec ;
-  assign _1920_ = 3'h7 - \u_uart.rx_lec ;
-  assign _1921_ = _1918_ ? { _1876_, 1'h1, _1873_ } : 10'h000;
-  assign _1922_ = ! \u_registres.num [1:0];
-  assign _1923_ = \u_uart.tx_n  == 4'h8;
-  assign _1924_ = _1923_ ? 1'h1 : 1'h0;
-  assign _1925_ = | \u_uart.rx_n ;
-  assign _1926_ = _1925_ ? 1'h1 : 1'h0;
-  assign _1927_ = \u_uart.rx_n  == 4'h8;
-  assign _1928_ = _1927_ ? 1'h1 : 1'h0;
-  assign _1929_ = \u_registres.num [1:0] == 2'h1;
-  assign _1930_ = \u_registres.num [1:0] == 2'h2;
-  function [0:0] \u_uart.2163 ;
+  assign _2337_ = ~ \u_i2c.we_i ;
+  assign _2338_ = _2337_ & \u_registres.sel_o [2];
+  assign _2339_ = ! \u_registres.num [1:0];
+  assign _2340_ = _2339_ & _2338_;
+  assign \u_uart.lec_don  = _2340_ ? 1'h1 : 1'h0;
+  assign _2341_ = \u_i2c.we_i  & \u_registres.sel_o [2];
+  assign _2342_ = ! \u_registres.num [1:0];
+  assign _2343_ = _2342_ & _2341_;
+  assign \u_uart.ecr_don  = _2343_ ? 1'h1 : 1'h0;
+  assign _2344_ = | \u_uart.rx_n ;
+  assign _2345_ = 3'h7 - \u_uart.rx_lec ;
+  assign _2346_ = 3'h7 - \u_uart.rx_lec ;
+  assign _2347_ = _2344_ ? { _2302_, 1'h1, _2299_ } : 10'h000;
+  assign _2348_ = ! \u_registres.num [1:0];
+  assign _2349_ = \u_uart.tx_n  == 4'h8;
+  assign _2350_ = _2349_ ? 1'h1 : 1'h0;
+  assign _2351_ = | \u_uart.rx_n ;
+  assign _2352_ = _2351_ ? 1'h1 : 1'h0;
+  assign _2353_ = \u_uart.rx_n  == 4'h8;
+  assign _2354_ = _2353_ ? 1'h1 : 1'h0;
+  assign _2355_ = \u_registres.num [1:0] == 2'h1;
+  assign _2356_ = \u_registres.num [1:0] == 2'h2;
+  function [0:0] \u_uart.2156 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2163  = b[0:0];
+        \u_uart.2156  = b[0:0];
       3'b?1?:
-        \u_uart.2163  = b[1:1];
+        \u_uart.2156  = b[1:1];
       3'b1??:
-        \u_uart.2163  = b[2:2];
+        \u_uart.2156  = b[2:2];
       default:
-        \u_uart.2163  = a;
+        \u_uart.2156  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [64] = \u_uart.2163 (1'h0, { \u_uart.div [0], _1924_, _1921_[0] }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2167 ;
+  assign \u_registres.rdata_i [64] = \u_uart.2156 (1'h0, { \u_uart.div [0], _2350_, _2347_[0] }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2160 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2167  = b[0:0];
+        \u_uart.2160  = b[0:0];
       3'b?1?:
-        \u_uart.2167  = b[1:1];
+        \u_uart.2160  = b[1:1];
       3'b1??:
-        \u_uart.2167  = b[2:2];
+        \u_uart.2160  = b[2:2];
       default:
-        \u_uart.2167  = a;
+        \u_uart.2160  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [65] = \u_uart.2167 (1'h0, { \u_uart.div [1], \u_uart.tx_vide , _1921_[1] }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2171 ;
+  assign \u_registres.rdata_i [65] = \u_uart.2160 (1'h0, { \u_uart.div [1], \u_uart.tx_vide , _2347_[1] }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2164 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2171  = b[0:0];
+        \u_uart.2164  = b[0:0];
       3'b?1?:
-        \u_uart.2171  = b[1:1];
+        \u_uart.2164  = b[1:1];
       3'b1??:
-        \u_uart.2171  = b[2:2];
+        \u_uart.2164  = b[2:2];
       default:
-        \u_uart.2171  = a;
+        \u_uart.2164  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [66] = \u_uart.2171 (1'h0, { \u_uart.div [2], _1926_, _1921_[2] }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2175 ;
+  assign \u_registres.rdata_i [66] = \u_uart.2164 (1'h0, { \u_uart.div [2], _2352_, _2347_[2] }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2168 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2175  = b[0:0];
+        \u_uart.2168  = b[0:0];
       3'b?1?:
-        \u_uart.2175  = b[1:1];
+        \u_uart.2168  = b[1:1];
       3'b1??:
-        \u_uart.2175  = b[2:2];
+        \u_uart.2168  = b[2:2];
       default:
-        \u_uart.2175  = a;
+        \u_uart.2168  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [67] = \u_uart.2175 (1'h0, { \u_uart.div [3], _1928_, _1921_[3] }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2179 ;
+  assign \u_registres.rdata_i [67] = \u_uart.2168 (1'h0, { \u_uart.div [3], _2354_, _2347_[3] }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2172 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2179  = b[0:0];
+        \u_uart.2172  = b[0:0];
       3'b?1?:
-        \u_uart.2179  = b[1:1];
+        \u_uart.2172  = b[1:1];
       3'b1??:
-        \u_uart.2179  = b[2:2];
+        \u_uart.2172  = b[2:2];
       default:
-        \u_uart.2179  = a;
+        \u_uart.2172  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [68] = \u_uart.2179 (1'h0, { \u_uart.div [4], \u_uart.deb , _1921_[4] }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2183 ;
+  assign \u_registres.rdata_i [68] = \u_uart.2172 (1'h0, { \u_uart.div [4], \u_uart.deb , _2347_[4] }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2176 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2183  = b[0:0];
+        \u_uart.2176  = b[0:0];
       3'b?1?:
-        \u_uart.2183  = b[1:1];
+        \u_uart.2176  = b[1:1];
       3'b1??:
-        \u_uart.2183  = b[2:2];
+        \u_uart.2176  = b[2:2];
       default:
-        \u_uart.2183  = a;
+        \u_uart.2176  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [69] = \u_uart.2183 (1'h0, { \u_uart.div [5], \u_uart.ferr_c , _1921_[5] }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2187 ;
+  assign \u_registres.rdata_i [69] = \u_uart.2176 (1'h0, { \u_uart.div [5], \u_uart.ferr_c , _2347_[5] }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2180 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2187  = b[0:0];
+        \u_uart.2180  = b[0:0];
       3'b?1?:
-        \u_uart.2187  = b[1:1];
+        \u_uart.2180  = b[1:1];
       3'b1??:
-        \u_uart.2187  = b[2:2];
+        \u_uart.2180  = b[2:2];
       default:
-        \u_uart.2187  = a;
+        \u_uart.2180  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [70] = \u_uart.2187 (1'h0, { \u_uart.div [6], \u_uart.perdu , _1921_[6] }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2191 ;
+  assign \u_registres.rdata_i [70] = \u_uart.2180 (1'h0, { \u_uart.div [6], \u_uart.perdu , _2347_[6] }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2184 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2191  = b[0:0];
+        \u_uart.2184  = b[0:0];
       3'b?1?:
-        \u_uart.2191  = b[1:1];
+        \u_uart.2184  = b[1:1];
       3'b1??:
-        \u_uart.2191  = b[2:2];
+        \u_uart.2184  = b[2:2];
       default:
-        \u_uart.2191  = a;
+        \u_uart.2184  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [71] = \u_uart.2191 (1'h0, { \u_uart.div [7], 1'h0, _1921_[7] }, { _1930_, _1929_, _1922_ });
-  function [1:0] \u_uart.2196 ;
+  assign \u_registres.rdata_i [71] = \u_uart.2184 (1'h0, { \u_uart.div [7], 1'h0, _2347_[7] }, { _2356_, _2355_, _2348_ });
+  function [1:0] \u_uart.2189 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2196  = b[1:0];
+        \u_uart.2189  = b[1:0];
       3'b?1?:
-        \u_uart.2196  = b[3:2];
+        \u_uart.2189  = b[3:2];
       3'b1??:
-        \u_uart.2196  = b[5:4];
+        \u_uart.2189  = b[5:4];
       default:
-        \u_uart.2196  = a;
+        \u_uart.2189  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [73:72] = \u_uart.2196 (2'h0, { \u_uart.div [9:8], \u_uart.rx_n [1:0], _1921_[9:8] }, { _1930_, _1929_, _1922_ });
-  function [1:0] \u_uart.2200 ;
+  assign \u_registres.rdata_i [73:72] = \u_uart.2189 (2'h0, { \u_uart.div [9:8], \u_uart.rx_n [1:0], _2347_[9:8] }, { _2356_, _2355_, _2348_ });
+  function [1:0] \u_uart.2193 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2200  = b[1:0];
+        \u_uart.2193  = b[1:0];
       3'b?1?:
-        \u_uart.2200  = b[3:2];
+        \u_uart.2193  = b[3:2];
       3'b1??:
-        \u_uart.2200  = b[5:4];
+        \u_uart.2193  = b[5:4];
       default:
-        \u_uart.2200  = a;
+        \u_uart.2193  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [75:74] = \u_uart.2200 (2'h0, { \u_uart.div [11:10], \u_uart.rx_n [3:2], 2'h0 }, { _1930_, _1929_, _1922_ });
-  function [3:0] \u_uart.2203 ;
+  assign \u_registres.rdata_i [75:74] = \u_uart.2193 (2'h0, { \u_uart.div [11:10], \u_uart.rx_n [3:2], 2'h0 }, { _2356_, _2355_, _2348_ });
+  function [3:0] \u_uart.2196 ;
     input [3:0] a;
     input [11:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2203  = b[3:0];
+        \u_uart.2196  = b[3:0];
       3'b?1?:
-        \u_uart.2203  = b[7:4];
+        \u_uart.2196  = b[7:4];
       3'b1??:
-        \u_uart.2203  = b[11:8];
+        \u_uart.2196  = b[11:8];
       default:
-        \u_uart.2203  = a;
+        \u_uart.2196  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [79:76] = \u_uart.2203 (4'h0, { \u_uart.div [15:12], \u_uart.tx_n , 4'h0 }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2205 ;
+  assign \u_registres.rdata_i [79:76] = \u_uart.2196 (4'h0, { \u_uart.div [15:12], \u_uart.tx_n , 4'h0 }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2198 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2205  = b[0:0];
+        \u_uart.2198  = b[0:0];
       3'b?1?:
-        \u_uart.2205  = b[1:1];
+        \u_uart.2198  = b[1:1];
       3'b1??:
-        \u_uart.2205  = b[2:2];
+        \u_uart.2198  = b[2:2];
       default:
-        \u_uart.2205  = a;
+        \u_uart.2198  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [80] = \u_uart.2205 (1'h0, { \u_uart.ie_rx , 2'h0 }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2207 ;
+  assign \u_registres.rdata_i [80] = \u_uart.2198 (1'h0, { \u_uart.ie_rx , 2'h0 }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2200 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2207  = b[0:0];
+        \u_uart.2200  = b[0:0];
       3'b?1?:
-        \u_uart.2207  = b[1:1];
+        \u_uart.2200  = b[1:1];
       3'b1??:
-        \u_uart.2207  = b[2:2];
+        \u_uart.2200  = b[2:2];
       default:
-        \u_uart.2207  = a;
+        \u_uart.2200  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [81] = \u_uart.2207 (1'h0, { \u_uart.ie_tx , 2'h0 }, { _1930_, _1929_, _1922_ });
-  function [0:0] \u_uart.2209 ;
+  assign \u_registres.rdata_i [81] = \u_uart.2200 (1'h0, { \u_uart.ie_tx , 2'h0 }, { _2356_, _2355_, _2348_ });
+  function [0:0] \u_uart.2202 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_uart.2209  = b[0:0];
+        \u_uart.2202  = b[0:0];
       3'b?1?:
-        \u_uart.2209  = b[1:1];
+        \u_uart.2202  = b[1:1];
       3'b1??:
-        \u_uart.2209  = b[2:2];
+        \u_uart.2202  = b[2:2];
       default:
-        \u_uart.2209  = a;
+        \u_uart.2202  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [82] = \u_uart.2209 (1'h0, { \u_uart.boucle , 2'h0 }, { _1930_, _1929_, _1922_ });
-  assign _1931_ = \u_i2c.we_i  & \u_registres.sel_o [2];
-  assign _1932_ = \u_i2c.wdata_i [4] ? 1'h0 : \u_uart.deb ;
-  assign _1933_ = \u_i2c.wdata_i [5] ? 1'h0 : \u_uart.ferr_c ;
-  assign _1934_ = \u_i2c.wdata_i [6] ? 1'h0 : \u_uart.perdu ;
-  assign _1935_ = \u_registres.num [1:0] == 2'h1;
-  assign _1936_ = \u_registres.num [1:0] == 2'h2;
-  function [15:0] \u_uart.2253 ;
+  assign \u_registres.rdata_i [82] = \u_uart.2202 (1'h0, { \u_uart.boucle , 2'h0 }, { _2356_, _2355_, _2348_ });
+  assign _2357_ = \u_i2c.we_i  & \u_registres.sel_o [2];
+  assign _2358_ = \u_i2c.wdata_i [4] ? 1'h0 : \u_uart.deb ;
+  assign _2359_ = \u_i2c.wdata_i [5] ? 1'h0 : \u_uart.ferr_c ;
+  assign _2360_ = \u_i2c.wdata_i [6] ? 1'h0 : \u_uart.perdu ;
+  assign _2361_ = \u_registres.num [1:0] == 2'h1;
+  assign _2362_ = \u_registres.num [1:0] == 2'h2;
+  function [15:0] \u_uart.2246 ;
     input [15:0] a;
     input [31:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_uart.2253  = b[15:0];
+        \u_uart.2246  = b[15:0];
       2'b1?:
-        \u_uart.2253  = b[31:16];
+        \u_uart.2246  = b[31:16];
       default:
-        \u_uart.2253  = a;
+        \u_uart.2246  = a;
     endcase
   endfunction
-  assign _1937_ = \u_uart.2253 (\u_uart.div , { \u_i2c.wdata_i [15:0], \u_uart.div  }, { _1936_, _1935_ });
-  function [0:0] \u_uart.2254 ;
+  assign _2363_ = \u_uart.2246 (\u_uart.div , { \u_i2c.wdata_i [15:0], \u_uart.div  }, { _2362_, _2361_ });
+  function [0:0] \u_uart.2247 ;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_uart.2254  = b[0:0];
+        \u_uart.2247  = b[0:0];
       2'b1?:
-        \u_uart.2254  = b[1:1];
+        \u_uart.2247  = b[1:1];
       default:
-        \u_uart.2254  = a;
+        \u_uart.2247  = a;
     endcase
   endfunction
-  assign _1938_ = \u_uart.2254 (\u_uart.ie_rx , { \u_i2c.wdata_i [16], \u_uart.ie_rx  }, { _1936_, _1935_ });
-  function [0:0] \u_uart.2255 ;
+  assign _2364_ = \u_uart.2247 (\u_uart.ie_rx , { \u_i2c.wdata_i [16], \u_uart.ie_rx  }, { _2362_, _2361_ });
+  function [0:0] \u_uart.2248 ;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_uart.2255  = b[0:0];
+        \u_uart.2248  = b[0:0];
       2'b1?:
-        \u_uart.2255  = b[1:1];
+        \u_uart.2248  = b[1:1];
       default:
-        \u_uart.2255  = a;
+        \u_uart.2248  = a;
     endcase
   endfunction
-  assign _1939_ = \u_uart.2255 (\u_uart.ie_tx , { \u_i2c.wdata_i [17], \u_uart.ie_tx  }, { _1936_, _1935_ });
-  function [0:0] \u_uart.2256 ;
+  assign _2365_ = \u_uart.2248 (\u_uart.ie_tx , { \u_i2c.wdata_i [17], \u_uart.ie_tx  }, { _2362_, _2361_ });
+  function [0:0] \u_uart.2249 ;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_uart.2256  = b[0:0];
+        \u_uart.2249  = b[0:0];
       2'b1?:
-        \u_uart.2256  = b[1:1];
+        \u_uart.2249  = b[1:1];
       default:
-        \u_uart.2256  = a;
+        \u_uart.2249  = a;
     endcase
   endfunction
-  assign _1940_ = \u_uart.2256 (\u_uart.boucle , { \u_i2c.wdata_i [18], \u_uart.boucle  }, { _1936_, _1935_ });
-  function [0:0] \u_uart.2257 ;
+  assign _2366_ = \u_uart.2249 (\u_uart.boucle , { \u_i2c.wdata_i [18], \u_uart.boucle  }, { _2362_, _2361_ });
+  function [0:0] \u_uart.2250 ;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_uart.2257  = b[0:0];
+        \u_uart.2250  = b[0:0];
       2'b1?:
-        \u_uart.2257  = b[1:1];
+        \u_uart.2250  = b[1:1];
       default:
-        \u_uart.2257  = a;
+        \u_uart.2250  = a;
     endcase
   endfunction
-  assign _1941_ = \u_uart.2257 (\u_uart.deb , { \u_uart.deb , _1932_ }, { _1936_, _1935_ });
-  function [0:0] \u_uart.2258 ;
+  assign _2367_ = \u_uart.2250 (\u_uart.deb , { \u_uart.deb , _2358_ }, { _2362_, _2361_ });
+  function [0:0] \u_uart.2251 ;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_uart.2258  = b[0:0];
+        \u_uart.2251  = b[0:0];
       2'b1?:
-        \u_uart.2258  = b[1:1];
+        \u_uart.2251  = b[1:1];
       default:
-        \u_uart.2258  = a;
+        \u_uart.2251  = a;
     endcase
   endfunction
-  assign _1942_ = \u_uart.2258 (\u_uart.ferr_c , { \u_uart.ferr_c , _1933_ }, { _1936_, _1935_ });
-  function [0:0] \u_uart.2259 ;
+  assign _2368_ = \u_uart.2251 (\u_uart.ferr_c , { \u_uart.ferr_c , _2359_ }, { _2362_, _2361_ });
+  function [0:0] \u_uart.2252 ;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_uart.2259  = b[0:0];
+        \u_uart.2252  = b[0:0];
       2'b1?:
-        \u_uart.2259  = b[1:1];
+        \u_uart.2252  = b[1:1];
       default:
-        \u_uart.2259  = a;
+        \u_uart.2252  = a;
     endcase
   endfunction
-  assign _1943_ = \u_uart.2259 (\u_uart.perdu , { \u_uart.perdu , _1934_ }, { _1936_, _1935_ });
-  assign _1944_ = _1931_ ? _1937_ : \u_uart.div ;
-  assign _1945_ = _1931_ ? _1938_ : \u_uart.ie_rx ;
-  assign _1946_ = _1931_ ? _1939_ : \u_uart.ie_tx ;
-  assign _1947_ = _1931_ ? _1940_ : \u_uart.boucle ;
-  assign _1948_ = _1931_ ? _1941_ : \u_uart.deb ;
-  assign _1949_ = _1931_ ? _1942_ : \u_uart.ferr_c ;
-  assign _1950_ = _1931_ ? _1943_ : \u_uart.perdu ;
-  assign _1951_ = \u_uart.tx_n  == 4'h8;
-  assign _1952_ = _1954_ ? 1'h1 : _1950_;
-  assign _1953_ = _1951_ ? 1'h0 : 1'h1;
-  assign _1954_ = _1951_ & \u_uart.ecr_don ;
-  assign _1955_ = \u_uart.ecr_don  ? _1953_ : 1'h0;
-  assign _1956_ = | \u_uart.rx_n ;
-  assign _1957_ = _1956_ & \u_uart.lec_don ;
-  assign _1958_ = _1957_ ? 1'h1 : 1'h0;
-  assign _1959_ = ~ \u_uart.tx_occ ;
-  assign _1960_ = | \u_uart.tx_n ;
-  assign _1961_ = _1960_ ? 1'h1 : \u_uart.tx_occ ;
-  assign _1962_ = _1981_ ? { 1'h1, _1870_, 1'h0 } : \u_uart.tx_sh ;
-  assign _1963_ = _1960_ ? 4'h0 : \u_uart.tx_bit ;
-  assign _1964_ = _1960_ ? \u_uart.div  : \u_uart.tx_cpt ;
-  assign _1965_ = _1960_ ? 1'h0 : 1'h1;
-  assign _1966_ = _1960_ ? 1'h1 : 1'h0;
-  assign _1967_ = | \u_uart.tx_cpt ;
-  assign _1968_ = \u_uart.tx_cpt  - 16'h0001;
-  assign _1969_ = \u_uart.tx_bit  == 4'h9;
-  assign _1970_ = { 28'h0000000, \u_uart.tx_bit  } + 32'd1;
-  assign _1971_ = { 28'h0000000, \u_uart.tx_bit  } + 32'd1;
-  assign _1972_ = _1969_ ? 1'h0 : \u_uart.tx_occ ;
-  assign _1973_ = _1969_ ? \u_uart.tx_bit  : _1970_[3:0];
-  assign _1974_ = _1969_ ? \u_uart.tx_cpt  : \u_uart.div ;
-  assign _1975_ = _1969_ ? 1'h1 : _1881_;
-  assign _1976_ = _1967_ ? \u_uart.tx_occ  : _1972_;
-  assign _1977_ = _1967_ ? \u_uart.tx_bit  : _1973_;
-  assign _1978_ = _1967_ ? _1968_ : _1974_;
-  assign _1979_ = _1967_ ? \u_uart.tx_ligne  : _1975_;
-  assign _1980_ = \u_uart.tx_occ  ? _1976_ : _1961_;
-  assign _1981_ = _1960_ & _1959_;
-  assign _1982_ = \u_uart.tx_occ  ? _1977_ : _1963_;
-  assign _1983_ = \u_uart.tx_occ  ? _1978_ : _1964_;
-  assign _1984_ = \u_uart.tx_occ  ? _1979_ : _1965_;
-  assign _1985_ = \u_uart.tx_occ  ? 1'h0 : _1966_;
-  assign _1986_ = \u_uart.rx_l  ? \u_uart.rx_etat  : 3'h1;
-  assign _1987_ = \u_uart.rx_l  ? \u_uart.rx_cpt  : { 1'h0, \u_uart.div [15:1] };
-  assign _1988_ = ! \u_uart.rx_etat ;
-  assign _1989_ = | \u_uart.rx_cpt ;
-  assign _1990_ = \u_uart.rx_cpt  - 16'h0001;
-  assign _1991_ = \u_uart.rx_l  ? 3'h0 : 3'h2;
-  assign _1992_ = \u_uart.rx_l  ? \u_uart.rx_cpt  : \u_uart.div ;
-  assign _1993_ = \u_uart.rx_l  ? \u_uart.rx_bit  : 3'h0;
-  assign _1994_ = _1989_ ? \u_uart.rx_etat  : _1991_;
-  assign _1995_ = _1989_ ? _1990_ : _1992_;
-  assign _1996_ = _1989_ ? \u_uart.rx_bit  : _1993_;
-  assign _1997_ = \u_uart.rx_etat  == 3'h1;
-  assign _1998_ = | \u_uart.rx_cpt ;
-  assign _1999_ = \u_uart.rx_cpt  - 16'h0001;
-  assign _2000_ = \u_uart.rx_bit  == 3'h7;
-  assign _2001_ = { 29'h00000000, \u_uart.rx_bit  } + 32'd1;
-  assign _2002_ = _2000_ ? 3'h3 : \u_uart.rx_etat ;
-  assign _2003_ = _2000_ ? \u_uart.rx_bit  : _2001_[2:0];
-  assign _2004_ = _1998_ ? \u_uart.rx_etat  : _2002_;
-  assign _2005_ = _1998_ ? _1999_ : \u_uart.div ;
-  assign _2006_ = _1998_ ? \u_uart.rx_bit  : _2003_;
-  assign _2007_ = _1998_ ? \u_uart.rx_sh  : { \u_uart.rx_l , \u_uart.rx_sh [7:1] };
-  assign _2008_ = \u_uart.rx_etat  == 3'h2;
-  assign _2009_ = | \u_uart.rx_cpt ;
-  assign _2010_ = \u_uart.rx_cpt  - 16'h0001;
-  assign _2011_ = ~ \u_uart.rx_l ;
-  assign _2012_ = \u_uart.rx_l  ? _1949_ : 1'h1;
-  assign _2013_ = \u_uart.rx_l  ? 3'h0 : 3'h4;
-  assign _2014_ = \u_uart.rx_n  == 4'h8;
-  assign _2015_ = ~ _1958_;
-  assign _2016_ = _2015_ & _2014_;
-  assign _2017_ = 3'h7 - \u_uart.rx_ecr ;
-  assign _2018_ = _2016_ ? 1'h1 : _1948_;
-  assign _2019_ = _2016_ ? \u_uart.rxf  : { _1904_, _1903_, _1902_, _1901_, _1900_, _1899_, _1898_, _1897_ };
-  assign _2020_ = _2016_ ? 1'h0 : 1'h1;
-  assign _2021_ = _2009_ ? _1948_ : _2018_;
-  assign _2022_ = _2009_ ? _1949_ : _2012_;
-  assign _2023_ = _2009_ ? \u_uart.rxf  : _2019_;
-  assign _2024_ = _2009_ ? \u_uart.rx_etat  : _2013_;
-  assign _2025_ = _2009_ ? _2010_ : \u_uart.rx_cpt ;
-  assign _2026_ = _2009_ ? 1'h0 : _2020_;
-  assign _2027_ = \u_uart.rx_etat  == 3'h3;
-  assign _2028_ = \u_uart.rx_l  ? 3'h0 : \u_uart.rx_etat ;
-  assign _2029_ = \u_uart.rx_etat  == 3'h4;
-  function [0:0] \u_uart.2446 ;
+  assign _2369_ = \u_uart.2252 (\u_uart.perdu , { \u_uart.perdu , _2360_ }, { _2362_, _2361_ });
+  assign _2370_ = _2357_ ? _2363_ : \u_uart.div ;
+  assign _2371_ = _2357_ ? _2364_ : \u_uart.ie_rx ;
+  assign _2372_ = _2357_ ? _2365_ : \u_uart.ie_tx ;
+  assign _2373_ = _2357_ ? _2366_ : \u_uart.boucle ;
+  assign _2374_ = _2357_ ? _2367_ : \u_uart.deb ;
+  assign _2375_ = _2357_ ? _2368_ : \u_uart.ferr_c ;
+  assign _2376_ = _2357_ ? _2369_ : \u_uart.perdu ;
+  assign _2377_ = \u_uart.tx_n  == 4'h8;
+  assign _2378_ = _2380_ ? 1'h1 : _2376_;
+  assign _2379_ = _2377_ ? 1'h0 : 1'h1;
+  assign _2380_ = _2377_ & \u_uart.ecr_don ;
+  assign _2381_ = \u_uart.ecr_don  ? _2379_ : 1'h0;
+  assign _2382_ = | \u_uart.rx_n ;
+  assign _2383_ = _2382_ & \u_uart.lec_don ;
+  assign _2384_ = _2383_ ? 1'h1 : 1'h0;
+  assign _2385_ = ~ \u_uart.tx_occ ;
+  assign _2386_ = | \u_uart.tx_n ;
+  assign _2387_ = _2386_ ? 1'h1 : \u_uart.tx_occ ;
+  assign _2388_ = _2407_ ? { 1'h1, _2296_, 1'h0 } : \u_uart.tx_sh ;
+  assign _2389_ = _2386_ ? 4'h0 : \u_uart.tx_bit ;
+  assign _2390_ = _2386_ ? \u_uart.div  : \u_uart.tx_cpt ;
+  assign _2391_ = _2386_ ? 1'h0 : 1'h1;
+  assign _2392_ = _2386_ ? 1'h1 : 1'h0;
+  assign _2393_ = | \u_uart.tx_cpt ;
+  assign _2394_ = \u_uart.tx_cpt  - 16'h0001;
+  assign _2395_ = \u_uart.tx_bit  == 4'h9;
+  assign _2396_ = { 28'h0000000, \u_uart.tx_bit  } + 32'd1;
+  assign _2397_ = { 28'h0000000, \u_uart.tx_bit  } + 32'd1;
+  assign _2398_ = _2395_ ? 1'h0 : \u_uart.tx_occ ;
+  assign _2399_ = _2395_ ? \u_uart.tx_bit  : _2396_[3:0];
+  assign _2400_ = _2395_ ? \u_uart.tx_cpt  : \u_uart.div ;
+  assign _2401_ = _2395_ ? 1'h1 : _2307_;
+  assign _2402_ = _2393_ ? \u_uart.tx_occ  : _2398_;
+  assign _2403_ = _2393_ ? \u_uart.tx_bit  : _2399_;
+  assign _2404_ = _2393_ ? _2394_ : _2400_;
+  assign _2405_ = _2393_ ? \u_uart.tx_ligne  : _2401_;
+  assign _2406_ = \u_uart.tx_occ  ? _2402_ : _2387_;
+  assign _2407_ = _2386_ & _2385_;
+  assign _2408_ = \u_uart.tx_occ  ? _2403_ : _2389_;
+  assign _2409_ = \u_uart.tx_occ  ? _2404_ : _2390_;
+  assign _2410_ = \u_uart.tx_occ  ? _2405_ : _2391_;
+  assign _2411_ = \u_uart.tx_occ  ? 1'h0 : _2392_;
+  assign _2412_ = \u_uart.rx_l  ? \u_uart.rx_etat  : 3'h1;
+  assign _2413_ = \u_uart.rx_l  ? \u_uart.rx_cpt  : { 1'h0, \u_uart.div [15:1] };
+  assign _2414_ = ! \u_uart.rx_etat ;
+  assign _2415_ = | \u_uart.rx_cpt ;
+  assign _2416_ = \u_uart.rx_cpt  - 16'h0001;
+  assign _2417_ = \u_uart.rx_l  ? 3'h0 : 3'h2;
+  assign _2418_ = \u_uart.rx_l  ? \u_uart.rx_cpt  : \u_uart.div ;
+  assign _2419_ = \u_uart.rx_l  ? \u_uart.rx_bit  : 3'h0;
+  assign _2420_ = _2415_ ? \u_uart.rx_etat  : _2417_;
+  assign _2421_ = _2415_ ? _2416_ : _2418_;
+  assign _2422_ = _2415_ ? \u_uart.rx_bit  : _2419_;
+  assign _2423_ = \u_uart.rx_etat  == 3'h1;
+  assign _2424_ = | \u_uart.rx_cpt ;
+  assign _2425_ = \u_uart.rx_cpt  - 16'h0001;
+  assign _2426_ = \u_uart.rx_bit  == 3'h7;
+  assign _2427_ = { 29'h00000000, \u_uart.rx_bit  } + 32'd1;
+  assign _2428_ = _2426_ ? 3'h3 : \u_uart.rx_etat ;
+  assign _2429_ = _2426_ ? \u_uart.rx_bit  : _2427_[2:0];
+  assign _2430_ = _2424_ ? \u_uart.rx_etat  : _2428_;
+  assign _2431_ = _2424_ ? _2425_ : \u_uart.div ;
+  assign _2432_ = _2424_ ? \u_uart.rx_bit  : _2429_;
+  assign _2433_ = _2424_ ? \u_uart.rx_sh  : { \u_uart.rx_l , \u_uart.rx_sh [7:1] };
+  assign _2434_ = \u_uart.rx_etat  == 3'h2;
+  assign _2435_ = | \u_uart.rx_cpt ;
+  assign _2436_ = \u_uart.rx_cpt  - 16'h0001;
+  assign _2437_ = ~ \u_uart.rx_l ;
+  assign _2438_ = \u_uart.rx_l  ? _2375_ : 1'h1;
+  assign _2439_ = \u_uart.rx_l  ? 3'h0 : 3'h4;
+  assign _2440_ = \u_uart.rx_n  == 4'h8;
+  assign _2441_ = ~ _2384_;
+  assign _2442_ = _2441_ & _2440_;
+  assign _2443_ = 3'h7 - \u_uart.rx_ecr ;
+  assign _2444_ = _2442_ ? 1'h1 : _2374_;
+  assign _2445_ = _2442_ ? \u_uart.rxf  : { _2330_, _2329_, _2328_, _2327_, _2326_, _2325_, _2324_, _2323_ };
+  assign _2446_ = _2442_ ? 1'h0 : 1'h1;
+  assign _2447_ = _2435_ ? _2374_ : _2444_;
+  assign _2448_ = _2435_ ? _2375_ : _2438_;
+  assign _2449_ = _2435_ ? \u_uart.rxf  : _2445_;
+  assign _2450_ = _2435_ ? \u_uart.rx_etat  : _2439_;
+  assign _2451_ = _2435_ ? _2436_ : \u_uart.rx_cpt ;
+  assign _2452_ = _2435_ ? 1'h0 : _2446_;
+  assign _2453_ = \u_uart.rx_etat  == 3'h3;
+  assign _2454_ = \u_uart.rx_l  ? 3'h0 : \u_uart.rx_etat ;
+  assign _2455_ = \u_uart.rx_etat  == 3'h4;
+  function [0:0] \u_uart.2439 ;
     input [0:0] a;
     input [4:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2446  = b[0:0];
+        \u_uart.2439  = b[0:0];
       5'b???1?:
-        \u_uart.2446  = b[1:1];
+        \u_uart.2439  = b[1:1];
       5'b??1??:
-        \u_uart.2446  = b[2:2];
+        \u_uart.2439  = b[2:2];
       5'b?1???:
-        \u_uart.2446  = b[3:3];
+        \u_uart.2439  = b[3:3];
       5'b1????:
-        \u_uart.2446  = b[4:4];
+        \u_uart.2439  = b[4:4];
       default:
-        \u_uart.2446  = a;
+        \u_uart.2439  = a;
     endcase
   endfunction
-  assign _2030_ = \u_uart.2446 (1'hx, { _1948_, _2021_, _1948_, _1948_, _1948_ }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  function [0:0] \u_uart.2448 ;
+  assign _2456_ = \u_uart.2439 (1'hx, { _2374_, _2447_, _2374_, _2374_, _2374_ }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  function [0:0] \u_uart.2441 ;
     input [0:0] a;
     input [4:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2448  = b[0:0];
+        \u_uart.2441  = b[0:0];
       5'b???1?:
-        \u_uart.2448  = b[1:1];
+        \u_uart.2441  = b[1:1];
       5'b??1??:
-        \u_uart.2448  = b[2:2];
+        \u_uart.2441  = b[2:2];
       5'b?1???:
-        \u_uart.2448  = b[3:3];
+        \u_uart.2441  = b[3:3];
       5'b1????:
-        \u_uart.2448  = b[4:4];
+        \u_uart.2441  = b[4:4];
       default:
-        \u_uart.2448  = a;
+        \u_uart.2441  = a;
     endcase
   endfunction
-  assign _2031_ = \u_uart.2448 (1'hx, { _1949_, _2022_, _1949_, _1949_, _1949_ }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  function [71:0] \u_uart.2450 ;
+  assign _2457_ = \u_uart.2441 (1'hx, { _2375_, _2448_, _2375_, _2375_, _2375_ }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  function [71:0] \u_uart.2443 ;
     input [71:0] a;
     input [359:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2450  = b[71:0];
+        \u_uart.2443  = b[71:0];
       5'b???1?:
-        \u_uart.2450  = b[143:72];
+        \u_uart.2443  = b[143:72];
       5'b??1??:
-        \u_uart.2450  = b[215:144];
+        \u_uart.2443  = b[215:144];
       5'b?1???:
-        \u_uart.2450  = b[287:216];
+        \u_uart.2443  = b[287:216];
       5'b1????:
-        \u_uart.2450  = b[359:288];
+        \u_uart.2443  = b[359:288];
       default:
-        \u_uart.2450  = a;
+        \u_uart.2443  = a;
     endcase
   endfunction
-  assign _2032_ = \u_uart.2450 (72'hxxxxxxxxxxxxxxxxxx, { \u_uart.rxf , _2023_, \u_uart.rxf , \u_uart.rxf , \u_uart.rxf  }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  function [2:0] \u_uart.2452 ;
+  assign _2458_ = \u_uart.2443 (72'hxxxxxxxxxxxxxxxxxx, { \u_uart.rxf , _2449_, \u_uart.rxf , \u_uart.rxf , \u_uart.rxf  }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  function [2:0] \u_uart.2445 ;
     input [2:0] a;
     input [14:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2452  = b[2:0];
+        \u_uart.2445  = b[2:0];
       5'b???1?:
-        \u_uart.2452  = b[5:3];
+        \u_uart.2445  = b[5:3];
       5'b??1??:
-        \u_uart.2452  = b[8:6];
+        \u_uart.2445  = b[8:6];
       5'b?1???:
-        \u_uart.2452  = b[11:9];
+        \u_uart.2445  = b[11:9];
       5'b1????:
-        \u_uart.2452  = b[14:12];
+        \u_uart.2445  = b[14:12];
       default:
-        \u_uart.2452  = a;
+        \u_uart.2445  = a;
     endcase
   endfunction
-  assign _2033_ = \u_uart.2452 (3'hx, { _2028_, _2024_, _2004_, _1994_, _1986_ }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  function [15:0] \u_uart.2454 ;
+  assign _2459_ = \u_uart.2445 (3'hx, { _2454_, _2450_, _2430_, _2420_, _2412_ }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  function [15:0] \u_uart.2447 ;
     input [15:0] a;
     input [79:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2454  = b[15:0];
+        \u_uart.2447  = b[15:0];
       5'b???1?:
-        \u_uart.2454  = b[31:16];
+        \u_uart.2447  = b[31:16];
       5'b??1??:
-        \u_uart.2454  = b[47:32];
+        \u_uart.2447  = b[47:32];
       5'b?1???:
-        \u_uart.2454  = b[63:48];
+        \u_uart.2447  = b[63:48];
       5'b1????:
-        \u_uart.2454  = b[79:64];
+        \u_uart.2447  = b[79:64];
       default:
-        \u_uart.2454  = a;
+        \u_uart.2447  = a;
     endcase
   endfunction
-  assign _2034_ = \u_uart.2454 (16'hxxxx, { \u_uart.rx_cpt , _2025_, _2005_, _1995_, _1987_ }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  function [2:0] \u_uart.2456 ;
+  assign _2460_ = \u_uart.2447 (16'hxxxx, { \u_uart.rx_cpt , _2451_, _2431_, _2421_, _2413_ }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  function [2:0] \u_uart.2449 ;
     input [2:0] a;
     input [14:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2456  = b[2:0];
+        \u_uart.2449  = b[2:0];
       5'b???1?:
-        \u_uart.2456  = b[5:3];
+        \u_uart.2449  = b[5:3];
       5'b??1??:
-        \u_uart.2456  = b[8:6];
+        \u_uart.2449  = b[8:6];
       5'b?1???:
-        \u_uart.2456  = b[11:9];
+        \u_uart.2449  = b[11:9];
       5'b1????:
-        \u_uart.2456  = b[14:12];
+        \u_uart.2449  = b[14:12];
       default:
-        \u_uart.2456  = a;
+        \u_uart.2449  = a;
     endcase
   endfunction
-  assign _2035_ = \u_uart.2456 (3'hx, { \u_uart.rx_bit , \u_uart.rx_bit , _2006_, _1996_, \u_uart.rx_bit  }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  function [7:0] \u_uart.2458 ;
+  assign _2461_ = \u_uart.2449 (3'hx, { \u_uart.rx_bit , \u_uart.rx_bit , _2432_, _2422_, \u_uart.rx_bit  }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  function [7:0] \u_uart.2451 ;
     input [7:0] a;
     input [39:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2458  = b[7:0];
+        \u_uart.2451  = b[7:0];
       5'b???1?:
-        \u_uart.2458  = b[15:8];
+        \u_uart.2451  = b[15:8];
       5'b??1??:
-        \u_uart.2458  = b[23:16];
+        \u_uart.2451  = b[23:16];
       5'b?1???:
-        \u_uart.2458  = b[31:24];
+        \u_uart.2451  = b[31:24];
       5'b1????:
-        \u_uart.2458  = b[39:32];
+        \u_uart.2451  = b[39:32];
       default:
-        \u_uart.2458  = a;
+        \u_uart.2451  = a;
     endcase
   endfunction
-  assign _2036_ = \u_uart.2458 (8'hxx, { \u_uart.rx_sh , \u_uart.rx_sh , _2007_, \u_uart.rx_sh , \u_uart.rx_sh  }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  function [0:0] \u_uart.2461 ;
+  assign _2462_ = \u_uart.2451 (8'hxx, { \u_uart.rx_sh , \u_uart.rx_sh , _2433_, \u_uart.rx_sh , \u_uart.rx_sh  }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  function [0:0] \u_uart.2454 ;
     input [0:0] a;
     input [4:0] b;
     input [4:0] s;
     casez (s) // synopsys parallel_case
       5'b????1:
-        \u_uart.2461  = b[0:0];
+        \u_uart.2454  = b[0:0];
       5'b???1?:
-        \u_uart.2461  = b[1:1];
+        \u_uart.2454  = b[1:1];
       5'b??1??:
-        \u_uart.2461  = b[2:2];
+        \u_uart.2454  = b[2:2];
       5'b?1???:
-        \u_uart.2461  = b[3:3];
+        \u_uart.2454  = b[3:3];
       5'b1????:
-        \u_uart.2461  = b[4:4];
+        \u_uart.2454  = b[4:4];
       default:
-        \u_uart.2461  = a;
+        \u_uart.2454  = a;
     endcase
   endfunction
-  assign _2037_ = \u_uart.2461 (1'hx, { 1'h0, _2026_, 3'h0 }, { _2029_, _2027_, _2008_, _1997_, _1988_ });
-  assign _2038_ = \u_uart.tx_ecr  == 3'h7;
-  assign _2039_ = { 29'h00000000, \u_uart.tx_ecr  } + 32'd1;
-  assign _2040_ = _2038_ ? 3'h0 : _2039_[2:0];
-  assign _2041_ = _1955_ ? _2040_ : \u_uart.tx_ecr ;
-  assign _2042_ = \u_uart.tx_lec  == 3'h7;
-  assign _2043_ = { 29'h00000000, \u_uart.tx_lec  } + 32'd1;
-  assign _2044_ = _2042_ ? 3'h0 : _2043_[2:0];
-  assign _2045_ = _1985_ ? _2044_ : \u_uart.tx_lec ;
-  assign _2046_ = ~ _1985_;
-  assign _2047_ = _2046_ & _1955_;
-  assign _2048_ = { 28'h0000000, \u_uart.tx_n  } + 32'd1;
-  assign _2049_ = ~ _1955_;
-  assign _2050_ = _2049_ & _1985_;
-  assign _2051_ = { 28'h0000000, \u_uart.tx_n  } - 32'd1;
-  assign _2052_ = _2050_ ? _2051_[3:0] : \u_uart.tx_n ;
-  assign _2053_ = _2047_ ? _2048_[3:0] : _2052_;
-  assign _2054_ = \u_uart.rx_ecr  == 3'h7;
-  assign _2055_ = { 29'h00000000, \u_uart.rx_ecr  } + 32'd1;
-  assign _2056_ = _2054_ ? 3'h0 : _2055_[2:0];
-  assign _2057_ = _2037_ ? _2056_ : \u_uart.rx_ecr ;
-  assign _2058_ = \u_uart.rx_lec  == 3'h7;
-  assign _2059_ = { 29'h00000000, \u_uart.rx_lec  } + 32'd1;
-  assign _2060_ = _2058_ ? 3'h0 : _2059_[2:0];
-  assign _2061_ = _1958_ ? _2060_ : \u_uart.rx_lec ;
-  assign _2062_ = ~ _1958_;
-  assign _2063_ = _2062_ & _2037_;
-  assign _2064_ = { 28'h0000000, \u_uart.rx_n  } + 32'd1;
-  assign _2065_ = ~ _2037_;
-  assign _2066_ = _2065_ & _1958_;
-  assign _2067_ = { 28'h0000000, \u_uart.rx_n  } - 32'd1;
-  assign _2068_ = _2066_ ? _2067_[3:0] : \u_uart.rx_n ;
-  assign _2069_ = _2063_ ? _2064_[3:0] : _2068_;
-  assign _2070_ = \u_i2c.bits.reset_i  ? 16'h0137 : _1944_;
-  assign _2071_ = \u_i2c.bits.reset_i  ? 1'h0 : _1945_;
-  assign _2072_ = \u_i2c.bits.reset_i  ? 1'h0 : _1946_;
-  assign _2073_ = \u_i2c.bits.reset_i  ? 1'h0 : _1947_;
-  assign _2074_ = \u_i2c.bits.reset_i  ? 1'h0 : _2030_;
-  assign _2075_ = \u_i2c.bits.reset_i  ? 1'h0 : _2031_;
-  assign _1847_ = \u_i2c.bits.reset_i  ? 1'h0 : _1952_;
-  assign _1848_ = \u_i2c.bits.reset_i  ? 3'h0 : _2045_;
-  assign _1849_ = \u_i2c.bits.reset_i  ? 3'h0 : _2041_;
-  assign _1850_ = \u_i2c.bits.reset_i  ? 4'h0 : _2053_;
-  assign _1851_ = \u_i2c.bits.reset_i  ? 1'h0 : _1980_;
-  assign _1852_ = \u_i2c.bits.reset_i  ? \u_uart.tx_sh  : _1962_;
-  assign _1853_ = \u_i2c.bits.reset_i  ? \u_uart.tx_bit  : _1982_;
-  assign _1854_ = \u_i2c.bits.reset_i  ? \u_uart.tx_cpt  : _1983_;
-  assign _1855_ = \u_i2c.bits.reset_i  ? 1'h1 : _1984_;
-  assign _1856_ = \u_i2c.bits.reset_i  ? \u_uart.rxf  : _2032_;
-  assign _1857_ = \u_i2c.bits.reset_i  ? 3'h0 : _2061_;
-  assign _1858_ = \u_i2c.bits.reset_i  ? 3'h0 : _2057_;
-  assign _1859_ = \u_i2c.bits.reset_i  ? 4'h0 : _2069_;
-  assign _1860_ = \u_i2c.bits.reset_i  ? 1'h1 : UART_RX_i;
-  assign _1861_ = \u_i2c.bits.reset_i  ? 1'h1 : \u_uart.rx_s1 ;
-  assign _1862_ = \u_i2c.bits.reset_i  ? 3'h0 : _2033_;
-  assign _1863_ = \u_i2c.bits.reset_i  ? \u_uart.rx_cpt  : _2034_;
-  assign _1864_ = \u_i2c.bits.reset_i  ? \u_uart.rx_bit  : _2035_;
-  assign _1865_ = \u_i2c.bits.reset_i  ? \u_uart.rx_sh  : _2036_;
+  assign _2463_ = \u_uart.2454 (1'hx, { 1'h0, _2452_, 3'h0 }, { _2455_, _2453_, _2434_, _2423_, _2414_ });
+  assign _2464_ = \u_uart.tx_ecr  == 3'h7;
+  assign _2465_ = { 29'h00000000, \u_uart.tx_ecr  } + 32'd1;
+  assign _2466_ = _2464_ ? 3'h0 : _2465_[2:0];
+  assign _2467_ = _2381_ ? _2466_ : \u_uart.tx_ecr ;
+  assign _2468_ = \u_uart.tx_lec  == 3'h7;
+  assign _2469_ = { 29'h00000000, \u_uart.tx_lec  } + 32'd1;
+  assign _2470_ = _2468_ ? 3'h0 : _2469_[2:0];
+  assign _2471_ = _2411_ ? _2470_ : \u_uart.tx_lec ;
+  assign _2472_ = ~ _2411_;
+  assign _2473_ = _2472_ & _2381_;
+  assign _2474_ = { 28'h0000000, \u_uart.tx_n  } + 32'd1;
+  assign _2475_ = ~ _2381_;
+  assign _2476_ = _2475_ & _2411_;
+  assign _2477_ = { 28'h0000000, \u_uart.tx_n  } - 32'd1;
+  assign _2478_ = _2476_ ? _2477_[3:0] : \u_uart.tx_n ;
+  assign _2479_ = _2473_ ? _2474_[3:0] : _2478_;
+  assign _2480_ = \u_uart.rx_ecr  == 3'h7;
+  assign _2481_ = { 29'h00000000, \u_uart.rx_ecr  } + 32'd1;
+  assign _2482_ = _2480_ ? 3'h0 : _2481_[2:0];
+  assign _2483_ = _2463_ ? _2482_ : \u_uart.rx_ecr ;
+  assign _2484_ = \u_uart.rx_lec  == 3'h7;
+  assign _2485_ = { 29'h00000000, \u_uart.rx_lec  } + 32'd1;
+  assign _2486_ = _2484_ ? 3'h0 : _2485_[2:0];
+  assign _2487_ = _2384_ ? _2486_ : \u_uart.rx_lec ;
+  assign _2488_ = ~ _2384_;
+  assign _2489_ = _2488_ & _2463_;
+  assign _2490_ = { 28'h0000000, \u_uart.rx_n  } + 32'd1;
+  assign _2491_ = ~ _2463_;
+  assign _2492_ = _2491_ & _2384_;
+  assign _2493_ = { 28'h0000000, \u_uart.rx_n  } - 32'd1;
+  assign _2494_ = _2492_ ? _2493_[3:0] : \u_uart.rx_n ;
+  assign _2495_ = _2489_ ? _2490_[3:0] : _2494_;
+  assign _2496_ = \u_i2c.bits.reset_i  ? 16'h0137 : _2370_;
+  assign _2497_ = \u_i2c.bits.reset_i  ? 1'h0 : _2371_;
+  assign _2498_ = \u_i2c.bits.reset_i  ? 1'h0 : _2372_;
+  assign _2499_ = \u_i2c.bits.reset_i  ? 1'h0 : _2373_;
+  assign _2500_ = \u_i2c.bits.reset_i  ? 1'h0 : _2456_;
+  assign _2501_ = \u_i2c.bits.reset_i  ? 1'h0 : _2457_;
+  assign _2502_ = \u_i2c.bits.reset_i  ? 1'h0 : _2378_;
+  assign _2503_ = \u_i2c.bits.reset_i  ? 3'h0 : _2471_;
+  assign _2504_ = \u_i2c.bits.reset_i  ? 3'h0 : _2467_;
+  assign _2505_ = \u_i2c.bits.reset_i  ? 4'h0 : _2479_;
+  assign _2506_ = \u_i2c.bits.reset_i  ? 1'h0 : _2406_;
+  assign _2278_ = \u_i2c.bits.reset_i  ? \u_uart.tx_sh  : _2388_;
+  assign _2279_ = \u_i2c.bits.reset_i  ? \u_uart.tx_bit  : _2408_;
+  assign _2280_ = \u_i2c.bits.reset_i  ? \u_uart.tx_cpt  : _2409_;
+  assign _2281_ = \u_i2c.bits.reset_i  ? 1'h1 : _2410_;
+  assign _2282_ = \u_i2c.bits.reset_i  ? \u_uart.rxf  : _2458_;
+  assign _2283_ = \u_i2c.bits.reset_i  ? 3'h0 : _2487_;
+  assign _2284_ = \u_i2c.bits.reset_i  ? 3'h0 : _2483_;
+  assign _2285_ = \u_i2c.bits.reset_i  ? 4'h0 : _2495_;
+  assign _2286_ = \u_i2c.bits.reset_i  ? 1'h1 : UART_RX_i;
+  assign _2287_ = \u_i2c.bits.reset_i  ? 1'h1 : \u_uart.rx_s1 ;
+  assign _2288_ = \u_i2c.bits.reset_i  ? 3'h0 : _2459_;
+  assign _2289_ = \u_i2c.bits.reset_i  ? \u_uart.rx_cpt  : _2460_;
+  assign _2290_ = \u_i2c.bits.reset_i  ? \u_uart.rx_bit  : _2461_;
+  assign _2291_ = \u_i2c.bits.reset_i  ? \u_uart.rx_sh  : _2462_;
   always @(posedge CLK_i)
-    \u_uart.div  <= _2070_;
+    \u_uart.div  <= _2496_;
   always @(posedge CLK_i)
-    \u_uart.ie_rx  <= _2071_;
+    \u_uart.ie_rx  <= _2497_;
   always @(posedge CLK_i)
-    \u_uart.ie_tx  <= _2072_;
+    \u_uart.ie_tx  <= _2498_;
   always @(posedge CLK_i)
-    \u_uart.boucle  <= _2073_;
+    \u_uart.boucle  <= _2499_;
   always @(posedge CLK_i)
-    \u_uart.deb  <= _2074_;
+    \u_uart.deb  <= _2500_;
   always @(posedge CLK_i)
-    \u_uart.ferr_c  <= _2075_;
+    \u_uart.ferr_c  <= _2501_;
   always @(posedge CLK_i)
-    \u_uart.perdu  <= _1847_;
-  assign _1866_ = ~ \u_i2c.bits.reset_i ;
-  assign _1867_ = _1866_ & \u_uart.ecr_don ;
-  assign _1868_ = ~ _1951_;
-  assign _1869_ = _1867_ & _1868_;
+    \u_uart.perdu  <= _2502_;
+  assign _2292_ = ~ \u_i2c.bits.reset_i ;
+  assign _2293_ = _2292_ & \u_uart.ecr_don ;
+  assign _2294_ = ~ _2377_;
+  assign _2295_ = _2293_ & _2294_;
   always @(posedge CLK_i)
-    \u_uart.tx_lec  <= _1848_;
+    \u_uart.tx_lec  <= _2503_;
   always @(posedge CLK_i)
-    \u_uart.tx_ecr  <= _1849_;
+    \u_uart.tx_ecr  <= _2504_;
   always @(posedge CLK_i)
-    \u_uart.tx_n  <= _1850_;
+    \u_uart.tx_n  <= _2505_;
   always @(posedge CLK_i)
-    \u_uart.tx_occ  <= _1851_;
+    \u_uart.tx_occ  <= _2506_;
   always @(posedge CLK_i)
-    \u_uart.tx_sh  <= _1852_;
+    \u_uart.tx_sh  <= _2278_;
   always @(posedge CLK_i)
-    \u_uart.tx_bit  <= _1853_;
+    \u_uart.tx_bit  <= _2279_;
   always @(posedge CLK_i)
-    \u_uart.tx_cpt  <= _1854_;
+    \u_uart.tx_cpt  <= _2280_;
   always @(posedge CLK_i)
-    \u_uart.tx_ligne  <= _1855_;
+    \u_uart.tx_ligne  <= _2281_;
   always @(posedge CLK_i)
-    \u_uart.rxf  <= _1856_;
+    \u_uart.rxf  <= _2282_;
   always @(posedge CLK_i)
-    \u_uart.rx_lec  <= _1857_;
+    \u_uart.rx_lec  <= _2283_;
   always @(posedge CLK_i)
-    \u_uart.rx_ecr  <= _1858_;
+    \u_uart.rx_ecr  <= _2284_;
   always @(posedge CLK_i)
-    \u_uart.rx_n  <= _1859_;
+    \u_uart.rx_n  <= _2285_;
   always @(posedge CLK_i)
-    \u_uart.rx_s1  <= _1860_;
+    \u_uart.rx_s1  <= _2286_;
   always @(posedge CLK_i)
-    \u_uart.rx_s2  <= _1861_;
+    \u_uart.rx_s2  <= _2287_;
   always @(posedge CLK_i)
-    \u_uart.rx_etat  <= _1862_;
+    \u_uart.rx_etat  <= _2288_;
   always @(posedge CLK_i)
-    \u_uart.rx_cpt  <= _1863_;
+    \u_uart.rx_cpt  <= _2289_;
   always @(posedge CLK_i)
-    \u_uart.rx_bit  <= _1864_;
+    \u_uart.rx_bit  <= _2290_;
   always @(posedge CLK_i)
-    \u_uart.rx_sh  <= _1865_;
-  assign _1873_ = _1919_[2] ? _1872_ : _1871_;
-  assign _1876_ = _1920_[2] ? _1875_ : _1874_;
-  assign _1879_ = _1971_[0] ? \u_uart.tx_sh [9] : \u_uart.tx_sh [8];
-  assign _1880_ = _1971_[2] ? _1878_ : _1877_;
-  assign _1881_ = _1971_[3] ? _1879_ : _1880_;
-  assign _1882_ = ~ _2017_[2];
-  assign _1883_ = ~ _2017_[1];
-  assign _1884_ = _1882_ & _1883_;
-  assign _1885_ = _1882_ & _2017_[1];
-  assign _1886_ = _2017_[2] & _1883_;
-  assign _1887_ = _2017_[2] & _2017_[1];
-  assign _1888_ = ~ _2017_[0];
-  assign _1889_ = _1884_ & _1888_;
-  assign _1890_ = _1884_ & _2017_[0];
-  assign _1891_ = _1885_ & _1888_;
-  assign _1892_ = _1885_ & _2017_[0];
-  assign _1893_ = _1886_ & _1888_;
-  assign _1894_ = _1886_ & _2017_[0];
-  assign _1895_ = _1887_ & _1888_;
-  assign _1896_ = _1887_ & _2017_[0];
-  assign _1897_ = _1889_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [8:0];
-  assign _1898_ = _1890_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [17:9];
-  assign _1899_ = _1891_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [26:18];
-  assign _1900_ = _1892_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [35:27];
-  assign _1901_ = _1893_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [44:36];
-  assign _1902_ = _1894_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [53:45];
-  assign _1903_ = _1895_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [62:54];
-  assign _1904_ = _1896_ ? { _2011_, \u_uart.rx_sh  } : \u_uart.rxf [71:63];
-  assign _2107_ = ! \u_xspi_a.ctrl.etat ;
-  assign \u_xspi_a.ctrl.c_type  = _2107_ ? _2712_ : _2713_;
-  assign _2108_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2109_ = 1'h1 - _2108_[0];
-  assign _2110_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2111_ = 1'h1 - _2110_[0];
-  assign _2112_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_a.ctrl.ind_cmd [18:13] });
-  assign _2113_ = \u_xspi_a.ctrl.ind_cmd [9] ? _2112_[6:0] : { 1'h0, \u_xspi_a.ctrl.ind_cmd [18:13] };
-  assign _2114_ = \u_xspi_a.ctrl.ind_cmd [27] & \u_xspi_a.ctrl.ind_cmd [9];
-  assign _2115_ = \u_xspi_a.ctrl.ind_cmd [28] & \u_xspi_a.ctrl.ind_cmd [9];
-  assign _2116_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2117_ = 1'h1 - _2116_[0];
-  assign _2118_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2119_ = 1'h1 - _2118_[0];
-  assign _2120_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2121_ = 1'h1 - _2120_[0];
-  assign _2122_ = \u_xspi_a.ctrl.ecr  ? _2716_ : _2715_;
-  assign _2123_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2124_ = 1'h1 - _2123_[0];
-  assign _2125_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_a.ctrl.c_lat  });
-  assign _2126_ = _2714_ ? 3'h4 : 3'h3;
-  assign _2127_ = _2714_ ? _2125_[6:0] : 7'h00;
-  assign _2128_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2129_ = 1'h1 - _2128_[0];
-  assign _2130_ = _2718_ & _2714_;
-  assign \u_xspi_a.ctrl.t_cmd  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [7:0] : _2122_;
-  assign \u_xspi_a.ctrl.t_inv  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [26] : _2717_;
-  assign \u_xspi_a.ctrl.t_nadr  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [12:10] : _2126_;
-  assign \u_xspi_a.ctrl.t_att  = \u_xspi_a.ctrl.ind  ? _2113_ : _2127_;
-  assign \u_xspi_a.ctrl.t_ndon  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [25:20] : 6'h20;
-  assign \u_xspi_a.ctrl.t_ecr  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [19] : \u_xspi_a.ctrl.ecr ;
-  assign \u_xspi_a.ctrl.t_rwds  = \u_xspi_a.ctrl.ind  ? _2114_ : _2714_;
-  assign \u_xspi_a.ctrl.t_lvar  = \u_xspi_a.ctrl.ind  ? _2115_ : _2130_;
-  assign \u_xspi_a.ctrl.t_adr  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_adr  : { 4'h0, \u_xspi_a.ctrl.base , 5'h00 };
-  assign \u_xspi_a.ctrl.c_8d  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [9] : _2714_;
-  assign \u_xspi_a.ctrl.n_cmd  = \u_xspi_a.ctrl.c_8d  ? 9'h002 : 9'h001;
-  assign { _2131_[31:9], \u_xspi_a.ctrl.n_adr  } = { 23'h000000, \u_xspi_a.ctrl.n_cmd  } + { 29'h00000000, \u_xspi_a.ctrl.t_nadr  };
-  assign _2132_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } + { 25'h0000000, \u_xspi_a.ctrl.t_att  };
-  assign { _2133_[31:9], \u_xspi_a.ctrl.n_att  } = _2132_ + { 25'h0000000, \u_xspi_a.ctrl.t_ext  };
-  assign { _2134_[31:9], \u_xspi_a.ctrl.n_tot  } = { 23'h000000, \u_xspi_a.ctrl.n_att  } + { 26'h0000000, \u_xspi_a.ctrl.t_ndon  };
-  assign _2135_ = ! \u_xspi_a.ctrl.etat ;
-  assign _2136_ = ~ \u_xspi_a.ctrl.phy_busy_i ;
-  assign _2137_ = _2136_ & _2135_;
-  assign _2138_ = ~ \u_xspi_a.ctrl.ind_dem ;
-  assign _2139_ = _2138_ & _2137_;
-  assign _2140_ = \u_xspi_a.ctrl.etat  == 2'h1;
-  assign _2141_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  }) < $signed(32'd4);
-  assign _2142_ = _2141_ & _2140_;
-  assign _2143_ = _2139_ | _2142_;
-  assign _2144_ = \u_xspi_a.ctrl.etat  == 2'h2;
-  assign _2145_ = ~ \u_xspi_a.ctrl.ind ;
-  assign _2146_ = _2145_ & _2144_;
-  assign _2147_ = ~ \u_xspi_a.ctrl.ecr ;
-  assign _2148_ = _2147_ & _2146_;
-  assign _2149_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  }) < $signed(32'd4);
-  assign _2150_ = _2149_ & _2148_;
-  assign _2151_ = _2143_ | _2150_;
-  assign _2152_ = \u_xspi_a.ctrl.etat  == 2'h3;
-  assign _2153_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  }) < $signed(32'd4);
-  assign _2154_ = _2153_ & _2152_;
-  assign _2155_ = _2151_ | _2154_;
-  assign \u_xspi_a.ctrl.pret  = _2155_ ? 1'h1 : 1'h0;
-  assign _2156_ = \u_xspi_a.ctrl.etat  == 2'h2;
-  assign _2157_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_tot  });
-  assign _2158_ = _2157_ & _2156_;
-  assign _2159_ = { 23'h000000, \u_xspi_a.ctrl.n_tot  } - 32'd1;
-  assign _2160_ = { 23'h000000, \u_xspi_a.ctrl.slot  } == _2159_;
-  assign _2161_ = _2160_ ? 1'h1 : 1'h0;
-  assign _2162_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.t_nadr  }) > $signed(32'd0);
-  assign _2163_ = _2162_ & \u_xspi_a.ctrl.c_8d ;
-  assign _2164_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } - 32'd1;
-  assign _2165_ = { 23'h000000, \u_xspi_a.ctrl.slot  } == _2164_;
-  assign _2166_ = _2165_ & _2163_;
-  assign _2167_ = _2166_ ? 1'h1 : 1'h0;
-  assign _2168_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_cmd  });
-  assign _2169_ = \u_xspi_a.ctrl.slot  == 9'h001;
-  assign _2170_ = \u_xspi_a.ctrl.t_inv  & _2169_;
-  assign _2171_ = ~ \u_xspi_a.ctrl.t_cmd ;
-  assign _2172_ = _2170_ ? _2171_ : \u_xspi_a.ctrl.t_cmd ;
-  assign _2173_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_adr  });
-  assign _2174_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } - 32'd1;
-  assign _2175_ = _2174_ - { 23'h000000, \u_xspi_a.ctrl.slot  };
-  assign _2176_ = ! _2175_[30:0];
-  assign _2177_ = _2176_ ? \u_xspi_a.ctrl.t_adr [7:0] : 8'h00;
-  assign _2178_ = _2175_[30:0] == 31'h00000001;
-  assign _2179_ = _2178_ ? \u_xspi_a.ctrl.t_adr [15:8] : _2177_;
-  assign _2180_ = _2175_[30:0] == 31'h00000002;
-  assign _2181_ = _2180_ ? \u_xspi_a.ctrl.t_adr [23:16] : _2179_;
-  assign _2182_ = _2175_[30:0] == 31'h00000003;
-  assign _2183_ = _2182_ ? \u_xspi_a.ctrl.t_adr [31:24] : _2181_;
-  assign _2184_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_att  });
-  assign _2185_ = { 23'h000000, \u_xspi_a.ctrl.slot  } - { 23'h000000, \u_xspi_a.ctrl.n_att  };
-  assign _2186_ = ! _2185_[30:0];
-  assign _2187_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [231:224] : \u_xspi_a.ctrl.ligne [199:192];
-  assign _2188_ = _2186_ ? _2187_ : 8'h00;
-  assign _2189_ = _2185_[30:0] == 31'h00000001;
-  assign _2190_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [239:232] : \u_xspi_a.ctrl.ligne [207:200];
-  assign _2191_ = _2189_ ? _2190_ : _2188_;
-  assign _2192_ = _2185_[30:0] == 31'h00000002;
-  assign _2193_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [247:240] : \u_xspi_a.ctrl.ligne [215:208];
-  assign _2194_ = _2192_ ? _2193_ : _2191_;
-  assign _2195_ = _2185_[30:0] == 31'h00000003;
-  assign _2196_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [255:248] : \u_xspi_a.ctrl.ligne [223:216];
-  assign _2197_ = _2195_ ? _2196_ : _2194_;
-  assign _2198_ = _2185_[30:0] == 31'h00000004;
-  assign _2199_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [199:192] : \u_xspi_a.ctrl.ligne [231:224];
-  assign _2200_ = _2198_ ? _2199_ : _2197_;
-  assign _2201_ = _2185_[30:0] == 31'h00000005;
-  assign _2202_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [207:200] : \u_xspi_a.ctrl.ligne [239:232];
-  assign _2203_ = _2201_ ? _2202_ : _2200_;
-  assign _2204_ = _2185_[30:0] == 31'h00000006;
-  assign _2205_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [215:208] : \u_xspi_a.ctrl.ligne [247:240];
-  assign _2206_ = _2204_ ? _2205_ : _2203_;
-  assign _2207_ = _2185_[30:0] == 31'h00000007;
-  assign _2208_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [223:216] : \u_xspi_a.ctrl.ligne [255:248];
-  assign _2209_ = _2207_ ? _2208_ : _2206_;
-  assign _2210_ = _2185_[30:0] == 31'h00000008;
-  assign _2211_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [167:160] : \u_xspi_a.ctrl.ligne [135:128];
-  assign _2212_ = _2210_ ? _2211_ : _2209_;
-  assign _2213_ = _2185_[30:0] == 31'h00000009;
-  assign _2214_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [175:168] : \u_xspi_a.ctrl.ligne [143:136];
-  assign _2215_ = _2213_ ? _2214_ : _2212_;
-  assign _2216_ = _2185_[30:0] == 31'h0000000a;
-  assign _2217_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [183:176] : \u_xspi_a.ctrl.ligne [151:144];
-  assign _2218_ = _2216_ ? _2217_ : _2215_;
-  assign _2219_ = _2185_[30:0] == 31'h0000000b;
-  assign _2220_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [191:184] : \u_xspi_a.ctrl.ligne [159:152];
-  assign _2221_ = _2219_ ? _2220_ : _2218_;
-  assign _2222_ = _2185_[30:0] == 31'h0000000c;
-  assign _2223_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [135:128] : \u_xspi_a.ctrl.ligne [167:160];
-  assign _2224_ = _2222_ ? _2223_ : _2221_;
-  assign _2225_ = _2185_[30:0] == 31'h0000000d;
-  assign _2226_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [143:136] : \u_xspi_a.ctrl.ligne [175:168];
-  assign _2227_ = _2225_ ? _2226_ : _2224_;
-  assign _2228_ = _2185_[30:0] == 31'h0000000e;
-  assign _2229_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [151:144] : \u_xspi_a.ctrl.ligne [183:176];
-  assign _2230_ = _2228_ ? _2229_ : _2227_;
-  assign _2231_ = _2185_[30:0] == 31'h0000000f;
-  assign _2232_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [159:152] : \u_xspi_a.ctrl.ligne [191:184];
-  assign _2233_ = _2231_ ? _2232_ : _2230_;
-  assign _2234_ = _2185_[30:0] == 31'h00000010;
-  assign _2235_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [103:96] : \u_xspi_a.ctrl.ligne [71:64];
-  assign _2236_ = _2234_ ? _2235_ : _2233_;
-  assign _2237_ = _2185_[30:0] == 31'h00000011;
-  assign _2238_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [111:104] : \u_xspi_a.ctrl.ligne [79:72];
-  assign _2239_ = _2237_ ? _2238_ : _2236_;
-  assign _2240_ = _2185_[30:0] == 31'h00000012;
-  assign _2241_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [119:112] : \u_xspi_a.ctrl.ligne [87:80];
-  assign _2242_ = _2240_ ? _2241_ : _2239_;
-  assign _2243_ = _2185_[30:0] == 31'h00000013;
-  assign _2244_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [127:120] : \u_xspi_a.ctrl.ligne [95:88];
-  assign _2245_ = _2243_ ? _2244_ : _2242_;
-  assign _2246_ = _2185_[30:0] == 31'h00000014;
-  assign _2247_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [71:64] : \u_xspi_a.ctrl.ligne [103:96];
-  assign _2248_ = _2246_ ? _2247_ : _2245_;
-  assign _2249_ = _2185_[30:0] == 31'h00000015;
-  assign _2250_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [79:72] : \u_xspi_a.ctrl.ligne [111:104];
-  assign _2251_ = _2249_ ? _2250_ : _2248_;
-  assign _2252_ = _2185_[30:0] == 31'h00000016;
-  assign _2253_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [87:80] : \u_xspi_a.ctrl.ligne [119:112];
-  assign _2254_ = _2252_ ? _2253_ : _2251_;
-  assign _2255_ = _2185_[30:0] == 31'h00000017;
-  assign _2256_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [95:88] : \u_xspi_a.ctrl.ligne [127:120];
-  assign _2257_ = _2255_ ? _2256_ : _2254_;
-  assign _2258_ = _2185_[30:0] == 31'h00000018;
-  assign _2259_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [39:32] : \u_xspi_a.ctrl.ligne [7:0];
-  assign _2260_ = _2258_ ? _2259_ : _2257_;
-  assign _2261_ = _2185_[30:0] == 31'h00000019;
-  assign _2262_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [47:40] : \u_xspi_a.ctrl.ligne [15:8];
-  assign _2263_ = _2261_ ? _2262_ : _2260_;
-  assign _2264_ = _2185_[30:0] == 31'h0000001a;
-  assign _2265_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [55:48] : \u_xspi_a.ctrl.ligne [23:16];
-  assign _2266_ = _2264_ ? _2265_ : _2263_;
-  assign _2267_ = _2185_[30:0] == 31'h0000001b;
-  assign _2268_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [63:56] : \u_xspi_a.ctrl.ligne [31:24];
-  assign _2269_ = _2267_ ? _2268_ : _2266_;
-  assign _2270_ = _2185_[30:0] == 31'h0000001c;
-  assign _2271_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [7:0] : \u_xspi_a.ctrl.ligne [39:32];
-  assign _2272_ = _2270_ ? _2271_ : _2269_;
-  assign _2273_ = _2185_[30:0] == 31'h0000001d;
-  assign _2274_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [15:8] : \u_xspi_a.ctrl.ligne [47:40];
-  assign _2275_ = _2273_ ? _2274_ : _2272_;
-  assign _2276_ = _2185_[30:0] == 31'h0000001e;
-  assign _2277_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [23:16] : \u_xspi_a.ctrl.ligne [55:48];
-  assign _2278_ = _2276_ ? _2277_ : _2275_;
-  assign _2279_ = _2185_[30:0] == 31'h0000001f;
-  assign _2280_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [31:24] : \u_xspi_a.ctrl.ligne [63:56];
-  assign _2281_ = _2279_ ? _2280_ : _2278_;
-  assign _2282_ = \u_xspi_a.ctrl.t_ecr  ? 2'h0 : 2'h2;
-  assign _2283_ = \u_xspi_a.ctrl.t_ecr  ? _2281_ : 8'h00;
-  assign _2284_ = \u_xspi_a.ctrl.t_ecr  ? 1'h0 : 1'h1;
-  assign _2285_ = \u_xspi_a.ctrl.t_ecr  ? \u_xspi_a.ctrl.t_rwds  : 1'h0;
-  assign _2286_ = _2184_ ? 2'h1 : _2282_;
-  assign _2287_ = _2184_ ? 8'h00 : _2283_;
-  assign _2288_ = _2184_ ? 1'h1 : _2284_;
-  assign _2289_ = _2184_ ? 1'h0 : _2285_;
-  assign _2290_ = _2173_ ? 2'h0 : _2286_;
-  assign _2291_ = _2173_ ? _2183_ : _2287_;
-  assign _2292_ = _2173_ ? 1'h1 : _2288_;
-  assign _2293_ = _2173_ ? 1'h0 : _2289_;
-  assign _2294_ = _2168_ ? 2'h0 : _2290_;
-  assign _2295_ = _2168_ ? _2172_ : _2291_;
-  assign _2296_ = _2168_ ? 1'h1 : _2292_;
-  assign _2297_ = _2168_ ? 1'h0 : _2293_;
-  assign \u_xspi_a.phy.slot_valid_i  = _2158_ ? 1'h1 : 1'h0;
-  assign \u_xspi_a.phy.slot_kind_i  = _2158_ ? _2294_ : 2'h0;
-  assign \u_xspi_a.phy.slot_byte_i  = _2158_ ? _2295_ : 8'h00;
-  assign \u_xspi_a.phy.slot_mask_i  = _2158_ ? _2296_ : 1'h1;
-  assign \u_xspi_a.phy.slot_rwds_i  = _2158_ ? _2297_ : 1'h0;
-  assign \u_xspi_a.phy.slot_last_i  = _2158_ ? _2161_ : 1'h0;
-  assign \u_xspi_a.phy.slot_probe_i  = _2158_ ? _2167_ : 1'h0;
-  assign _2298_ = ! \u_xspi_a.ctrl.etat ;
-  assign \u_xspi_a.ctrl.occupe  = _2298_ ? 1'h0 : 1'h1;
-  assign _2299_ = \u_xspi_a.ctrl.etat  == 2'h2;
-  assign _2300_ = ~ \u_xspi_a.ctrl.ind ;
-  assign _2301_ = _2300_ & _2299_;
-  assign _2302_ = ~ \u_xspi_a.ctrl.ecr ;
-  assign _2303_ = _2302_ & _2301_;
-  assign _2304_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.rendus  }) < $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  });
-  assign _2305_ = _2304_ & _2303_;
-  assign _2306_ = { 29'h00000000, \u_xspi_a.ctrl.rendus  } + 32'd1;
-  assign _2307_ = $signed(32'd8) * $signed(_2306_);
-  assign _2308_ = $signed(_2307_) <= $signed({ 26'h0000000, \u_xspi_a.ctrl.nrx  });
-  assign _2309_ = _2308_ & _2305_;
-  assign \u_xspi_a.ctrl.mot_pret  = _2309_ ? 1'h1 : 1'h0;
-  assign \u_xspi_a.ctrl.rvalid  = \u_xspi_a.ctrl.faute_r  | \u_xspi_a.ctrl.mot_pret ;
-  assign _2310_ = 2'h3 - \u_xspi_a.ctrl.rendus [1:0];
-  assign _2311_ = \u_xspi_a.ctrl.etat  == 2'h2;
-  assign _2312_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.rendus  }) < $signed(32'd4);
-  assign _2313_ = _2312_ & _2311_;
-  assign \u_xspi_a.ctrl.s_rdata_o  = _2313_ ? _2719_ : 64'h0000000000000000;
-  assign _2314_ = \u_xspi_a.ctrl.etat  != 2'h2;
-  assign _2315_ = \u_xspi_a.ctrl.c_8d  & \u_xspi_a.ctrl.slot_take_i ;
-  assign _2316_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.t_nadr  }) > $signed(32'd0);
-  assign _2317_ = _2316_ & _2315_;
-  assign _2318_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } - 32'd1;
-  assign _2319_ = { 23'h000000, \u_xspi_a.ctrl.slot  } == _2318_;
-  assign _2320_ = _2319_ & _2317_;
-  assign _2321_ = _2320_ ? 1'h1 : \u_xspi_a.ctrl.sonde ;
-  assign _2322_ = \u_xspi_a.ctrl.sonde  & \u_xspi_a.ctrl.probe_valid_i ;
-  assign _2323_ = \u_xspi_a.ctrl.t_lvar  & \u_xspi_a.ctrl.probe_rwds_i ;
-  assign _2324_ = $signed({ 25'h0000000, \u_xspi_a.ctrl.t_att  }) >= $signed(32'd4);
-  assign _2325_ = _2324_ & _2323_;
-  assign _2326_ = _2327_ ? \u_xspi_a.ctrl.t_att  : \u_xspi_a.ctrl.t_ext ;
-  assign _2327_ = _2325_ & _2322_;
-  assign _2328_ = _2322_ ? 1'h0 : _2321_;
-  assign _2329_ = _2322_ ? \u_xspi_a.ctrl.probe_rwds_i  : \u_xspi_a.ctrl.rwds_ca ;
-  assign _2330_ = _2314_ ? 7'h00 : _2326_;
-  assign _2331_ = _2314_ ? 1'h0 : _2328_;
-  assign _2332_ = _2314_ ? \u_xspi_a.ctrl.rwds_ca  : _2329_;
-  assign _2333_ = ! \u_registres.num [3:0];
-  assign _2334_ = \u_registres.num [3:0] == 4'h1;
-  assign _2335_ = \u_registres.num [3:0] == 4'h2;
-  assign _2336_ = \u_xspi_a.ctrl.ind_act  ? \u_xspi_a.ctrl.ind_cmd  : \u_i2c.wdata_i [30:0];
-  assign _2337_ = _2339_ ? 1'h1 : \u_xspi_a.ctrl.ind_dem ;
-  assign _2338_ = \u_xspi_a.ctrl.go_ok  ? 1'h0 : 1'h1;
-  assign _2339_ = \u_xspi_a.ctrl.go_ok  & \u_i2c.wdata_i [31];
-  assign _2340_ = \u_i2c.wdata_i [31] ? _2338_ : 1'h0;
-  assign _2341_ = \u_registres.num [3:0] == 4'h4;
-  assign _2342_ = \u_xspi_a.ctrl.ind_act  ? \u_xspi_a.ctrl.ind_adr  : \u_i2c.wdata_i ;
-  assign _2343_ = \u_registres.num [3:0] == 4'h5;
-  assign _2344_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
-  assign _2345_ = 3'h7 - _2344_[2:0];
-  assign _2346_ = \u_xspi_a.ctrl.ind_act  ? \u_xspi_a.ctrl.tampon  : { _2742_, _2741_, _2740_, _2739_, _2738_, _2737_, _2736_, _2735_ };
-  assign _2347_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
-  assign _2348_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
-  assign _2349_ = _2347_ & _2348_;
-  function [5:0] \u_xspi_a.ctrl.10684 ;
-    input [5:0] a;
-    input [35:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10684  = b[5:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10684  = b[11:6];
-      6'b???1??:
-        \u_xspi_a.ctrl.10684  = b[17:12];
-      6'b??1???:
-        \u_xspi_a.ctrl.10684  = b[23:18];
-      6'b?1????:
-        \u_xspi_a.ctrl.10684  = b[29:24];
-      6'b1?????:
-        \u_xspi_a.ctrl.10684  = b[35:30];
-      default:
-        \u_xspi_a.ctrl.10684  = a;
-    endcase
-  endfunction
-  assign _2350_ = \u_xspi_a.ctrl.10684 (\u_xspi_a.ctrl.ctrl , { \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_i2c.wdata_i [5:0] }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  function [31:0] \u_xspi_a.ctrl.10686 ;
-    input [31:0] a;
-    input [191:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10686  = b[31:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10686  = b[63:32];
-      6'b???1??:
-        \u_xspi_a.ctrl.10686  = b[95:64];
-      6'b??1???:
-        \u_xspi_a.ctrl.10686  = b[127:96];
-      6'b?1????:
-        \u_xspi_a.ctrl.10686  = b[159:128];
-      6'b1?????:
-        \u_xspi_a.ctrl.10686  = b[191:160];
-      default:
-        \u_xspi_a.ctrl.10686  = a;
-    endcase
-  endfunction
-  assign _2351_ = \u_xspi_a.ctrl.10686 (\u_xspi_a.ctrl.cfg [31:0], { \u_xspi_a.ctrl.cfg [31:0], \u_xspi_a.ctrl.cfg [31:0], \u_xspi_a.ctrl.cfg [31:0], \u_i2c.wdata_i , \u_xspi_a.ctrl.cfg [31:0], \u_xspi_a.ctrl.cfg [31:0] }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  function [31:0] \u_xspi_a.ctrl.10688 ;
-    input [31:0] a;
-    input [191:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10688  = b[31:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10688  = b[63:32];
-      6'b???1??:
-        \u_xspi_a.ctrl.10688  = b[95:64];
-      6'b??1???:
-        \u_xspi_a.ctrl.10688  = b[127:96];
-      6'b?1????:
-        \u_xspi_a.ctrl.10688  = b[159:128];
-      6'b1?????:
-        \u_xspi_a.ctrl.10688  = b[191:160];
-      default:
-        \u_xspi_a.ctrl.10688  = a;
-    endcase
-  endfunction
-  assign _2352_ = \u_xspi_a.ctrl.10688 (\u_xspi_a.ctrl.cfg [63:32], { \u_xspi_a.ctrl.cfg [63:32], \u_xspi_a.ctrl.cfg [63:32], \u_xspi_a.ctrl.cfg [63:32], \u_xspi_a.ctrl.cfg [63:32], \u_i2c.wdata_i , \u_xspi_a.ctrl.cfg [63:32] }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  function [30:0] \u_xspi_a.ctrl.10689 ;
-    input [30:0] a;
-    input [185:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10689  = b[30:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10689  = b[61:31];
-      6'b???1??:
-        \u_xspi_a.ctrl.10689  = b[92:62];
-      6'b??1???:
-        \u_xspi_a.ctrl.10689  = b[123:93];
-      6'b?1????:
-        \u_xspi_a.ctrl.10689  = b[154:124];
-      6'b1?????:
-        \u_xspi_a.ctrl.10689  = b[185:155];
-      default:
-        \u_xspi_a.ctrl.10689  = a;
-    endcase
-  endfunction
-  assign _2353_ = \u_xspi_a.ctrl.10689 (\u_xspi_a.ctrl.ind_cmd , { \u_xspi_a.ctrl.ind_cmd , \u_xspi_a.ctrl.ind_cmd , _2336_, \u_xspi_a.ctrl.ind_cmd , \u_xspi_a.ctrl.ind_cmd , \u_xspi_a.ctrl.ind_cmd  }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  function [31:0] \u_xspi_a.ctrl.10690 ;
-    input [31:0] a;
-    input [191:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10690  = b[31:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10690  = b[63:32];
-      6'b???1??:
-        \u_xspi_a.ctrl.10690  = b[95:64];
-      6'b??1???:
-        \u_xspi_a.ctrl.10690  = b[127:96];
-      6'b?1????:
-        \u_xspi_a.ctrl.10690  = b[159:128];
-      6'b1?????:
-        \u_xspi_a.ctrl.10690  = b[191:160];
-      default:
-        \u_xspi_a.ctrl.10690  = a;
-    endcase
-  endfunction
-  assign _2354_ = \u_xspi_a.ctrl.10690 (\u_xspi_a.ctrl.ind_adr , { \u_xspi_a.ctrl.ind_adr , _2342_, \u_xspi_a.ctrl.ind_adr , \u_xspi_a.ctrl.ind_adr , \u_xspi_a.ctrl.ind_adr , \u_xspi_a.ctrl.ind_adr  }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  function [0:0] \u_xspi_a.ctrl.10691 ;
-    input [0:0] a;
-    input [5:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10691  = b[0:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10691  = b[1:1];
-      6'b???1??:
-        \u_xspi_a.ctrl.10691  = b[2:2];
-      6'b??1???:
-        \u_xspi_a.ctrl.10691  = b[3:3];
-      6'b?1????:
-        \u_xspi_a.ctrl.10691  = b[4:4];
-      6'b1?????:
-        \u_xspi_a.ctrl.10691  = b[5:5];
-      default:
-        \u_xspi_a.ctrl.10691  = a;
-    endcase
-  endfunction
-  assign _2355_ = \u_xspi_a.ctrl.10691 (\u_xspi_a.ctrl.ind_dem , { \u_xspi_a.ctrl.ind_dem , \u_xspi_a.ctrl.ind_dem , _2337_, \u_xspi_a.ctrl.ind_dem , \u_xspi_a.ctrl.ind_dem , \u_xspi_a.ctrl.ind_dem  }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  function [0:0] \u_xspi_a.ctrl.10692 ;
-    input [0:0] a;
-    input [5:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10692  = b[0:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10692  = b[1:1];
-      6'b???1??:
-        \u_xspi_a.ctrl.10692  = b[2:2];
-      6'b??1???:
-        \u_xspi_a.ctrl.10692  = b[3:3];
-      6'b?1????:
-        \u_xspi_a.ctrl.10692  = b[4:4];
-      6'b1?????:
-        \u_xspi_a.ctrl.10692  = b[5:5];
-      default:
-        \u_xspi_a.ctrl.10692  = a;
-    endcase
-  endfunction
-  assign _2356_ = \u_xspi_a.ctrl.10692 (\u_xspi_a.ctrl.ind_err , { \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_err , _2340_, \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_err  }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  function [255:0] \u_xspi_a.ctrl.10693 ;
-    input [255:0] a;
-    input [1535:0] b;
-    input [5:0] s;
-    casez (s) // synopsys parallel_case
-      6'b?????1:
-        \u_xspi_a.ctrl.10693  = b[255:0];
-      6'b????1?:
-        \u_xspi_a.ctrl.10693  = b[511:256];
-      6'b???1??:
-        \u_xspi_a.ctrl.10693  = b[767:512];
-      6'b??1???:
-        \u_xspi_a.ctrl.10693  = b[1023:768];
-      6'b?1????:
-        \u_xspi_a.ctrl.10693  = b[1279:1024];
-      6'b1?????:
-        \u_xspi_a.ctrl.10693  = b[1535:1280];
-      default:
-        \u_xspi_a.ctrl.10693  = a;
-    endcase
-  endfunction
-  assign _2357_ = \u_xspi_a.ctrl.10693 (\u_xspi_a.ctrl.tampon , { _2346_, \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon  }, { _2349_, _2343_, _2341_, _2335_, _2334_, _2333_ });
-  assign _2358_ = \u_xspi_a.ctrl.reg_we_i  ? _2350_ : \u_xspi_a.ctrl.ctrl ;
-  assign _2359_ = \u_xspi_a.ctrl.reg_we_i  ? { _2352_, _2351_ } : \u_xspi_a.ctrl.cfg ;
-  assign _2360_ = \u_xspi_a.ctrl.reg_we_i  ? _2353_ : \u_xspi_a.ctrl.ind_cmd ;
-  assign _2361_ = \u_xspi_a.ctrl.reg_we_i  ? _2354_ : \u_xspi_a.ctrl.ind_adr ;
-  assign _2362_ = \u_xspi_a.ctrl.reg_we_i  ? _2355_ : \u_xspi_a.ctrl.ind_dem ;
-  assign _2363_ = \u_xspi_a.ctrl.reg_we_i  ? _2356_ : \u_xspi_a.ctrl.ind_err ;
-  assign _2364_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_ : \u_xspi_a.ctrl.tampon ;
-  assign _2365_ = ~ \u_xspi_a.ctrl.phy_busy_i ;
-  assign _2366_ = _2365_ & \u_xspi_a.ctrl.ind_dem ;
-  assign _2367_ = \u_xspi_a.ctrl.pret  & \u_xspi_a.ctrl.s_req_i ;
-  assign _2368_ = ! \u_xspi_a.ctrl.c_type ;
-  assign _2369_ = ~ \u_xspi_a.ctrl.s_write_i ;
-  assign _2370_ = \u_xspi_a.ctrl.s_write_i  ? 2'h1 : 2'h2;
-  assign _2371_ = _2368_ ? 2'h3 : _2370_;
-  assign _2372_ = _2368_ ? _2369_ : 1'h0;
-  assign _2373_ = _2367_ ? _2371_ : \u_xspi_a.ctrl.etat ;
-  assign _2374_ = _2367_ ? \u_xspi_a.ctrl.s_write_i  : \u_xspi_a.ctrl.ecr ;
-  assign _2375_ = _2367_ ? \u_xspi_a.ctrl.s_cs_i  : \u_xspi_a.ctrl.cs_l ;
-  assign _2376_ = _2367_ ? \u_xspi_a.ctrl.s_addr_i [27:5] : \u_xspi_a.ctrl.base ;
-  assign _2377_ = _2367_ ? 3'h1 : \u_xspi_a.ctrl.acc ;
-  assign _2378_ = _2367_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [255:192];
-  assign _2379_ = _2367_ ? 6'h00 : \u_xspi_a.ctrl.nrx ;
-  assign _2380_ = _2367_ ? 3'h0 : \u_xspi_a.ctrl.rendus ;
-  assign _2381_ = _2367_ ? 9'h000 : \u_xspi_a.ctrl.slot ;
-  assign _2382_ = _2367_ ? _2372_ : 1'h0;
-  assign _2383_ = _2367_ ? 1'h0 : \u_xspi_a.ctrl.ind ;
-  assign _2384_ = _2366_ ? 2'h2 : _2373_;
-  assign _2385_ = _2366_ ? \u_xspi_a.ctrl.ind_cmd [19] : _2374_;
-  assign _2386_ = _2366_ ? \u_xspi_a.ctrl.ind_cmd [8] : _2375_;
-  assign _2387_ = _2366_ ? \u_xspi_a.ctrl.base  : _2376_;
-  assign _2388_ = _2366_ ? \u_xspi_a.ctrl.acc  : _2377_;
-  assign _2389_ = _2366_ ? \u_xspi_a.ctrl.ligne [255:192] : _2378_;
-  assign _2390_ = _2366_ ? 6'h00 : _2379_;
-  assign _2391_ = _2366_ ? \u_xspi_a.ctrl.rendus  : _2380_;
-  assign _2392_ = _2366_ ? 9'h000 : _2381_;
-  assign _2393_ = _2366_ ? 1'h0 : _2382_;
-  assign _2394_ = _2366_ ? 1'h1 : _2383_;
-  assign _2395_ = _2366_ ? 1'h0 : _2362_;
-  assign _2396_ = ! \u_xspi_a.ctrl.etat ;
-  assign _2397_ = \u_xspi_a.ctrl.pret  & \u_xspi_a.ctrl.s_req_i ;
-  assign _2398_ = 2'h3 - \u_xspi_a.ctrl.acc [1:0];
-  assign _2399_ = { 29'h00000000, \u_xspi_a.ctrl.acc  } + 32'd1;
-  assign _2400_ = \u_xspi_a.ctrl.acc  == 3'h3;
-  assign _2401_ = _2402_ ? 2'h2 : \u_xspi_a.ctrl.etat ;
-  assign _2402_ = _2400_ & _2397_;
-  assign _2403_ = _2397_ ? _2399_[2:0] : \u_xspi_a.ctrl.acc ;
-  assign _2404_ = _2397_ ? { _2752_, _2751_, _2750_, _2749_ } : \u_xspi_a.ctrl.ligne ;
-  assign _2405_ = \u_xspi_a.ctrl.etat  == 2'h1;
-  assign _2406_ = \u_xspi_a.ctrl.pret  & \u_xspi_a.ctrl.s_req_i ;
-  assign _2407_ = ~ \u_xspi_a.ctrl.ecr ;
-  assign _2408_ = { 29'h00000000, \u_xspi_a.ctrl.acc  } + 32'd1;
-  assign _2409_ = _2406_ ? _2408_[2:0] : \u_xspi_a.ctrl.acc ;
-  assign _2410_ = _2406_ ? _2407_ : 1'h0;
-  assign _2411_ = \u_xspi_a.ctrl.acc  == 3'h4;
-  assign _2412_ = ~ \u_xspi_a.ctrl.faute_r ;
-  assign _2413_ = _2412_ & _2411_;
-  assign _2414_ = _2413_ ? 2'h0 : \u_xspi_a.ctrl.etat ;
-  assign _2415_ = \u_xspi_a.ctrl.etat  == 2'h3;
-  assign _2416_ = ~ \u_xspi_a.ctrl.ind ;
-  assign _2417_ = ~ \u_xspi_a.ctrl.ecr ;
-  assign _2418_ = _2417_ & _2416_;
-  assign _2419_ = \u_xspi_a.ctrl.s_req_i  & _2418_;
-  assign _2420_ = \u_xspi_a.ctrl.pret  & _2419_;
-  assign _2421_ = { 29'h00000000, \u_xspi_a.ctrl.acc  } + 32'd1;
-  assign _2422_ = _2420_ ? _2421_[2:0] : \u_xspi_a.ctrl.acc ;
-  assign _2423_ = { 23'h000000, \u_xspi_a.ctrl.slot  } + 32'd1;
-  assign _2424_ = \u_xspi_a.ctrl.slot_take_i  ? _2423_[8:0] : \u_xspi_a.ctrl.slot ;
-  assign _2425_ = $signed({ 26'h0000000, \u_xspi_a.ctrl.nrx  }) < $signed(32'd32);
-  assign _2426_ = _2425_ & \u_xspi_a.ctrl.rx_valid_i ;
-  assign _2427_ = ! \u_xspi_a.ctrl.nrx ;
-  assign _2428_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [199:192] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2429_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[231:224] : \u_xspi_a.ctrl.tampon [231:224];
-  assign _2430_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2429_;
-  assign _2431_ = _2427_ ? _2428_ : \u_xspi_a.ctrl.ligne [199:192];
-  assign _2432_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[231:224] : \u_xspi_a.ctrl.tampon [231:224];
-  assign _2433_ = _2427_ ? _2430_ : _2432_;
-  assign _2434_ = \u_xspi_a.ctrl.nrx  == 6'h01;
-  assign _2435_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [207:200] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2436_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[239:232] : \u_xspi_a.ctrl.tampon [239:232];
-  assign _2437_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2436_;
-  assign _2438_ = _2434_ ? _2435_ : \u_xspi_a.ctrl.ligne [207:200];
-  assign _2439_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[239:232] : \u_xspi_a.ctrl.tampon [239:232];
-  assign _2440_ = _2434_ ? _2437_ : _2439_;
-  assign _2441_ = \u_xspi_a.ctrl.nrx  == 6'h02;
-  assign _2442_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [215:208] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2443_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[247:240] : \u_xspi_a.ctrl.tampon [247:240];
-  assign _2444_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2443_;
-  assign _2445_ = _2441_ ? _2442_ : \u_xspi_a.ctrl.ligne [215:208];
-  assign _2446_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[247:240] : \u_xspi_a.ctrl.tampon [247:240];
-  assign _2447_ = _2441_ ? _2444_ : _2446_;
-  assign _2448_ = \u_xspi_a.ctrl.nrx  == 6'h03;
-  assign _2449_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [223:216] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2450_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[255:248] : \u_xspi_a.ctrl.tampon [255:248];
-  assign _2451_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2450_;
-  assign _2452_ = _2448_ ? _2449_ : \u_xspi_a.ctrl.ligne [223:216];
-  assign _2453_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[255:248] : \u_xspi_a.ctrl.tampon [255:248];
-  assign _2454_ = _2448_ ? _2451_ : _2453_;
-  assign _2455_ = \u_xspi_a.ctrl.nrx  == 6'h04;
-  assign _2456_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [231:224] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2457_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[199:192] : \u_xspi_a.ctrl.tampon [199:192];
-  assign _2458_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2457_;
-  assign _2459_ = _2455_ ? _2456_ : \u_xspi_a.ctrl.ligne [231:224];
-  assign _2460_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[199:192] : \u_xspi_a.ctrl.tampon [199:192];
-  assign _2461_ = _2455_ ? _2458_ : _2460_;
-  assign _2462_ = \u_xspi_a.ctrl.nrx  == 6'h05;
-  assign _2463_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [239:232] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2464_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[207:200] : \u_xspi_a.ctrl.tampon [207:200];
-  assign _2465_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2464_;
-  assign _2466_ = _2462_ ? _2463_ : \u_xspi_a.ctrl.ligne [239:232];
-  assign _2467_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[207:200] : \u_xspi_a.ctrl.tampon [207:200];
-  assign _2468_ = _2462_ ? _2465_ : _2467_;
-  assign _2469_ = \u_xspi_a.ctrl.nrx  == 6'h06;
-  assign _2470_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [247:240] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2471_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[215:208] : \u_xspi_a.ctrl.tampon [215:208];
-  assign _2472_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2471_;
-  assign _2473_ = _2469_ ? _2470_ : \u_xspi_a.ctrl.ligne [247:240];
-  assign _2474_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[215:208] : \u_xspi_a.ctrl.tampon [215:208];
-  assign _2475_ = _2469_ ? _2472_ : _2474_;
-  assign _2476_ = \u_xspi_a.ctrl.nrx  == 6'h07;
-  assign _2477_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [255:248] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2478_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[223:216] : \u_xspi_a.ctrl.tampon [223:216];
-  assign _2479_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2478_;
-  assign _2480_ = _2476_ ? _2477_ : \u_xspi_a.ctrl.ligne [255:248];
-  assign _2481_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[223:216] : \u_xspi_a.ctrl.tampon [223:216];
-  assign _2482_ = _2476_ ? _2479_ : _2481_;
-  assign _2483_ = \u_xspi_a.ctrl.nrx  == 6'h08;
-  assign _2484_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [135:128] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2485_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[167:160] : \u_xspi_a.ctrl.tampon [167:160];
-  assign _2486_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2485_;
-  assign _2487_ = _2483_ ? _2484_ : \u_xspi_a.ctrl.ligne [135:128];
-  assign _2488_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[167:160] : \u_xspi_a.ctrl.tampon [167:160];
-  assign _2489_ = _2483_ ? _2486_ : _2488_;
-  assign _2490_ = \u_xspi_a.ctrl.nrx  == 6'h09;
-  assign _2491_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [143:136] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2492_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[175:168] : \u_xspi_a.ctrl.tampon [175:168];
-  assign _2493_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2492_;
-  assign _2494_ = _2490_ ? _2491_ : \u_xspi_a.ctrl.ligne [143:136];
-  assign _2495_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[175:168] : \u_xspi_a.ctrl.tampon [175:168];
-  assign _2496_ = _2490_ ? _2493_ : _2495_;
-  assign _2497_ = \u_xspi_a.ctrl.nrx  == 6'h0a;
-  assign _2498_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [151:144] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2499_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[183:176] : \u_xspi_a.ctrl.tampon [183:176];
-  assign _2500_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2499_;
-  assign _2501_ = _2497_ ? _2498_ : \u_xspi_a.ctrl.ligne [151:144];
-  assign _2502_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[183:176] : \u_xspi_a.ctrl.tampon [183:176];
-  assign _2503_ = _2497_ ? _2500_ : _2502_;
-  assign _2504_ = \u_xspi_a.ctrl.nrx  == 6'h0b;
-  assign _2505_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [159:152] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2506_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[191:184] : \u_xspi_a.ctrl.tampon [191:184];
-  assign _2507_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2506_;
-  assign _2508_ = _2504_ ? _2505_ : \u_xspi_a.ctrl.ligne [159:152];
-  assign _2509_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[191:184] : \u_xspi_a.ctrl.tampon [191:184];
-  assign _2510_ = _2504_ ? _2507_ : _2509_;
-  assign _2511_ = \u_xspi_a.ctrl.nrx  == 6'h0c;
-  assign _2512_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [167:160] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2513_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[135:128] : \u_xspi_a.ctrl.tampon [135:128];
-  assign _2514_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2513_;
-  assign _2515_ = _2511_ ? _2512_ : \u_xspi_a.ctrl.ligne [167:160];
-  assign _2516_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[135:128] : \u_xspi_a.ctrl.tampon [135:128];
-  assign _2517_ = _2511_ ? _2514_ : _2516_;
-  assign _2518_ = \u_xspi_a.ctrl.nrx  == 6'h0d;
-  assign _2519_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [175:168] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2520_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[143:136] : \u_xspi_a.ctrl.tampon [143:136];
-  assign _2521_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2520_;
-  assign _2522_ = _2518_ ? _2519_ : \u_xspi_a.ctrl.ligne [175:168];
-  assign _2523_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[143:136] : \u_xspi_a.ctrl.tampon [143:136];
-  assign _2524_ = _2518_ ? _2521_ : _2523_;
-  assign _2525_ = \u_xspi_a.ctrl.nrx  == 6'h0e;
-  assign _2526_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [183:176] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2527_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[151:144] : \u_xspi_a.ctrl.tampon [151:144];
-  assign _2528_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2527_;
-  assign _2529_ = _2525_ ? _2526_ : \u_xspi_a.ctrl.ligne [183:176];
-  assign _2530_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[151:144] : \u_xspi_a.ctrl.tampon [151:144];
-  assign _2531_ = _2525_ ? _2528_ : _2530_;
-  assign _2532_ = \u_xspi_a.ctrl.nrx  == 6'h0f;
-  assign _2533_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [191:184] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2534_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[159:152] : \u_xspi_a.ctrl.tampon [159:152];
-  assign _2535_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2534_;
-  assign _2536_ = _2532_ ? _2533_ : \u_xspi_a.ctrl.ligne [191:184];
-  assign _2537_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[159:152] : \u_xspi_a.ctrl.tampon [159:152];
-  assign _2538_ = _2532_ ? _2535_ : _2537_;
-  assign _2539_ = \u_xspi_a.ctrl.nrx  == 6'h10;
-  assign _2540_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [71:64] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2541_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[103:96] : \u_xspi_a.ctrl.tampon [103:96];
-  assign _2542_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2541_;
-  assign _2543_ = _2539_ ? _2540_ : \u_xspi_a.ctrl.ligne [71:64];
-  assign _2544_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[103:96] : \u_xspi_a.ctrl.tampon [103:96];
-  assign _2545_ = _2539_ ? _2542_ : _2544_;
-  assign _2546_ = \u_xspi_a.ctrl.nrx  == 6'h11;
-  assign _2547_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [79:72] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2548_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[111:104] : \u_xspi_a.ctrl.tampon [111:104];
-  assign _2549_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2548_;
-  assign _2550_ = _2546_ ? _2547_ : \u_xspi_a.ctrl.ligne [79:72];
-  assign _2551_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[111:104] : \u_xspi_a.ctrl.tampon [111:104];
-  assign _2552_ = _2546_ ? _2549_ : _2551_;
-  assign _2553_ = \u_xspi_a.ctrl.nrx  == 6'h12;
-  assign _2554_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [87:80] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2555_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[119:112] : \u_xspi_a.ctrl.tampon [119:112];
-  assign _2556_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2555_;
-  assign _2557_ = _2553_ ? _2554_ : \u_xspi_a.ctrl.ligne [87:80];
-  assign _2558_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[119:112] : \u_xspi_a.ctrl.tampon [119:112];
-  assign _2559_ = _2553_ ? _2556_ : _2558_;
-  assign _2560_ = \u_xspi_a.ctrl.nrx  == 6'h13;
-  assign _2561_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [95:88] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2562_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[127:120] : \u_xspi_a.ctrl.tampon [127:120];
-  assign _2563_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2562_;
-  assign _2564_ = _2560_ ? _2561_ : \u_xspi_a.ctrl.ligne [95:88];
-  assign _2565_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[127:120] : \u_xspi_a.ctrl.tampon [127:120];
-  assign _2566_ = _2560_ ? _2563_ : _2565_;
-  assign _2567_ = \u_xspi_a.ctrl.nrx  == 6'h14;
-  assign _2568_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [103:96] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2569_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[71:64] : \u_xspi_a.ctrl.tampon [71:64];
-  assign _2570_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2569_;
-  assign _2571_ = _2567_ ? _2568_ : \u_xspi_a.ctrl.ligne [103:96];
-  assign _2572_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[71:64] : \u_xspi_a.ctrl.tampon [71:64];
-  assign _2573_ = _2567_ ? _2570_ : _2572_;
-  assign _2574_ = \u_xspi_a.ctrl.nrx  == 6'h15;
-  assign _2575_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [111:104] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2576_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[79:72] : \u_xspi_a.ctrl.tampon [79:72];
-  assign _2577_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2576_;
-  assign _2578_ = _2574_ ? _2575_ : \u_xspi_a.ctrl.ligne [111:104];
-  assign _2579_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[79:72] : \u_xspi_a.ctrl.tampon [79:72];
-  assign _2580_ = _2574_ ? _2577_ : _2579_;
-  assign _2581_ = \u_xspi_a.ctrl.nrx  == 6'h16;
-  assign _2582_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [119:112] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2583_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[87:80] : \u_xspi_a.ctrl.tampon [87:80];
-  assign _2584_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2583_;
-  assign _2585_ = _2581_ ? _2582_ : \u_xspi_a.ctrl.ligne [119:112];
-  assign _2586_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[87:80] : \u_xspi_a.ctrl.tampon [87:80];
-  assign _2587_ = _2581_ ? _2584_ : _2586_;
-  assign _2588_ = \u_xspi_a.ctrl.nrx  == 6'h17;
-  assign _2589_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [127:120] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2590_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[95:88] : \u_xspi_a.ctrl.tampon [95:88];
-  assign _2591_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2590_;
-  assign _2592_ = _2588_ ? _2589_ : \u_xspi_a.ctrl.ligne [127:120];
-  assign _2593_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[95:88] : \u_xspi_a.ctrl.tampon [95:88];
-  assign _2594_ = _2588_ ? _2591_ : _2593_;
-  assign _2595_ = \u_xspi_a.ctrl.nrx  == 6'h18;
-  assign _2596_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [7:0] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2597_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[39:32] : \u_xspi_a.ctrl.tampon [39:32];
-  assign _2598_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2597_;
-  assign _2599_ = _2595_ ? _2596_ : \u_xspi_a.ctrl.ligne [7:0];
-  assign _2600_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[39:32] : \u_xspi_a.ctrl.tampon [39:32];
-  assign _2601_ = _2595_ ? _2598_ : _2600_;
-  assign _2602_ = \u_xspi_a.ctrl.nrx  == 6'h19;
-  assign _2603_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [15:8] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2604_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[47:40] : \u_xspi_a.ctrl.tampon [47:40];
-  assign _2605_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2604_;
-  assign _2606_ = _2602_ ? _2603_ : \u_xspi_a.ctrl.ligne [15:8];
-  assign _2607_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[47:40] : \u_xspi_a.ctrl.tampon [47:40];
-  assign _2608_ = _2602_ ? _2605_ : _2607_;
-  assign _2609_ = \u_xspi_a.ctrl.nrx  == 6'h1a;
-  assign _2610_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [23:16] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2611_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[55:48] : \u_xspi_a.ctrl.tampon [55:48];
-  assign _2612_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2611_;
-  assign _2613_ = _2609_ ? _2610_ : \u_xspi_a.ctrl.ligne [23:16];
-  assign _2614_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[55:48] : \u_xspi_a.ctrl.tampon [55:48];
-  assign _2615_ = _2609_ ? _2612_ : _2614_;
-  assign _2616_ = \u_xspi_a.ctrl.nrx  == 6'h1b;
-  assign _2617_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [31:24] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2618_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[63:56] : \u_xspi_a.ctrl.tampon [63:56];
-  assign _2619_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2618_;
-  assign _2620_ = _2616_ ? _2617_ : \u_xspi_a.ctrl.ligne [31:24];
-  assign _2621_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[63:56] : \u_xspi_a.ctrl.tampon [63:56];
-  assign _2622_ = _2616_ ? _2619_ : _2621_;
-  assign _2623_ = \u_xspi_a.ctrl.nrx  == 6'h1c;
-  assign _2624_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [39:32] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2625_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[7:0] : \u_xspi_a.ctrl.tampon [7:0];
-  assign _2626_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2625_;
-  assign _2627_ = _2623_ ? _2624_ : \u_xspi_a.ctrl.ligne [39:32];
-  assign _2628_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[7:0] : \u_xspi_a.ctrl.tampon [7:0];
-  assign _2629_ = _2623_ ? _2626_ : _2628_;
-  assign _2630_ = \u_xspi_a.ctrl.nrx  == 6'h1d;
-  assign _2631_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [47:40] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2632_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[15:8] : \u_xspi_a.ctrl.tampon [15:8];
-  assign _2633_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2632_;
-  assign _2634_ = _2630_ ? _2631_ : \u_xspi_a.ctrl.ligne [47:40];
-  assign _2635_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[15:8] : \u_xspi_a.ctrl.tampon [15:8];
-  assign _2636_ = _2630_ ? _2633_ : _2635_;
-  assign _2637_ = \u_xspi_a.ctrl.nrx  == 6'h1e;
-  assign _2638_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [55:48] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2639_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[23:16] : \u_xspi_a.ctrl.tampon [23:16];
-  assign _2640_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2639_;
-  assign _2641_ = _2637_ ? _2638_ : \u_xspi_a.ctrl.ligne [55:48];
-  assign _2642_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[23:16] : \u_xspi_a.ctrl.tampon [23:16];
-  assign _2643_ = _2637_ ? _2640_ : _2642_;
-  assign _2644_ = \u_xspi_a.ctrl.nrx  == 6'h1f;
-  assign _2645_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [63:56] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2646_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[31:24] : \u_xspi_a.ctrl.tampon [31:24];
-  assign _2647_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2646_;
-  assign _2648_ = _2644_ ? _2645_ : \u_xspi_a.ctrl.ligne [63:56];
-  assign _2649_ = \u_xspi_a.ctrl.reg_we_i  ? _2357_[31:24] : \u_xspi_a.ctrl.tampon [31:24];
-  assign _2650_ = _2644_ ? _2647_ : _2649_;
-  assign _2651_ = { 26'h0000000, \u_xspi_a.ctrl.nrx  } + 32'd1;
-  assign _2652_ = _2426_ ? { _2480_, _2473_, _2466_, _2459_, _2452_, _2445_, _2438_, _2431_, _2536_, _2529_, _2522_, _2515_, _2508_, _2501_, _2494_, _2487_, _2592_, _2585_, _2578_, _2571_, _2564_, _2557_, _2550_, _2543_, _2648_, _2641_, _2634_, _2627_, _2620_, _2613_, _2606_, _2599_ } : \u_xspi_a.ctrl.ligne ;
-  assign _2653_ = _2426_ ? _2651_[5:0] : \u_xspi_a.ctrl.nrx ;
-  assign _2654_ = _2426_ ? { _2454_, _2447_, _2440_, _2433_, _2482_, _2475_, _2468_, _2461_, _2510_, _2503_, _2496_, _2489_, _2538_, _2531_, _2524_, _2517_, _2566_, _2559_, _2552_, _2545_, _2594_, _2587_, _2580_, _2573_, _2622_, _2615_, _2608_, _2601_, _2650_, _2643_, _2636_, _2629_ } : _2364_;
-  assign _2655_ = { 29'h00000000, \u_xspi_a.ctrl.rendus  } + 32'd1;
-  assign _2656_ = \u_xspi_a.ctrl.mot_pret  ? _2655_[2:0] : \u_xspi_a.ctrl.rendus ;
-  assign _2657_ = \u_xspi_a.ctrl.slot  == \u_xspi_a.ctrl.n_tot ;
-  assign _2658_ = _2657_ & \u_xspi_a.ctrl.t_ecr ;
-  assign _2659_ = ~ \u_xspi_a.ctrl.ind ;
-  assign _2660_ = ~ \u_xspi_a.ctrl.ecr ;
-  assign _2661_ = _2660_ & _2659_;
-  assign _2662_ = \u_xspi_a.ctrl.rendus  == 3'h4;
-  assign _2663_ = _2662_ & _2661_;
-  assign _2664_ = _2658_ | _2663_;
-  assign _2665_ = ~ \u_xspi_a.ctrl.t_ecr ;
-  assign _2666_ = _2665_ & \u_xspi_a.ctrl.ind ;
-  assign _2667_ = \u_xspi_a.ctrl.slot  == \u_xspi_a.ctrl.n_tot ;
-  assign _2668_ = _2667_ & _2666_;
-  assign _2669_ = \u_xspi_a.ctrl.nrx  == \u_xspi_a.ctrl.t_ndon ;
-  assign _2670_ = _2669_ & _2668_;
-  assign _2671_ = _2664_ | _2670_;
-  assign _2672_ = _2671_ ? 2'h0 : \u_xspi_a.ctrl.etat ;
-  assign _2673_ = \u_xspi_a.ctrl.etat  == 2'h2;
-  function [1:0] \u_xspi_a.ctrl.11338 ;
-    input [1:0] a;
-    input [7:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11338  = b[1:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11338  = b[3:2];
-      4'b?1??:
-        \u_xspi_a.ctrl.11338  = b[5:4];
-      4'b1???:
-        \u_xspi_a.ctrl.11338  = b[7:6];
-      default:
-        \u_xspi_a.ctrl.11338  = a;
-    endcase
-  endfunction
-  assign _2674_ = \u_xspi_a.ctrl.11338 (2'hx, { _2672_, _2414_, _2401_, _2384_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [0:0] \u_xspi_a.ctrl.11340 ;
-    input [0:0] a;
-    input [3:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11340  = b[0:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11340  = b[1:1];
-      4'b?1??:
-        \u_xspi_a.ctrl.11340  = b[2:2];
-      4'b1???:
-        \u_xspi_a.ctrl.11340  = b[3:3];
-      default:
-        \u_xspi_a.ctrl.11340  = a;
-    endcase
-  endfunction
-  assign _2675_ = \u_xspi_a.ctrl.11340 (1'hx, { \u_xspi_a.ctrl.ecr , \u_xspi_a.ctrl.ecr , \u_xspi_a.ctrl.ecr , _2385_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [0:0] \u_xspi_a.ctrl.11342 ;
-    input [0:0] a;
-    input [3:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11342  = b[0:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11342  = b[1:1];
-      4'b?1??:
-        \u_xspi_a.ctrl.11342  = b[2:2];
-      4'b1???:
-        \u_xspi_a.ctrl.11342  = b[3:3];
-      default:
-        \u_xspi_a.ctrl.11342  = a;
-    endcase
-  endfunction
-  assign _2676_ = \u_xspi_a.ctrl.11342 (1'hx, { \u_xspi_a.ctrl.cs_l , \u_xspi_a.ctrl.cs_l , \u_xspi_a.ctrl.cs_l , _2386_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [22:0] \u_xspi_a.ctrl.11344 ;
-    input [22:0] a;
-    input [91:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11344  = b[22:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11344  = b[45:23];
-      4'b?1??:
-        \u_xspi_a.ctrl.11344  = b[68:46];
-      4'b1???:
-        \u_xspi_a.ctrl.11344  = b[91:69];
-      default:
-        \u_xspi_a.ctrl.11344  = a;
-    endcase
-  endfunction
-  assign _2677_ = \u_xspi_a.ctrl.11344 (23'hxxxxxx, { \u_xspi_a.ctrl.base , \u_xspi_a.ctrl.base , \u_xspi_a.ctrl.base , _2387_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [2:0] \u_xspi_a.ctrl.11346 ;
-    input [2:0] a;
-    input [11:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11346  = b[2:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11346  = b[5:3];
-      4'b?1??:
-        \u_xspi_a.ctrl.11346  = b[8:6];
-      4'b1???:
-        \u_xspi_a.ctrl.11346  = b[11:9];
-      default:
-        \u_xspi_a.ctrl.11346  = a;
-    endcase
-  endfunction
-  assign _2678_ = \u_xspi_a.ctrl.11346 (3'hx, { _2422_, _2409_, _2403_, _2388_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [191:0] \u_xspi_a.ctrl.11351 ;
-    input [191:0] a;
-    input [767:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11351  = b[191:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11351  = b[383:192];
-      4'b?1??:
-        \u_xspi_a.ctrl.11351  = b[575:384];
-      4'b1???:
-        \u_xspi_a.ctrl.11351  = b[767:576];
-      default:
-        \u_xspi_a.ctrl.11351  = a;
-    endcase
-  endfunction
-  assign _2679_ = \u_xspi_a.ctrl.11351 (192'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _2652_[191:0], \u_xspi_a.ctrl.ligne [191:0], _2404_[191:0], \u_xspi_a.ctrl.ligne [191:0] }, { _2673_, _2415_, _2405_, _2396_ });
-  function [63:0] \u_xspi_a.ctrl.11356 ;
-    input [63:0] a;
-    input [255:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11356  = b[63:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11356  = b[127:64];
-      4'b?1??:
-        \u_xspi_a.ctrl.11356  = b[191:128];
-      4'b1???:
-        \u_xspi_a.ctrl.11356  = b[255:192];
-      default:
-        \u_xspi_a.ctrl.11356  = a;
-    endcase
-  endfunction
-  assign _2680_ = \u_xspi_a.ctrl.11356 (64'hxxxxxxxxxxxxxxxx, { _2652_[255:192], \u_xspi_a.ctrl.ligne [255:192], _2404_[255:192], _2389_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [5:0] \u_xspi_a.ctrl.11358 ;
-    input [5:0] a;
-    input [23:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11358  = b[5:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11358  = b[11:6];
-      4'b?1??:
-        \u_xspi_a.ctrl.11358  = b[17:12];
-      4'b1???:
-        \u_xspi_a.ctrl.11358  = b[23:18];
-      default:
-        \u_xspi_a.ctrl.11358  = a;
-    endcase
-  endfunction
-  assign _2681_ = \u_xspi_a.ctrl.11358 (6'hxx, { _2653_, \u_xspi_a.ctrl.nrx , \u_xspi_a.ctrl.nrx , _2390_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [2:0] \u_xspi_a.ctrl.11360 ;
-    input [2:0] a;
-    input [11:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11360  = b[2:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11360  = b[5:3];
-      4'b?1??:
-        \u_xspi_a.ctrl.11360  = b[8:6];
-      4'b1???:
-        \u_xspi_a.ctrl.11360  = b[11:9];
-      default:
-        \u_xspi_a.ctrl.11360  = a;
-    endcase
-  endfunction
-  assign _2682_ = \u_xspi_a.ctrl.11360 (3'hx, { _2656_, \u_xspi_a.ctrl.rendus , \u_xspi_a.ctrl.rendus , _2391_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [8:0] \u_xspi_a.ctrl.11362 ;
-    input [8:0] a;
-    input [35:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11362  = b[8:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11362  = b[17:9];
-      4'b?1??:
-        \u_xspi_a.ctrl.11362  = b[26:18];
-      4'b1???:
-        \u_xspi_a.ctrl.11362  = b[35:27];
-      default:
-        \u_xspi_a.ctrl.11362  = a;
-    endcase
-  endfunction
-  assign _2683_ = \u_xspi_a.ctrl.11362 (9'hxxx, { _2424_, \u_xspi_a.ctrl.slot , \u_xspi_a.ctrl.slot , _2392_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [0:0] \u_xspi_a.ctrl.11365 ;
-    input [0:0] a;
-    input [3:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11365  = b[0:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11365  = b[1:1];
-      4'b?1??:
-        \u_xspi_a.ctrl.11365  = b[2:2];
-      4'b1???:
-        \u_xspi_a.ctrl.11365  = b[3:3];
-      default:
-        \u_xspi_a.ctrl.11365  = a;
-    endcase
-  endfunction
-  assign _2684_ = \u_xspi_a.ctrl.11365 (1'hx, { 1'h0, _2410_, 1'h0, _2393_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [0:0] \u_xspi_a.ctrl.11368 ;
-    input [0:0] a;
-    input [3:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11368  = b[0:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11368  = b[1:1];
-      4'b?1??:
-        \u_xspi_a.ctrl.11368  = b[2:2];
-      4'b1???:
-        \u_xspi_a.ctrl.11368  = b[3:3];
-      default:
-        \u_xspi_a.ctrl.11368  = a;
-    endcase
-  endfunction
-  assign _2685_ = \u_xspi_a.ctrl.11368 (1'hx, { \u_xspi_a.ctrl.ind , \u_xspi_a.ctrl.ind , \u_xspi_a.ctrl.ind , _2394_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [0:0] \u_xspi_a.ctrl.11370 ;
-    input [0:0] a;
-    input [3:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11370  = b[0:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11370  = b[1:1];
-      4'b?1??:
-        \u_xspi_a.ctrl.11370  = b[2:2];
-      4'b1???:
-        \u_xspi_a.ctrl.11370  = b[3:3];
-      default:
-        \u_xspi_a.ctrl.11370  = a;
-    endcase
-  endfunction
-  assign _2686_ = \u_xspi_a.ctrl.11370 (1'hx, { _2362_, _2362_, _2362_, _2395_ }, { _2673_, _2415_, _2405_, _2396_ });
-  function [255:0] \u_xspi_a.ctrl.11372 ;
-    input [255:0] a;
-    input [1023:0] b;
-    input [3:0] s;
-    casez (s) // synopsys parallel_case
-      4'b???1:
-        \u_xspi_a.ctrl.11372  = b[255:0];
-      4'b??1?:
-        \u_xspi_a.ctrl.11372  = b[511:256];
-      4'b?1??:
-        \u_xspi_a.ctrl.11372  = b[767:512];
-      4'b1???:
-        \u_xspi_a.ctrl.11372  = b[1023:768];
-      default:
-        \u_xspi_a.ctrl.11372  = a;
-    endcase
-  endfunction
-  assign _2687_ = \u_xspi_a.ctrl.11372 (256'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _2654_, _2364_, _2364_, _2364_ }, { _2673_, _2415_, _2405_, _2396_ });
-  assign _2688_ = \u_i2c.bits.reset_i  ? 6'h11 : _2358_;
-  assign _2689_ = \u_i2c.bits.reset_i  ? 64'h6100030000000000 : _2359_;
-  assign _2690_ = \u_i2c.bits.reset_i  ? 2'h0 : _2674_;
-  assign _2691_ = \u_i2c.bits.reset_i  ? 1'h0 : _2675_;
-  assign _2692_ = \u_i2c.bits.reset_i  ? 1'h0 : _2676_;
-  assign _2693_ = \u_i2c.bits.reset_i  ? \u_xspi_a.ctrl.base  : _2677_;
-  assign _2694_ = \u_i2c.bits.reset_i  ? 3'h0 : _2678_;
-  assign _2695_ = \u_i2c.bits.reset_i  ? \u_xspi_a.ctrl.ligne  : { _2680_, _2679_ };
-  assign _2696_ = \u_i2c.bits.reset_i  ? 6'h00 : _2681_;
-  assign _2697_ = \u_i2c.bits.reset_i  ? 3'h0 : _2682_;
-  assign _2698_ = \u_i2c.bits.reset_i  ? 9'h000 : _2683_;
-  assign _2699_ = \u_i2c.bits.reset_i  ? 1'h0 : _2684_;
-  assign _2700_ = \u_i2c.bits.reset_i  ? 1'h0 : _2685_;
-  assign _2701_ = \u_i2c.bits.reset_i  ? 31'h00000000 : _2360_;
-  assign _2702_ = \u_i2c.bits.reset_i  ? 32'd0 : _2361_;
-  assign _2703_ = \u_i2c.bits.reset_i  ? 1'h0 : _2686_;
-  assign _2704_ = \u_i2c.bits.reset_i  ? 1'h0 : _2363_;
-  assign _2705_ = \u_i2c.bits.reset_i  ? \u_xspi_a.ctrl.tampon  : _2687_;
-  assign _2706_ = \u_i2c.bits.reset_i  ? 7'h00 : _2330_;
-  assign _2707_ = \u_i2c.bits.reset_i  ? 1'h0 : _2331_;
-  assign _2708_ = \u_i2c.bits.reset_i  ? 1'h0 : _2332_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ctrl  <= _2688_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.cfg  <= _2689_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.etat  <= _2690_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ecr  <= _2691_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.cs_l  <= _2692_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.base  <= _2693_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.acc  <= _2694_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ligne  <= _2695_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.nrx  <= _2696_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.rendus  <= _2697_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.slot  <= _2698_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.faute_r  <= _2699_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ind  <= _2700_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ind_cmd  <= _2701_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ind_adr  <= _2702_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ind_dem  <= _2703_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.ind_err  <= _2704_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.tampon  <= _2705_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.t_ext  <= _2706_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.sonde  <= _2707_;
-  always @(posedge CLK_i)
-    \u_xspi_a.ctrl.rwds_ca  <= _2708_;
-  assign _2711_ = _2092_[2] ? _2710_ : _2709_;
-  assign _2712_ = _2106_ ? \u_xspi_a.ctrl.cfg [57:56] : \u_xspi_a.ctrl.cfg [25:24];
-  assign _2713_ = _2109_ ? \u_xspi_a.ctrl.cfg [57:56] : \u_xspi_a.ctrl.cfg [25:24];
-  assign \u_xspi_a.ctrl.c_lat  = _2111_ ? \u_xspi_a.ctrl.cfg [38:33] : \u_xspi_a.ctrl.cfg [6:1];
-  assign _2714_ = _2117_ ? \u_xspi_a.ctrl.cfg [32] : \u_xspi_a.ctrl.cfg [0];
-  assign _2715_ = _2119_ ? \u_xspi_a.ctrl.cfg [47:40] : \u_xspi_a.ctrl.cfg [15:8];
-  assign _2716_ = _2121_ ? \u_xspi_a.ctrl.cfg [55:48] : \u_xspi_a.ctrl.cfg [23:16];
-  assign _2717_ = _2124_ ? \u_xspi_a.ctrl.cfg [63] : \u_xspi_a.ctrl.cfg [31];
-  assign _2718_ = _2129_ ? \u_xspi_a.ctrl.cfg [39] : \u_xspi_a.ctrl.cfg [7];
-  assign _2720_ = ~ _2345_[2];
-  assign _2721_ = ~ _2345_[1];
-  assign _2722_ = _2720_ & _2721_;
-  assign _2723_ = _2720_ & _2345_[1];
-  assign _2724_ = _2345_[2] & _2721_;
-  assign _2725_ = _2345_[2] & _2345_[1];
-  assign _2726_ = ~ _2345_[0];
-  assign _2727_ = _2722_ & _2726_;
-  assign _2728_ = _2722_ & _2345_[0];
-  assign _2729_ = _2723_ & _2726_;
-  assign _2730_ = _2723_ & _2345_[0];
-  assign _2731_ = _2724_ & _2726_;
-  assign _2732_ = _2724_ & _2345_[0];
-  assign _2733_ = _2725_ & _2726_;
-  assign _2734_ = _2725_ & _2345_[0];
-  assign _2735_ = _2727_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [31:0];
-  assign _2736_ = _2728_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [63:32];
-  assign _2737_ = _2729_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [95:64];
-  assign _2738_ = _2730_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [127:96];
-  assign _2739_ = _2731_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [159:128];
-  assign _2740_ = _2732_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [191:160];
-  assign _2741_ = _2733_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [223:192];
-  assign _2742_ = _2734_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [255:224];
-  assign _2743_ = ~ _2398_[1];
-  assign _2744_ = ~ _2398_[0];
-  assign _2745_ = _2743_ & _2744_;
-  assign _2746_ = _2743_ & _2398_[0];
-  assign _2747_ = _2398_[1] & _2744_;
-  assign _2748_ = _2398_[1] & _2398_[0];
-  assign _2749_ = _2745_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [63:0];
-  assign _2750_ = _2746_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [127:64];
-  assign _2751_ = _2747_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [191:128];
-  assign _2752_ = _2748_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [255:192];
-  assign _2082_ = \u_xspi_a.ctrl.occupe  | \u_xspi_a.ctrl.phy_busy_i ;
-  assign _2083_ = \u_xspi_a.ctrl.ind  & _2082_;
-  assign \u_xspi_a.ctrl.ind_act  = \u_xspi_a.ctrl.ind_dem  | _2083_;
-  assign _2084_ = ! \u_registres.num [3:0];
-  assign _2085_ = \u_registres.num [3:0] == 4'h1;
-  assign _2086_ = \u_registres.num [3:0] == 4'h2;
-  assign _2087_ = \u_xspi_a.ctrl.phy_busy_i  | \u_xspi_a.ctrl.occupe ;
-  assign _2088_ = \u_registres.num [3:0] == 4'h3;
-  assign _2089_ = \u_registres.num [3:0] == 4'h4;
-  assign _2090_ = \u_registres.num [3:0] == 4'h5;
-  assign _2091_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
-  assign _2092_ = 3'h7 - _2091_[2:0];
-  assign _2093_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
-  assign _2094_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
-  assign _2095_ = _2093_ & _2094_;
-  function [4:0] \u_xspi_a.ctrl.9944 ;
+    \u_uart.rx_sh  <= _2291_;
+  assign _2299_ = _2345_[2] ? _2298_ : _2297_;
+  assign _2302_ = _2346_[2] ? _2301_ : _2300_;
+  assign _2305_ = _2397_[0] ? \u_uart.tx_sh [9] : \u_uart.tx_sh [8];
+  assign _2306_ = _2397_[2] ? _2304_ : _2303_;
+  assign _2307_ = _2397_[3] ? _2305_ : _2306_;
+  assign _2308_ = ~ _2443_[2];
+  assign _2309_ = ~ _2443_[1];
+  assign _2310_ = _2308_ & _2309_;
+  assign _2311_ = _2308_ & _2443_[1];
+  assign _2312_ = _2443_[2] & _2309_;
+  assign _2313_ = _2443_[2] & _2443_[1];
+  assign _2314_ = ~ _2443_[0];
+  assign _2315_ = _2310_ & _2314_;
+  assign _2316_ = _2310_ & _2443_[0];
+  assign _2317_ = _2311_ & _2314_;
+  assign _2318_ = _2311_ & _2443_[0];
+  assign _2319_ = _2312_ & _2314_;
+  assign _2320_ = _2312_ & _2443_[0];
+  assign _2321_ = _2313_ & _2314_;
+  assign _2322_ = _2313_ & _2443_[0];
+  assign _2323_ = _2315_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [8:0];
+  assign _2324_ = _2316_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [17:9];
+  assign _2325_ = _2317_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [26:18];
+  assign _2326_ = _2318_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [35:27];
+  assign _2327_ = _2319_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [44:36];
+  assign _2328_ = _2320_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [53:45];
+  assign _2329_ = _2321_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [62:54];
+  assign _2330_ = _2322_ ? { _2437_, \u_uart.rx_sh  } : \u_uart.rxf [71:63];
+  assign _2513_ = \u_xspi_a.ctrl.occupe  | \u_xspi_a.ctrl.phy_busy_i ;
+  assign _2514_ = \u_xspi_a.ctrl.ind  & _2513_;
+  assign \u_xspi_a.ctrl.ind_act  = \u_xspi_a.ctrl.ind_dem  | _2514_;
+  assign _2515_ = ! \u_registres.num [3:0];
+  assign _2516_ = \u_registres.num [3:0] == 4'h1;
+  assign _2517_ = \u_registres.num [3:0] == 4'h2;
+  assign _2518_ = \u_xspi_a.ctrl.phy_busy_i  | \u_xspi_a.ctrl.occupe ;
+  assign _2519_ = \u_registres.num [3:0] == 4'h3;
+  assign _2520_ = \u_registres.num [3:0] == 4'h4;
+  assign _2521_ = \u_registres.num [3:0] == 4'h5;
+  assign _2522_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
+  assign _2523_ = 3'h7 - _2522_[2:0];
+  assign _2524_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
+  assign _2525_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
+  assign _2526_ = _2524_ & _2525_;
+  function [4:0] \u_xspi_a.ctrl.11109 ;
     input [4:0] a;
     input [34:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_a.ctrl.9944  = b[4:0];
+        \u_xspi_a.ctrl.11109  = b[4:0];
       7'b?????1?:
-        \u_xspi_a.ctrl.9944  = b[9:5];
+        \u_xspi_a.ctrl.11109  = b[9:5];
       7'b????1??:
-        \u_xspi_a.ctrl.9944  = b[14:10];
+        \u_xspi_a.ctrl.11109  = b[14:10];
       7'b???1???:
-        \u_xspi_a.ctrl.9944  = b[19:15];
+        \u_xspi_a.ctrl.11109  = b[19:15];
       7'b??1????:
-        \u_xspi_a.ctrl.9944  = b[24:20];
+        \u_xspi_a.ctrl.11109  = b[24:20];
       7'b?1?????:
-        \u_xspi_a.ctrl.9944  = b[29:25];
+        \u_xspi_a.ctrl.11109  = b[29:25];
       7'b1??????:
-        \u_xspi_a.ctrl.9944  = b[34:30];
+        \u_xspi_a.ctrl.11109  = b[34:30];
       default:
-        \u_xspi_a.ctrl.9944  = a;
+        \u_xspi_a.ctrl.11109  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [132:128] = \u_xspi_a.ctrl.9944 (5'h00, { _2711_[4:0], \u_xspi_a.ctrl.ind_adr [4:0], \u_xspi_a.ctrl.ind_cmd [4:0], \u_xspi_a.ctrl.rwds_level_i , \u_xspi_a.ctrl.rwds_ca , \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_act , _2087_, \u_xspi_a.ctrl.cfg [4:0], \u_xspi_a.ctrl.cfg [36:32], \u_xspi_a.ctrl.ctrl [4:0] }, { _2095_, _2090_, _2089_, _2088_, _2086_, _2085_, _2084_ });
-  function [0:0] \u_xspi_a.ctrl.9952 ;
+  assign \u_registres.rdata_i [132:128] = \u_xspi_a.ctrl.11109 (5'h00, { _3142_[4:0], \u_xspi_a.ctrl.ind_adr [4:0], \u_xspi_a.ctrl.ind_cmd [4:0], \u_xspi_a.ctrl.rwds_level_i , \u_xspi_a.ctrl.rwds_ca , \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_act , _2518_, \u_xspi_a.ctrl.cfg [4:0], \u_xspi_a.ctrl.cfg [36:32], \u_xspi_a.ctrl.ctrl [4:0] }, { _2526_, _2521_, _2520_, _2519_, _2517_, _2516_, _2515_ });
+  function [0:0] \u_xspi_a.ctrl.11117 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_a.ctrl.9952  = b[0:0];
+        \u_xspi_a.ctrl.11117  = b[0:0];
       7'b?????1?:
-        \u_xspi_a.ctrl.9952  = b[1:1];
+        \u_xspi_a.ctrl.11117  = b[1:1];
       7'b????1??:
-        \u_xspi_a.ctrl.9952  = b[2:2];
+        \u_xspi_a.ctrl.11117  = b[2:2];
       7'b???1???:
-        \u_xspi_a.ctrl.9952  = b[3:3];
+        \u_xspi_a.ctrl.11117  = b[3:3];
       7'b??1????:
-        \u_xspi_a.ctrl.9952  = b[4:4];
+        \u_xspi_a.ctrl.11117  = b[4:4];
       7'b?1?????:
-        \u_xspi_a.ctrl.9952  = b[5:5];
+        \u_xspi_a.ctrl.11117  = b[5:5];
       7'b1??????:
-        \u_xspi_a.ctrl.9952  = b[6:6];
+        \u_xspi_a.ctrl.11117  = b[6:6];
       default:
-        \u_xspi_a.ctrl.9952  = a;
+        \u_xspi_a.ctrl.11117  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [133] = \u_xspi_a.ctrl.9952 (1'h0, { _2711_[5], \u_xspi_a.ctrl.ind_adr [5], \u_xspi_a.ctrl.ind_cmd [5], 1'h0, \u_xspi_a.ctrl.cfg [5], \u_xspi_a.ctrl.cfg [37], \u_xspi_a.ctrl.ctrl [5] }, { _2095_, _2090_, _2089_, _2088_, _2086_, _2085_, _2084_ });
-  function [24:0] \u_xspi_a.ctrl.9959 ;
+  assign \u_registres.rdata_i [133] = \u_xspi_a.ctrl.11117 (1'h0, { _3142_[5], \u_xspi_a.ctrl.ind_adr [5], \u_xspi_a.ctrl.ind_cmd [5], 1'h0, \u_xspi_a.ctrl.cfg [5], \u_xspi_a.ctrl.cfg [37], \u_xspi_a.ctrl.ctrl [5] }, { _2526_, _2521_, _2520_, _2519_, _2517_, _2516_, _2515_ });
+  function [24:0] \u_xspi_a.ctrl.11124 ;
     input [24:0] a;
     input [174:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_a.ctrl.9959  = b[24:0];
+        \u_xspi_a.ctrl.11124  = b[24:0];
       7'b?????1?:
-        \u_xspi_a.ctrl.9959  = b[49:25];
+        \u_xspi_a.ctrl.11124  = b[49:25];
       7'b????1??:
-        \u_xspi_a.ctrl.9959  = b[74:50];
+        \u_xspi_a.ctrl.11124  = b[74:50];
       7'b???1???:
-        \u_xspi_a.ctrl.9959  = b[99:75];
+        \u_xspi_a.ctrl.11124  = b[99:75];
       7'b??1????:
-        \u_xspi_a.ctrl.9959  = b[124:100];
+        \u_xspi_a.ctrl.11124  = b[124:100];
       7'b?1?????:
-        \u_xspi_a.ctrl.9959  = b[149:125];
+        \u_xspi_a.ctrl.11124  = b[149:125];
       7'b1??????:
-        \u_xspi_a.ctrl.9959  = b[174:150];
+        \u_xspi_a.ctrl.11124  = b[174:150];
       default:
-        \u_xspi_a.ctrl.9959  = a;
+        \u_xspi_a.ctrl.11124  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [158:134] = \u_xspi_a.ctrl.9959 (25'h0000000, { _2711_[30:6], \u_xspi_a.ctrl.ind_adr [30:6], \u_xspi_a.ctrl.ind_cmd [30:6], 25'h0000000, \u_xspi_a.ctrl.cfg [30:6], \u_xspi_a.ctrl.cfg [62:38], 25'h0000000 }, { _2095_, _2090_, _2089_, _2088_, _2086_, _2085_, _2084_ });
-  function [0:0] \u_xspi_a.ctrl.9965 ;
+  assign \u_registres.rdata_i [158:134] = \u_xspi_a.ctrl.11124 (25'h0000000, { _3142_[30:6], \u_xspi_a.ctrl.ind_adr [30:6], \u_xspi_a.ctrl.ind_cmd [30:6], 25'h0000000, \u_xspi_a.ctrl.cfg [30:6], \u_xspi_a.ctrl.cfg [62:38], 25'h0000000 }, { _2526_, _2521_, _2520_, _2519_, _2517_, _2516_, _2515_ });
+  function [0:0] \u_xspi_a.ctrl.11130 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_a.ctrl.9965  = b[0:0];
+        \u_xspi_a.ctrl.11130  = b[0:0];
       7'b?????1?:
-        \u_xspi_a.ctrl.9965  = b[1:1];
+        \u_xspi_a.ctrl.11130  = b[1:1];
       7'b????1??:
-        \u_xspi_a.ctrl.9965  = b[2:2];
+        \u_xspi_a.ctrl.11130  = b[2:2];
       7'b???1???:
-        \u_xspi_a.ctrl.9965  = b[3:3];
+        \u_xspi_a.ctrl.11130  = b[3:3];
       7'b??1????:
-        \u_xspi_a.ctrl.9965  = b[4:4];
+        \u_xspi_a.ctrl.11130  = b[4:4];
       7'b?1?????:
-        \u_xspi_a.ctrl.9965  = b[5:5];
+        \u_xspi_a.ctrl.11130  = b[5:5];
       7'b1??????:
-        \u_xspi_a.ctrl.9965  = b[6:6];
+        \u_xspi_a.ctrl.11130  = b[6:6];
       default:
-        \u_xspi_a.ctrl.9965  = a;
+        \u_xspi_a.ctrl.11130  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [159] = \u_xspi_a.ctrl.9965 (1'h0, { _2711_[31], \u_xspi_a.ctrl.ind_adr [31], 2'h0, \u_xspi_a.ctrl.cfg [31], \u_xspi_a.ctrl.cfg [63], 1'h0 }, { _2095_, _2090_, _2089_, _2088_, _2086_, _2085_, _2084_ });
-  assign _2096_ = ~ \u_xspi_a.ctrl.ind_act ;
-  assign _2097_ = \u_i2c.wdata_i [12:10] <= 3'h4;
-  assign _2098_ = _2097_ & _2096_;
-  assign _2099_ = \u_i2c.wdata_i [25:20] <= 6'h20;
-  assign _2100_ = _2099_ & _2098_;
-  assign _2101_ = ~ \u_i2c.wdata_i [9];
-  assign _2102_ = \u_i2c.wdata_i [10] ^ \u_i2c.wdata_i [20];
-  assign _2103_ = ~ _2102_;
-  assign _2104_ = _2101_ | _2103_;
-  assign \u_xspi_a.ctrl.go_ok  = _2104_ & _2100_;
-  assign _2105_ = \u_xspi_a.ctrl.s_cs_i  ? 31'h00000001 : 31'h00000000;
-  assign _2106_ = 1'h1 - _2105_[0];
-  assign _2753_ = ! \u_xspi_a.phy.etat ;
-  assign \u_xspi_a.ctrl.phy_busy_i  = _2753_ ? 1'h0 : 1'h1;
+  assign \u_registres.rdata_i [159] = \u_xspi_a.ctrl.11130 (1'h0, { _3142_[31], \u_xspi_a.ctrl.ind_adr [31], 2'h0, \u_xspi_a.ctrl.cfg [31], \u_xspi_a.ctrl.cfg [63], 1'h0 }, { _2526_, _2521_, _2520_, _2519_, _2517_, _2516_, _2515_ });
+  assign _2527_ = ~ \u_xspi_a.ctrl.ind_act ;
+  assign _2528_ = \u_i2c.wdata_i [12:10] <= 3'h4;
+  assign _2529_ = _2528_ & _2527_;
+  assign _2530_ = \u_i2c.wdata_i [25:20] <= 6'h20;
+  assign _2531_ = _2530_ & _2529_;
+  assign _2532_ = ~ \u_i2c.wdata_i [9];
+  assign _2533_ = \u_i2c.wdata_i [10] ^ \u_i2c.wdata_i [20];
+  assign _2534_ = ~ _2533_;
+  assign _2535_ = _2532_ | _2534_;
+  assign \u_xspi_a.ctrl.go_ok  = _2535_ & _2531_;
+  assign _2536_ = \u_xspi_a.ctrl.s_cs_i  ? 31'h00000001 : 31'h00000000;
+  assign _2537_ = 1'h1 - _2536_[0];
+  assign _2538_ = ! \u_xspi_a.ctrl.etat ;
+  assign \u_xspi_a.ctrl.c_type  = _2538_ ? _3143_ : _3144_;
+  assign _2539_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _2540_ = 1'h1 - _2539_[0];
+  assign _2541_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _2542_ = 1'h1 - _2541_[0];
+  assign _2543_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_a.ctrl.ind_cmd [18:13] });
+  assign _2544_ = \u_xspi_a.ctrl.ind_cmd [9] ? _2543_[6:0] : { 1'h0, \u_xspi_a.ctrl.ind_cmd [18:13] };
+  assign _2545_ = \u_xspi_a.ctrl.ind_cmd [27] & \u_xspi_a.ctrl.ind_cmd [9];
+  assign _2546_ = \u_xspi_a.ctrl.ind_cmd [28] & \u_xspi_a.ctrl.ind_cmd [9];
+  assign _2547_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _2548_ = 1'h1 - _2547_[0];
+  assign _2549_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _2550_ = 1'h1 - _2549_[0];
+  assign _2551_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _2552_ = 1'h1 - _2551_[0];
+  assign _2553_ = \u_xspi_a.ctrl.ecr  ? _3147_ : _3146_;
+  assign _2554_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _2555_ = 1'h1 - _2554_[0];
+  assign _2556_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_a.ctrl.c_lat  });
+  assign _2557_ = _3145_ ? 3'h4 : 3'h3;
+  assign _2558_ = _3145_ ? _2556_[6:0] : 7'h00;
+  assign _2559_ = \u_xspi_a.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _2560_ = 1'h1 - _2559_[0];
+  assign _2561_ = _3149_ & _3145_;
+  assign \u_xspi_a.ctrl.t_cmd  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [7:0] : _2553_;
+  assign \u_xspi_a.ctrl.t_inv  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [26] : _3148_;
+  assign \u_xspi_a.ctrl.t_nadr  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [12:10] : _2557_;
+  assign \u_xspi_a.ctrl.t_att  = \u_xspi_a.ctrl.ind  ? _2544_ : _2558_;
+  assign \u_xspi_a.ctrl.t_ndon  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [25:20] : 6'h20;
+  assign \u_xspi_a.ctrl.t_ecr  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [19] : \u_xspi_a.ctrl.ecr ;
+  assign \u_xspi_a.ctrl.t_rwds  = \u_xspi_a.ctrl.ind  ? _2545_ : _3145_;
+  assign \u_xspi_a.ctrl.t_lvar  = \u_xspi_a.ctrl.ind  ? _2546_ : _2561_;
+  assign \u_xspi_a.ctrl.t_adr  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_adr  : { 4'h0, \u_xspi_a.ctrl.base , 5'h00 };
+  assign \u_xspi_a.ctrl.c_8d  = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ind_cmd [9] : _3145_;
+  assign \u_xspi_a.ctrl.n_cmd  = \u_xspi_a.ctrl.c_8d  ? 9'h002 : 9'h001;
+  assign { _2562_[31:9], \u_xspi_a.ctrl.n_adr  } = { 23'h000000, \u_xspi_a.ctrl.n_cmd  } + { 29'h00000000, \u_xspi_a.ctrl.t_nadr  };
+  assign _2563_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } + { 25'h0000000, \u_xspi_a.ctrl.t_att  };
+  assign { _2564_[31:9], \u_xspi_a.ctrl.n_att  } = _2563_ + { 25'h0000000, \u_xspi_a.ctrl.t_ext  };
+  assign { _2565_[31:9], \u_xspi_a.ctrl.n_tot  } = { 23'h000000, \u_xspi_a.ctrl.n_att  } + { 26'h0000000, \u_xspi_a.ctrl.t_ndon  };
+  assign _2566_ = ! \u_xspi_a.ctrl.etat ;
+  assign _2567_ = ~ \u_xspi_a.ctrl.phy_busy_i ;
+  assign _2568_ = _2567_ & _2566_;
+  assign _2569_ = ~ \u_xspi_a.ctrl.ind_dem ;
+  assign _2570_ = _2569_ & _2568_;
+  assign _2571_ = \u_xspi_a.ctrl.etat  == 2'h1;
+  assign _2572_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  }) < $signed(32'd4);
+  assign _2573_ = _2572_ & _2571_;
+  assign _2574_ = _2570_ | _2573_;
+  assign _2575_ = \u_xspi_a.ctrl.etat  == 2'h2;
+  assign _2576_ = ~ \u_xspi_a.ctrl.ind ;
+  assign _2577_ = _2576_ & _2575_;
+  assign _2578_ = ~ \u_xspi_a.ctrl.ecr ;
+  assign _2579_ = _2578_ & _2577_;
+  assign _2580_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  }) < $signed(32'd4);
+  assign _2581_ = _2580_ & _2579_;
+  assign _2582_ = _2574_ | _2581_;
+  assign _2583_ = \u_xspi_a.ctrl.etat  == 2'h3;
+  assign _2584_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  }) < $signed(32'd4);
+  assign _2585_ = _2584_ & _2583_;
+  assign _2586_ = _2582_ | _2585_;
+  assign \u_xspi_a.ctrl.pret  = _2586_ ? 1'h1 : 1'h0;
+  assign _2587_ = \u_xspi_a.ctrl.etat  == 2'h2;
+  assign _2588_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_tot  });
+  assign _2589_ = _2588_ & _2587_;
+  assign _2590_ = { 23'h000000, \u_xspi_a.ctrl.n_tot  } - 32'd1;
+  assign _2591_ = { 23'h000000, \u_xspi_a.ctrl.slot  } == _2590_;
+  assign _2592_ = _2591_ ? 1'h1 : 1'h0;
+  assign _2593_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.t_nadr  }) > $signed(32'd0);
+  assign _2594_ = _2593_ & \u_xspi_a.ctrl.c_8d ;
+  assign _2595_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } - 32'd1;
+  assign _2596_ = { 23'h000000, \u_xspi_a.ctrl.slot  } == _2595_;
+  assign _2597_ = _2596_ & _2594_;
+  assign _2598_ = _2597_ ? 1'h1 : 1'h0;
+  assign _2599_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_cmd  });
+  assign _2600_ = \u_xspi_a.ctrl.slot  == 9'h001;
+  assign _2601_ = \u_xspi_a.ctrl.t_inv  & _2600_;
+  assign _2602_ = ~ \u_xspi_a.ctrl.t_cmd ;
+  assign _2603_ = _2601_ ? _2602_ : \u_xspi_a.ctrl.t_cmd ;
+  assign _2604_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_adr  });
+  assign _2605_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } - 32'd1;
+  assign _2606_ = _2605_ - { 23'h000000, \u_xspi_a.ctrl.slot  };
+  assign _2607_ = ! _2606_[30:0];
+  assign _2608_ = _2607_ ? \u_xspi_a.ctrl.t_adr [7:0] : 8'h00;
+  assign _2609_ = _2606_[30:0] == 31'h00000001;
+  assign _2610_ = _2609_ ? \u_xspi_a.ctrl.t_adr [15:8] : _2608_;
+  assign _2611_ = _2606_[30:0] == 31'h00000002;
+  assign _2612_ = _2611_ ? \u_xspi_a.ctrl.t_adr [23:16] : _2610_;
+  assign _2613_ = _2606_[30:0] == 31'h00000003;
+  assign _2614_ = _2613_ ? \u_xspi_a.ctrl.t_adr [31:24] : _2612_;
+  assign _2615_ = $signed({ 23'h000000, \u_xspi_a.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_a.ctrl.n_att  });
+  assign _2616_ = { 23'h000000, \u_xspi_a.ctrl.slot  } - { 23'h000000, \u_xspi_a.ctrl.n_att  };
+  assign _2617_ = ! _2616_[30:0];
+  assign _2618_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [231:224] : \u_xspi_a.ctrl.ligne [199:192];
+  assign _2619_ = _2617_ ? _2618_ : 8'h00;
+  assign _2620_ = _2616_[30:0] == 31'h00000001;
+  assign _2621_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [239:232] : \u_xspi_a.ctrl.ligne [207:200];
+  assign _2622_ = _2620_ ? _2621_ : _2619_;
+  assign _2623_ = _2616_[30:0] == 31'h00000002;
+  assign _2624_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [247:240] : \u_xspi_a.ctrl.ligne [215:208];
+  assign _2625_ = _2623_ ? _2624_ : _2622_;
+  assign _2626_ = _2616_[30:0] == 31'h00000003;
+  assign _2627_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [255:248] : \u_xspi_a.ctrl.ligne [223:216];
+  assign _2628_ = _2626_ ? _2627_ : _2625_;
+  assign _2629_ = _2616_[30:0] == 31'h00000004;
+  assign _2630_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [199:192] : \u_xspi_a.ctrl.ligne [231:224];
+  assign _2631_ = _2629_ ? _2630_ : _2628_;
+  assign _2632_ = _2616_[30:0] == 31'h00000005;
+  assign _2633_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [207:200] : \u_xspi_a.ctrl.ligne [239:232];
+  assign _2634_ = _2632_ ? _2633_ : _2631_;
+  assign _2635_ = _2616_[30:0] == 31'h00000006;
+  assign _2636_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [215:208] : \u_xspi_a.ctrl.ligne [247:240];
+  assign _2637_ = _2635_ ? _2636_ : _2634_;
+  assign _2638_ = _2616_[30:0] == 31'h00000007;
+  assign _2639_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [223:216] : \u_xspi_a.ctrl.ligne [255:248];
+  assign _2640_ = _2638_ ? _2639_ : _2637_;
+  assign _2641_ = _2616_[30:0] == 31'h00000008;
+  assign _2642_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [167:160] : \u_xspi_a.ctrl.ligne [135:128];
+  assign _2643_ = _2641_ ? _2642_ : _2640_;
+  assign _2644_ = _2616_[30:0] == 31'h00000009;
+  assign _2645_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [175:168] : \u_xspi_a.ctrl.ligne [143:136];
+  assign _2646_ = _2644_ ? _2645_ : _2643_;
+  assign _2647_ = _2616_[30:0] == 31'h0000000a;
+  assign _2648_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [183:176] : \u_xspi_a.ctrl.ligne [151:144];
+  assign _2649_ = _2647_ ? _2648_ : _2646_;
+  assign _2650_ = _2616_[30:0] == 31'h0000000b;
+  assign _2651_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [191:184] : \u_xspi_a.ctrl.ligne [159:152];
+  assign _2652_ = _2650_ ? _2651_ : _2649_;
+  assign _2653_ = _2616_[30:0] == 31'h0000000c;
+  assign _2654_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [135:128] : \u_xspi_a.ctrl.ligne [167:160];
+  assign _2655_ = _2653_ ? _2654_ : _2652_;
+  assign _2656_ = _2616_[30:0] == 31'h0000000d;
+  assign _2657_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [143:136] : \u_xspi_a.ctrl.ligne [175:168];
+  assign _2658_ = _2656_ ? _2657_ : _2655_;
+  assign _2659_ = _2616_[30:0] == 31'h0000000e;
+  assign _2660_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [151:144] : \u_xspi_a.ctrl.ligne [183:176];
+  assign _2661_ = _2659_ ? _2660_ : _2658_;
+  assign _2662_ = _2616_[30:0] == 31'h0000000f;
+  assign _2663_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [159:152] : \u_xspi_a.ctrl.ligne [191:184];
+  assign _2664_ = _2662_ ? _2663_ : _2661_;
+  assign _2665_ = _2616_[30:0] == 31'h00000010;
+  assign _2666_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [103:96] : \u_xspi_a.ctrl.ligne [71:64];
+  assign _2667_ = _2665_ ? _2666_ : _2664_;
+  assign _2668_ = _2616_[30:0] == 31'h00000011;
+  assign _2669_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [111:104] : \u_xspi_a.ctrl.ligne [79:72];
+  assign _2670_ = _2668_ ? _2669_ : _2667_;
+  assign _2671_ = _2616_[30:0] == 31'h00000012;
+  assign _2672_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [119:112] : \u_xspi_a.ctrl.ligne [87:80];
+  assign _2673_ = _2671_ ? _2672_ : _2670_;
+  assign _2674_ = _2616_[30:0] == 31'h00000013;
+  assign _2675_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [127:120] : \u_xspi_a.ctrl.ligne [95:88];
+  assign _2676_ = _2674_ ? _2675_ : _2673_;
+  assign _2677_ = _2616_[30:0] == 31'h00000014;
+  assign _2678_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [71:64] : \u_xspi_a.ctrl.ligne [103:96];
+  assign _2679_ = _2677_ ? _2678_ : _2676_;
+  assign _2680_ = _2616_[30:0] == 31'h00000015;
+  assign _2681_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [79:72] : \u_xspi_a.ctrl.ligne [111:104];
+  assign _2682_ = _2680_ ? _2681_ : _2679_;
+  assign _2683_ = _2616_[30:0] == 31'h00000016;
+  assign _2684_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [87:80] : \u_xspi_a.ctrl.ligne [119:112];
+  assign _2685_ = _2683_ ? _2684_ : _2682_;
+  assign _2686_ = _2616_[30:0] == 31'h00000017;
+  assign _2687_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [95:88] : \u_xspi_a.ctrl.ligne [127:120];
+  assign _2688_ = _2686_ ? _2687_ : _2685_;
+  assign _2689_ = _2616_[30:0] == 31'h00000018;
+  assign _2690_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [39:32] : \u_xspi_a.ctrl.ligne [7:0];
+  assign _2691_ = _2689_ ? _2690_ : _2688_;
+  assign _2692_ = _2616_[30:0] == 31'h00000019;
+  assign _2693_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [47:40] : \u_xspi_a.ctrl.ligne [15:8];
+  assign _2694_ = _2692_ ? _2693_ : _2691_;
+  assign _2695_ = _2616_[30:0] == 31'h0000001a;
+  assign _2696_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [55:48] : \u_xspi_a.ctrl.ligne [23:16];
+  assign _2697_ = _2695_ ? _2696_ : _2694_;
+  assign _2698_ = _2616_[30:0] == 31'h0000001b;
+  assign _2699_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [63:56] : \u_xspi_a.ctrl.ligne [31:24];
+  assign _2700_ = _2698_ ? _2699_ : _2697_;
+  assign _2701_ = _2616_[30:0] == 31'h0000001c;
+  assign _2702_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [7:0] : \u_xspi_a.ctrl.ligne [39:32];
+  assign _2703_ = _2701_ ? _2702_ : _2700_;
+  assign _2704_ = _2616_[30:0] == 31'h0000001d;
+  assign _2705_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [15:8] : \u_xspi_a.ctrl.ligne [47:40];
+  assign _2706_ = _2704_ ? _2705_ : _2703_;
+  assign _2707_ = _2616_[30:0] == 31'h0000001e;
+  assign _2708_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [23:16] : \u_xspi_a.ctrl.ligne [55:48];
+  assign _2709_ = _2707_ ? _2708_ : _2706_;
+  assign _2710_ = _2616_[30:0] == 31'h0000001f;
+  assign _2711_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.tampon [31:24] : \u_xspi_a.ctrl.ligne [63:56];
+  assign _2712_ = _2710_ ? _2711_ : _2709_;
+  assign _2713_ = \u_xspi_a.ctrl.t_ecr  ? 2'h0 : 2'h2;
+  assign _2714_ = \u_xspi_a.ctrl.t_ecr  ? _2712_ : 8'h00;
+  assign _2715_ = \u_xspi_a.ctrl.t_ecr  ? 1'h0 : 1'h1;
+  assign _2716_ = \u_xspi_a.ctrl.t_ecr  ? \u_xspi_a.ctrl.t_rwds  : 1'h0;
+  assign _2717_ = _2615_ ? 2'h1 : _2713_;
+  assign _2718_ = _2615_ ? 8'h00 : _2714_;
+  assign _2719_ = _2615_ ? 1'h1 : _2715_;
+  assign _2720_ = _2615_ ? 1'h0 : _2716_;
+  assign _2721_ = _2604_ ? 2'h0 : _2717_;
+  assign _2722_ = _2604_ ? _2614_ : _2718_;
+  assign _2723_ = _2604_ ? 1'h1 : _2719_;
+  assign _2724_ = _2604_ ? 1'h0 : _2720_;
+  assign _2725_ = _2599_ ? 2'h0 : _2721_;
+  assign _2726_ = _2599_ ? _2603_ : _2722_;
+  assign _2727_ = _2599_ ? 1'h1 : _2723_;
+  assign _2728_ = _2599_ ? 1'h0 : _2724_;
+  assign \u_xspi_a.phy.slot_valid_i  = _2589_ ? 1'h1 : 1'h0;
+  assign \u_xspi_a.phy.slot_kind_i  = _2589_ ? _2725_ : 2'h0;
+  assign \u_xspi_a.phy.slot_byte_i  = _2589_ ? _2726_ : 8'h00;
+  assign \u_xspi_a.phy.slot_mask_i  = _2589_ ? _2727_ : 1'h1;
+  assign \u_xspi_a.phy.slot_rwds_i  = _2589_ ? _2728_ : 1'h0;
+  assign \u_xspi_a.phy.slot_last_i  = _2589_ ? _2592_ : 1'h0;
+  assign \u_xspi_a.phy.slot_probe_i  = _2589_ ? _2598_ : 1'h0;
+  assign _2729_ = ! \u_xspi_a.ctrl.etat ;
+  assign \u_xspi_a.ctrl.occupe  = _2729_ ? 1'h0 : 1'h1;
+  assign _2730_ = \u_xspi_a.ctrl.etat  == 2'h2;
+  assign _2731_ = ~ \u_xspi_a.ctrl.ind ;
+  assign _2732_ = _2731_ & _2730_;
+  assign _2733_ = ~ \u_xspi_a.ctrl.ecr ;
+  assign _2734_ = _2733_ & _2732_;
+  assign _2735_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.rendus  }) < $signed({ 29'h00000000, \u_xspi_a.ctrl.acc  });
+  assign _2736_ = _2735_ & _2734_;
+  assign _2737_ = { 29'h00000000, \u_xspi_a.ctrl.rendus  } + 32'd1;
+  assign _2738_ = $signed(32'd8) * $signed(_2737_);
+  assign _2739_ = $signed(_2738_) <= $signed({ 26'h0000000, \u_xspi_a.ctrl.nrx  });
+  assign _2740_ = _2739_ & _2736_;
+  assign \u_xspi_a.ctrl.mot_pret  = _2740_ ? 1'h1 : 1'h0;
+  assign \u_xspi_a.ctrl.rvalid  = \u_xspi_a.ctrl.faute_r  | \u_xspi_a.ctrl.mot_pret ;
+  assign _2741_ = 2'h3 - \u_xspi_a.ctrl.rendus [1:0];
+  assign _2742_ = \u_xspi_a.ctrl.etat  == 2'h2;
+  assign _2743_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.rendus  }) < $signed(32'd4);
+  assign _2744_ = _2743_ & _2742_;
+  assign \u_xspi_a.ctrl.s_rdata_o  = _2744_ ? _3150_ : 64'h0000000000000000;
+  assign _2745_ = \u_xspi_a.ctrl.etat  != 2'h2;
+  assign _2746_ = \u_xspi_a.ctrl.c_8d  & \u_xspi_a.ctrl.slot_take_i ;
+  assign _2747_ = $signed({ 29'h00000000, \u_xspi_a.ctrl.t_nadr  }) > $signed(32'd0);
+  assign _2748_ = _2747_ & _2746_;
+  assign _2749_ = { 23'h000000, \u_xspi_a.ctrl.n_adr  } - 32'd1;
+  assign _2750_ = { 23'h000000, \u_xspi_a.ctrl.slot  } == _2749_;
+  assign _2751_ = _2750_ & _2748_;
+  assign _2752_ = _2751_ ? 1'h1 : \u_xspi_a.ctrl.sonde ;
+  assign _2753_ = \u_xspi_a.ctrl.sonde  & \u_xspi_a.ctrl.probe_valid_i ;
+  assign _2754_ = \u_xspi_a.ctrl.t_lvar  & \u_xspi_a.ctrl.probe_rwds_i ;
+  assign _2755_ = $signed({ 25'h0000000, \u_xspi_a.ctrl.t_att  }) >= $signed(32'd4);
+  assign _2756_ = _2755_ & _2754_;
+  assign _2757_ = _2758_ ? \u_xspi_a.ctrl.t_att  : \u_xspi_a.ctrl.t_ext ;
+  assign _2758_ = _2756_ & _2753_;
+  assign _2759_ = _2753_ ? 1'h0 : _2752_;
+  assign _2760_ = _2753_ ? \u_xspi_a.ctrl.probe_rwds_i  : \u_xspi_a.ctrl.rwds_ca ;
+  assign _2761_ = _2745_ ? 7'h00 : _2757_;
+  assign _2762_ = _2745_ ? 1'h0 : _2759_;
+  assign _2763_ = _2745_ ? \u_xspi_a.ctrl.rwds_ca  : _2760_;
+  assign _2764_ = ! \u_registres.num [3:0];
+  assign _2765_ = \u_registres.num [3:0] == 4'h1;
+  assign _2766_ = \u_registres.num [3:0] == 4'h2;
+  assign _2767_ = \u_xspi_a.ctrl.ind_act  ? \u_xspi_a.ctrl.ind_cmd  : \u_i2c.wdata_i [30:0];
+  assign _2768_ = _2770_ ? 1'h1 : \u_xspi_a.ctrl.ind_dem ;
+  assign _2769_ = \u_xspi_a.ctrl.go_ok  ? 1'h0 : 1'h1;
+  assign _2770_ = \u_xspi_a.ctrl.go_ok  & \u_i2c.wdata_i [31];
+  assign _2771_ = \u_i2c.wdata_i [31] ? _2769_ : 1'h0;
+  assign _2772_ = \u_registres.num [3:0] == 4'h4;
+  assign _2773_ = \u_xspi_a.ctrl.ind_act  ? \u_xspi_a.ctrl.ind_adr  : \u_i2c.wdata_i ;
+  assign _2774_ = \u_registres.num [3:0] == 4'h5;
+  assign _2775_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
+  assign _2776_ = 3'h7 - _2775_[2:0];
+  assign _2777_ = \u_xspi_a.ctrl.ind_act  ? \u_xspi_a.ctrl.tampon  : { _3173_, _3172_, _3171_, _3170_, _3169_, _3168_, _3167_, _3166_ };
+  assign _2778_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
+  assign _2779_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
+  assign _2780_ = _2778_ & _2779_;
+  function [5:0] \u_xspi_a.ctrl.11849 ;
+    input [5:0] a;
+    input [35:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11849  = b[5:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11849  = b[11:6];
+      6'b???1??:
+        \u_xspi_a.ctrl.11849  = b[17:12];
+      6'b??1???:
+        \u_xspi_a.ctrl.11849  = b[23:18];
+      6'b?1????:
+        \u_xspi_a.ctrl.11849  = b[29:24];
+      6'b1?????:
+        \u_xspi_a.ctrl.11849  = b[35:30];
+      default:
+        \u_xspi_a.ctrl.11849  = a;
+    endcase
+  endfunction
+  assign _2781_ = \u_xspi_a.ctrl.11849 (\u_xspi_a.ctrl.ctrl , { \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_xspi_a.ctrl.ctrl , \u_i2c.wdata_i [5:0] }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  function [31:0] \u_xspi_a.ctrl.11851 ;
+    input [31:0] a;
+    input [191:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11851  = b[31:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11851  = b[63:32];
+      6'b???1??:
+        \u_xspi_a.ctrl.11851  = b[95:64];
+      6'b??1???:
+        \u_xspi_a.ctrl.11851  = b[127:96];
+      6'b?1????:
+        \u_xspi_a.ctrl.11851  = b[159:128];
+      6'b1?????:
+        \u_xspi_a.ctrl.11851  = b[191:160];
+      default:
+        \u_xspi_a.ctrl.11851  = a;
+    endcase
+  endfunction
+  assign _2782_ = \u_xspi_a.ctrl.11851 (\u_xspi_a.ctrl.cfg [31:0], { \u_xspi_a.ctrl.cfg [31:0], \u_xspi_a.ctrl.cfg [31:0], \u_xspi_a.ctrl.cfg [31:0], \u_i2c.wdata_i , \u_xspi_a.ctrl.cfg [31:0], \u_xspi_a.ctrl.cfg [31:0] }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  function [31:0] \u_xspi_a.ctrl.11853 ;
+    input [31:0] a;
+    input [191:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11853  = b[31:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11853  = b[63:32];
+      6'b???1??:
+        \u_xspi_a.ctrl.11853  = b[95:64];
+      6'b??1???:
+        \u_xspi_a.ctrl.11853  = b[127:96];
+      6'b?1????:
+        \u_xspi_a.ctrl.11853  = b[159:128];
+      6'b1?????:
+        \u_xspi_a.ctrl.11853  = b[191:160];
+      default:
+        \u_xspi_a.ctrl.11853  = a;
+    endcase
+  endfunction
+  assign _2783_ = \u_xspi_a.ctrl.11853 (\u_xspi_a.ctrl.cfg [63:32], { \u_xspi_a.ctrl.cfg [63:32], \u_xspi_a.ctrl.cfg [63:32], \u_xspi_a.ctrl.cfg [63:32], \u_xspi_a.ctrl.cfg [63:32], \u_i2c.wdata_i , \u_xspi_a.ctrl.cfg [63:32] }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  function [30:0] \u_xspi_a.ctrl.11854 ;
+    input [30:0] a;
+    input [185:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11854  = b[30:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11854  = b[61:31];
+      6'b???1??:
+        \u_xspi_a.ctrl.11854  = b[92:62];
+      6'b??1???:
+        \u_xspi_a.ctrl.11854  = b[123:93];
+      6'b?1????:
+        \u_xspi_a.ctrl.11854  = b[154:124];
+      6'b1?????:
+        \u_xspi_a.ctrl.11854  = b[185:155];
+      default:
+        \u_xspi_a.ctrl.11854  = a;
+    endcase
+  endfunction
+  assign _2784_ = \u_xspi_a.ctrl.11854 (\u_xspi_a.ctrl.ind_cmd , { \u_xspi_a.ctrl.ind_cmd , \u_xspi_a.ctrl.ind_cmd , _2767_, \u_xspi_a.ctrl.ind_cmd , \u_xspi_a.ctrl.ind_cmd , \u_xspi_a.ctrl.ind_cmd  }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  function [31:0] \u_xspi_a.ctrl.11855 ;
+    input [31:0] a;
+    input [191:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11855  = b[31:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11855  = b[63:32];
+      6'b???1??:
+        \u_xspi_a.ctrl.11855  = b[95:64];
+      6'b??1???:
+        \u_xspi_a.ctrl.11855  = b[127:96];
+      6'b?1????:
+        \u_xspi_a.ctrl.11855  = b[159:128];
+      6'b1?????:
+        \u_xspi_a.ctrl.11855  = b[191:160];
+      default:
+        \u_xspi_a.ctrl.11855  = a;
+    endcase
+  endfunction
+  assign _2785_ = \u_xspi_a.ctrl.11855 (\u_xspi_a.ctrl.ind_adr , { \u_xspi_a.ctrl.ind_adr , _2773_, \u_xspi_a.ctrl.ind_adr , \u_xspi_a.ctrl.ind_adr , \u_xspi_a.ctrl.ind_adr , \u_xspi_a.ctrl.ind_adr  }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  function [0:0] \u_xspi_a.ctrl.11856 ;
+    input [0:0] a;
+    input [5:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11856  = b[0:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11856  = b[1:1];
+      6'b???1??:
+        \u_xspi_a.ctrl.11856  = b[2:2];
+      6'b??1???:
+        \u_xspi_a.ctrl.11856  = b[3:3];
+      6'b?1????:
+        \u_xspi_a.ctrl.11856  = b[4:4];
+      6'b1?????:
+        \u_xspi_a.ctrl.11856  = b[5:5];
+      default:
+        \u_xspi_a.ctrl.11856  = a;
+    endcase
+  endfunction
+  assign _2786_ = \u_xspi_a.ctrl.11856 (\u_xspi_a.ctrl.ind_dem , { \u_xspi_a.ctrl.ind_dem , \u_xspi_a.ctrl.ind_dem , _2768_, \u_xspi_a.ctrl.ind_dem , \u_xspi_a.ctrl.ind_dem , \u_xspi_a.ctrl.ind_dem  }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  function [0:0] \u_xspi_a.ctrl.11857 ;
+    input [0:0] a;
+    input [5:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11857  = b[0:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11857  = b[1:1];
+      6'b???1??:
+        \u_xspi_a.ctrl.11857  = b[2:2];
+      6'b??1???:
+        \u_xspi_a.ctrl.11857  = b[3:3];
+      6'b?1????:
+        \u_xspi_a.ctrl.11857  = b[4:4];
+      6'b1?????:
+        \u_xspi_a.ctrl.11857  = b[5:5];
+      default:
+        \u_xspi_a.ctrl.11857  = a;
+    endcase
+  endfunction
+  assign _2787_ = \u_xspi_a.ctrl.11857 (\u_xspi_a.ctrl.ind_err , { \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_err , _2771_, \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_err , \u_xspi_a.ctrl.ind_err  }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  function [255:0] \u_xspi_a.ctrl.11858 ;
+    input [255:0] a;
+    input [1535:0] b;
+    input [5:0] s;
+    casez (s) // synopsys parallel_case
+      6'b?????1:
+        \u_xspi_a.ctrl.11858  = b[255:0];
+      6'b????1?:
+        \u_xspi_a.ctrl.11858  = b[511:256];
+      6'b???1??:
+        \u_xspi_a.ctrl.11858  = b[767:512];
+      6'b??1???:
+        \u_xspi_a.ctrl.11858  = b[1023:768];
+      6'b?1????:
+        \u_xspi_a.ctrl.11858  = b[1279:1024];
+      6'b1?????:
+        \u_xspi_a.ctrl.11858  = b[1535:1280];
+      default:
+        \u_xspi_a.ctrl.11858  = a;
+    endcase
+  endfunction
+  assign _2788_ = \u_xspi_a.ctrl.11858 (\u_xspi_a.ctrl.tampon , { _2777_, \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon , \u_xspi_a.ctrl.tampon  }, { _2780_, _2774_, _2772_, _2766_, _2765_, _2764_ });
+  assign _2789_ = \u_xspi_a.ctrl.reg_we_i  ? _2781_ : \u_xspi_a.ctrl.ctrl ;
+  assign _2790_ = \u_xspi_a.ctrl.reg_we_i  ? { _2783_, _2782_ } : \u_xspi_a.ctrl.cfg ;
+  assign _2791_ = \u_xspi_a.ctrl.reg_we_i  ? _2784_ : \u_xspi_a.ctrl.ind_cmd ;
+  assign _2792_ = \u_xspi_a.ctrl.reg_we_i  ? _2785_ : \u_xspi_a.ctrl.ind_adr ;
+  assign _2793_ = \u_xspi_a.ctrl.reg_we_i  ? _2786_ : \u_xspi_a.ctrl.ind_dem ;
+  assign _2794_ = \u_xspi_a.ctrl.reg_we_i  ? _2787_ : \u_xspi_a.ctrl.ind_err ;
+  assign _2795_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_ : \u_xspi_a.ctrl.tampon ;
+  assign _2796_ = ~ \u_xspi_a.ctrl.phy_busy_i ;
+  assign _2797_ = _2796_ & \u_xspi_a.ctrl.ind_dem ;
+  assign _2798_ = \u_xspi_a.ctrl.pret  & \u_xspi_a.ctrl.s_req_i ;
+  assign _2799_ = ! \u_xspi_a.ctrl.c_type ;
+  assign _2800_ = ~ \u_xspi_a.ctrl.s_write_i ;
+  assign _2801_ = \u_xspi_a.ctrl.s_write_i  ? 2'h1 : 2'h2;
+  assign _2802_ = _2799_ ? 2'h3 : _2801_;
+  assign _2803_ = _2799_ ? _2800_ : 1'h0;
+  assign _2804_ = _2798_ ? _2802_ : \u_xspi_a.ctrl.etat ;
+  assign _2805_ = _2798_ ? \u_xspi_a.ctrl.s_write_i  : \u_xspi_a.ctrl.ecr ;
+  assign _2806_ = _2798_ ? \u_xspi_a.ctrl.s_cs_i  : \u_xspi_a.ctrl.cs_l ;
+  assign _2807_ = _2798_ ? \u_xspi_a.ctrl.s_addr_i [27:5] : \u_xspi_a.ctrl.base ;
+  assign _2808_ = _2798_ ? 3'h1 : \u_xspi_a.ctrl.acc ;
+  assign _2809_ = _2798_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [255:192];
+  assign _2810_ = _2798_ ? 6'h00 : \u_xspi_a.ctrl.nrx ;
+  assign _2811_ = _2798_ ? 3'h0 : \u_xspi_a.ctrl.rendus ;
+  assign _2812_ = _2798_ ? 9'h000 : \u_xspi_a.ctrl.slot ;
+  assign _2813_ = _2798_ ? _2803_ : 1'h0;
+  assign _2814_ = _2798_ ? 1'h0 : \u_xspi_a.ctrl.ind ;
+  assign _2815_ = _2797_ ? 2'h2 : _2804_;
+  assign _2816_ = _2797_ ? \u_xspi_a.ctrl.ind_cmd [19] : _2805_;
+  assign _2817_ = _2797_ ? \u_xspi_a.ctrl.ind_cmd [8] : _2806_;
+  assign _2818_ = _2797_ ? \u_xspi_a.ctrl.base  : _2807_;
+  assign _2819_ = _2797_ ? \u_xspi_a.ctrl.acc  : _2808_;
+  assign _2820_ = _2797_ ? \u_xspi_a.ctrl.ligne [255:192] : _2809_;
+  assign _2821_ = _2797_ ? 6'h00 : _2810_;
+  assign _2822_ = _2797_ ? \u_xspi_a.ctrl.rendus  : _2811_;
+  assign _2823_ = _2797_ ? 9'h000 : _2812_;
+  assign _2824_ = _2797_ ? 1'h0 : _2813_;
+  assign _2825_ = _2797_ ? 1'h1 : _2814_;
+  assign _2826_ = _2797_ ? 1'h0 : _2793_;
+  assign _2827_ = ! \u_xspi_a.ctrl.etat ;
+  assign _2828_ = \u_xspi_a.ctrl.pret  & \u_xspi_a.ctrl.s_req_i ;
+  assign _2829_ = 2'h3 - \u_xspi_a.ctrl.acc [1:0];
+  assign _2830_ = { 29'h00000000, \u_xspi_a.ctrl.acc  } + 32'd1;
+  assign _2831_ = \u_xspi_a.ctrl.acc  == 3'h3;
+  assign _2832_ = _2833_ ? 2'h2 : \u_xspi_a.ctrl.etat ;
+  assign _2833_ = _2831_ & _2828_;
+  assign _2834_ = _2828_ ? _2830_[2:0] : \u_xspi_a.ctrl.acc ;
+  assign _2835_ = _2828_ ? { _3183_, _3182_, _3181_, _3180_ } : \u_xspi_a.ctrl.ligne ;
+  assign _2836_ = \u_xspi_a.ctrl.etat  == 2'h1;
+  assign _2837_ = \u_xspi_a.ctrl.pret  & \u_xspi_a.ctrl.s_req_i ;
+  assign _2838_ = ~ \u_xspi_a.ctrl.ecr ;
+  assign _2839_ = { 29'h00000000, \u_xspi_a.ctrl.acc  } + 32'd1;
+  assign _2840_ = _2837_ ? _2839_[2:0] : \u_xspi_a.ctrl.acc ;
+  assign _2841_ = _2837_ ? _2838_ : 1'h0;
+  assign _2842_ = \u_xspi_a.ctrl.acc  == 3'h4;
+  assign _2843_ = ~ \u_xspi_a.ctrl.faute_r ;
+  assign _2844_ = _2843_ & _2842_;
+  assign _2845_ = _2844_ ? 2'h0 : \u_xspi_a.ctrl.etat ;
+  assign _2846_ = \u_xspi_a.ctrl.etat  == 2'h3;
+  assign _2847_ = ~ \u_xspi_a.ctrl.ind ;
+  assign _2848_ = ~ \u_xspi_a.ctrl.ecr ;
+  assign _2849_ = _2848_ & _2847_;
+  assign _2850_ = \u_xspi_a.ctrl.s_req_i  & _2849_;
+  assign _2851_ = \u_xspi_a.ctrl.pret  & _2850_;
+  assign _2852_ = { 29'h00000000, \u_xspi_a.ctrl.acc  } + 32'd1;
+  assign _2853_ = _2851_ ? _2852_[2:0] : \u_xspi_a.ctrl.acc ;
+  assign _2854_ = { 23'h000000, \u_xspi_a.ctrl.slot  } + 32'd1;
+  assign _2855_ = \u_xspi_a.ctrl.slot_take_i  ? _2854_[8:0] : \u_xspi_a.ctrl.slot ;
+  assign _2856_ = $signed({ 26'h0000000, \u_xspi_a.ctrl.nrx  }) < $signed(32'd32);
+  assign _2857_ = _2856_ & \u_xspi_a.ctrl.rx_valid_i ;
+  assign _2858_ = ! \u_xspi_a.ctrl.nrx ;
+  assign _2859_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [199:192] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2860_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[231:224] : \u_xspi_a.ctrl.tampon [231:224];
+  assign _2861_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2860_;
+  assign _2862_ = _2858_ ? _2859_ : \u_xspi_a.ctrl.ligne [199:192];
+  assign _2863_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[231:224] : \u_xspi_a.ctrl.tampon [231:224];
+  assign _2864_ = _2858_ ? _2861_ : _2863_;
+  assign _2865_ = \u_xspi_a.ctrl.nrx  == 6'h01;
+  assign _2866_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [207:200] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2867_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[239:232] : \u_xspi_a.ctrl.tampon [239:232];
+  assign _2868_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2867_;
+  assign _2869_ = _2865_ ? _2866_ : \u_xspi_a.ctrl.ligne [207:200];
+  assign _2870_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[239:232] : \u_xspi_a.ctrl.tampon [239:232];
+  assign _2871_ = _2865_ ? _2868_ : _2870_;
+  assign _2872_ = \u_xspi_a.ctrl.nrx  == 6'h02;
+  assign _2873_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [215:208] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2874_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[247:240] : \u_xspi_a.ctrl.tampon [247:240];
+  assign _2875_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2874_;
+  assign _2876_ = _2872_ ? _2873_ : \u_xspi_a.ctrl.ligne [215:208];
+  assign _2877_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[247:240] : \u_xspi_a.ctrl.tampon [247:240];
+  assign _2878_ = _2872_ ? _2875_ : _2877_;
+  assign _2879_ = \u_xspi_a.ctrl.nrx  == 6'h03;
+  assign _2880_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [223:216] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2881_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[255:248] : \u_xspi_a.ctrl.tampon [255:248];
+  assign _2882_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2881_;
+  assign _2883_ = _2879_ ? _2880_ : \u_xspi_a.ctrl.ligne [223:216];
+  assign _2884_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[255:248] : \u_xspi_a.ctrl.tampon [255:248];
+  assign _2885_ = _2879_ ? _2882_ : _2884_;
+  assign _2886_ = \u_xspi_a.ctrl.nrx  == 6'h04;
+  assign _2887_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [231:224] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2888_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[199:192] : \u_xspi_a.ctrl.tampon [199:192];
+  assign _2889_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2888_;
+  assign _2890_ = _2886_ ? _2887_ : \u_xspi_a.ctrl.ligne [231:224];
+  assign _2891_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[199:192] : \u_xspi_a.ctrl.tampon [199:192];
+  assign _2892_ = _2886_ ? _2889_ : _2891_;
+  assign _2893_ = \u_xspi_a.ctrl.nrx  == 6'h05;
+  assign _2894_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [239:232] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2895_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[207:200] : \u_xspi_a.ctrl.tampon [207:200];
+  assign _2896_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2895_;
+  assign _2897_ = _2893_ ? _2894_ : \u_xspi_a.ctrl.ligne [239:232];
+  assign _2898_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[207:200] : \u_xspi_a.ctrl.tampon [207:200];
+  assign _2899_ = _2893_ ? _2896_ : _2898_;
+  assign _2900_ = \u_xspi_a.ctrl.nrx  == 6'h06;
+  assign _2901_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [247:240] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2902_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[215:208] : \u_xspi_a.ctrl.tampon [215:208];
+  assign _2903_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2902_;
+  assign _2904_ = _2900_ ? _2901_ : \u_xspi_a.ctrl.ligne [247:240];
+  assign _2905_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[215:208] : \u_xspi_a.ctrl.tampon [215:208];
+  assign _2906_ = _2900_ ? _2903_ : _2905_;
+  assign _2907_ = \u_xspi_a.ctrl.nrx  == 6'h07;
+  assign _2908_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [255:248] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2909_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[223:216] : \u_xspi_a.ctrl.tampon [223:216];
+  assign _2910_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2909_;
+  assign _2911_ = _2907_ ? _2908_ : \u_xspi_a.ctrl.ligne [255:248];
+  assign _2912_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[223:216] : \u_xspi_a.ctrl.tampon [223:216];
+  assign _2913_ = _2907_ ? _2910_ : _2912_;
+  assign _2914_ = \u_xspi_a.ctrl.nrx  == 6'h08;
+  assign _2915_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [135:128] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2916_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[167:160] : \u_xspi_a.ctrl.tampon [167:160];
+  assign _2917_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2916_;
+  assign _2918_ = _2914_ ? _2915_ : \u_xspi_a.ctrl.ligne [135:128];
+  assign _2919_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[167:160] : \u_xspi_a.ctrl.tampon [167:160];
+  assign _2920_ = _2914_ ? _2917_ : _2919_;
+  assign _2921_ = \u_xspi_a.ctrl.nrx  == 6'h09;
+  assign _2922_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [143:136] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2923_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[175:168] : \u_xspi_a.ctrl.tampon [175:168];
+  assign _2924_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2923_;
+  assign _2925_ = _2921_ ? _2922_ : \u_xspi_a.ctrl.ligne [143:136];
+  assign _2926_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[175:168] : \u_xspi_a.ctrl.tampon [175:168];
+  assign _2927_ = _2921_ ? _2924_ : _2926_;
+  assign _2928_ = \u_xspi_a.ctrl.nrx  == 6'h0a;
+  assign _2929_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [151:144] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2930_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[183:176] : \u_xspi_a.ctrl.tampon [183:176];
+  assign _2931_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2930_;
+  assign _2932_ = _2928_ ? _2929_ : \u_xspi_a.ctrl.ligne [151:144];
+  assign _2933_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[183:176] : \u_xspi_a.ctrl.tampon [183:176];
+  assign _2934_ = _2928_ ? _2931_ : _2933_;
+  assign _2935_ = \u_xspi_a.ctrl.nrx  == 6'h0b;
+  assign _2936_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [159:152] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2937_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[191:184] : \u_xspi_a.ctrl.tampon [191:184];
+  assign _2938_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2937_;
+  assign _2939_ = _2935_ ? _2936_ : \u_xspi_a.ctrl.ligne [159:152];
+  assign _2940_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[191:184] : \u_xspi_a.ctrl.tampon [191:184];
+  assign _2941_ = _2935_ ? _2938_ : _2940_;
+  assign _2942_ = \u_xspi_a.ctrl.nrx  == 6'h0c;
+  assign _2943_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [167:160] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2944_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[135:128] : \u_xspi_a.ctrl.tampon [135:128];
+  assign _2945_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2944_;
+  assign _2946_ = _2942_ ? _2943_ : \u_xspi_a.ctrl.ligne [167:160];
+  assign _2947_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[135:128] : \u_xspi_a.ctrl.tampon [135:128];
+  assign _2948_ = _2942_ ? _2945_ : _2947_;
+  assign _2949_ = \u_xspi_a.ctrl.nrx  == 6'h0d;
+  assign _2950_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [175:168] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2951_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[143:136] : \u_xspi_a.ctrl.tampon [143:136];
+  assign _2952_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2951_;
+  assign _2953_ = _2949_ ? _2950_ : \u_xspi_a.ctrl.ligne [175:168];
+  assign _2954_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[143:136] : \u_xspi_a.ctrl.tampon [143:136];
+  assign _2955_ = _2949_ ? _2952_ : _2954_;
+  assign _2956_ = \u_xspi_a.ctrl.nrx  == 6'h0e;
+  assign _2957_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [183:176] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2958_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[151:144] : \u_xspi_a.ctrl.tampon [151:144];
+  assign _2959_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2958_;
+  assign _2960_ = _2956_ ? _2957_ : \u_xspi_a.ctrl.ligne [183:176];
+  assign _2961_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[151:144] : \u_xspi_a.ctrl.tampon [151:144];
+  assign _2962_ = _2956_ ? _2959_ : _2961_;
+  assign _2963_ = \u_xspi_a.ctrl.nrx  == 6'h0f;
+  assign _2964_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [191:184] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2965_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[159:152] : \u_xspi_a.ctrl.tampon [159:152];
+  assign _2966_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2965_;
+  assign _2967_ = _2963_ ? _2964_ : \u_xspi_a.ctrl.ligne [191:184];
+  assign _2968_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[159:152] : \u_xspi_a.ctrl.tampon [159:152];
+  assign _2969_ = _2963_ ? _2966_ : _2968_;
+  assign _2970_ = \u_xspi_a.ctrl.nrx  == 6'h10;
+  assign _2971_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [71:64] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2972_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[103:96] : \u_xspi_a.ctrl.tampon [103:96];
+  assign _2973_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2972_;
+  assign _2974_ = _2970_ ? _2971_ : \u_xspi_a.ctrl.ligne [71:64];
+  assign _2975_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[103:96] : \u_xspi_a.ctrl.tampon [103:96];
+  assign _2976_ = _2970_ ? _2973_ : _2975_;
+  assign _2977_ = \u_xspi_a.ctrl.nrx  == 6'h11;
+  assign _2978_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [79:72] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2979_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[111:104] : \u_xspi_a.ctrl.tampon [111:104];
+  assign _2980_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2979_;
+  assign _2981_ = _2977_ ? _2978_ : \u_xspi_a.ctrl.ligne [79:72];
+  assign _2982_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[111:104] : \u_xspi_a.ctrl.tampon [111:104];
+  assign _2983_ = _2977_ ? _2980_ : _2982_;
+  assign _2984_ = \u_xspi_a.ctrl.nrx  == 6'h12;
+  assign _2985_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [87:80] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2986_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[119:112] : \u_xspi_a.ctrl.tampon [119:112];
+  assign _2987_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2986_;
+  assign _2988_ = _2984_ ? _2985_ : \u_xspi_a.ctrl.ligne [87:80];
+  assign _2989_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[119:112] : \u_xspi_a.ctrl.tampon [119:112];
+  assign _2990_ = _2984_ ? _2987_ : _2989_;
+  assign _2991_ = \u_xspi_a.ctrl.nrx  == 6'h13;
+  assign _2992_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [95:88] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _2993_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[127:120] : \u_xspi_a.ctrl.tampon [127:120];
+  assign _2994_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _2993_;
+  assign _2995_ = _2991_ ? _2992_ : \u_xspi_a.ctrl.ligne [95:88];
+  assign _2996_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[127:120] : \u_xspi_a.ctrl.tampon [127:120];
+  assign _2997_ = _2991_ ? _2994_ : _2996_;
+  assign _2998_ = \u_xspi_a.ctrl.nrx  == 6'h14;
+  assign _2999_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [103:96] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3000_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[71:64] : \u_xspi_a.ctrl.tampon [71:64];
+  assign _3001_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3000_;
+  assign _3002_ = _2998_ ? _2999_ : \u_xspi_a.ctrl.ligne [103:96];
+  assign _3003_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[71:64] : \u_xspi_a.ctrl.tampon [71:64];
+  assign _3004_ = _2998_ ? _3001_ : _3003_;
+  assign _3005_ = \u_xspi_a.ctrl.nrx  == 6'h15;
+  assign _3006_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [111:104] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3007_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[79:72] : \u_xspi_a.ctrl.tampon [79:72];
+  assign _3008_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3007_;
+  assign _3009_ = _3005_ ? _3006_ : \u_xspi_a.ctrl.ligne [111:104];
+  assign _3010_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[79:72] : \u_xspi_a.ctrl.tampon [79:72];
+  assign _3011_ = _3005_ ? _3008_ : _3010_;
+  assign _3012_ = \u_xspi_a.ctrl.nrx  == 6'h16;
+  assign _3013_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [119:112] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3014_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[87:80] : \u_xspi_a.ctrl.tampon [87:80];
+  assign _3015_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3014_;
+  assign _3016_ = _3012_ ? _3013_ : \u_xspi_a.ctrl.ligne [119:112];
+  assign _3017_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[87:80] : \u_xspi_a.ctrl.tampon [87:80];
+  assign _3018_ = _3012_ ? _3015_ : _3017_;
+  assign _3019_ = \u_xspi_a.ctrl.nrx  == 6'h17;
+  assign _3020_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [127:120] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3021_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[95:88] : \u_xspi_a.ctrl.tampon [95:88];
+  assign _3022_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3021_;
+  assign _3023_ = _3019_ ? _3020_ : \u_xspi_a.ctrl.ligne [127:120];
+  assign _3024_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[95:88] : \u_xspi_a.ctrl.tampon [95:88];
+  assign _3025_ = _3019_ ? _3022_ : _3024_;
+  assign _3026_ = \u_xspi_a.ctrl.nrx  == 6'h18;
+  assign _3027_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [7:0] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3028_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[39:32] : \u_xspi_a.ctrl.tampon [39:32];
+  assign _3029_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3028_;
+  assign _3030_ = _3026_ ? _3027_ : \u_xspi_a.ctrl.ligne [7:0];
+  assign _3031_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[39:32] : \u_xspi_a.ctrl.tampon [39:32];
+  assign _3032_ = _3026_ ? _3029_ : _3031_;
+  assign _3033_ = \u_xspi_a.ctrl.nrx  == 6'h19;
+  assign _3034_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [15:8] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3035_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[47:40] : \u_xspi_a.ctrl.tampon [47:40];
+  assign _3036_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3035_;
+  assign _3037_ = _3033_ ? _3034_ : \u_xspi_a.ctrl.ligne [15:8];
+  assign _3038_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[47:40] : \u_xspi_a.ctrl.tampon [47:40];
+  assign _3039_ = _3033_ ? _3036_ : _3038_;
+  assign _3040_ = \u_xspi_a.ctrl.nrx  == 6'h1a;
+  assign _3041_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [23:16] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3042_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[55:48] : \u_xspi_a.ctrl.tampon [55:48];
+  assign _3043_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3042_;
+  assign _3044_ = _3040_ ? _3041_ : \u_xspi_a.ctrl.ligne [23:16];
+  assign _3045_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[55:48] : \u_xspi_a.ctrl.tampon [55:48];
+  assign _3046_ = _3040_ ? _3043_ : _3045_;
+  assign _3047_ = \u_xspi_a.ctrl.nrx  == 6'h1b;
+  assign _3048_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [31:24] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3049_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[63:56] : \u_xspi_a.ctrl.tampon [63:56];
+  assign _3050_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3049_;
+  assign _3051_ = _3047_ ? _3048_ : \u_xspi_a.ctrl.ligne [31:24];
+  assign _3052_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[63:56] : \u_xspi_a.ctrl.tampon [63:56];
+  assign _3053_ = _3047_ ? _3050_ : _3052_;
+  assign _3054_ = \u_xspi_a.ctrl.nrx  == 6'h1c;
+  assign _3055_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [39:32] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3056_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[7:0] : \u_xspi_a.ctrl.tampon [7:0];
+  assign _3057_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3056_;
+  assign _3058_ = _3054_ ? _3055_ : \u_xspi_a.ctrl.ligne [39:32];
+  assign _3059_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[7:0] : \u_xspi_a.ctrl.tampon [7:0];
+  assign _3060_ = _3054_ ? _3057_ : _3059_;
+  assign _3061_ = \u_xspi_a.ctrl.nrx  == 6'h1d;
+  assign _3062_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [47:40] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3063_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[15:8] : \u_xspi_a.ctrl.tampon [15:8];
+  assign _3064_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3063_;
+  assign _3065_ = _3061_ ? _3062_ : \u_xspi_a.ctrl.ligne [47:40];
+  assign _3066_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[15:8] : \u_xspi_a.ctrl.tampon [15:8];
+  assign _3067_ = _3061_ ? _3064_ : _3066_;
+  assign _3068_ = \u_xspi_a.ctrl.nrx  == 6'h1e;
+  assign _3069_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [55:48] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3070_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[23:16] : \u_xspi_a.ctrl.tampon [23:16];
+  assign _3071_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3070_;
+  assign _3072_ = _3068_ ? _3069_ : \u_xspi_a.ctrl.ligne [55:48];
+  assign _3073_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[23:16] : \u_xspi_a.ctrl.tampon [23:16];
+  assign _3074_ = _3068_ ? _3071_ : _3073_;
+  assign _3075_ = \u_xspi_a.ctrl.nrx  == 6'h1f;
+  assign _3076_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.ligne [63:56] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3077_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[31:24] : \u_xspi_a.ctrl.tampon [31:24];
+  assign _3078_ = \u_xspi_a.ctrl.ind  ? \u_xspi_a.ctrl.rx_byte_i  : _3077_;
+  assign _3079_ = _3075_ ? _3076_ : \u_xspi_a.ctrl.ligne [63:56];
+  assign _3080_ = \u_xspi_a.ctrl.reg_we_i  ? _2788_[31:24] : \u_xspi_a.ctrl.tampon [31:24];
+  assign _3081_ = _3075_ ? _3078_ : _3080_;
+  assign _3082_ = { 26'h0000000, \u_xspi_a.ctrl.nrx  } + 32'd1;
+  assign _3083_ = _2857_ ? { _2911_, _2904_, _2897_, _2890_, _2883_, _2876_, _2869_, _2862_, _2967_, _2960_, _2953_, _2946_, _2939_, _2932_, _2925_, _2918_, _3023_, _3016_, _3009_, _3002_, _2995_, _2988_, _2981_, _2974_, _3079_, _3072_, _3065_, _3058_, _3051_, _3044_, _3037_, _3030_ } : \u_xspi_a.ctrl.ligne ;
+  assign _3084_ = _2857_ ? _3082_[5:0] : \u_xspi_a.ctrl.nrx ;
+  assign _3085_ = _2857_ ? { _2885_, _2878_, _2871_, _2864_, _2913_, _2906_, _2899_, _2892_, _2941_, _2934_, _2927_, _2920_, _2969_, _2962_, _2955_, _2948_, _2997_, _2990_, _2983_, _2976_, _3025_, _3018_, _3011_, _3004_, _3053_, _3046_, _3039_, _3032_, _3081_, _3074_, _3067_, _3060_ } : _2795_;
+  assign _3086_ = { 29'h00000000, \u_xspi_a.ctrl.rendus  } + 32'd1;
+  assign _3087_ = \u_xspi_a.ctrl.mot_pret  ? _3086_[2:0] : \u_xspi_a.ctrl.rendus ;
+  assign _3088_ = \u_xspi_a.ctrl.slot  == \u_xspi_a.ctrl.n_tot ;
+  assign _3089_ = _3088_ & \u_xspi_a.ctrl.t_ecr ;
+  assign _3090_ = ~ \u_xspi_a.ctrl.ind ;
+  assign _3091_ = ~ \u_xspi_a.ctrl.ecr ;
+  assign _3092_ = _3091_ & _3090_;
+  assign _3093_ = \u_xspi_a.ctrl.rendus  == 3'h4;
+  assign _3094_ = _3093_ & _3092_;
+  assign _3095_ = _3089_ | _3094_;
+  assign _3096_ = ~ \u_xspi_a.ctrl.t_ecr ;
+  assign _3097_ = _3096_ & \u_xspi_a.ctrl.ind ;
+  assign _3098_ = \u_xspi_a.ctrl.slot  == \u_xspi_a.ctrl.n_tot ;
+  assign _3099_ = _3098_ & _3097_;
+  assign _3100_ = \u_xspi_a.ctrl.nrx  == \u_xspi_a.ctrl.t_ndon ;
+  assign _3101_ = _3100_ & _3099_;
+  assign _3102_ = _3095_ | _3101_;
+  assign _3103_ = _3102_ ? 2'h0 : \u_xspi_a.ctrl.etat ;
+  assign _3104_ = \u_xspi_a.ctrl.etat  == 2'h2;
+  function [1:0] \u_xspi_a.ctrl.12503 ;
+    input [1:0] a;
+    input [7:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12503  = b[1:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12503  = b[3:2];
+      4'b?1??:
+        \u_xspi_a.ctrl.12503  = b[5:4];
+      4'b1???:
+        \u_xspi_a.ctrl.12503  = b[7:6];
+      default:
+        \u_xspi_a.ctrl.12503  = a;
+    endcase
+  endfunction
+  assign _3105_ = \u_xspi_a.ctrl.12503 (2'hx, { _3103_, _2845_, _2832_, _2815_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [0:0] \u_xspi_a.ctrl.12505 ;
+    input [0:0] a;
+    input [3:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12505  = b[0:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12505  = b[1:1];
+      4'b?1??:
+        \u_xspi_a.ctrl.12505  = b[2:2];
+      4'b1???:
+        \u_xspi_a.ctrl.12505  = b[3:3];
+      default:
+        \u_xspi_a.ctrl.12505  = a;
+    endcase
+  endfunction
+  assign _3106_ = \u_xspi_a.ctrl.12505 (1'hx, { \u_xspi_a.ctrl.ecr , \u_xspi_a.ctrl.ecr , \u_xspi_a.ctrl.ecr , _2816_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [0:0] \u_xspi_a.ctrl.12507 ;
+    input [0:0] a;
+    input [3:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12507  = b[0:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12507  = b[1:1];
+      4'b?1??:
+        \u_xspi_a.ctrl.12507  = b[2:2];
+      4'b1???:
+        \u_xspi_a.ctrl.12507  = b[3:3];
+      default:
+        \u_xspi_a.ctrl.12507  = a;
+    endcase
+  endfunction
+  assign _3107_ = \u_xspi_a.ctrl.12507 (1'hx, { \u_xspi_a.ctrl.cs_l , \u_xspi_a.ctrl.cs_l , \u_xspi_a.ctrl.cs_l , _2817_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [22:0] \u_xspi_a.ctrl.12509 ;
+    input [22:0] a;
+    input [91:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12509  = b[22:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12509  = b[45:23];
+      4'b?1??:
+        \u_xspi_a.ctrl.12509  = b[68:46];
+      4'b1???:
+        \u_xspi_a.ctrl.12509  = b[91:69];
+      default:
+        \u_xspi_a.ctrl.12509  = a;
+    endcase
+  endfunction
+  assign _3108_ = \u_xspi_a.ctrl.12509 (23'hxxxxxx, { \u_xspi_a.ctrl.base , \u_xspi_a.ctrl.base , \u_xspi_a.ctrl.base , _2818_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [2:0] \u_xspi_a.ctrl.12511 ;
+    input [2:0] a;
+    input [11:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12511  = b[2:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12511  = b[5:3];
+      4'b?1??:
+        \u_xspi_a.ctrl.12511  = b[8:6];
+      4'b1???:
+        \u_xspi_a.ctrl.12511  = b[11:9];
+      default:
+        \u_xspi_a.ctrl.12511  = a;
+    endcase
+  endfunction
+  assign _3109_ = \u_xspi_a.ctrl.12511 (3'hx, { _2853_, _2840_, _2834_, _2819_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [191:0] \u_xspi_a.ctrl.12516 ;
+    input [191:0] a;
+    input [767:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12516  = b[191:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12516  = b[383:192];
+      4'b?1??:
+        \u_xspi_a.ctrl.12516  = b[575:384];
+      4'b1???:
+        \u_xspi_a.ctrl.12516  = b[767:576];
+      default:
+        \u_xspi_a.ctrl.12516  = a;
+    endcase
+  endfunction
+  assign _3110_ = \u_xspi_a.ctrl.12516 (192'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _3083_[191:0], \u_xspi_a.ctrl.ligne [191:0], _2835_[191:0], \u_xspi_a.ctrl.ligne [191:0] }, { _3104_, _2846_, _2836_, _2827_ });
+  function [63:0] \u_xspi_a.ctrl.12521 ;
+    input [63:0] a;
+    input [255:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12521  = b[63:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12521  = b[127:64];
+      4'b?1??:
+        \u_xspi_a.ctrl.12521  = b[191:128];
+      4'b1???:
+        \u_xspi_a.ctrl.12521  = b[255:192];
+      default:
+        \u_xspi_a.ctrl.12521  = a;
+    endcase
+  endfunction
+  assign _3111_ = \u_xspi_a.ctrl.12521 (64'hxxxxxxxxxxxxxxxx, { _3083_[255:192], \u_xspi_a.ctrl.ligne [255:192], _2835_[255:192], _2820_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [5:0] \u_xspi_a.ctrl.12523 ;
+    input [5:0] a;
+    input [23:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12523  = b[5:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12523  = b[11:6];
+      4'b?1??:
+        \u_xspi_a.ctrl.12523  = b[17:12];
+      4'b1???:
+        \u_xspi_a.ctrl.12523  = b[23:18];
+      default:
+        \u_xspi_a.ctrl.12523  = a;
+    endcase
+  endfunction
+  assign _3112_ = \u_xspi_a.ctrl.12523 (6'hxx, { _3084_, \u_xspi_a.ctrl.nrx , \u_xspi_a.ctrl.nrx , _2821_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [2:0] \u_xspi_a.ctrl.12525 ;
+    input [2:0] a;
+    input [11:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12525  = b[2:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12525  = b[5:3];
+      4'b?1??:
+        \u_xspi_a.ctrl.12525  = b[8:6];
+      4'b1???:
+        \u_xspi_a.ctrl.12525  = b[11:9];
+      default:
+        \u_xspi_a.ctrl.12525  = a;
+    endcase
+  endfunction
+  assign _3113_ = \u_xspi_a.ctrl.12525 (3'hx, { _3087_, \u_xspi_a.ctrl.rendus , \u_xspi_a.ctrl.rendus , _2822_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [8:0] \u_xspi_a.ctrl.12527 ;
+    input [8:0] a;
+    input [35:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12527  = b[8:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12527  = b[17:9];
+      4'b?1??:
+        \u_xspi_a.ctrl.12527  = b[26:18];
+      4'b1???:
+        \u_xspi_a.ctrl.12527  = b[35:27];
+      default:
+        \u_xspi_a.ctrl.12527  = a;
+    endcase
+  endfunction
+  assign _3114_ = \u_xspi_a.ctrl.12527 (9'hxxx, { _2855_, \u_xspi_a.ctrl.slot , \u_xspi_a.ctrl.slot , _2823_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [0:0] \u_xspi_a.ctrl.12530 ;
+    input [0:0] a;
+    input [3:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12530  = b[0:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12530  = b[1:1];
+      4'b?1??:
+        \u_xspi_a.ctrl.12530  = b[2:2];
+      4'b1???:
+        \u_xspi_a.ctrl.12530  = b[3:3];
+      default:
+        \u_xspi_a.ctrl.12530  = a;
+    endcase
+  endfunction
+  assign _3115_ = \u_xspi_a.ctrl.12530 (1'hx, { 1'h0, _2841_, 1'h0, _2824_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [0:0] \u_xspi_a.ctrl.12533 ;
+    input [0:0] a;
+    input [3:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12533  = b[0:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12533  = b[1:1];
+      4'b?1??:
+        \u_xspi_a.ctrl.12533  = b[2:2];
+      4'b1???:
+        \u_xspi_a.ctrl.12533  = b[3:3];
+      default:
+        \u_xspi_a.ctrl.12533  = a;
+    endcase
+  endfunction
+  assign _3116_ = \u_xspi_a.ctrl.12533 (1'hx, { \u_xspi_a.ctrl.ind , \u_xspi_a.ctrl.ind , \u_xspi_a.ctrl.ind , _2825_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [0:0] \u_xspi_a.ctrl.12535 ;
+    input [0:0] a;
+    input [3:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12535  = b[0:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12535  = b[1:1];
+      4'b?1??:
+        \u_xspi_a.ctrl.12535  = b[2:2];
+      4'b1???:
+        \u_xspi_a.ctrl.12535  = b[3:3];
+      default:
+        \u_xspi_a.ctrl.12535  = a;
+    endcase
+  endfunction
+  assign _3117_ = \u_xspi_a.ctrl.12535 (1'hx, { _2793_, _2793_, _2793_, _2826_ }, { _3104_, _2846_, _2836_, _2827_ });
+  function [255:0] \u_xspi_a.ctrl.12537 ;
+    input [255:0] a;
+    input [1023:0] b;
+    input [3:0] s;
+    casez (s) // synopsys parallel_case
+      4'b???1:
+        \u_xspi_a.ctrl.12537  = b[255:0];
+      4'b??1?:
+        \u_xspi_a.ctrl.12537  = b[511:256];
+      4'b?1??:
+        \u_xspi_a.ctrl.12537  = b[767:512];
+      4'b1???:
+        \u_xspi_a.ctrl.12537  = b[1023:768];
+      default:
+        \u_xspi_a.ctrl.12537  = a;
+    endcase
+  endfunction
+  assign _3118_ = \u_xspi_a.ctrl.12537 (256'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _3085_, _2795_, _2795_, _2795_ }, { _3104_, _2846_, _2836_, _2827_ });
+  assign _3119_ = \u_i2c.bits.reset_i  ? 6'h11 : _2789_;
+  assign _3120_ = \u_i2c.bits.reset_i  ? 64'h6100030000000000 : _2790_;
+  assign _3121_ = \u_i2c.bits.reset_i  ? 2'h0 : _3105_;
+  assign _3122_ = \u_i2c.bits.reset_i  ? 1'h0 : _3106_;
+  assign _3123_ = \u_i2c.bits.reset_i  ? 1'h0 : _3107_;
+  assign _3124_ = \u_i2c.bits.reset_i  ? \u_xspi_a.ctrl.base  : _3108_;
+  assign _3125_ = \u_i2c.bits.reset_i  ? 3'h0 : _3109_;
+  assign _3126_ = \u_i2c.bits.reset_i  ? \u_xspi_a.ctrl.ligne  : { _3111_, _3110_ };
+  assign _3127_ = \u_i2c.bits.reset_i  ? 6'h00 : _3112_;
+  assign _3128_ = \u_i2c.bits.reset_i  ? 3'h0 : _3113_;
+  assign _3129_ = \u_i2c.bits.reset_i  ? 9'h000 : _3114_;
+  assign _3130_ = \u_i2c.bits.reset_i  ? 1'h0 : _3115_;
+  assign _3131_ = \u_i2c.bits.reset_i  ? 1'h0 : _3116_;
+  assign _3132_ = \u_i2c.bits.reset_i  ? 31'h00000000 : _2791_;
+  assign _3133_ = \u_i2c.bits.reset_i  ? 32'd0 : _2792_;
+  assign _3134_ = \u_i2c.bits.reset_i  ? 1'h0 : _3117_;
+  assign _3135_ = \u_i2c.bits.reset_i  ? 1'h0 : _2794_;
+  assign _3136_ = \u_i2c.bits.reset_i  ? \u_xspi_a.ctrl.tampon  : _3118_;
+  assign _3137_ = \u_i2c.bits.reset_i  ? 7'h00 : _2761_;
+  assign _3138_ = \u_i2c.bits.reset_i  ? 1'h0 : _2762_;
+  assign _3139_ = \u_i2c.bits.reset_i  ? 1'h0 : _2763_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ctrl  <= _3119_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.cfg  <= _3120_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.etat  <= _3121_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ecr  <= _3122_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.cs_l  <= _3123_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.base  <= _3124_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.acc  <= _3125_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ligne  <= _3126_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.nrx  <= _3127_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.rendus  <= _3128_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.slot  <= _3129_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.faute_r  <= _3130_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ind  <= _3131_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ind_cmd  <= _3132_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ind_adr  <= _3133_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ind_dem  <= _3134_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.ind_err  <= _3135_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.tampon  <= _3136_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.t_ext  <= _3137_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.sonde  <= _3138_;
+  always @(posedge CLK_i)
+    \u_xspi_a.ctrl.rwds_ca  <= _3139_;
+  assign _3142_ = _2523_[2] ? _3141_ : _3140_;
+  assign _3143_ = _2537_ ? \u_xspi_a.ctrl.cfg [57:56] : \u_xspi_a.ctrl.cfg [25:24];
+  assign _3144_ = _2540_ ? \u_xspi_a.ctrl.cfg [57:56] : \u_xspi_a.ctrl.cfg [25:24];
+  assign \u_xspi_a.ctrl.c_lat  = _2542_ ? \u_xspi_a.ctrl.cfg [38:33] : \u_xspi_a.ctrl.cfg [6:1];
+  assign _3145_ = _2548_ ? \u_xspi_a.ctrl.cfg [32] : \u_xspi_a.ctrl.cfg [0];
+  assign _3146_ = _2550_ ? \u_xspi_a.ctrl.cfg [47:40] : \u_xspi_a.ctrl.cfg [15:8];
+  assign _3147_ = _2552_ ? \u_xspi_a.ctrl.cfg [55:48] : \u_xspi_a.ctrl.cfg [23:16];
+  assign _3148_ = _2555_ ? \u_xspi_a.ctrl.cfg [63] : \u_xspi_a.ctrl.cfg [31];
+  assign _3149_ = _2560_ ? \u_xspi_a.ctrl.cfg [39] : \u_xspi_a.ctrl.cfg [7];
+  assign _3151_ = ~ _2776_[2];
+  assign _3152_ = ~ _2776_[1];
+  assign _3153_ = _3151_ & _3152_;
+  assign _3154_ = _3151_ & _2776_[1];
+  assign _3155_ = _2776_[2] & _3152_;
+  assign _3156_ = _2776_[2] & _2776_[1];
+  assign _3157_ = ~ _2776_[0];
+  assign _3158_ = _3153_ & _3157_;
+  assign _3159_ = _3153_ & _2776_[0];
+  assign _3160_ = _3154_ & _3157_;
+  assign _3161_ = _3154_ & _2776_[0];
+  assign _3162_ = _3155_ & _3157_;
+  assign _3163_ = _3155_ & _2776_[0];
+  assign _3164_ = _3156_ & _3157_;
+  assign _3165_ = _3156_ & _2776_[0];
+  assign _3166_ = _3158_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [31:0];
+  assign _3167_ = _3159_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [63:32];
+  assign _3168_ = _3160_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [95:64];
+  assign _3169_ = _3161_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [127:96];
+  assign _3170_ = _3162_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [159:128];
+  assign _3171_ = _3163_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [191:160];
+  assign _3172_ = _3164_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [223:192];
+  assign _3173_ = _3165_ ? \u_i2c.wdata_i  : \u_xspi_a.ctrl.tampon [255:224];
+  assign _3174_ = ~ _2829_[1];
+  assign _3175_ = ~ _2829_[0];
+  assign _3176_ = _3174_ & _3175_;
+  assign _3177_ = _3174_ & _2829_[0];
+  assign _3178_ = _2829_[1] & _3175_;
+  assign _3179_ = _2829_[1] & _2829_[0];
+  assign _3180_ = _3176_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [63:0];
+  assign _3181_ = _3177_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [127:64];
+  assign _3182_ = _3178_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [191:128];
+  assign _3183_ = _3179_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_a.ctrl.ligne [255:192];
+  assign _3184_ = ! \u_xspi_a.phy.etat ;
+  assign \u_xspi_a.ctrl.phy_busy_i  = _3184_ ? 1'h0 : 1'h1;
   assign XA_SCLK_o = \u_xspi_a.ctrl.c_8d  ? \u_xspi_a.phy.sclk_f  : \u_xspi_a.phy.sclk_s ;
-  assign _2754_ = ~ \u_xspi_a.ctrl.c_8d ;
-  assign _2755_ = \u_xspi_a.phy.slot_valid_i  & _2754_;
-  assign _2756_ = ! \u_xspi_a.phy.etat ;
-  assign _2757_ = \u_xspi_a.phy.etat  == 2'h3;
-  assign _2758_ = ! \u_xspi_a.phy.div_cnt ;
-  assign _2759_ = _2758_ & _2757_;
-  assign _2760_ = \u_xspi_a.phy.haut  & _2759_;
-  assign _2761_ = \u_xspi_a.phy.bit_cnt  == 3'h7;
-  assign _2762_ = _2761_ & _2760_;
-  assign _2763_ = ~ \u_xspi_a.phy.last_s ;
-  assign _2764_ = _2763_ & _2762_;
-  assign _2765_ = _2756_ | _2764_;
-  assign _2766_ = _2765_ & _2755_;
-  assign \u_xspi_a.phy.spi_load  = _2766_ ? 1'h1 : 1'h0;
-  assign _2767_ = ! \u_xspi_a.phy.etat ;
-  assign _2768_ = \u_xspi_a.phy.etat  == 2'h1;
-  assign _2769_ = _2767_ | _2768_;
-  assign _2770_ = _2769_ & \u_xspi_a.ctrl.c_8d ;
-  assign \u_xspi_a.ctrl.slot_take_i  = _2770_ ? \u_xspi_a.phy.slot_valid_i  : \u_xspi_a.phy.spi_load ;
-  assign _2771_ = ~ \u_xspi_a.phy.run_r ;
-  assign _2772_ = \u_i2c.bits.reset_i  | _2771_;
-  assign _2773_ = ~ \u_xspi_a.phy.sclk_f ;
-  assign _2774_ = _2772_ ? 1'h0 : _2773_;
-  assign _2775_ = ! \u_xspi_a.ctrl.ctrl [5:4];
-  assign _2776_ = \u_xspi_a.ctrl.ctrl [5:4] == 2'h1;
-  function [8:0] \u_xspi_a.phy.11626 ;
+  assign _3185_ = ~ \u_xspi_a.ctrl.c_8d ;
+  assign _3186_ = \u_xspi_a.phy.slot_valid_i  & _3185_;
+  assign _3187_ = ! \u_xspi_a.phy.etat ;
+  assign _3188_ = \u_xspi_a.phy.etat  == 2'h3;
+  assign _3189_ = ! \u_xspi_a.phy.div_cnt ;
+  assign _3190_ = _3189_ & _3188_;
+  assign _3191_ = \u_xspi_a.phy.haut  & _3190_;
+  assign _3192_ = \u_xspi_a.phy.bit_cnt  == 3'h7;
+  assign _3193_ = _3192_ & _3191_;
+  assign _3194_ = ~ \u_xspi_a.phy.last_s ;
+  assign _3195_ = _3194_ & _3193_;
+  assign _3196_ = _3187_ | _3195_;
+  assign _3197_ = _3196_ & _3186_;
+  assign \u_xspi_a.phy.spi_load  = _3197_ ? 1'h1 : 1'h0;
+  assign _3198_ = ! \u_xspi_a.phy.etat ;
+  assign _3199_ = \u_xspi_a.phy.etat  == 2'h1;
+  assign _3200_ = _3198_ | _3199_;
+  assign _3201_ = _3200_ & \u_xspi_a.ctrl.c_8d ;
+  assign \u_xspi_a.ctrl.slot_take_i  = _3201_ ? \u_xspi_a.phy.slot_valid_i  : \u_xspi_a.phy.spi_load ;
+  assign _3202_ = ~ \u_xspi_a.phy.run_r ;
+  assign _3203_ = \u_i2c.bits.reset_i  | _3202_;
+  assign _3204_ = ~ \u_xspi_a.phy.sclk_f ;
+  assign _3205_ = _3203_ ? 1'h0 : _3204_;
+  assign _3206_ = ! \u_xspi_a.ctrl.ctrl [5:4];
+  assign _3207_ = \u_xspi_a.ctrl.ctrl [5:4] == 2'h1;
+  function [8:0] \u_xspi_a.phy.12791 ;
     input [8:0] a;
     input [17:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_xspi_a.phy.11626  = b[8:0];
+        \u_xspi_a.phy.12791  = b[8:0];
       2'b1?:
-        \u_xspi_a.phy.11626  = b[17:9];
+        \u_xspi_a.phy.12791  = b[17:9];
       default:
-        \u_xspi_a.phy.11626  = a;
+        \u_xspi_a.phy.12791  = a;
     endcase
   endfunction
-  assign _2777_ = \u_xspi_a.phy.11626 (\u_xspi_a.phy.r2 , { \u_xspi_a.phy.f1q , \u_xspi_a.phy.r1q  }, { _2776_, _2775_ });
-  assign _2778_ = \u_xspi_a.phy.m2  ? 1'h1 : 1'h0;
-  assign _2779_ = \u_xspi_a.phy.m2  ? _2777_[7:0] : \u_xspi_a.ctrl.rx_byte_i ;
-  assign _2780_ = \u_xspi_a.phy.p2  ? _2777_[8] : \u_xspi_a.ctrl.probe_rwds_i ;
-  assign _2781_ = ! \u_xspi_a.phy.etat ;
-  assign _2782_ = \u_xspi_a.phy.slot_valid_i  & _2781_;
-  assign _2783_ = ~ \u_xspi_a.ctrl.c_8d ;
-  assign _2784_ = _2783_ & _2782_;
-  assign _2785_ = ~ \u_xspi_a.ctrl.cs_l ;
-  assign _2786_ = \u_xspi_a.ctrl.c_8d  & \u_xspi_a.phy.slot_valid_i ;
-  assign _2787_ = ~ \u_xspi_a.ctrl.cs_l ;
-  assign _2788_ = ! \u_xspi_a.phy.slot_kind_i ;
-  assign _2789_ = \u_xspi_a.phy.slot_kind_i  == 2'h2;
-  assign _2790_ = _2789_ ? 1'h1 : 1'h0;
-  assign _2791_ = _2803_ ? \u_xspi_a.phy.slot_byte_i  : \u_xspi_a.phy.dq_r ;
-  assign _2792_ = _2788_ ? 8'hff : 8'h00;
-  assign _2793_ = _2805_ ? \u_xspi_a.phy.slot_mask_i  : \u_xspi_a.phy.rwds_r ;
-  assign _2794_ = _2788_ ? \u_xspi_a.phy.slot_rwds_i  : 1'h0;
-  assign _2795_ = _2788_ ? 1'h0 : _2790_;
-  assign _2796_ = \u_xspi_a.phy.slot_kind_i  == 2'h2;
-  assign _2797_ = _2796_ ? 2'h2 : 2'h0;
-  assign _2798_ = \u_xspi_a.phy.slot_last_i  ? 2'h2 : 2'h1;
-  assign _2799_ = _2807_ ? _2797_ : \u_xspi_a.phy.fin_cnt ;
-  assign _2800_ = _2786_ ? _2798_ : \u_xspi_a.phy.etat ;
-  assign _2801_ = _2786_ ? { _2787_, \u_xspi_a.ctrl.cs_l  } : \u_xspi_a.phy.cs_n ;
-  assign _2802_ = _2786_ ? 1'h1 : 1'h0;
-  assign _2803_ = _2788_ & _2786_;
-  assign _2804_ = _2786_ ? _2792_ : 8'h00;
-  assign _2805_ = _2788_ & _2786_;
-  assign _2806_ = _2786_ ? _2794_ : 1'h0;
-  assign _2807_ = \u_xspi_a.phy.slot_last_i  & _2786_;
-  assign _2808_ = _2786_ ? _2795_ : 1'h0;
-  assign _2809_ = _2786_ ? \u_xspi_a.phy.slot_probe_i  : 1'h0;
-  assign _2810_ = _2784_ ? 2'h3 : _2800_;
-  assign _2811_ = _2784_ ? { _2785_, \u_xspi_a.ctrl.cs_l  } : _2801_;
-  assign _2812_ = _2784_ ? 1'h0 : _2802_;
-  assign _2813_ = _2784_ ? 1'h0 : \u_xspi_a.phy.sclk_s ;
-  assign _2814_ = _2784_ ? { 7'h06, \u_xspi_a.phy.slot_byte_i [7] } : _2791_;
-  assign _2815_ = _2784_ ? 8'h0d : _2804_;
-  assign _2816_ = _2784_ ? \u_xspi_a.phy.rwds_r  : _2793_;
-  assign _2817_ = _2784_ ? 1'h0 : _2806_;
-  assign _2818_ = _2784_ ? \u_xspi_a.phy.fin_cnt  : _2799_;
-  assign _2819_ = _2784_ ? 1'h0 : _2808_;
-  assign _2820_ = _2784_ ? 1'h0 : _2809_;
-  assign _2821_ = _2784_ ? \u_xspi_a.ctrl.ctrl [3:0] : \u_xspi_a.phy.div_cnt ;
-  assign _2822_ = _2784_ ? 3'h0 : \u_xspi_a.phy.bit_cnt ;
-  assign _2823_ = _2784_ ? 1'h0 : \u_xspi_a.phy.haut ;
-  assign _2824_ = _2784_ ? \u_xspi_a.phy.slot_byte_i  : \u_xspi_a.phy.sh_tx ;
-  assign _2825_ = _2784_ ? \u_xspi_a.phy.slot_kind_i  : \u_xspi_a.phy.kind_s ;
-  assign _2826_ = _2784_ ? \u_xspi_a.phy.slot_last_i  : \u_xspi_a.phy.last_s ;
-  assign _2827_ = ! \u_xspi_a.phy.etat ;
-  assign _2828_ = \u_xspi_a.phy.etat  == 2'h1;
-  assign _2829_ = _2827_ | _2828_;
-  assign _2830_ = ! \u_xspi_a.phy.fin_cnt ;
-  assign _2831_ = { 30'h00000000, \u_xspi_a.phy.fin_cnt  } - 32'd1;
-  assign _2832_ = _2830_ ? 2'h0 : \u_xspi_a.phy.etat ;
-  assign _2833_ = _2830_ ? 2'h3 : \u_xspi_a.phy.cs_n ;
-  assign _2834_ = _2830_ ? \u_xspi_a.phy.fin_cnt  : _2831_[1:0];
-  assign _2835_ = \u_xspi_a.phy.etat  == 2'h2;
-  assign _2836_ = | \u_xspi_a.phy.div_cnt ;
-  assign _2837_ = \u_xspi_a.phy.div_cnt  - 4'h1;
-  assign _2838_ = \u_xspi_a.phy.bit_cnt  == 3'h7;
-  assign _2839_ = \u_xspi_a.phy.kind_s  == 2'h2;
-  assign _2840_ = _2863_ ? 1'h1 : _2778_;
-  assign _2841_ = _2864_ ? \u_xspi_a.phy.sh_rx  : _2779_;
-  assign _2842_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.etat  : 2'h0;
-  assign _2843_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.cs_n  : 2'h3;
-  assign _2844_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_byte_i [7] : \u_xspi_a.phy.dq_r [0];
-  assign _2845_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.oe_r  : 8'h00;
-  assign _2846_ = \u_xspi_a.phy.slot_valid_i  ? 3'h0 : \u_xspi_a.phy.bit_cnt ;
-  assign _2847_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_byte_i  : \u_xspi_a.phy.sh_tx ;
-  assign _2848_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_kind_i  : \u_xspi_a.phy.kind_s ;
-  assign _2849_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_last_i  : \u_xspi_a.phy.last_s ;
-  assign _2850_ = \u_xspi_a.phy.last_s  ? 2'h0 : _2842_;
-  assign _2851_ = \u_xspi_a.phy.last_s  ? 2'h3 : _2843_;
-  assign _2852_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.dq_r [0] : _2844_;
-  assign _2853_ = \u_xspi_a.phy.last_s  ? 8'h00 : _2845_;
-  assign _2854_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.bit_cnt  : _2846_;
-  assign _2855_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.sh_tx  : _2847_;
-  assign _2856_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.kind_s  : _2848_;
-  assign _2857_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.last_s  : _2849_;
-  assign _2858_ = { 29'h00000000, \u_xspi_a.phy.bit_cnt  } + 32'd1;
-  assign _2859_ = _2838_ ? _2850_ : \u_xspi_a.phy.etat ;
-  assign _2860_ = _2838_ ? _2851_ : \u_xspi_a.phy.cs_n ;
-  assign _2861_ = _2838_ ? _2852_ : \u_xspi_a.phy.sh_tx [6];
-  assign _2862_ = _2838_ ? _2853_ : \u_xspi_a.phy.oe_r ;
-  assign _2863_ = _2839_ & _2838_;
-  assign _2864_ = _2839_ & _2838_;
-  assign _2865_ = _2838_ ? _2854_ : _2858_[2:0];
-  assign _2866_ = _2838_ ? _2855_ : { \u_xspi_a.phy.sh_tx [6:0], 1'h0 };
-  assign _2867_ = _2838_ ? _2856_ : \u_xspi_a.phy.kind_s ;
-  assign _2868_ = _2838_ ? _2857_ : \u_xspi_a.phy.last_s ;
-  assign _2869_ = \u_xspi_a.phy.haut  ? _2859_ : \u_xspi_a.phy.etat ;
-  assign _2870_ = \u_xspi_a.phy.haut  ? _2860_ : \u_xspi_a.phy.cs_n ;
-  assign _2871_ = \u_xspi_a.phy.haut  ? 1'h0 : 1'h1;
-  assign _2872_ = \u_xspi_a.phy.haut  ? _2861_ : \u_xspi_a.phy.dq_r [0];
-  assign _2873_ = \u_xspi_a.phy.haut  ? _2862_ : \u_xspi_a.phy.oe_r ;
-  assign _2874_ = \u_xspi_a.phy.haut  ? _2840_ : _2778_;
-  assign _2875_ = \u_xspi_a.phy.haut  ? _2841_ : _2779_;
-  assign _2876_ = \u_xspi_a.phy.haut  ? _2865_ : \u_xspi_a.phy.bit_cnt ;
-  assign _2877_ = \u_xspi_a.phy.haut  ? 1'h0 : 1'h1;
-  assign _2878_ = \u_xspi_a.phy.haut  ? _2866_ : \u_xspi_a.phy.sh_tx ;
-  assign _2879_ = \u_xspi_a.phy.haut  ? \u_xspi_a.phy.sh_rx  : { \u_xspi_a.phy.sh_rx [6:0], XA_DQ_i[1] };
-  assign _2880_ = \u_xspi_a.phy.haut  ? _2867_ : \u_xspi_a.phy.kind_s ;
-  assign _2881_ = \u_xspi_a.phy.haut  ? _2868_ : \u_xspi_a.phy.last_s ;
-  assign _2882_ = _2836_ ? \u_xspi_a.phy.etat  : _2869_;
-  assign _2883_ = _2836_ ? \u_xspi_a.phy.cs_n  : _2870_;
-  assign _2884_ = _2836_ ? \u_xspi_a.phy.sclk_s  : _2871_;
-  assign _2885_ = _2836_ ? \u_xspi_a.phy.dq_r [0] : _2872_;
-  assign _2886_ = _2836_ ? \u_xspi_a.phy.oe_r  : _2873_;
-  assign _2887_ = _2836_ ? _2778_ : _2874_;
-  assign _2888_ = _2836_ ? _2779_ : _2875_;
-  assign _2889_ = _2836_ ? _2837_ : \u_xspi_a.ctrl.ctrl [3:0];
-  assign _2890_ = _2836_ ? \u_xspi_a.phy.bit_cnt  : _2876_;
-  assign _2891_ = _2836_ ? \u_xspi_a.phy.haut  : _2877_;
-  assign _2892_ = _2836_ ? \u_xspi_a.phy.sh_tx  : _2878_;
-  assign _2893_ = _2836_ ? \u_xspi_a.phy.sh_rx  : _2879_;
-  assign _2894_ = _2836_ ? \u_xspi_a.phy.kind_s  : _2880_;
-  assign _2895_ = _2836_ ? \u_xspi_a.phy.last_s  : _2881_;
-  assign _2896_ = \u_xspi_a.phy.etat  == 2'h3;
-  function [1:0] \u_xspi_a.phy.11843 ;
+  assign _3208_ = \u_xspi_a.phy.12791 (\u_xspi_a.phy.r2 , { \u_xspi_a.phy.f1q , \u_xspi_a.phy.r1q  }, { _3207_, _3206_ });
+  assign _3209_ = \u_xspi_a.phy.m2  ? 1'h1 : 1'h0;
+  assign _3210_ = \u_xspi_a.phy.m2  ? _3208_[7:0] : \u_xspi_a.ctrl.rx_byte_i ;
+  assign _3211_ = \u_xspi_a.phy.p2  ? _3208_[8] : \u_xspi_a.ctrl.probe_rwds_i ;
+  assign _3212_ = ! \u_xspi_a.phy.etat ;
+  assign _3213_ = \u_xspi_a.phy.slot_valid_i  & _3212_;
+  assign _3214_ = ~ \u_xspi_a.ctrl.c_8d ;
+  assign _3215_ = _3214_ & _3213_;
+  assign _3216_ = ~ \u_xspi_a.ctrl.cs_l ;
+  assign _3217_ = \u_xspi_a.ctrl.c_8d  & \u_xspi_a.phy.slot_valid_i ;
+  assign _3218_ = ~ \u_xspi_a.ctrl.cs_l ;
+  assign _3219_ = ! \u_xspi_a.phy.slot_kind_i ;
+  assign _3220_ = \u_xspi_a.phy.slot_kind_i  == 2'h2;
+  assign _3221_ = _3220_ ? 1'h1 : 1'h0;
+  assign _3222_ = _3234_ ? \u_xspi_a.phy.slot_byte_i  : \u_xspi_a.phy.dq_r ;
+  assign _3223_ = _3219_ ? 8'hff : 8'h00;
+  assign _3224_ = _3236_ ? \u_xspi_a.phy.slot_mask_i  : \u_xspi_a.phy.rwds_r ;
+  assign _3225_ = _3219_ ? \u_xspi_a.phy.slot_rwds_i  : 1'h0;
+  assign _3226_ = _3219_ ? 1'h0 : _3221_;
+  assign _3227_ = \u_xspi_a.phy.slot_kind_i  == 2'h2;
+  assign _3228_ = _3227_ ? 2'h2 : 2'h0;
+  assign _3229_ = \u_xspi_a.phy.slot_last_i  ? 2'h2 : 2'h1;
+  assign _3230_ = _3238_ ? _3228_ : \u_xspi_a.phy.fin_cnt ;
+  assign _3231_ = _3217_ ? _3229_ : \u_xspi_a.phy.etat ;
+  assign _3232_ = _3217_ ? { _3218_, \u_xspi_a.ctrl.cs_l  } : \u_xspi_a.phy.cs_n ;
+  assign _3233_ = _3217_ ? 1'h1 : 1'h0;
+  assign _3234_ = _3219_ & _3217_;
+  assign _3235_ = _3217_ ? _3223_ : 8'h00;
+  assign _3236_ = _3219_ & _3217_;
+  assign _3237_ = _3217_ ? _3225_ : 1'h0;
+  assign _3238_ = \u_xspi_a.phy.slot_last_i  & _3217_;
+  assign _3239_ = _3217_ ? _3226_ : 1'h0;
+  assign _3240_ = _3217_ ? \u_xspi_a.phy.slot_probe_i  : 1'h0;
+  assign _3241_ = _3215_ ? 2'h3 : _3231_;
+  assign _3242_ = _3215_ ? { _3216_, \u_xspi_a.ctrl.cs_l  } : _3232_;
+  assign _3243_ = _3215_ ? 1'h0 : _3233_;
+  assign _3244_ = _3215_ ? 1'h0 : \u_xspi_a.phy.sclk_s ;
+  assign _3245_ = _3215_ ? { 7'h06, \u_xspi_a.phy.slot_byte_i [7] } : _3222_;
+  assign _3246_ = _3215_ ? 8'h0d : _3235_;
+  assign _3247_ = _3215_ ? \u_xspi_a.phy.rwds_r  : _3224_;
+  assign _3248_ = _3215_ ? 1'h0 : _3237_;
+  assign _3249_ = _3215_ ? \u_xspi_a.phy.fin_cnt  : _3230_;
+  assign _3250_ = _3215_ ? 1'h0 : _3239_;
+  assign _3251_ = _3215_ ? 1'h0 : _3240_;
+  assign _3252_ = _3215_ ? \u_xspi_a.ctrl.ctrl [3:0] : \u_xspi_a.phy.div_cnt ;
+  assign _3253_ = _3215_ ? 3'h0 : \u_xspi_a.phy.bit_cnt ;
+  assign _3254_ = _3215_ ? 1'h0 : \u_xspi_a.phy.haut ;
+  assign _3255_ = _3215_ ? \u_xspi_a.phy.slot_byte_i  : \u_xspi_a.phy.sh_tx ;
+  assign _3256_ = _3215_ ? \u_xspi_a.phy.slot_kind_i  : \u_xspi_a.phy.kind_s ;
+  assign _3257_ = _3215_ ? \u_xspi_a.phy.slot_last_i  : \u_xspi_a.phy.last_s ;
+  assign _3258_ = ! \u_xspi_a.phy.etat ;
+  assign _3259_ = \u_xspi_a.phy.etat  == 2'h1;
+  assign _3260_ = _3258_ | _3259_;
+  assign _3261_ = ! \u_xspi_a.phy.fin_cnt ;
+  assign _3262_ = { 30'h00000000, \u_xspi_a.phy.fin_cnt  } - 32'd1;
+  assign _3263_ = _3261_ ? 2'h0 : \u_xspi_a.phy.etat ;
+  assign _3264_ = _3261_ ? 2'h3 : \u_xspi_a.phy.cs_n ;
+  assign _3265_ = _3261_ ? \u_xspi_a.phy.fin_cnt  : _3262_[1:0];
+  assign _3266_ = \u_xspi_a.phy.etat  == 2'h2;
+  assign _3267_ = | \u_xspi_a.phy.div_cnt ;
+  assign _3268_ = \u_xspi_a.phy.div_cnt  - 4'h1;
+  assign _3269_ = \u_xspi_a.phy.bit_cnt  == 3'h7;
+  assign _3270_ = \u_xspi_a.phy.kind_s  == 2'h2;
+  assign _3271_ = _3294_ ? 1'h1 : _3209_;
+  assign _3272_ = _3295_ ? \u_xspi_a.phy.sh_rx  : _3210_;
+  assign _3273_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.etat  : 2'h0;
+  assign _3274_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.cs_n  : 2'h3;
+  assign _3275_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_byte_i [7] : \u_xspi_a.phy.dq_r [0];
+  assign _3276_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.oe_r  : 8'h00;
+  assign _3277_ = \u_xspi_a.phy.slot_valid_i  ? 3'h0 : \u_xspi_a.phy.bit_cnt ;
+  assign _3278_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_byte_i  : \u_xspi_a.phy.sh_tx ;
+  assign _3279_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_kind_i  : \u_xspi_a.phy.kind_s ;
+  assign _3280_ = \u_xspi_a.phy.slot_valid_i  ? \u_xspi_a.phy.slot_last_i  : \u_xspi_a.phy.last_s ;
+  assign _3281_ = \u_xspi_a.phy.last_s  ? 2'h0 : _3273_;
+  assign _3282_ = \u_xspi_a.phy.last_s  ? 2'h3 : _3274_;
+  assign _3283_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.dq_r [0] : _3275_;
+  assign _3284_ = \u_xspi_a.phy.last_s  ? 8'h00 : _3276_;
+  assign _3285_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.bit_cnt  : _3277_;
+  assign _3286_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.sh_tx  : _3278_;
+  assign _3287_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.kind_s  : _3279_;
+  assign _3288_ = \u_xspi_a.phy.last_s  ? \u_xspi_a.phy.last_s  : _3280_;
+  assign _3289_ = { 29'h00000000, \u_xspi_a.phy.bit_cnt  } + 32'd1;
+  assign _3290_ = _3269_ ? _3281_ : \u_xspi_a.phy.etat ;
+  assign _3291_ = _3269_ ? _3282_ : \u_xspi_a.phy.cs_n ;
+  assign _3292_ = _3269_ ? _3283_ : \u_xspi_a.phy.sh_tx [6];
+  assign _3293_ = _3269_ ? _3284_ : \u_xspi_a.phy.oe_r ;
+  assign _3294_ = _3270_ & _3269_;
+  assign _3295_ = _3270_ & _3269_;
+  assign _3296_ = _3269_ ? _3285_ : _3289_[2:0];
+  assign _3297_ = _3269_ ? _3286_ : { \u_xspi_a.phy.sh_tx [6:0], 1'h0 };
+  assign _3298_ = _3269_ ? _3287_ : \u_xspi_a.phy.kind_s ;
+  assign _3299_ = _3269_ ? _3288_ : \u_xspi_a.phy.last_s ;
+  assign _3300_ = \u_xspi_a.phy.haut  ? _3290_ : \u_xspi_a.phy.etat ;
+  assign _3301_ = \u_xspi_a.phy.haut  ? _3291_ : \u_xspi_a.phy.cs_n ;
+  assign _3302_ = \u_xspi_a.phy.haut  ? 1'h0 : 1'h1;
+  assign _3303_ = \u_xspi_a.phy.haut  ? _3292_ : \u_xspi_a.phy.dq_r [0];
+  assign _3304_ = \u_xspi_a.phy.haut  ? _3293_ : \u_xspi_a.phy.oe_r ;
+  assign _3305_ = \u_xspi_a.phy.haut  ? _3271_ : _3209_;
+  assign _3306_ = \u_xspi_a.phy.haut  ? _3272_ : _3210_;
+  assign _3307_ = \u_xspi_a.phy.haut  ? _3296_ : \u_xspi_a.phy.bit_cnt ;
+  assign _3308_ = \u_xspi_a.phy.haut  ? 1'h0 : 1'h1;
+  assign _3309_ = \u_xspi_a.phy.haut  ? _3297_ : \u_xspi_a.phy.sh_tx ;
+  assign _3310_ = \u_xspi_a.phy.haut  ? \u_xspi_a.phy.sh_rx  : { \u_xspi_a.phy.sh_rx [6:0], XA_DQ_i[1] };
+  assign _3311_ = \u_xspi_a.phy.haut  ? _3298_ : \u_xspi_a.phy.kind_s ;
+  assign _3312_ = \u_xspi_a.phy.haut  ? _3299_ : \u_xspi_a.phy.last_s ;
+  assign _3313_ = _3267_ ? \u_xspi_a.phy.etat  : _3300_;
+  assign _3314_ = _3267_ ? \u_xspi_a.phy.cs_n  : _3301_;
+  assign _3315_ = _3267_ ? \u_xspi_a.phy.sclk_s  : _3302_;
+  assign _3316_ = _3267_ ? \u_xspi_a.phy.dq_r [0] : _3303_;
+  assign _3317_ = _3267_ ? \u_xspi_a.phy.oe_r  : _3304_;
+  assign _3318_ = _3267_ ? _3209_ : _3305_;
+  assign _3319_ = _3267_ ? _3210_ : _3306_;
+  assign _3320_ = _3267_ ? _3268_ : \u_xspi_a.ctrl.ctrl [3:0];
+  assign _3321_ = _3267_ ? \u_xspi_a.phy.bit_cnt  : _3307_;
+  assign _3322_ = _3267_ ? \u_xspi_a.phy.haut  : _3308_;
+  assign _3323_ = _3267_ ? \u_xspi_a.phy.sh_tx  : _3309_;
+  assign _3324_ = _3267_ ? \u_xspi_a.phy.sh_rx  : _3310_;
+  assign _3325_ = _3267_ ? \u_xspi_a.phy.kind_s  : _3311_;
+  assign _3326_ = _3267_ ? \u_xspi_a.phy.last_s  : _3312_;
+  assign _3327_ = \u_xspi_a.phy.etat  == 2'h3;
+  function [1:0] \u_xspi_a.phy.13008 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11843  = b[1:0];
+        \u_xspi_a.phy.13008  = b[1:0];
       3'b?1?:
-        \u_xspi_a.phy.11843  = b[3:2];
+        \u_xspi_a.phy.13008  = b[3:2];
       3'b1??:
-        \u_xspi_a.phy.11843  = b[5:4];
+        \u_xspi_a.phy.13008  = b[5:4];
       default:
-        \u_xspi_a.phy.11843  = a;
+        \u_xspi_a.phy.13008  = a;
     endcase
   endfunction
-  assign _2897_ = \u_xspi_a.phy.11843 (2'hx, { _2882_, _2832_, _2810_ }, { _2896_, _2835_, _2829_ });
-  function [1:0] \u_xspi_a.phy.11845 ;
+  assign _3328_ = \u_xspi_a.phy.13008 (2'hx, { _3313_, _3263_, _3241_ }, { _3327_, _3266_, _3260_ });
+  function [1:0] \u_xspi_a.phy.13010 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11845  = b[1:0];
+        \u_xspi_a.phy.13010  = b[1:0];
       3'b?1?:
-        \u_xspi_a.phy.11845  = b[3:2];
+        \u_xspi_a.phy.13010  = b[3:2];
       3'b1??:
-        \u_xspi_a.phy.11845  = b[5:4];
+        \u_xspi_a.phy.13010  = b[5:4];
       default:
-        \u_xspi_a.phy.11845  = a;
+        \u_xspi_a.phy.13010  = a;
     endcase
   endfunction
-  assign _2898_ = \u_xspi_a.phy.11845 (2'hx, { _2883_, _2833_, _2811_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11850 ;
+  assign _3329_ = \u_xspi_a.phy.13010 (2'hx, { _3314_, _3264_, _3242_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13015 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11850  = b[0:0];
+        \u_xspi_a.phy.13015  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11850  = b[1:1];
+        \u_xspi_a.phy.13015  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11850  = b[2:2];
+        \u_xspi_a.phy.13015  = b[2:2];
       default:
-        \u_xspi_a.phy.11850  = a;
+        \u_xspi_a.phy.13015  = a;
     endcase
   endfunction
-  assign _2899_ = \u_xspi_a.phy.11850 (1'hx, { \u_xspi_a.phy.run_r , 1'h0, _2812_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11852 ;
+  assign _3330_ = \u_xspi_a.phy.13015 (1'hx, { \u_xspi_a.phy.run_r , 1'h0, _3243_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13017 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11852  = b[0:0];
+        \u_xspi_a.phy.13017  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11852  = b[1:1];
+        \u_xspi_a.phy.13017  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11852  = b[2:2];
+        \u_xspi_a.phy.13017  = b[2:2];
       default:
-        \u_xspi_a.phy.11852  = a;
+        \u_xspi_a.phy.13017  = a;
     endcase
   endfunction
-  assign _2900_ = \u_xspi_a.phy.11852 (1'hx, { _2884_, \u_xspi_a.phy.sclk_s , _2813_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11856 ;
+  assign _3331_ = \u_xspi_a.phy.13017 (1'hx, { _3315_, \u_xspi_a.phy.sclk_s , _3244_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13021 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11856  = b[0:0];
+        \u_xspi_a.phy.13021  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11856  = b[1:1];
+        \u_xspi_a.phy.13021  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11856  = b[2:2];
+        \u_xspi_a.phy.13021  = b[2:2];
       default:
-        \u_xspi_a.phy.11856  = a;
+        \u_xspi_a.phy.13021  = a;
     endcase
   endfunction
-  assign _2901_ = \u_xspi_a.phy.11856 (1'hx, { _2885_, \u_xspi_a.phy.dq_r [0], _2814_[0] }, { _2896_, _2835_, _2829_ });
-  function [6:0] \u_xspi_a.phy.11860 ;
+  assign _3332_ = \u_xspi_a.phy.13021 (1'hx, { _3316_, \u_xspi_a.phy.dq_r [0], _3245_[0] }, { _3327_, _3266_, _3260_ });
+  function [6:0] \u_xspi_a.phy.13025 ;
     input [6:0] a;
     input [20:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11860  = b[6:0];
+        \u_xspi_a.phy.13025  = b[6:0];
       3'b?1?:
-        \u_xspi_a.phy.11860  = b[13:7];
+        \u_xspi_a.phy.13025  = b[13:7];
       3'b1??:
-        \u_xspi_a.phy.11860  = b[20:14];
+        \u_xspi_a.phy.13025  = b[20:14];
       default:
-        \u_xspi_a.phy.11860  = a;
+        \u_xspi_a.phy.13025  = a;
     endcase
   endfunction
-  assign _2902_ = \u_xspi_a.phy.11860 (7'hxx, { \u_xspi_a.phy.dq_r [7:1], \u_xspi_a.phy.dq_r [7:1], _2814_[7:1] }, { _2896_, _2835_, _2829_ });
-  function [7:0] \u_xspi_a.phy.11863 ;
+  assign _3333_ = \u_xspi_a.phy.13025 (7'hxx, { \u_xspi_a.phy.dq_r [7:1], \u_xspi_a.phy.dq_r [7:1], _3245_[7:1] }, { _3327_, _3266_, _3260_ });
+  function [7:0] \u_xspi_a.phy.13028 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11863  = b[7:0];
+        \u_xspi_a.phy.13028  = b[7:0];
       3'b?1?:
-        \u_xspi_a.phy.11863  = b[15:8];
+        \u_xspi_a.phy.13028  = b[15:8];
       3'b1??:
-        \u_xspi_a.phy.11863  = b[23:16];
+        \u_xspi_a.phy.13028  = b[23:16];
       default:
-        \u_xspi_a.phy.11863  = a;
+        \u_xspi_a.phy.13028  = a;
     endcase
   endfunction
-  assign _2903_ = \u_xspi_a.phy.11863 (8'hxx, { _2886_, 8'h00, _2815_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11865 ;
+  assign _3334_ = \u_xspi_a.phy.13028 (8'hxx, { _3317_, 8'h00, _3246_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13030 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11865  = b[0:0];
+        \u_xspi_a.phy.13030  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11865  = b[1:1];
+        \u_xspi_a.phy.13030  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11865  = b[2:2];
+        \u_xspi_a.phy.13030  = b[2:2];
       default:
-        \u_xspi_a.phy.11865  = a;
+        \u_xspi_a.phy.13030  = a;
     endcase
   endfunction
-  assign _2904_ = \u_xspi_a.phy.11865 (1'hx, { \u_xspi_a.phy.rwds_r , \u_xspi_a.phy.rwds_r , _2816_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11868 ;
+  assign _3335_ = \u_xspi_a.phy.13030 (1'hx, { \u_xspi_a.phy.rwds_r , \u_xspi_a.phy.rwds_r , _3247_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13033 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11868  = b[0:0];
+        \u_xspi_a.phy.13033  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11868  = b[1:1];
+        \u_xspi_a.phy.13033  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11868  = b[2:2];
+        \u_xspi_a.phy.13033  = b[2:2];
       default:
-        \u_xspi_a.phy.11868  = a;
+        \u_xspi_a.phy.13033  = a;
     endcase
   endfunction
-  assign _2905_ = \u_xspi_a.phy.11868 (1'hx, { \u_xspi_a.phy.rwds_oe_r , 1'h0, _2817_ }, { _2896_, _2835_, _2829_ });
-  function [1:0] \u_xspi_a.phy.11870 ;
+  assign _3336_ = \u_xspi_a.phy.13033 (1'hx, { \u_xspi_a.phy.rwds_oe_r , 1'h0, _3248_ }, { _3327_, _3266_, _3260_ });
+  function [1:0] \u_xspi_a.phy.13035 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11870  = b[1:0];
+        \u_xspi_a.phy.13035  = b[1:0];
       3'b?1?:
-        \u_xspi_a.phy.11870  = b[3:2];
+        \u_xspi_a.phy.13035  = b[3:2];
       3'b1??:
-        \u_xspi_a.phy.11870  = b[5:4];
+        \u_xspi_a.phy.13035  = b[5:4];
       default:
-        \u_xspi_a.phy.11870  = a;
+        \u_xspi_a.phy.13035  = a;
     endcase
   endfunction
-  assign _2906_ = \u_xspi_a.phy.11870 (2'hx, { \u_xspi_a.phy.fin_cnt , _2834_, _2818_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11873 ;
+  assign _3337_ = \u_xspi_a.phy.13035 (2'hx, { \u_xspi_a.phy.fin_cnt , _3265_, _3249_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13038 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11873  = b[0:0];
+        \u_xspi_a.phy.13038  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11873  = b[1:1];
+        \u_xspi_a.phy.13038  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11873  = b[2:2];
+        \u_xspi_a.phy.13038  = b[2:2];
       default:
-        \u_xspi_a.phy.11873  = a;
+        \u_xspi_a.phy.13038  = a;
     endcase
   endfunction
-  assign _2907_ = \u_xspi_a.phy.11873 (1'hx, { 2'h0, _2819_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11876 ;
+  assign _3338_ = \u_xspi_a.phy.13038 (1'hx, { 2'h0, _3250_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13041 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11876  = b[0:0];
+        \u_xspi_a.phy.13041  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11876  = b[1:1];
+        \u_xspi_a.phy.13041  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11876  = b[2:2];
+        \u_xspi_a.phy.13041  = b[2:2];
       default:
-        \u_xspi_a.phy.11876  = a;
+        \u_xspi_a.phy.13041  = a;
     endcase
   endfunction
-  assign _2908_ = \u_xspi_a.phy.11876 (1'hx, { 2'h0, _2820_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11878 ;
+  assign _3339_ = \u_xspi_a.phy.13041 (1'hx, { 2'h0, _3251_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13043 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11878  = b[0:0];
+        \u_xspi_a.phy.13043  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11878  = b[1:1];
+        \u_xspi_a.phy.13043  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11878  = b[2:2];
+        \u_xspi_a.phy.13043  = b[2:2];
       default:
-        \u_xspi_a.phy.11878  = a;
+        \u_xspi_a.phy.13043  = a;
     endcase
   endfunction
-  assign _2909_ = \u_xspi_a.phy.11878 (1'hx, { _2887_, _2778_, _2778_ }, { _2896_, _2835_, _2829_ });
-  function [7:0] \u_xspi_a.phy.11880 ;
+  assign _3340_ = \u_xspi_a.phy.13043 (1'hx, { _3318_, _3209_, _3209_ }, { _3327_, _3266_, _3260_ });
+  function [7:0] \u_xspi_a.phy.13045 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11880  = b[7:0];
+        \u_xspi_a.phy.13045  = b[7:0];
       3'b?1?:
-        \u_xspi_a.phy.11880  = b[15:8];
+        \u_xspi_a.phy.13045  = b[15:8];
       3'b1??:
-        \u_xspi_a.phy.11880  = b[23:16];
+        \u_xspi_a.phy.13045  = b[23:16];
       default:
-        \u_xspi_a.phy.11880  = a;
+        \u_xspi_a.phy.13045  = a;
     endcase
   endfunction
-  assign _2910_ = \u_xspi_a.phy.11880 (8'hxx, { _2888_, _2779_, _2779_ }, { _2896_, _2835_, _2829_ });
-  function [3:0] \u_xspi_a.phy.11882 ;
+  assign _3341_ = \u_xspi_a.phy.13045 (8'hxx, { _3319_, _3210_, _3210_ }, { _3327_, _3266_, _3260_ });
+  function [3:0] \u_xspi_a.phy.13047 ;
     input [3:0] a;
     input [11:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11882  = b[3:0];
+        \u_xspi_a.phy.13047  = b[3:0];
       3'b?1?:
-        \u_xspi_a.phy.11882  = b[7:4];
+        \u_xspi_a.phy.13047  = b[7:4];
       3'b1??:
-        \u_xspi_a.phy.11882  = b[11:8];
+        \u_xspi_a.phy.13047  = b[11:8];
       default:
-        \u_xspi_a.phy.11882  = a;
+        \u_xspi_a.phy.13047  = a;
     endcase
   endfunction
-  assign _2911_ = \u_xspi_a.phy.11882 (4'hx, { _2889_, \u_xspi_a.phy.div_cnt , _2821_ }, { _2896_, _2835_, _2829_ });
-  function [2:0] \u_xspi_a.phy.11884 ;
+  assign _3342_ = \u_xspi_a.phy.13047 (4'hx, { _3320_, \u_xspi_a.phy.div_cnt , _3252_ }, { _3327_, _3266_, _3260_ });
+  function [2:0] \u_xspi_a.phy.13049 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11884  = b[2:0];
+        \u_xspi_a.phy.13049  = b[2:0];
       3'b?1?:
-        \u_xspi_a.phy.11884  = b[5:3];
+        \u_xspi_a.phy.13049  = b[5:3];
       3'b1??:
-        \u_xspi_a.phy.11884  = b[8:6];
+        \u_xspi_a.phy.13049  = b[8:6];
       default:
-        \u_xspi_a.phy.11884  = a;
+        \u_xspi_a.phy.13049  = a;
     endcase
   endfunction
-  assign _2912_ = \u_xspi_a.phy.11884 (3'hx, { _2890_, \u_xspi_a.phy.bit_cnt , _2822_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11886 ;
+  assign _3343_ = \u_xspi_a.phy.13049 (3'hx, { _3321_, \u_xspi_a.phy.bit_cnt , _3253_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13051 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11886  = b[0:0];
+        \u_xspi_a.phy.13051  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11886  = b[1:1];
+        \u_xspi_a.phy.13051  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11886  = b[2:2];
+        \u_xspi_a.phy.13051  = b[2:2];
       default:
-        \u_xspi_a.phy.11886  = a;
+        \u_xspi_a.phy.13051  = a;
     endcase
   endfunction
-  assign _2913_ = \u_xspi_a.phy.11886 (1'hx, { _2891_, \u_xspi_a.phy.haut , _2823_ }, { _2896_, _2835_, _2829_ });
-  function [7:0] \u_xspi_a.phy.11888 ;
+  assign _3344_ = \u_xspi_a.phy.13051 (1'hx, { _3322_, \u_xspi_a.phy.haut , _3254_ }, { _3327_, _3266_, _3260_ });
+  function [7:0] \u_xspi_a.phy.13053 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11888  = b[7:0];
+        \u_xspi_a.phy.13053  = b[7:0];
       3'b?1?:
-        \u_xspi_a.phy.11888  = b[15:8];
+        \u_xspi_a.phy.13053  = b[15:8];
       3'b1??:
-        \u_xspi_a.phy.11888  = b[23:16];
+        \u_xspi_a.phy.13053  = b[23:16];
       default:
-        \u_xspi_a.phy.11888  = a;
+        \u_xspi_a.phy.13053  = a;
     endcase
   endfunction
-  assign _2914_ = \u_xspi_a.phy.11888 (8'hxx, { _2892_, \u_xspi_a.phy.sh_tx , _2824_ }, { _2896_, _2835_, _2829_ });
-  function [7:0] \u_xspi_a.phy.11890 ;
+  assign _3345_ = \u_xspi_a.phy.13053 (8'hxx, { _3323_, \u_xspi_a.phy.sh_tx , _3255_ }, { _3327_, _3266_, _3260_ });
+  function [7:0] \u_xspi_a.phy.13055 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11890  = b[7:0];
+        \u_xspi_a.phy.13055  = b[7:0];
       3'b?1?:
-        \u_xspi_a.phy.11890  = b[15:8];
+        \u_xspi_a.phy.13055  = b[15:8];
       3'b1??:
-        \u_xspi_a.phy.11890  = b[23:16];
+        \u_xspi_a.phy.13055  = b[23:16];
       default:
-        \u_xspi_a.phy.11890  = a;
+        \u_xspi_a.phy.13055  = a;
     endcase
   endfunction
-  assign _2915_ = \u_xspi_a.phy.11890 (8'hxx, { _2893_, \u_xspi_a.phy.sh_rx , \u_xspi_a.phy.sh_rx  }, { _2896_, _2835_, _2829_ });
-  function [1:0] \u_xspi_a.phy.11892 ;
+  assign _3346_ = \u_xspi_a.phy.13055 (8'hxx, { _3324_, \u_xspi_a.phy.sh_rx , \u_xspi_a.phy.sh_rx  }, { _3327_, _3266_, _3260_ });
+  function [1:0] \u_xspi_a.phy.13057 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11892  = b[1:0];
+        \u_xspi_a.phy.13057  = b[1:0];
       3'b?1?:
-        \u_xspi_a.phy.11892  = b[3:2];
+        \u_xspi_a.phy.13057  = b[3:2];
       3'b1??:
-        \u_xspi_a.phy.11892  = b[5:4];
+        \u_xspi_a.phy.13057  = b[5:4];
       default:
-        \u_xspi_a.phy.11892  = a;
+        \u_xspi_a.phy.13057  = a;
     endcase
   endfunction
-  assign _2916_ = \u_xspi_a.phy.11892 (2'hx, { _2894_, \u_xspi_a.phy.kind_s , _2825_ }, { _2896_, _2835_, _2829_ });
-  function [0:0] \u_xspi_a.phy.11894 ;
+  assign _3347_ = \u_xspi_a.phy.13057 (2'hx, { _3325_, \u_xspi_a.phy.kind_s , _3256_ }, { _3327_, _3266_, _3260_ });
+  function [0:0] \u_xspi_a.phy.13059 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_a.phy.11894  = b[0:0];
+        \u_xspi_a.phy.13059  = b[0:0];
       3'b?1?:
-        \u_xspi_a.phy.11894  = b[1:1];
+        \u_xspi_a.phy.13059  = b[1:1];
       3'b1??:
-        \u_xspi_a.phy.11894  = b[2:2];
+        \u_xspi_a.phy.13059  = b[2:2];
       default:
-        \u_xspi_a.phy.11894  = a;
+        \u_xspi_a.phy.13059  = a;
     endcase
   endfunction
-  assign _2917_ = \u_xspi_a.phy.11894 (1'hx, { _2895_, \u_xspi_a.phy.last_s , _2826_ }, { _2896_, _2835_, _2829_ });
-  assign _2918_ = \u_i2c.bits.reset_i  ? 2'h0 : _2897_;
-  assign _2919_ = \u_i2c.bits.reset_i  ? 2'h3 : _2898_;
-  assign _2920_ = \u_i2c.bits.reset_i  ? 1'h0 : _2899_;
-  assign _2921_ = \u_i2c.bits.reset_i  ? 1'h0 : _2900_;
-  assign _2922_ = \u_i2c.bits.reset_i  ? 8'h00 : { _2902_, _2901_ };
-  assign _2923_ = \u_i2c.bits.reset_i  ? 8'h00 : _2903_;
-  assign _2924_ = \u_i2c.bits.reset_i  ? 1'h0 : _2904_;
-  assign _2925_ = \u_i2c.bits.reset_i  ? 1'h0 : _2905_;
-  assign _2926_ = \u_i2c.bits.reset_i  ? 2'h0 : _2906_;
-  assign _2927_ = \u_i2c.bits.reset_i  ? 1'h0 : _2907_;
-  assign _2928_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.m0 ;
-  assign _2929_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.m1 ;
-  assign _2930_ = \u_i2c.bits.reset_i  ? 1'h0 : _2908_;
-  assign _2931_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.p0 ;
-  assign _2932_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.p1 ;
-  assign _2933_ = \u_i2c.bits.reset_i  ? 1'h0 : _2909_;
-  assign _2934_ = \u_i2c.bits.reset_i  ? _2779_ : _2910_;
-  assign _2935_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.p2 ;
-  assign _2936_ = \u_i2c.bits.reset_i  ? 1'h0 : _2780_;
-  assign _2937_ = \u_i2c.bits.reset_i  ? 4'h0 : _2911_;
-  assign _2938_ = \u_i2c.bits.reset_i  ? 3'h0 : _2912_;
-  assign _2939_ = \u_i2c.bits.reset_i  ? 1'h0 : _2913_;
-  assign _2940_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.sh_tx  : _2914_;
-  assign _2941_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.sh_rx  : _2915_;
-  assign _2942_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.kind_s  : _2916_;
-  assign _2943_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.last_s  : _2917_;
+  assign _3348_ = \u_xspi_a.phy.13059 (1'hx, { _3326_, \u_xspi_a.phy.last_s , _3257_ }, { _3327_, _3266_, _3260_ });
+  assign _3349_ = \u_i2c.bits.reset_i  ? 2'h0 : _3328_;
+  assign _3350_ = \u_i2c.bits.reset_i  ? 2'h3 : _3329_;
+  assign _3351_ = \u_i2c.bits.reset_i  ? 1'h0 : _3330_;
+  assign _3352_ = \u_i2c.bits.reset_i  ? 1'h0 : _3331_;
+  assign _3353_ = \u_i2c.bits.reset_i  ? 8'h00 : { _3333_, _3332_ };
+  assign _3354_ = \u_i2c.bits.reset_i  ? 8'h00 : _3334_;
+  assign _3355_ = \u_i2c.bits.reset_i  ? 1'h0 : _3335_;
+  assign _3356_ = \u_i2c.bits.reset_i  ? 1'h0 : _3336_;
+  assign _3357_ = \u_i2c.bits.reset_i  ? 2'h0 : _3337_;
+  assign _3358_ = \u_i2c.bits.reset_i  ? 1'h0 : _3338_;
+  assign _3359_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.m0 ;
+  assign _3360_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.m1 ;
+  assign _3361_ = \u_i2c.bits.reset_i  ? 1'h0 : _3339_;
+  assign _3362_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.p0 ;
+  assign _3363_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.p1 ;
+  assign _3364_ = \u_i2c.bits.reset_i  ? 1'h0 : _3340_;
+  assign _3365_ = \u_i2c.bits.reset_i  ? _3210_ : _3341_;
+  assign _3366_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_a.phy.p2 ;
+  assign _3367_ = \u_i2c.bits.reset_i  ? 1'h0 : _3211_;
+  assign _3368_ = \u_i2c.bits.reset_i  ? 4'h0 : _3342_;
+  assign _3369_ = \u_i2c.bits.reset_i  ? 3'h0 : _3343_;
+  assign _3370_ = \u_i2c.bits.reset_i  ? 1'h0 : _3344_;
+  assign _3371_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.sh_tx  : _3345_;
+  assign _3372_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.sh_rx  : _3346_;
+  assign _3373_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.kind_s  : _3347_;
+  assign _3374_ = \u_i2c.bits.reset_i  ? \u_xspi_a.phy.last_s  : _3348_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.etat  <= _2918_;
+    \u_xspi_a.phy.etat  <= _3349_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.cs_n  <= _2919_;
+    \u_xspi_a.phy.cs_n  <= _3350_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.run_r  <= _2920_;
+    \u_xspi_a.phy.run_r  <= _3351_;
   always @(negedge CLK_i)
-    \u_xspi_a.phy.sclk_f  <= _2774_;
+    \u_xspi_a.phy.sclk_f  <= _3205_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.sclk_s  <= _2921_;
+    \u_xspi_a.phy.sclk_s  <= _3352_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.dq_r  <= _2922_;
+    \u_xspi_a.phy.dq_r  <= _3353_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.oe_r  <= _2923_;
+    \u_xspi_a.phy.oe_r  <= _3354_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.rwds_r  <= _2924_;
+    \u_xspi_a.phy.rwds_r  <= _3355_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.rwds_oe_r  <= _2925_;
+    \u_xspi_a.phy.rwds_oe_r  <= _3356_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.fin_cnt  <= _2926_;
+    \u_xspi_a.phy.fin_cnt  <= _3357_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.m0  <= _2927_;
+    \u_xspi_a.phy.m0  <= _3358_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.m1  <= _2928_;
+    \u_xspi_a.phy.m1  <= _3359_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.m2  <= _2929_;
+    \u_xspi_a.phy.m2  <= _3360_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.p0  <= _2930_;
+    \u_xspi_a.phy.p0  <= _3361_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.p1  <= _2931_;
+    \u_xspi_a.phy.p1  <= _3362_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.p2  <= _2932_;
+    \u_xspi_a.phy.p2  <= _3363_;
   always @(posedge CLK_i)
     \u_xspi_a.phy.r1  <= { XA_DQS_i, XA_DQ_i };
   always @(posedge CLK_i)
@@ -14993,1825 +15985,1825 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   always @(posedge CLK_i)
     \u_xspi_a.phy.f1q  <= \u_xspi_a.phy.f1 ;
   always @(posedge CLK_i)
-    \u_xspi_a.ctrl.rx_valid_i  <= _2933_;
+    \u_xspi_a.ctrl.rx_valid_i  <= _3364_;
   always @(posedge CLK_i)
-    \u_xspi_a.ctrl.rx_byte_i  <= _2934_;
+    \u_xspi_a.ctrl.rx_byte_i  <= _3365_;
   always @(posedge CLK_i)
-    \u_xspi_a.ctrl.probe_valid_i  <= _2935_;
+    \u_xspi_a.ctrl.probe_valid_i  <= _3366_;
   always @(posedge CLK_i)
-    \u_xspi_a.ctrl.probe_rwds_i  <= _2936_;
+    \u_xspi_a.ctrl.probe_rwds_i  <= _3367_;
   always @(posedge CLK_i)
     \u_xspi_a.phy.rw_s1  <= XA_DQS_i;
   always @(posedge CLK_i)
     \u_xspi_a.ctrl.rwds_level_i  <= \u_xspi_a.phy.rw_s1 ;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.div_cnt  <= _2937_;
+    \u_xspi_a.phy.div_cnt  <= _3368_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.bit_cnt  <= _2938_;
+    \u_xspi_a.phy.bit_cnt  <= _3369_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.haut  <= _2939_;
+    \u_xspi_a.phy.haut  <= _3370_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.sh_tx  <= _2940_;
+    \u_xspi_a.phy.sh_tx  <= _3371_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.sh_rx  <= _2941_;
+    \u_xspi_a.phy.sh_rx  <= _3372_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.kind_s  <= _2942_;
+    \u_xspi_a.phy.kind_s  <= _3373_;
   always @(posedge CLK_i)
-    \u_xspi_a.phy.last_s  <= _2943_;
-  assign _2950_ = \u_xspi_b.ctrl.occupe  | \u_xspi_b.ctrl.phy_busy_i ;
-  assign _2951_ = \u_xspi_b.ctrl.ind  & _2950_;
-  assign \u_xspi_b.ctrl.ind_act  = \u_xspi_b.ctrl.ind_dem  | _2951_;
-  assign _2952_ = ! \u_registres.num [3:0];
-  assign _2953_ = \u_registres.num [3:0] == 4'h1;
-  assign _2954_ = \u_registres.num [3:0] == 4'h2;
-  assign _2955_ = \u_xspi_b.ctrl.phy_busy_i  | \u_xspi_b.ctrl.occupe ;
-  assign _2956_ = \u_registres.num [3:0] == 4'h3;
-  assign _2957_ = \u_registres.num [3:0] == 4'h4;
-  assign _2958_ = \u_registres.num [3:0] == 4'h5;
-  assign _2959_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
-  assign _2960_ = 3'h7 - _2959_[2:0];
-  assign _2961_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
-  assign _2962_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
-  assign _2963_ = _2961_ & _2962_;
-  function [4:0] \u_xspi_b.ctrl.12088 ;
+    \u_xspi_a.phy.last_s  <= _3374_;
+  assign _3381_ = \u_xspi_b.ctrl.occupe  | \u_xspi_b.ctrl.phy_busy_i ;
+  assign _3382_ = \u_xspi_b.ctrl.ind  & _3381_;
+  assign \u_xspi_b.ctrl.ind_act  = \u_xspi_b.ctrl.ind_dem  | _3382_;
+  assign _3383_ = ! \u_registres.num [3:0];
+  assign _3384_ = \u_registres.num [3:0] == 4'h1;
+  assign _3385_ = \u_registres.num [3:0] == 4'h2;
+  assign _3386_ = \u_xspi_b.ctrl.phy_busy_i  | \u_xspi_b.ctrl.occupe ;
+  assign _3387_ = \u_registres.num [3:0] == 4'h3;
+  assign _3388_ = \u_registres.num [3:0] == 4'h4;
+  assign _3389_ = \u_registres.num [3:0] == 4'h5;
+  assign _3390_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
+  assign _3391_ = 3'h7 - _3390_[2:0];
+  assign _3392_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
+  assign _3393_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
+  assign _3394_ = _3392_ & _3393_;
+  function [4:0] \u_xspi_b.ctrl.13253 ;
     input [4:0] a;
     input [34:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_b.ctrl.12088  = b[4:0];
+        \u_xspi_b.ctrl.13253  = b[4:0];
       7'b?????1?:
-        \u_xspi_b.ctrl.12088  = b[9:5];
+        \u_xspi_b.ctrl.13253  = b[9:5];
       7'b????1??:
-        \u_xspi_b.ctrl.12088  = b[14:10];
+        \u_xspi_b.ctrl.13253  = b[14:10];
       7'b???1???:
-        \u_xspi_b.ctrl.12088  = b[19:15];
+        \u_xspi_b.ctrl.13253  = b[19:15];
       7'b??1????:
-        \u_xspi_b.ctrl.12088  = b[24:20];
+        \u_xspi_b.ctrl.13253  = b[24:20];
       7'b?1?????:
-        \u_xspi_b.ctrl.12088  = b[29:25];
+        \u_xspi_b.ctrl.13253  = b[29:25];
       7'b1??????:
-        \u_xspi_b.ctrl.12088  = b[34:30];
+        \u_xspi_b.ctrl.13253  = b[34:30];
       default:
-        \u_xspi_b.ctrl.12088  = a;
+        \u_xspi_b.ctrl.13253  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [164:160] = \u_xspi_b.ctrl.12088 (5'h00, { _3579_[4:0], \u_xspi_b.ctrl.ind_adr [4:0], \u_xspi_b.ctrl.ind_cmd [4:0], \u_xspi_b.ctrl.rwds_level_i , \u_xspi_b.ctrl.rwds_ca , \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_act , _2955_, \u_xspi_b.ctrl.cfg [4:0], \u_xspi_b.ctrl.cfg [36:32], \u_xspi_b.ctrl.ctrl [4:0] }, { _2963_, _2958_, _2957_, _2956_, _2954_, _2953_, _2952_ });
-  function [0:0] \u_xspi_b.ctrl.12096 ;
+  assign \u_registres.rdata_i [164:160] = \u_xspi_b.ctrl.13253 (5'h00, { _4010_[4:0], \u_xspi_b.ctrl.ind_adr [4:0], \u_xspi_b.ctrl.ind_cmd [4:0], \u_xspi_b.ctrl.rwds_level_i , \u_xspi_b.ctrl.rwds_ca , \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_act , _3386_, \u_xspi_b.ctrl.cfg [4:0], \u_xspi_b.ctrl.cfg [36:32], \u_xspi_b.ctrl.ctrl [4:0] }, { _3394_, _3389_, _3388_, _3387_, _3385_, _3384_, _3383_ });
+  function [0:0] \u_xspi_b.ctrl.13261 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_b.ctrl.12096  = b[0:0];
+        \u_xspi_b.ctrl.13261  = b[0:0];
       7'b?????1?:
-        \u_xspi_b.ctrl.12096  = b[1:1];
+        \u_xspi_b.ctrl.13261  = b[1:1];
       7'b????1??:
-        \u_xspi_b.ctrl.12096  = b[2:2];
+        \u_xspi_b.ctrl.13261  = b[2:2];
       7'b???1???:
-        \u_xspi_b.ctrl.12096  = b[3:3];
+        \u_xspi_b.ctrl.13261  = b[3:3];
       7'b??1????:
-        \u_xspi_b.ctrl.12096  = b[4:4];
+        \u_xspi_b.ctrl.13261  = b[4:4];
       7'b?1?????:
-        \u_xspi_b.ctrl.12096  = b[5:5];
+        \u_xspi_b.ctrl.13261  = b[5:5];
       7'b1??????:
-        \u_xspi_b.ctrl.12096  = b[6:6];
+        \u_xspi_b.ctrl.13261  = b[6:6];
       default:
-        \u_xspi_b.ctrl.12096  = a;
+        \u_xspi_b.ctrl.13261  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [165] = \u_xspi_b.ctrl.12096 (1'h0, { _3579_[5], \u_xspi_b.ctrl.ind_adr [5], \u_xspi_b.ctrl.ind_cmd [5], 1'h0, \u_xspi_b.ctrl.cfg [5], \u_xspi_b.ctrl.cfg [37], \u_xspi_b.ctrl.ctrl [5] }, { _2963_, _2958_, _2957_, _2956_, _2954_, _2953_, _2952_ });
-  function [24:0] \u_xspi_b.ctrl.12103 ;
+  assign \u_registres.rdata_i [165] = \u_xspi_b.ctrl.13261 (1'h0, { _4010_[5], \u_xspi_b.ctrl.ind_adr [5], \u_xspi_b.ctrl.ind_cmd [5], 1'h0, \u_xspi_b.ctrl.cfg [5], \u_xspi_b.ctrl.cfg [37], \u_xspi_b.ctrl.ctrl [5] }, { _3394_, _3389_, _3388_, _3387_, _3385_, _3384_, _3383_ });
+  function [24:0] \u_xspi_b.ctrl.13268 ;
     input [24:0] a;
     input [174:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_b.ctrl.12103  = b[24:0];
+        \u_xspi_b.ctrl.13268  = b[24:0];
       7'b?????1?:
-        \u_xspi_b.ctrl.12103  = b[49:25];
+        \u_xspi_b.ctrl.13268  = b[49:25];
       7'b????1??:
-        \u_xspi_b.ctrl.12103  = b[74:50];
+        \u_xspi_b.ctrl.13268  = b[74:50];
       7'b???1???:
-        \u_xspi_b.ctrl.12103  = b[99:75];
+        \u_xspi_b.ctrl.13268  = b[99:75];
       7'b??1????:
-        \u_xspi_b.ctrl.12103  = b[124:100];
+        \u_xspi_b.ctrl.13268  = b[124:100];
       7'b?1?????:
-        \u_xspi_b.ctrl.12103  = b[149:125];
+        \u_xspi_b.ctrl.13268  = b[149:125];
       7'b1??????:
-        \u_xspi_b.ctrl.12103  = b[174:150];
+        \u_xspi_b.ctrl.13268  = b[174:150];
       default:
-        \u_xspi_b.ctrl.12103  = a;
+        \u_xspi_b.ctrl.13268  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [190:166] = \u_xspi_b.ctrl.12103 (25'h0000000, { _3579_[30:6], \u_xspi_b.ctrl.ind_adr [30:6], \u_xspi_b.ctrl.ind_cmd [30:6], 25'h0000000, \u_xspi_b.ctrl.cfg [30:6], \u_xspi_b.ctrl.cfg [62:38], 25'h0000000 }, { _2963_, _2958_, _2957_, _2956_, _2954_, _2953_, _2952_ });
-  function [0:0] \u_xspi_b.ctrl.12109 ;
+  assign \u_registres.rdata_i [190:166] = \u_xspi_b.ctrl.13268 (25'h0000000, { _4010_[30:6], \u_xspi_b.ctrl.ind_adr [30:6], \u_xspi_b.ctrl.ind_cmd [30:6], 25'h0000000, \u_xspi_b.ctrl.cfg [30:6], \u_xspi_b.ctrl.cfg [62:38], 25'h0000000 }, { _3394_, _3389_, _3388_, _3387_, _3385_, _3384_, _3383_ });
+  function [0:0] \u_xspi_b.ctrl.13274 ;
     input [0:0] a;
     input [6:0] b;
     input [6:0] s;
     casez (s) // synopsys parallel_case
       7'b??????1:
-        \u_xspi_b.ctrl.12109  = b[0:0];
+        \u_xspi_b.ctrl.13274  = b[0:0];
       7'b?????1?:
-        \u_xspi_b.ctrl.12109  = b[1:1];
+        \u_xspi_b.ctrl.13274  = b[1:1];
       7'b????1??:
-        \u_xspi_b.ctrl.12109  = b[2:2];
+        \u_xspi_b.ctrl.13274  = b[2:2];
       7'b???1???:
-        \u_xspi_b.ctrl.12109  = b[3:3];
+        \u_xspi_b.ctrl.13274  = b[3:3];
       7'b??1????:
-        \u_xspi_b.ctrl.12109  = b[4:4];
+        \u_xspi_b.ctrl.13274  = b[4:4];
       7'b?1?????:
-        \u_xspi_b.ctrl.12109  = b[5:5];
+        \u_xspi_b.ctrl.13274  = b[5:5];
       7'b1??????:
-        \u_xspi_b.ctrl.12109  = b[6:6];
+        \u_xspi_b.ctrl.13274  = b[6:6];
       default:
-        \u_xspi_b.ctrl.12109  = a;
+        \u_xspi_b.ctrl.13274  = a;
     endcase
   endfunction
-  assign \u_registres.rdata_i [191] = \u_xspi_b.ctrl.12109 (1'h0, { _3579_[31], \u_xspi_b.ctrl.ind_adr [31], 2'h0, \u_xspi_b.ctrl.cfg [31], \u_xspi_b.ctrl.cfg [63], 1'h0 }, { _2963_, _2958_, _2957_, _2956_, _2954_, _2953_, _2952_ });
-  assign _2964_ = ~ \u_xspi_b.ctrl.ind_act ;
-  assign _2965_ = \u_i2c.wdata_i [12:10] <= 3'h4;
-  assign _2966_ = _2965_ & _2964_;
-  assign _2967_ = \u_i2c.wdata_i [25:20] <= 6'h20;
-  assign _2968_ = _2967_ & _2966_;
-  assign _2969_ = ~ \u_i2c.wdata_i [9];
-  assign _2970_ = \u_i2c.wdata_i [10] ^ \u_i2c.wdata_i [20];
-  assign _2971_ = ~ _2970_;
-  assign _2972_ = _2969_ | _2971_;
-  assign \u_xspi_b.ctrl.go_ok  = _2972_ & _2968_;
-  assign _2973_ = \u_xspi_b.ctrl.s_cs_i  ? 31'h00000001 : 31'h00000000;
-  assign _2974_ = 1'h1 - _2973_[0];
-  assign _2975_ = ! \u_xspi_b.ctrl.etat ;
-  assign \u_xspi_b.ctrl.c_type  = _2975_ ? _3580_ : _3581_;
-  assign _2976_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2977_ = 1'h1 - _2976_[0];
-  assign _2978_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2979_ = 1'h1 - _2978_[0];
-  assign _2980_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_b.ctrl.ind_cmd [18:13] });
-  assign _2981_ = \u_xspi_b.ctrl.ind_cmd [9] ? _2980_[6:0] : { 1'h0, \u_xspi_b.ctrl.ind_cmd [18:13] };
-  assign _2982_ = \u_xspi_b.ctrl.ind_cmd [27] & \u_xspi_b.ctrl.ind_cmd [9];
-  assign _2983_ = \u_xspi_b.ctrl.ind_cmd [28] & \u_xspi_b.ctrl.ind_cmd [9];
-  assign _2984_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2985_ = 1'h1 - _2984_[0];
-  assign _2986_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2987_ = 1'h1 - _2986_[0];
-  assign _2988_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2989_ = 1'h1 - _2988_[0];
-  assign _2990_ = \u_xspi_b.ctrl.ecr  ? _3584_ : _3583_;
-  assign _2991_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2992_ = 1'h1 - _2991_[0];
-  assign _2993_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_b.ctrl.c_lat  });
-  assign _2994_ = _3582_ ? 3'h4 : 3'h3;
-  assign _2995_ = _3582_ ? _2993_[6:0] : 7'h00;
-  assign _2996_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
-  assign _2997_ = 1'h1 - _2996_[0];
-  assign _2998_ = _3586_ & _3582_;
-  assign \u_xspi_b.ctrl.t_cmd  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [7:0] : _2990_;
-  assign \u_xspi_b.ctrl.t_inv  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [26] : _3585_;
-  assign \u_xspi_b.ctrl.t_nadr  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [12:10] : _2994_;
-  assign \u_xspi_b.ctrl.t_att  = \u_xspi_b.ctrl.ind  ? _2981_ : _2995_;
+  assign \u_registres.rdata_i [191] = \u_xspi_b.ctrl.13274 (1'h0, { _4010_[31], \u_xspi_b.ctrl.ind_adr [31], 2'h0, \u_xspi_b.ctrl.cfg [31], \u_xspi_b.ctrl.cfg [63], 1'h0 }, { _3394_, _3389_, _3388_, _3387_, _3385_, _3384_, _3383_ });
+  assign _3395_ = ~ \u_xspi_b.ctrl.ind_act ;
+  assign _3396_ = \u_i2c.wdata_i [12:10] <= 3'h4;
+  assign _3397_ = _3396_ & _3395_;
+  assign _3398_ = \u_i2c.wdata_i [25:20] <= 6'h20;
+  assign _3399_ = _3398_ & _3397_;
+  assign _3400_ = ~ \u_i2c.wdata_i [9];
+  assign _3401_ = \u_i2c.wdata_i [10] ^ \u_i2c.wdata_i [20];
+  assign _3402_ = ~ _3401_;
+  assign _3403_ = _3400_ | _3402_;
+  assign \u_xspi_b.ctrl.go_ok  = _3403_ & _3399_;
+  assign _3404_ = \u_xspi_b.ctrl.s_cs_i  ? 31'h00000001 : 31'h00000000;
+  assign _3405_ = 1'h1 - _3404_[0];
+  assign _3406_ = ! \u_xspi_b.ctrl.etat ;
+  assign \u_xspi_b.ctrl.c_type  = _3406_ ? _4011_ : _4012_;
+  assign _3407_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _3408_ = 1'h1 - _3407_[0];
+  assign _3409_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _3410_ = 1'h1 - _3409_[0];
+  assign _3411_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_b.ctrl.ind_cmd [18:13] });
+  assign _3412_ = \u_xspi_b.ctrl.ind_cmd [9] ? _3411_[6:0] : { 1'h0, \u_xspi_b.ctrl.ind_cmd [18:13] };
+  assign _3413_ = \u_xspi_b.ctrl.ind_cmd [27] & \u_xspi_b.ctrl.ind_cmd [9];
+  assign _3414_ = \u_xspi_b.ctrl.ind_cmd [28] & \u_xspi_b.ctrl.ind_cmd [9];
+  assign _3415_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _3416_ = 1'h1 - _3415_[0];
+  assign _3417_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _3418_ = 1'h1 - _3417_[0];
+  assign _3419_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _3420_ = 1'h1 - _3419_[0];
+  assign _3421_ = \u_xspi_b.ctrl.ecr  ? _4015_ : _4014_;
+  assign _3422_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _3423_ = 1'h1 - _3422_[0];
+  assign _3424_ = $signed(32'd2) * $signed({ 26'h0000000, \u_xspi_b.ctrl.c_lat  });
+  assign _3425_ = _4013_ ? 3'h4 : 3'h3;
+  assign _3426_ = _4013_ ? _3424_[6:0] : 7'h00;
+  assign _3427_ = \u_xspi_b.ctrl.cs_l  ? 31'h00000001 : 31'h00000000;
+  assign _3428_ = 1'h1 - _3427_[0];
+  assign _3429_ = _4017_ & _4013_;
+  assign \u_xspi_b.ctrl.t_cmd  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [7:0] : _3421_;
+  assign \u_xspi_b.ctrl.t_inv  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [26] : _4016_;
+  assign \u_xspi_b.ctrl.t_nadr  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [12:10] : _3425_;
+  assign \u_xspi_b.ctrl.t_att  = \u_xspi_b.ctrl.ind  ? _3412_ : _3426_;
   assign \u_xspi_b.ctrl.t_ndon  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [25:20] : 6'h20;
   assign \u_xspi_b.ctrl.t_ecr  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [19] : \u_xspi_b.ctrl.ecr ;
-  assign \u_xspi_b.ctrl.t_rwds  = \u_xspi_b.ctrl.ind  ? _2982_ : _3582_;
-  assign \u_xspi_b.ctrl.t_lvar  = \u_xspi_b.ctrl.ind  ? _2983_ : _2998_;
+  assign \u_xspi_b.ctrl.t_rwds  = \u_xspi_b.ctrl.ind  ? _3413_ : _4013_;
+  assign \u_xspi_b.ctrl.t_lvar  = \u_xspi_b.ctrl.ind  ? _3414_ : _3429_;
   assign \u_xspi_b.ctrl.t_adr  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_adr  : { 4'h0, \u_xspi_b.ctrl.base , 5'h00 };
-  assign \u_xspi_b.ctrl.c_8d  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [9] : _3582_;
+  assign \u_xspi_b.ctrl.c_8d  = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ind_cmd [9] : _4013_;
   assign \u_xspi_b.ctrl.n_cmd  = \u_xspi_b.ctrl.c_8d  ? 9'h002 : 9'h001;
-  assign { _2999_[31:9], \u_xspi_b.ctrl.n_adr  } = { 23'h000000, \u_xspi_b.ctrl.n_cmd  } + { 29'h00000000, \u_xspi_b.ctrl.t_nadr  };
-  assign _3000_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } + { 25'h0000000, \u_xspi_b.ctrl.t_att  };
-  assign { _3001_[31:9], \u_xspi_b.ctrl.n_att  } = _3000_ + { 25'h0000000, \u_xspi_b.ctrl.t_ext  };
-  assign { _3002_[31:9], \u_xspi_b.ctrl.n_tot  } = { 23'h000000, \u_xspi_b.ctrl.n_att  } + { 26'h0000000, \u_xspi_b.ctrl.t_ndon  };
-  assign _3003_ = ! \u_xspi_b.ctrl.etat ;
-  assign _3004_ = ~ \u_xspi_b.ctrl.phy_busy_i ;
-  assign _3005_ = _3004_ & _3003_;
-  assign _3006_ = ~ \u_xspi_b.ctrl.ind_dem ;
-  assign _3007_ = _3006_ & _3005_;
-  assign _3008_ = \u_xspi_b.ctrl.etat  == 2'h1;
-  assign _3009_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  }) < $signed(32'd4);
-  assign _3010_ = _3009_ & _3008_;
-  assign _3011_ = _3007_ | _3010_;
-  assign _3012_ = \u_xspi_b.ctrl.etat  == 2'h2;
-  assign _3013_ = ~ \u_xspi_b.ctrl.ind ;
-  assign _3014_ = _3013_ & _3012_;
-  assign _3015_ = ~ \u_xspi_b.ctrl.ecr ;
-  assign _3016_ = _3015_ & _3014_;
-  assign _3017_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  }) < $signed(32'd4);
-  assign _3018_ = _3017_ & _3016_;
-  assign _3019_ = _3011_ | _3018_;
-  assign _3020_ = \u_xspi_b.ctrl.etat  == 2'h3;
-  assign _3021_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  }) < $signed(32'd4);
-  assign _3022_ = _3021_ & _3020_;
-  assign _3023_ = _3019_ | _3022_;
-  assign \u_xspi_b.ctrl.pret  = _3023_ ? 1'h1 : 1'h0;
-  assign _3024_ = \u_xspi_b.ctrl.etat  == 2'h2;
-  assign _3025_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_tot  });
-  assign _3026_ = _3025_ & _3024_;
-  assign _3027_ = { 23'h000000, \u_xspi_b.ctrl.n_tot  } - 32'd1;
-  assign _3028_ = { 23'h000000, \u_xspi_b.ctrl.slot  } == _3027_;
-  assign _3029_ = _3028_ ? 1'h1 : 1'h0;
-  assign _3030_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.t_nadr  }) > $signed(32'd0);
-  assign _3031_ = _3030_ & \u_xspi_b.ctrl.c_8d ;
-  assign _3032_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } - 32'd1;
-  assign _3033_ = { 23'h000000, \u_xspi_b.ctrl.slot  } == _3032_;
-  assign _3034_ = _3033_ & _3031_;
-  assign _3035_ = _3034_ ? 1'h1 : 1'h0;
-  assign _3036_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_cmd  });
-  assign _3037_ = \u_xspi_b.ctrl.slot  == 9'h001;
-  assign _3038_ = \u_xspi_b.ctrl.t_inv  & _3037_;
-  assign _3039_ = ~ \u_xspi_b.ctrl.t_cmd ;
-  assign _3040_ = _3038_ ? _3039_ : \u_xspi_b.ctrl.t_cmd ;
-  assign _3041_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_adr  });
-  assign _3042_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } - 32'd1;
-  assign _3043_ = _3042_ - { 23'h000000, \u_xspi_b.ctrl.slot  };
-  assign _3044_ = ! _3043_[30:0];
-  assign _3045_ = _3044_ ? \u_xspi_b.ctrl.t_adr [7:0] : 8'h00;
-  assign _3046_ = _3043_[30:0] == 31'h00000001;
-  assign _3047_ = _3046_ ? \u_xspi_b.ctrl.t_adr [15:8] : _3045_;
-  assign _3048_ = _3043_[30:0] == 31'h00000002;
-  assign _3049_ = _3048_ ? \u_xspi_b.ctrl.t_adr [23:16] : _3047_;
-  assign _3050_ = _3043_[30:0] == 31'h00000003;
-  assign _3051_ = _3050_ ? \u_xspi_b.ctrl.t_adr [31:24] : _3049_;
-  assign _3052_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_att  });
-  assign _3053_ = { 23'h000000, \u_xspi_b.ctrl.slot  } - { 23'h000000, \u_xspi_b.ctrl.n_att  };
-  assign _3054_ = ! _3053_[30:0];
-  assign _3055_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [231:224] : \u_xspi_b.ctrl.ligne [199:192];
-  assign _3056_ = _3054_ ? _3055_ : 8'h00;
-  assign _3057_ = _3053_[30:0] == 31'h00000001;
-  assign _3058_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [239:232] : \u_xspi_b.ctrl.ligne [207:200];
-  assign _3059_ = _3057_ ? _3058_ : _3056_;
-  assign _3060_ = _3053_[30:0] == 31'h00000002;
-  assign _3061_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [247:240] : \u_xspi_b.ctrl.ligne [215:208];
-  assign _3062_ = _3060_ ? _3061_ : _3059_;
-  assign _3063_ = _3053_[30:0] == 31'h00000003;
-  assign _3064_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [255:248] : \u_xspi_b.ctrl.ligne [223:216];
-  assign _3065_ = _3063_ ? _3064_ : _3062_;
-  assign _3066_ = _3053_[30:0] == 31'h00000004;
-  assign _3067_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [199:192] : \u_xspi_b.ctrl.ligne [231:224];
-  assign _3068_ = _3066_ ? _3067_ : _3065_;
-  assign _3069_ = _3053_[30:0] == 31'h00000005;
-  assign _3070_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [207:200] : \u_xspi_b.ctrl.ligne [239:232];
-  assign _3071_ = _3069_ ? _3070_ : _3068_;
-  assign _3072_ = _3053_[30:0] == 31'h00000006;
-  assign _3073_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [215:208] : \u_xspi_b.ctrl.ligne [247:240];
-  assign _3074_ = _3072_ ? _3073_ : _3071_;
-  assign _3075_ = _3053_[30:0] == 31'h00000007;
-  assign _3076_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [223:216] : \u_xspi_b.ctrl.ligne [255:248];
-  assign _3077_ = _3075_ ? _3076_ : _3074_;
-  assign _3078_ = _3053_[30:0] == 31'h00000008;
-  assign _3079_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [167:160] : \u_xspi_b.ctrl.ligne [135:128];
-  assign _3080_ = _3078_ ? _3079_ : _3077_;
-  assign _3081_ = _3053_[30:0] == 31'h00000009;
-  assign _3082_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [175:168] : \u_xspi_b.ctrl.ligne [143:136];
-  assign _3083_ = _3081_ ? _3082_ : _3080_;
-  assign _3084_ = _3053_[30:0] == 31'h0000000a;
-  assign _3085_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [183:176] : \u_xspi_b.ctrl.ligne [151:144];
-  assign _3086_ = _3084_ ? _3085_ : _3083_;
-  assign _3087_ = _3053_[30:0] == 31'h0000000b;
-  assign _3088_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [191:184] : \u_xspi_b.ctrl.ligne [159:152];
-  assign _3089_ = _3087_ ? _3088_ : _3086_;
-  assign _3090_ = _3053_[30:0] == 31'h0000000c;
-  assign _3091_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [135:128] : \u_xspi_b.ctrl.ligne [167:160];
-  assign _3092_ = _3090_ ? _3091_ : _3089_;
-  assign _3093_ = _3053_[30:0] == 31'h0000000d;
-  assign _3094_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [143:136] : \u_xspi_b.ctrl.ligne [175:168];
-  assign _3095_ = _3093_ ? _3094_ : _3092_;
-  assign _3096_ = _3053_[30:0] == 31'h0000000e;
-  assign _3097_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [151:144] : \u_xspi_b.ctrl.ligne [183:176];
-  assign _3098_ = _3096_ ? _3097_ : _3095_;
-  assign _3099_ = _3053_[30:0] == 31'h0000000f;
-  assign _3100_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [159:152] : \u_xspi_b.ctrl.ligne [191:184];
-  assign _3101_ = _3099_ ? _3100_ : _3098_;
-  assign _3102_ = _3053_[30:0] == 31'h00000010;
-  assign _3103_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [103:96] : \u_xspi_b.ctrl.ligne [71:64];
-  assign _3104_ = _3102_ ? _3103_ : _3101_;
-  assign _3105_ = _3053_[30:0] == 31'h00000011;
-  assign _3106_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [111:104] : \u_xspi_b.ctrl.ligne [79:72];
-  assign _3107_ = _3105_ ? _3106_ : _3104_;
-  assign _3108_ = _3053_[30:0] == 31'h00000012;
-  assign _3109_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [119:112] : \u_xspi_b.ctrl.ligne [87:80];
-  assign _3110_ = _3108_ ? _3109_ : _3107_;
-  assign _3111_ = _3053_[30:0] == 31'h00000013;
-  assign _3112_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [127:120] : \u_xspi_b.ctrl.ligne [95:88];
-  assign _3113_ = _3111_ ? _3112_ : _3110_;
-  assign _3114_ = _3053_[30:0] == 31'h00000014;
-  assign _3115_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [71:64] : \u_xspi_b.ctrl.ligne [103:96];
-  assign _3116_ = _3114_ ? _3115_ : _3113_;
-  assign _3117_ = _3053_[30:0] == 31'h00000015;
-  assign _3118_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [79:72] : \u_xspi_b.ctrl.ligne [111:104];
-  assign _3119_ = _3117_ ? _3118_ : _3116_;
-  assign _3120_ = _3053_[30:0] == 31'h00000016;
-  assign _3121_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [87:80] : \u_xspi_b.ctrl.ligne [119:112];
-  assign _3122_ = _3120_ ? _3121_ : _3119_;
-  assign _3123_ = _3053_[30:0] == 31'h00000017;
-  assign _3124_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [95:88] : \u_xspi_b.ctrl.ligne [127:120];
-  assign _3125_ = _3123_ ? _3124_ : _3122_;
-  assign _3126_ = _3053_[30:0] == 31'h00000018;
-  assign _3127_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [39:32] : \u_xspi_b.ctrl.ligne [7:0];
-  assign _3128_ = _3126_ ? _3127_ : _3125_;
-  assign _3129_ = _3053_[30:0] == 31'h00000019;
-  assign _3130_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [47:40] : \u_xspi_b.ctrl.ligne [15:8];
-  assign _3131_ = _3129_ ? _3130_ : _3128_;
-  assign _3132_ = _3053_[30:0] == 31'h0000001a;
-  assign _3133_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [55:48] : \u_xspi_b.ctrl.ligne [23:16];
-  assign _3134_ = _3132_ ? _3133_ : _3131_;
-  assign _3135_ = _3053_[30:0] == 31'h0000001b;
-  assign _3136_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [63:56] : \u_xspi_b.ctrl.ligne [31:24];
-  assign _3137_ = _3135_ ? _3136_ : _3134_;
-  assign _3138_ = _3053_[30:0] == 31'h0000001c;
-  assign _3139_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [7:0] : \u_xspi_b.ctrl.ligne [39:32];
-  assign _3140_ = _3138_ ? _3139_ : _3137_;
-  assign _3141_ = _3053_[30:0] == 31'h0000001d;
-  assign _3142_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [15:8] : \u_xspi_b.ctrl.ligne [47:40];
-  assign _3143_ = _3141_ ? _3142_ : _3140_;
-  assign _3144_ = _3053_[30:0] == 31'h0000001e;
-  assign _3145_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [23:16] : \u_xspi_b.ctrl.ligne [55:48];
-  assign _3146_ = _3144_ ? _3145_ : _3143_;
-  assign _3147_ = _3053_[30:0] == 31'h0000001f;
-  assign _3148_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [31:24] : \u_xspi_b.ctrl.ligne [63:56];
-  assign _3149_ = _3147_ ? _3148_ : _3146_;
-  assign _3150_ = \u_xspi_b.ctrl.t_ecr  ? 2'h0 : 2'h2;
-  assign _3151_ = \u_xspi_b.ctrl.t_ecr  ? _3149_ : 8'h00;
-  assign _3152_ = \u_xspi_b.ctrl.t_ecr  ? 1'h0 : 1'h1;
-  assign _3153_ = \u_xspi_b.ctrl.t_ecr  ? \u_xspi_b.ctrl.t_rwds  : 1'h0;
-  assign _3154_ = _3052_ ? 2'h1 : _3150_;
-  assign _3155_ = _3052_ ? 8'h00 : _3151_;
-  assign _3156_ = _3052_ ? 1'h1 : _3152_;
-  assign _3157_ = _3052_ ? 1'h0 : _3153_;
-  assign _3158_ = _3041_ ? 2'h0 : _3154_;
-  assign _3159_ = _3041_ ? _3051_ : _3155_;
-  assign _3160_ = _3041_ ? 1'h1 : _3156_;
-  assign _3161_ = _3041_ ? 1'h0 : _3157_;
-  assign _3162_ = _3036_ ? 2'h0 : _3158_;
-  assign _3163_ = _3036_ ? _3040_ : _3159_;
-  assign _3164_ = _3036_ ? 1'h1 : _3160_;
-  assign _3165_ = _3036_ ? 1'h0 : _3161_;
-  assign \u_xspi_b.phy.slot_valid_i  = _3026_ ? 1'h1 : 1'h0;
-  assign \u_xspi_b.phy.slot_kind_i  = _3026_ ? _3162_ : 2'h0;
-  assign \u_xspi_b.phy.slot_byte_i  = _3026_ ? _3163_ : 8'h00;
-  assign \u_xspi_b.phy.slot_mask_i  = _3026_ ? _3164_ : 1'h1;
-  assign \u_xspi_b.phy.slot_rwds_i  = _3026_ ? _3165_ : 1'h0;
-  assign \u_xspi_b.phy.slot_last_i  = _3026_ ? _3029_ : 1'h0;
-  assign \u_xspi_b.phy.slot_probe_i  = _3026_ ? _3035_ : 1'h0;
-  assign _3166_ = ! \u_xspi_b.ctrl.etat ;
-  assign \u_xspi_b.ctrl.occupe  = _3166_ ? 1'h0 : 1'h1;
-  assign _3167_ = \u_xspi_b.ctrl.etat  == 2'h2;
-  assign _3168_ = ~ \u_xspi_b.ctrl.ind ;
-  assign _3169_ = _3168_ & _3167_;
-  assign _3170_ = ~ \u_xspi_b.ctrl.ecr ;
-  assign _3171_ = _3170_ & _3169_;
-  assign _3172_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.rendus  }) < $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  });
-  assign _3173_ = _3172_ & _3171_;
-  assign _3174_ = { 29'h00000000, \u_xspi_b.ctrl.rendus  } + 32'd1;
-  assign _3175_ = $signed(32'd8) * $signed(_3174_);
-  assign _3176_ = $signed(_3175_) <= $signed({ 26'h0000000, \u_xspi_b.ctrl.nrx  });
-  assign _3177_ = _3176_ & _3173_;
-  assign \u_xspi_b.ctrl.mot_pret  = _3177_ ? 1'h1 : 1'h0;
+  assign { _3430_[31:9], \u_xspi_b.ctrl.n_adr  } = { 23'h000000, \u_xspi_b.ctrl.n_cmd  } + { 29'h00000000, \u_xspi_b.ctrl.t_nadr  };
+  assign _3431_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } + { 25'h0000000, \u_xspi_b.ctrl.t_att  };
+  assign { _3432_[31:9], \u_xspi_b.ctrl.n_att  } = _3431_ + { 25'h0000000, \u_xspi_b.ctrl.t_ext  };
+  assign { _3433_[31:9], \u_xspi_b.ctrl.n_tot  } = { 23'h000000, \u_xspi_b.ctrl.n_att  } + { 26'h0000000, \u_xspi_b.ctrl.t_ndon  };
+  assign _3434_ = ! \u_xspi_b.ctrl.etat ;
+  assign _3435_ = ~ \u_xspi_b.ctrl.phy_busy_i ;
+  assign _3436_ = _3435_ & _3434_;
+  assign _3437_ = ~ \u_xspi_b.ctrl.ind_dem ;
+  assign _3438_ = _3437_ & _3436_;
+  assign _3439_ = \u_xspi_b.ctrl.etat  == 2'h1;
+  assign _3440_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  }) < $signed(32'd4);
+  assign _3441_ = _3440_ & _3439_;
+  assign _3442_ = _3438_ | _3441_;
+  assign _3443_ = \u_xspi_b.ctrl.etat  == 2'h2;
+  assign _3444_ = ~ \u_xspi_b.ctrl.ind ;
+  assign _3445_ = _3444_ & _3443_;
+  assign _3446_ = ~ \u_xspi_b.ctrl.ecr ;
+  assign _3447_ = _3446_ & _3445_;
+  assign _3448_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  }) < $signed(32'd4);
+  assign _3449_ = _3448_ & _3447_;
+  assign _3450_ = _3442_ | _3449_;
+  assign _3451_ = \u_xspi_b.ctrl.etat  == 2'h3;
+  assign _3452_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  }) < $signed(32'd4);
+  assign _3453_ = _3452_ & _3451_;
+  assign _3454_ = _3450_ | _3453_;
+  assign \u_xspi_b.ctrl.pret  = _3454_ ? 1'h1 : 1'h0;
+  assign _3455_ = \u_xspi_b.ctrl.etat  == 2'h2;
+  assign _3456_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_tot  });
+  assign _3457_ = _3456_ & _3455_;
+  assign _3458_ = { 23'h000000, \u_xspi_b.ctrl.n_tot  } - 32'd1;
+  assign _3459_ = { 23'h000000, \u_xspi_b.ctrl.slot  } == _3458_;
+  assign _3460_ = _3459_ ? 1'h1 : 1'h0;
+  assign _3461_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.t_nadr  }) > $signed(32'd0);
+  assign _3462_ = _3461_ & \u_xspi_b.ctrl.c_8d ;
+  assign _3463_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } - 32'd1;
+  assign _3464_ = { 23'h000000, \u_xspi_b.ctrl.slot  } == _3463_;
+  assign _3465_ = _3464_ & _3462_;
+  assign _3466_ = _3465_ ? 1'h1 : 1'h0;
+  assign _3467_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_cmd  });
+  assign _3468_ = \u_xspi_b.ctrl.slot  == 9'h001;
+  assign _3469_ = \u_xspi_b.ctrl.t_inv  & _3468_;
+  assign _3470_ = ~ \u_xspi_b.ctrl.t_cmd ;
+  assign _3471_ = _3469_ ? _3470_ : \u_xspi_b.ctrl.t_cmd ;
+  assign _3472_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_adr  });
+  assign _3473_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } - 32'd1;
+  assign _3474_ = _3473_ - { 23'h000000, \u_xspi_b.ctrl.slot  };
+  assign _3475_ = ! _3474_[30:0];
+  assign _3476_ = _3475_ ? \u_xspi_b.ctrl.t_adr [7:0] : 8'h00;
+  assign _3477_ = _3474_[30:0] == 31'h00000001;
+  assign _3478_ = _3477_ ? \u_xspi_b.ctrl.t_adr [15:8] : _3476_;
+  assign _3479_ = _3474_[30:0] == 31'h00000002;
+  assign _3480_ = _3479_ ? \u_xspi_b.ctrl.t_adr [23:16] : _3478_;
+  assign _3481_ = _3474_[30:0] == 31'h00000003;
+  assign _3482_ = _3481_ ? \u_xspi_b.ctrl.t_adr [31:24] : _3480_;
+  assign _3483_ = $signed({ 23'h000000, \u_xspi_b.ctrl.slot  }) < $signed({ 23'h000000, \u_xspi_b.ctrl.n_att  });
+  assign _3484_ = { 23'h000000, \u_xspi_b.ctrl.slot  } - { 23'h000000, \u_xspi_b.ctrl.n_att  };
+  assign _3485_ = ! _3484_[30:0];
+  assign _3486_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [231:224] : \u_xspi_b.ctrl.ligne [199:192];
+  assign _3487_ = _3485_ ? _3486_ : 8'h00;
+  assign _3488_ = _3484_[30:0] == 31'h00000001;
+  assign _3489_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [239:232] : \u_xspi_b.ctrl.ligne [207:200];
+  assign _3490_ = _3488_ ? _3489_ : _3487_;
+  assign _3491_ = _3484_[30:0] == 31'h00000002;
+  assign _3492_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [247:240] : \u_xspi_b.ctrl.ligne [215:208];
+  assign _3493_ = _3491_ ? _3492_ : _3490_;
+  assign _3494_ = _3484_[30:0] == 31'h00000003;
+  assign _3495_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [255:248] : \u_xspi_b.ctrl.ligne [223:216];
+  assign _3496_ = _3494_ ? _3495_ : _3493_;
+  assign _3497_ = _3484_[30:0] == 31'h00000004;
+  assign _3498_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [199:192] : \u_xspi_b.ctrl.ligne [231:224];
+  assign _3499_ = _3497_ ? _3498_ : _3496_;
+  assign _3500_ = _3484_[30:0] == 31'h00000005;
+  assign _3501_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [207:200] : \u_xspi_b.ctrl.ligne [239:232];
+  assign _3502_ = _3500_ ? _3501_ : _3499_;
+  assign _3503_ = _3484_[30:0] == 31'h00000006;
+  assign _3504_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [215:208] : \u_xspi_b.ctrl.ligne [247:240];
+  assign _3505_ = _3503_ ? _3504_ : _3502_;
+  assign _3506_ = _3484_[30:0] == 31'h00000007;
+  assign _3507_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [223:216] : \u_xspi_b.ctrl.ligne [255:248];
+  assign _3508_ = _3506_ ? _3507_ : _3505_;
+  assign _3509_ = _3484_[30:0] == 31'h00000008;
+  assign _3510_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [167:160] : \u_xspi_b.ctrl.ligne [135:128];
+  assign _3511_ = _3509_ ? _3510_ : _3508_;
+  assign _3512_ = _3484_[30:0] == 31'h00000009;
+  assign _3513_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [175:168] : \u_xspi_b.ctrl.ligne [143:136];
+  assign _3514_ = _3512_ ? _3513_ : _3511_;
+  assign _3515_ = _3484_[30:0] == 31'h0000000a;
+  assign _3516_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [183:176] : \u_xspi_b.ctrl.ligne [151:144];
+  assign _3517_ = _3515_ ? _3516_ : _3514_;
+  assign _3518_ = _3484_[30:0] == 31'h0000000b;
+  assign _3519_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [191:184] : \u_xspi_b.ctrl.ligne [159:152];
+  assign _3520_ = _3518_ ? _3519_ : _3517_;
+  assign _3521_ = _3484_[30:0] == 31'h0000000c;
+  assign _3522_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [135:128] : \u_xspi_b.ctrl.ligne [167:160];
+  assign _3523_ = _3521_ ? _3522_ : _3520_;
+  assign _3524_ = _3484_[30:0] == 31'h0000000d;
+  assign _3525_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [143:136] : \u_xspi_b.ctrl.ligne [175:168];
+  assign _3526_ = _3524_ ? _3525_ : _3523_;
+  assign _3527_ = _3484_[30:0] == 31'h0000000e;
+  assign _3528_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [151:144] : \u_xspi_b.ctrl.ligne [183:176];
+  assign _3529_ = _3527_ ? _3528_ : _3526_;
+  assign _3530_ = _3484_[30:0] == 31'h0000000f;
+  assign _3531_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [159:152] : \u_xspi_b.ctrl.ligne [191:184];
+  assign _3532_ = _3530_ ? _3531_ : _3529_;
+  assign _3533_ = _3484_[30:0] == 31'h00000010;
+  assign _3534_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [103:96] : \u_xspi_b.ctrl.ligne [71:64];
+  assign _3535_ = _3533_ ? _3534_ : _3532_;
+  assign _3536_ = _3484_[30:0] == 31'h00000011;
+  assign _3537_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [111:104] : \u_xspi_b.ctrl.ligne [79:72];
+  assign _3538_ = _3536_ ? _3537_ : _3535_;
+  assign _3539_ = _3484_[30:0] == 31'h00000012;
+  assign _3540_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [119:112] : \u_xspi_b.ctrl.ligne [87:80];
+  assign _3541_ = _3539_ ? _3540_ : _3538_;
+  assign _3542_ = _3484_[30:0] == 31'h00000013;
+  assign _3543_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [127:120] : \u_xspi_b.ctrl.ligne [95:88];
+  assign _3544_ = _3542_ ? _3543_ : _3541_;
+  assign _3545_ = _3484_[30:0] == 31'h00000014;
+  assign _3546_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [71:64] : \u_xspi_b.ctrl.ligne [103:96];
+  assign _3547_ = _3545_ ? _3546_ : _3544_;
+  assign _3548_ = _3484_[30:0] == 31'h00000015;
+  assign _3549_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [79:72] : \u_xspi_b.ctrl.ligne [111:104];
+  assign _3550_ = _3548_ ? _3549_ : _3547_;
+  assign _3551_ = _3484_[30:0] == 31'h00000016;
+  assign _3552_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [87:80] : \u_xspi_b.ctrl.ligne [119:112];
+  assign _3553_ = _3551_ ? _3552_ : _3550_;
+  assign _3554_ = _3484_[30:0] == 31'h00000017;
+  assign _3555_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [95:88] : \u_xspi_b.ctrl.ligne [127:120];
+  assign _3556_ = _3554_ ? _3555_ : _3553_;
+  assign _3557_ = _3484_[30:0] == 31'h00000018;
+  assign _3558_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [39:32] : \u_xspi_b.ctrl.ligne [7:0];
+  assign _3559_ = _3557_ ? _3558_ : _3556_;
+  assign _3560_ = _3484_[30:0] == 31'h00000019;
+  assign _3561_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [47:40] : \u_xspi_b.ctrl.ligne [15:8];
+  assign _3562_ = _3560_ ? _3561_ : _3559_;
+  assign _3563_ = _3484_[30:0] == 31'h0000001a;
+  assign _3564_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [55:48] : \u_xspi_b.ctrl.ligne [23:16];
+  assign _3565_ = _3563_ ? _3564_ : _3562_;
+  assign _3566_ = _3484_[30:0] == 31'h0000001b;
+  assign _3567_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [63:56] : \u_xspi_b.ctrl.ligne [31:24];
+  assign _3568_ = _3566_ ? _3567_ : _3565_;
+  assign _3569_ = _3484_[30:0] == 31'h0000001c;
+  assign _3570_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [7:0] : \u_xspi_b.ctrl.ligne [39:32];
+  assign _3571_ = _3569_ ? _3570_ : _3568_;
+  assign _3572_ = _3484_[30:0] == 31'h0000001d;
+  assign _3573_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [15:8] : \u_xspi_b.ctrl.ligne [47:40];
+  assign _3574_ = _3572_ ? _3573_ : _3571_;
+  assign _3575_ = _3484_[30:0] == 31'h0000001e;
+  assign _3576_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [23:16] : \u_xspi_b.ctrl.ligne [55:48];
+  assign _3577_ = _3575_ ? _3576_ : _3574_;
+  assign _3578_ = _3484_[30:0] == 31'h0000001f;
+  assign _3579_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.tampon [31:24] : \u_xspi_b.ctrl.ligne [63:56];
+  assign _3580_ = _3578_ ? _3579_ : _3577_;
+  assign _3581_ = \u_xspi_b.ctrl.t_ecr  ? 2'h0 : 2'h2;
+  assign _3582_ = \u_xspi_b.ctrl.t_ecr  ? _3580_ : 8'h00;
+  assign _3583_ = \u_xspi_b.ctrl.t_ecr  ? 1'h0 : 1'h1;
+  assign _3584_ = \u_xspi_b.ctrl.t_ecr  ? \u_xspi_b.ctrl.t_rwds  : 1'h0;
+  assign _3585_ = _3483_ ? 2'h1 : _3581_;
+  assign _3586_ = _3483_ ? 8'h00 : _3582_;
+  assign _3587_ = _3483_ ? 1'h1 : _3583_;
+  assign _3588_ = _3483_ ? 1'h0 : _3584_;
+  assign _3589_ = _3472_ ? 2'h0 : _3585_;
+  assign _3590_ = _3472_ ? _3482_ : _3586_;
+  assign _3591_ = _3472_ ? 1'h1 : _3587_;
+  assign _3592_ = _3472_ ? 1'h0 : _3588_;
+  assign _3593_ = _3467_ ? 2'h0 : _3589_;
+  assign _3594_ = _3467_ ? _3471_ : _3590_;
+  assign _3595_ = _3467_ ? 1'h1 : _3591_;
+  assign _3596_ = _3467_ ? 1'h0 : _3592_;
+  assign \u_xspi_b.phy.slot_valid_i  = _3457_ ? 1'h1 : 1'h0;
+  assign \u_xspi_b.phy.slot_kind_i  = _3457_ ? _3593_ : 2'h0;
+  assign \u_xspi_b.phy.slot_byte_i  = _3457_ ? _3594_ : 8'h00;
+  assign \u_xspi_b.phy.slot_mask_i  = _3457_ ? _3595_ : 1'h1;
+  assign \u_xspi_b.phy.slot_rwds_i  = _3457_ ? _3596_ : 1'h0;
+  assign \u_xspi_b.phy.slot_last_i  = _3457_ ? _3460_ : 1'h0;
+  assign \u_xspi_b.phy.slot_probe_i  = _3457_ ? _3466_ : 1'h0;
+  assign _3597_ = ! \u_xspi_b.ctrl.etat ;
+  assign \u_xspi_b.ctrl.occupe  = _3597_ ? 1'h0 : 1'h1;
+  assign _3598_ = \u_xspi_b.ctrl.etat  == 2'h2;
+  assign _3599_ = ~ \u_xspi_b.ctrl.ind ;
+  assign _3600_ = _3599_ & _3598_;
+  assign _3601_ = ~ \u_xspi_b.ctrl.ecr ;
+  assign _3602_ = _3601_ & _3600_;
+  assign _3603_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.rendus  }) < $signed({ 29'h00000000, \u_xspi_b.ctrl.acc  });
+  assign _3604_ = _3603_ & _3602_;
+  assign _3605_ = { 29'h00000000, \u_xspi_b.ctrl.rendus  } + 32'd1;
+  assign _3606_ = $signed(32'd8) * $signed(_3605_);
+  assign _3607_ = $signed(_3606_) <= $signed({ 26'h0000000, \u_xspi_b.ctrl.nrx  });
+  assign _3608_ = _3607_ & _3604_;
+  assign \u_xspi_b.ctrl.mot_pret  = _3608_ ? 1'h1 : 1'h0;
   assign \u_xspi_b.ctrl.rvalid  = \u_xspi_b.ctrl.faute_r  | \u_xspi_b.ctrl.mot_pret ;
-  assign _3178_ = 2'h3 - \u_xspi_b.ctrl.rendus [1:0];
-  assign _3179_ = \u_xspi_b.ctrl.etat  == 2'h2;
-  assign _3180_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.rendus  }) < $signed(32'd4);
-  assign _3181_ = _3180_ & _3179_;
-  assign \u_xspi_b.ctrl.s_rdata_o  = _3181_ ? _3587_ : 64'h0000000000000000;
-  assign _3182_ = \u_xspi_b.ctrl.etat  != 2'h2;
-  assign _3183_ = \u_xspi_b.ctrl.c_8d  & \u_xspi_b.ctrl.slot_take_i ;
-  assign _3184_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.t_nadr  }) > $signed(32'd0);
-  assign _3185_ = _3184_ & _3183_;
-  assign _3186_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } - 32'd1;
-  assign _3187_ = { 23'h000000, \u_xspi_b.ctrl.slot  } == _3186_;
-  assign _3188_ = _3187_ & _3185_;
-  assign _3189_ = _3188_ ? 1'h1 : \u_xspi_b.ctrl.sonde ;
-  assign _3190_ = \u_xspi_b.ctrl.sonde  & \u_xspi_b.ctrl.probe_valid_i ;
-  assign _3191_ = \u_xspi_b.ctrl.t_lvar  & \u_xspi_b.ctrl.probe_rwds_i ;
-  assign _3192_ = $signed({ 25'h0000000, \u_xspi_b.ctrl.t_att  }) >= $signed(32'd4);
-  assign _3193_ = _3192_ & _3191_;
-  assign _3194_ = _3195_ ? \u_xspi_b.ctrl.t_att  : \u_xspi_b.ctrl.t_ext ;
-  assign _3195_ = _3193_ & _3190_;
-  assign _3196_ = _3190_ ? 1'h0 : _3189_;
-  assign _3197_ = _3190_ ? \u_xspi_b.ctrl.probe_rwds_i  : \u_xspi_b.ctrl.rwds_ca ;
-  assign _3198_ = _3182_ ? 7'h00 : _3194_;
-  assign _3199_ = _3182_ ? 1'h0 : _3196_;
-  assign _3200_ = _3182_ ? \u_xspi_b.ctrl.rwds_ca  : _3197_;
-  assign _3201_ = ! \u_registres.num [3:0];
-  assign _3202_ = \u_registres.num [3:0] == 4'h1;
-  assign _3203_ = \u_registres.num [3:0] == 4'h2;
-  assign _3204_ = \u_xspi_b.ctrl.ind_act  ? \u_xspi_b.ctrl.ind_cmd  : \u_i2c.wdata_i [30:0];
-  assign _3205_ = _3207_ ? 1'h1 : \u_xspi_b.ctrl.ind_dem ;
-  assign _3206_ = \u_xspi_b.ctrl.go_ok  ? 1'h0 : 1'h1;
-  assign _3207_ = \u_xspi_b.ctrl.go_ok  & \u_i2c.wdata_i [31];
-  assign _3208_ = \u_i2c.wdata_i [31] ? _3206_ : 1'h0;
-  assign _3209_ = \u_registres.num [3:0] == 4'h4;
-  assign _3210_ = \u_xspi_b.ctrl.ind_act  ? \u_xspi_b.ctrl.ind_adr  : \u_i2c.wdata_i ;
-  assign _3211_ = \u_registres.num [3:0] == 4'h5;
-  assign _3212_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
-  assign _3213_ = 3'h7 - _3212_[2:0];
-  assign _3214_ = \u_xspi_b.ctrl.ind_act  ? \u_xspi_b.ctrl.tampon  : { _3610_, _3609_, _3608_, _3607_, _3606_, _3605_, _3604_, _3603_ };
-  assign _3215_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
-  assign _3216_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
-  assign _3217_ = _3215_ & _3216_;
-  function [5:0] \u_xspi_b.ctrl.12828 ;
+  assign _3609_ = 2'h3 - \u_xspi_b.ctrl.rendus [1:0];
+  assign _3610_ = \u_xspi_b.ctrl.etat  == 2'h2;
+  assign _3611_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.rendus  }) < $signed(32'd4);
+  assign _3612_ = _3611_ & _3610_;
+  assign \u_xspi_b.ctrl.s_rdata_o  = _3612_ ? _4018_ : 64'h0000000000000000;
+  assign _3613_ = \u_xspi_b.ctrl.etat  != 2'h2;
+  assign _3614_ = \u_xspi_b.ctrl.c_8d  & \u_xspi_b.ctrl.slot_take_i ;
+  assign _3615_ = $signed({ 29'h00000000, \u_xspi_b.ctrl.t_nadr  }) > $signed(32'd0);
+  assign _3616_ = _3615_ & _3614_;
+  assign _3617_ = { 23'h000000, \u_xspi_b.ctrl.n_adr  } - 32'd1;
+  assign _3618_ = { 23'h000000, \u_xspi_b.ctrl.slot  } == _3617_;
+  assign _3619_ = _3618_ & _3616_;
+  assign _3620_ = _3619_ ? 1'h1 : \u_xspi_b.ctrl.sonde ;
+  assign _3621_ = \u_xspi_b.ctrl.sonde  & \u_xspi_b.ctrl.probe_valid_i ;
+  assign _3622_ = \u_xspi_b.ctrl.t_lvar  & \u_xspi_b.ctrl.probe_rwds_i ;
+  assign _3623_ = $signed({ 25'h0000000, \u_xspi_b.ctrl.t_att  }) >= $signed(32'd4);
+  assign _3624_ = _3623_ & _3622_;
+  assign _3625_ = _3626_ ? \u_xspi_b.ctrl.t_att  : \u_xspi_b.ctrl.t_ext ;
+  assign _3626_ = _3624_ & _3621_;
+  assign _3627_ = _3621_ ? 1'h0 : _3620_;
+  assign _3628_ = _3621_ ? \u_xspi_b.ctrl.probe_rwds_i  : \u_xspi_b.ctrl.rwds_ca ;
+  assign _3629_ = _3613_ ? 7'h00 : _3625_;
+  assign _3630_ = _3613_ ? 1'h0 : _3627_;
+  assign _3631_ = _3613_ ? \u_xspi_b.ctrl.rwds_ca  : _3628_;
+  assign _3632_ = ! \u_registres.num [3:0];
+  assign _3633_ = \u_registres.num [3:0] == 4'h1;
+  assign _3634_ = \u_registres.num [3:0] == 4'h2;
+  assign _3635_ = \u_xspi_b.ctrl.ind_act  ? \u_xspi_b.ctrl.ind_cmd  : \u_i2c.wdata_i [30:0];
+  assign _3636_ = _3638_ ? 1'h1 : \u_xspi_b.ctrl.ind_dem ;
+  assign _3637_ = \u_xspi_b.ctrl.go_ok  ? 1'h0 : 1'h1;
+  assign _3638_ = \u_xspi_b.ctrl.go_ok  & \u_i2c.wdata_i [31];
+  assign _3639_ = \u_i2c.wdata_i [31] ? _3637_ : 1'h0;
+  assign _3640_ = \u_registres.num [3:0] == 4'h4;
+  assign _3641_ = \u_xspi_b.ctrl.ind_act  ? \u_xspi_b.ctrl.ind_adr  : \u_i2c.wdata_i ;
+  assign _3642_ = \u_registres.num [3:0] == 4'h5;
+  assign _3643_ = { 28'h0000000, \u_registres.num [3:0] } - 32'd8;
+  assign _3644_ = 3'h7 - _3643_[2:0];
+  assign _3645_ = \u_xspi_b.ctrl.ind_act  ? \u_xspi_b.ctrl.tampon  : { _4041_, _4040_, _4039_, _4038_, _4037_, _4036_, _4035_, _4034_ };
+  assign _3646_ = { 27'h0000000, \u_registres.num [3:0] } >= 31'h00000008;
+  assign _3647_ = { 27'h0000000, \u_registres.num [3:0] } <= 31'h0000000f;
+  assign _3648_ = _3646_ & _3647_;
+  function [5:0] \u_xspi_b.ctrl.13993 ;
     input [5:0] a;
     input [35:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12828  = b[5:0];
+        \u_xspi_b.ctrl.13993  = b[5:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12828  = b[11:6];
+        \u_xspi_b.ctrl.13993  = b[11:6];
       6'b???1??:
-        \u_xspi_b.ctrl.12828  = b[17:12];
+        \u_xspi_b.ctrl.13993  = b[17:12];
       6'b??1???:
-        \u_xspi_b.ctrl.12828  = b[23:18];
+        \u_xspi_b.ctrl.13993  = b[23:18];
       6'b?1????:
-        \u_xspi_b.ctrl.12828  = b[29:24];
+        \u_xspi_b.ctrl.13993  = b[29:24];
       6'b1?????:
-        \u_xspi_b.ctrl.12828  = b[35:30];
+        \u_xspi_b.ctrl.13993  = b[35:30];
       default:
-        \u_xspi_b.ctrl.12828  = a;
+        \u_xspi_b.ctrl.13993  = a;
     endcase
   endfunction
-  assign _3218_ = \u_xspi_b.ctrl.12828 (\u_xspi_b.ctrl.ctrl , { \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_i2c.wdata_i [5:0] }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  function [31:0] \u_xspi_b.ctrl.12830 ;
+  assign _3649_ = \u_xspi_b.ctrl.13993 (\u_xspi_b.ctrl.ctrl , { \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_xspi_b.ctrl.ctrl , \u_i2c.wdata_i [5:0] }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  function [31:0] \u_xspi_b.ctrl.13995 ;
     input [31:0] a;
     input [191:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12830  = b[31:0];
+        \u_xspi_b.ctrl.13995  = b[31:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12830  = b[63:32];
+        \u_xspi_b.ctrl.13995  = b[63:32];
       6'b???1??:
-        \u_xspi_b.ctrl.12830  = b[95:64];
+        \u_xspi_b.ctrl.13995  = b[95:64];
       6'b??1???:
-        \u_xspi_b.ctrl.12830  = b[127:96];
+        \u_xspi_b.ctrl.13995  = b[127:96];
       6'b?1????:
-        \u_xspi_b.ctrl.12830  = b[159:128];
+        \u_xspi_b.ctrl.13995  = b[159:128];
       6'b1?????:
-        \u_xspi_b.ctrl.12830  = b[191:160];
+        \u_xspi_b.ctrl.13995  = b[191:160];
       default:
-        \u_xspi_b.ctrl.12830  = a;
+        \u_xspi_b.ctrl.13995  = a;
     endcase
   endfunction
-  assign _3219_ = \u_xspi_b.ctrl.12830 (\u_xspi_b.ctrl.cfg [31:0], { \u_xspi_b.ctrl.cfg [31:0], \u_xspi_b.ctrl.cfg [31:0], \u_xspi_b.ctrl.cfg [31:0], \u_i2c.wdata_i , \u_xspi_b.ctrl.cfg [31:0], \u_xspi_b.ctrl.cfg [31:0] }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  function [31:0] \u_xspi_b.ctrl.12832 ;
+  assign _3650_ = \u_xspi_b.ctrl.13995 (\u_xspi_b.ctrl.cfg [31:0], { \u_xspi_b.ctrl.cfg [31:0], \u_xspi_b.ctrl.cfg [31:0], \u_xspi_b.ctrl.cfg [31:0], \u_i2c.wdata_i , \u_xspi_b.ctrl.cfg [31:0], \u_xspi_b.ctrl.cfg [31:0] }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  function [31:0] \u_xspi_b.ctrl.13997 ;
     input [31:0] a;
     input [191:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12832  = b[31:0];
+        \u_xspi_b.ctrl.13997  = b[31:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12832  = b[63:32];
+        \u_xspi_b.ctrl.13997  = b[63:32];
       6'b???1??:
-        \u_xspi_b.ctrl.12832  = b[95:64];
+        \u_xspi_b.ctrl.13997  = b[95:64];
       6'b??1???:
-        \u_xspi_b.ctrl.12832  = b[127:96];
+        \u_xspi_b.ctrl.13997  = b[127:96];
       6'b?1????:
-        \u_xspi_b.ctrl.12832  = b[159:128];
+        \u_xspi_b.ctrl.13997  = b[159:128];
       6'b1?????:
-        \u_xspi_b.ctrl.12832  = b[191:160];
+        \u_xspi_b.ctrl.13997  = b[191:160];
       default:
-        \u_xspi_b.ctrl.12832  = a;
+        \u_xspi_b.ctrl.13997  = a;
     endcase
   endfunction
-  assign _3220_ = \u_xspi_b.ctrl.12832 (\u_xspi_b.ctrl.cfg [63:32], { \u_xspi_b.ctrl.cfg [63:32], \u_xspi_b.ctrl.cfg [63:32], \u_xspi_b.ctrl.cfg [63:32], \u_xspi_b.ctrl.cfg [63:32], \u_i2c.wdata_i , \u_xspi_b.ctrl.cfg [63:32] }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  function [30:0] \u_xspi_b.ctrl.12833 ;
+  assign _3651_ = \u_xspi_b.ctrl.13997 (\u_xspi_b.ctrl.cfg [63:32], { \u_xspi_b.ctrl.cfg [63:32], \u_xspi_b.ctrl.cfg [63:32], \u_xspi_b.ctrl.cfg [63:32], \u_xspi_b.ctrl.cfg [63:32], \u_i2c.wdata_i , \u_xspi_b.ctrl.cfg [63:32] }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  function [30:0] \u_xspi_b.ctrl.13998 ;
     input [30:0] a;
     input [185:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12833  = b[30:0];
+        \u_xspi_b.ctrl.13998  = b[30:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12833  = b[61:31];
+        \u_xspi_b.ctrl.13998  = b[61:31];
       6'b???1??:
-        \u_xspi_b.ctrl.12833  = b[92:62];
+        \u_xspi_b.ctrl.13998  = b[92:62];
       6'b??1???:
-        \u_xspi_b.ctrl.12833  = b[123:93];
+        \u_xspi_b.ctrl.13998  = b[123:93];
       6'b?1????:
-        \u_xspi_b.ctrl.12833  = b[154:124];
+        \u_xspi_b.ctrl.13998  = b[154:124];
       6'b1?????:
-        \u_xspi_b.ctrl.12833  = b[185:155];
+        \u_xspi_b.ctrl.13998  = b[185:155];
       default:
-        \u_xspi_b.ctrl.12833  = a;
+        \u_xspi_b.ctrl.13998  = a;
     endcase
   endfunction
-  assign _3221_ = \u_xspi_b.ctrl.12833 (\u_xspi_b.ctrl.ind_cmd , { \u_xspi_b.ctrl.ind_cmd , \u_xspi_b.ctrl.ind_cmd , _3204_, \u_xspi_b.ctrl.ind_cmd , \u_xspi_b.ctrl.ind_cmd , \u_xspi_b.ctrl.ind_cmd  }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  function [31:0] \u_xspi_b.ctrl.12834 ;
+  assign _3652_ = \u_xspi_b.ctrl.13998 (\u_xspi_b.ctrl.ind_cmd , { \u_xspi_b.ctrl.ind_cmd , \u_xspi_b.ctrl.ind_cmd , _3635_, \u_xspi_b.ctrl.ind_cmd , \u_xspi_b.ctrl.ind_cmd , \u_xspi_b.ctrl.ind_cmd  }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  function [31:0] \u_xspi_b.ctrl.13999 ;
     input [31:0] a;
     input [191:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12834  = b[31:0];
+        \u_xspi_b.ctrl.13999  = b[31:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12834  = b[63:32];
+        \u_xspi_b.ctrl.13999  = b[63:32];
       6'b???1??:
-        \u_xspi_b.ctrl.12834  = b[95:64];
+        \u_xspi_b.ctrl.13999  = b[95:64];
       6'b??1???:
-        \u_xspi_b.ctrl.12834  = b[127:96];
+        \u_xspi_b.ctrl.13999  = b[127:96];
       6'b?1????:
-        \u_xspi_b.ctrl.12834  = b[159:128];
+        \u_xspi_b.ctrl.13999  = b[159:128];
       6'b1?????:
-        \u_xspi_b.ctrl.12834  = b[191:160];
+        \u_xspi_b.ctrl.13999  = b[191:160];
       default:
-        \u_xspi_b.ctrl.12834  = a;
+        \u_xspi_b.ctrl.13999  = a;
     endcase
   endfunction
-  assign _3222_ = \u_xspi_b.ctrl.12834 (\u_xspi_b.ctrl.ind_adr , { \u_xspi_b.ctrl.ind_adr , _3210_, \u_xspi_b.ctrl.ind_adr , \u_xspi_b.ctrl.ind_adr , \u_xspi_b.ctrl.ind_adr , \u_xspi_b.ctrl.ind_adr  }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  function [0:0] \u_xspi_b.ctrl.12835 ;
+  assign _3653_ = \u_xspi_b.ctrl.13999 (\u_xspi_b.ctrl.ind_adr , { \u_xspi_b.ctrl.ind_adr , _3641_, \u_xspi_b.ctrl.ind_adr , \u_xspi_b.ctrl.ind_adr , \u_xspi_b.ctrl.ind_adr , \u_xspi_b.ctrl.ind_adr  }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  function [0:0] \u_xspi_b.ctrl.14000 ;
     input [0:0] a;
     input [5:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12835  = b[0:0];
+        \u_xspi_b.ctrl.14000  = b[0:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12835  = b[1:1];
+        \u_xspi_b.ctrl.14000  = b[1:1];
       6'b???1??:
-        \u_xspi_b.ctrl.12835  = b[2:2];
+        \u_xspi_b.ctrl.14000  = b[2:2];
       6'b??1???:
-        \u_xspi_b.ctrl.12835  = b[3:3];
+        \u_xspi_b.ctrl.14000  = b[3:3];
       6'b?1????:
-        \u_xspi_b.ctrl.12835  = b[4:4];
+        \u_xspi_b.ctrl.14000  = b[4:4];
       6'b1?????:
-        \u_xspi_b.ctrl.12835  = b[5:5];
+        \u_xspi_b.ctrl.14000  = b[5:5];
       default:
-        \u_xspi_b.ctrl.12835  = a;
+        \u_xspi_b.ctrl.14000  = a;
     endcase
   endfunction
-  assign _3223_ = \u_xspi_b.ctrl.12835 (\u_xspi_b.ctrl.ind_dem , { \u_xspi_b.ctrl.ind_dem , \u_xspi_b.ctrl.ind_dem , _3205_, \u_xspi_b.ctrl.ind_dem , \u_xspi_b.ctrl.ind_dem , \u_xspi_b.ctrl.ind_dem  }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  function [0:0] \u_xspi_b.ctrl.12836 ;
+  assign _3654_ = \u_xspi_b.ctrl.14000 (\u_xspi_b.ctrl.ind_dem , { \u_xspi_b.ctrl.ind_dem , \u_xspi_b.ctrl.ind_dem , _3636_, \u_xspi_b.ctrl.ind_dem , \u_xspi_b.ctrl.ind_dem , \u_xspi_b.ctrl.ind_dem  }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  function [0:0] \u_xspi_b.ctrl.14001 ;
     input [0:0] a;
     input [5:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12836  = b[0:0];
+        \u_xspi_b.ctrl.14001  = b[0:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12836  = b[1:1];
+        \u_xspi_b.ctrl.14001  = b[1:1];
       6'b???1??:
-        \u_xspi_b.ctrl.12836  = b[2:2];
+        \u_xspi_b.ctrl.14001  = b[2:2];
       6'b??1???:
-        \u_xspi_b.ctrl.12836  = b[3:3];
+        \u_xspi_b.ctrl.14001  = b[3:3];
       6'b?1????:
-        \u_xspi_b.ctrl.12836  = b[4:4];
+        \u_xspi_b.ctrl.14001  = b[4:4];
       6'b1?????:
-        \u_xspi_b.ctrl.12836  = b[5:5];
+        \u_xspi_b.ctrl.14001  = b[5:5];
       default:
-        \u_xspi_b.ctrl.12836  = a;
+        \u_xspi_b.ctrl.14001  = a;
     endcase
   endfunction
-  assign _3224_ = \u_xspi_b.ctrl.12836 (\u_xspi_b.ctrl.ind_err , { \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_err , _3208_, \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_err  }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  function [255:0] \u_xspi_b.ctrl.12837 ;
+  assign _3655_ = \u_xspi_b.ctrl.14001 (\u_xspi_b.ctrl.ind_err , { \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_err , _3639_, \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_err , \u_xspi_b.ctrl.ind_err  }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  function [255:0] \u_xspi_b.ctrl.14002 ;
     input [255:0] a;
     input [1535:0] b;
     input [5:0] s;
     casez (s) // synopsys parallel_case
       6'b?????1:
-        \u_xspi_b.ctrl.12837  = b[255:0];
+        \u_xspi_b.ctrl.14002  = b[255:0];
       6'b????1?:
-        \u_xspi_b.ctrl.12837  = b[511:256];
+        \u_xspi_b.ctrl.14002  = b[511:256];
       6'b???1??:
-        \u_xspi_b.ctrl.12837  = b[767:512];
+        \u_xspi_b.ctrl.14002  = b[767:512];
       6'b??1???:
-        \u_xspi_b.ctrl.12837  = b[1023:768];
+        \u_xspi_b.ctrl.14002  = b[1023:768];
       6'b?1????:
-        \u_xspi_b.ctrl.12837  = b[1279:1024];
+        \u_xspi_b.ctrl.14002  = b[1279:1024];
       6'b1?????:
-        \u_xspi_b.ctrl.12837  = b[1535:1280];
+        \u_xspi_b.ctrl.14002  = b[1535:1280];
       default:
-        \u_xspi_b.ctrl.12837  = a;
+        \u_xspi_b.ctrl.14002  = a;
     endcase
   endfunction
-  assign _3225_ = \u_xspi_b.ctrl.12837 (\u_xspi_b.ctrl.tampon , { _3214_, \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon  }, { _3217_, _3211_, _3209_, _3203_, _3202_, _3201_ });
-  assign _3226_ = \u_xspi_b.ctrl.reg_we_i  ? _3218_ : \u_xspi_b.ctrl.ctrl ;
-  assign _3227_ = \u_xspi_b.ctrl.reg_we_i  ? { _3220_, _3219_ } : \u_xspi_b.ctrl.cfg ;
-  assign _3228_ = \u_xspi_b.ctrl.reg_we_i  ? _3221_ : \u_xspi_b.ctrl.ind_cmd ;
-  assign _3229_ = \u_xspi_b.ctrl.reg_we_i  ? _3222_ : \u_xspi_b.ctrl.ind_adr ;
-  assign _3230_ = \u_xspi_b.ctrl.reg_we_i  ? _3223_ : \u_xspi_b.ctrl.ind_dem ;
-  assign _3231_ = \u_xspi_b.ctrl.reg_we_i  ? _3224_ : \u_xspi_b.ctrl.ind_err ;
-  assign _3232_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_ : \u_xspi_b.ctrl.tampon ;
-  assign _3233_ = ~ \u_xspi_b.ctrl.phy_busy_i ;
-  assign _3234_ = _3233_ & \u_xspi_b.ctrl.ind_dem ;
-  assign _3235_ = \u_xspi_b.ctrl.pret  & \u_xspi_b.ctrl.s_req_i ;
-  assign _3236_ = ! \u_xspi_b.ctrl.c_type ;
-  assign _3237_ = ~ \u_xspi_b.ctrl.s_write_i ;
-  assign _3238_ = \u_xspi_b.ctrl.s_write_i  ? 2'h1 : 2'h2;
-  assign _3239_ = _3236_ ? 2'h3 : _3238_;
-  assign _3240_ = _3236_ ? _3237_ : 1'h0;
-  assign _3241_ = _3235_ ? _3239_ : \u_xspi_b.ctrl.etat ;
-  assign _3242_ = _3235_ ? \u_xspi_b.ctrl.s_write_i  : \u_xspi_b.ctrl.ecr ;
-  assign _3243_ = _3235_ ? \u_xspi_b.ctrl.s_cs_i  : \u_xspi_b.ctrl.cs_l ;
-  assign _3244_ = _3235_ ? \u_xspi_b.ctrl.s_addr_i [27:5] : \u_xspi_b.ctrl.base ;
-  assign _3245_ = _3235_ ? 3'h1 : \u_xspi_b.ctrl.acc ;
-  assign _3246_ = _3235_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [255:192];
-  assign _3247_ = _3235_ ? 6'h00 : \u_xspi_b.ctrl.nrx ;
-  assign _3248_ = _3235_ ? 3'h0 : \u_xspi_b.ctrl.rendus ;
-  assign _3249_ = _3235_ ? 9'h000 : \u_xspi_b.ctrl.slot ;
-  assign _3250_ = _3235_ ? _3240_ : 1'h0;
-  assign _3251_ = _3235_ ? 1'h0 : \u_xspi_b.ctrl.ind ;
-  assign _3252_ = _3234_ ? 2'h2 : _3241_;
-  assign _3253_ = _3234_ ? \u_xspi_b.ctrl.ind_cmd [19] : _3242_;
-  assign _3254_ = _3234_ ? \u_xspi_b.ctrl.ind_cmd [8] : _3243_;
-  assign _3255_ = _3234_ ? \u_xspi_b.ctrl.base  : _3244_;
-  assign _3256_ = _3234_ ? \u_xspi_b.ctrl.acc  : _3245_;
-  assign _3257_ = _3234_ ? \u_xspi_b.ctrl.ligne [255:192] : _3246_;
-  assign _3258_ = _3234_ ? 6'h00 : _3247_;
-  assign _3259_ = _3234_ ? \u_xspi_b.ctrl.rendus  : _3248_;
-  assign _3260_ = _3234_ ? 9'h000 : _3249_;
-  assign _3261_ = _3234_ ? 1'h0 : _3250_;
-  assign _3262_ = _3234_ ? 1'h1 : _3251_;
-  assign _3263_ = _3234_ ? 1'h0 : _3230_;
-  assign _3264_ = ! \u_xspi_b.ctrl.etat ;
-  assign _3265_ = \u_xspi_b.ctrl.pret  & \u_xspi_b.ctrl.s_req_i ;
-  assign _3266_ = 2'h3 - \u_xspi_b.ctrl.acc [1:0];
-  assign _3267_ = { 29'h00000000, \u_xspi_b.ctrl.acc  } + 32'd1;
-  assign _3268_ = \u_xspi_b.ctrl.acc  == 3'h3;
-  assign _3269_ = _3270_ ? 2'h2 : \u_xspi_b.ctrl.etat ;
-  assign _3270_ = _3268_ & _3265_;
-  assign _3271_ = _3265_ ? _3267_[2:0] : \u_xspi_b.ctrl.acc ;
-  assign _3272_ = _3265_ ? { _3620_, _3619_, _3618_, _3617_ } : \u_xspi_b.ctrl.ligne ;
-  assign _3273_ = \u_xspi_b.ctrl.etat  == 2'h1;
-  assign _3274_ = \u_xspi_b.ctrl.pret  & \u_xspi_b.ctrl.s_req_i ;
-  assign _3275_ = ~ \u_xspi_b.ctrl.ecr ;
-  assign _3276_ = { 29'h00000000, \u_xspi_b.ctrl.acc  } + 32'd1;
-  assign _3277_ = _3274_ ? _3276_[2:0] : \u_xspi_b.ctrl.acc ;
-  assign _3278_ = _3274_ ? _3275_ : 1'h0;
-  assign _3279_ = \u_xspi_b.ctrl.acc  == 3'h4;
-  assign _3280_ = ~ \u_xspi_b.ctrl.faute_r ;
-  assign _3281_ = _3280_ & _3279_;
-  assign _3282_ = _3281_ ? 2'h0 : \u_xspi_b.ctrl.etat ;
-  assign _3283_ = \u_xspi_b.ctrl.etat  == 2'h3;
-  assign _3284_ = ~ \u_xspi_b.ctrl.ind ;
-  assign _3285_ = ~ \u_xspi_b.ctrl.ecr ;
-  assign _3286_ = _3285_ & _3284_;
-  assign _3287_ = \u_xspi_b.ctrl.s_req_i  & _3286_;
-  assign _3288_ = \u_xspi_b.ctrl.pret  & _3287_;
-  assign _3289_ = { 29'h00000000, \u_xspi_b.ctrl.acc  } + 32'd1;
-  assign _3290_ = _3288_ ? _3289_[2:0] : \u_xspi_b.ctrl.acc ;
-  assign _3291_ = { 23'h000000, \u_xspi_b.ctrl.slot  } + 32'd1;
-  assign _3292_ = \u_xspi_b.ctrl.slot_take_i  ? _3291_[8:0] : \u_xspi_b.ctrl.slot ;
-  assign _3293_ = $signed({ 26'h0000000, \u_xspi_b.ctrl.nrx  }) < $signed(32'd32);
-  assign _3294_ = _3293_ & \u_xspi_b.ctrl.rx_valid_i ;
-  assign _3295_ = ! \u_xspi_b.ctrl.nrx ;
-  assign _3296_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [199:192] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3297_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[231:224] : \u_xspi_b.ctrl.tampon [231:224];
-  assign _3298_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3297_;
-  assign _3299_ = _3295_ ? _3296_ : \u_xspi_b.ctrl.ligne [199:192];
-  assign _3300_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[231:224] : \u_xspi_b.ctrl.tampon [231:224];
-  assign _3301_ = _3295_ ? _3298_ : _3300_;
-  assign _3302_ = \u_xspi_b.ctrl.nrx  == 6'h01;
-  assign _3303_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [207:200] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3304_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[239:232] : \u_xspi_b.ctrl.tampon [239:232];
-  assign _3305_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3304_;
-  assign _3306_ = _3302_ ? _3303_ : \u_xspi_b.ctrl.ligne [207:200];
-  assign _3307_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[239:232] : \u_xspi_b.ctrl.tampon [239:232];
-  assign _3308_ = _3302_ ? _3305_ : _3307_;
-  assign _3309_ = \u_xspi_b.ctrl.nrx  == 6'h02;
-  assign _3310_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [215:208] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3311_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[247:240] : \u_xspi_b.ctrl.tampon [247:240];
-  assign _3312_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3311_;
-  assign _3313_ = _3309_ ? _3310_ : \u_xspi_b.ctrl.ligne [215:208];
-  assign _3314_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[247:240] : \u_xspi_b.ctrl.tampon [247:240];
-  assign _3315_ = _3309_ ? _3312_ : _3314_;
-  assign _3316_ = \u_xspi_b.ctrl.nrx  == 6'h03;
-  assign _3317_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [223:216] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3318_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[255:248] : \u_xspi_b.ctrl.tampon [255:248];
-  assign _3319_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3318_;
-  assign _3320_ = _3316_ ? _3317_ : \u_xspi_b.ctrl.ligne [223:216];
-  assign _3321_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[255:248] : \u_xspi_b.ctrl.tampon [255:248];
-  assign _3322_ = _3316_ ? _3319_ : _3321_;
-  assign _3323_ = \u_xspi_b.ctrl.nrx  == 6'h04;
-  assign _3324_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [231:224] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3325_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[199:192] : \u_xspi_b.ctrl.tampon [199:192];
-  assign _3326_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3325_;
-  assign _3327_ = _3323_ ? _3324_ : \u_xspi_b.ctrl.ligne [231:224];
-  assign _3328_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[199:192] : \u_xspi_b.ctrl.tampon [199:192];
-  assign _3329_ = _3323_ ? _3326_ : _3328_;
-  assign _3330_ = \u_xspi_b.ctrl.nrx  == 6'h05;
-  assign _3331_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [239:232] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3332_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[207:200] : \u_xspi_b.ctrl.tampon [207:200];
-  assign _3333_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3332_;
-  assign _3334_ = _3330_ ? _3331_ : \u_xspi_b.ctrl.ligne [239:232];
-  assign _3335_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[207:200] : \u_xspi_b.ctrl.tampon [207:200];
-  assign _3336_ = _3330_ ? _3333_ : _3335_;
-  assign _3337_ = \u_xspi_b.ctrl.nrx  == 6'h06;
-  assign _3338_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [247:240] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3339_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[215:208] : \u_xspi_b.ctrl.tampon [215:208];
-  assign _3340_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3339_;
-  assign _3341_ = _3337_ ? _3338_ : \u_xspi_b.ctrl.ligne [247:240];
-  assign _3342_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[215:208] : \u_xspi_b.ctrl.tampon [215:208];
-  assign _3343_ = _3337_ ? _3340_ : _3342_;
-  assign _3344_ = \u_xspi_b.ctrl.nrx  == 6'h07;
-  assign _3345_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [255:248] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3346_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[223:216] : \u_xspi_b.ctrl.tampon [223:216];
-  assign _3347_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3346_;
-  assign _3348_ = _3344_ ? _3345_ : \u_xspi_b.ctrl.ligne [255:248];
-  assign _3349_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[223:216] : \u_xspi_b.ctrl.tampon [223:216];
-  assign _3350_ = _3344_ ? _3347_ : _3349_;
-  assign _3351_ = \u_xspi_b.ctrl.nrx  == 6'h08;
-  assign _3352_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [135:128] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3353_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[167:160] : \u_xspi_b.ctrl.tampon [167:160];
-  assign _3354_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3353_;
-  assign _3355_ = _3351_ ? _3352_ : \u_xspi_b.ctrl.ligne [135:128];
-  assign _3356_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[167:160] : \u_xspi_b.ctrl.tampon [167:160];
-  assign _3357_ = _3351_ ? _3354_ : _3356_;
-  assign _3358_ = \u_xspi_b.ctrl.nrx  == 6'h09;
-  assign _3359_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [143:136] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3360_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[175:168] : \u_xspi_b.ctrl.tampon [175:168];
-  assign _3361_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3360_;
-  assign _3362_ = _3358_ ? _3359_ : \u_xspi_b.ctrl.ligne [143:136];
-  assign _3363_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[175:168] : \u_xspi_b.ctrl.tampon [175:168];
-  assign _3364_ = _3358_ ? _3361_ : _3363_;
-  assign _3365_ = \u_xspi_b.ctrl.nrx  == 6'h0a;
-  assign _3366_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [151:144] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3367_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[183:176] : \u_xspi_b.ctrl.tampon [183:176];
-  assign _3368_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3367_;
-  assign _3369_ = _3365_ ? _3366_ : \u_xspi_b.ctrl.ligne [151:144];
-  assign _3370_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[183:176] : \u_xspi_b.ctrl.tampon [183:176];
-  assign _3371_ = _3365_ ? _3368_ : _3370_;
-  assign _3372_ = \u_xspi_b.ctrl.nrx  == 6'h0b;
-  assign _3373_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [159:152] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3374_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[191:184] : \u_xspi_b.ctrl.tampon [191:184];
-  assign _3375_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3374_;
-  assign _3376_ = _3372_ ? _3373_ : \u_xspi_b.ctrl.ligne [159:152];
-  assign _3377_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[191:184] : \u_xspi_b.ctrl.tampon [191:184];
-  assign _3378_ = _3372_ ? _3375_ : _3377_;
-  assign _3379_ = \u_xspi_b.ctrl.nrx  == 6'h0c;
-  assign _3380_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [167:160] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3381_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[135:128] : \u_xspi_b.ctrl.tampon [135:128];
-  assign _3382_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3381_;
-  assign _3383_ = _3379_ ? _3380_ : \u_xspi_b.ctrl.ligne [167:160];
-  assign _3384_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[135:128] : \u_xspi_b.ctrl.tampon [135:128];
-  assign _3385_ = _3379_ ? _3382_ : _3384_;
-  assign _3386_ = \u_xspi_b.ctrl.nrx  == 6'h0d;
-  assign _3387_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [175:168] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3388_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[143:136] : \u_xspi_b.ctrl.tampon [143:136];
-  assign _3389_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3388_;
-  assign _3390_ = _3386_ ? _3387_ : \u_xspi_b.ctrl.ligne [175:168];
-  assign _3391_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[143:136] : \u_xspi_b.ctrl.tampon [143:136];
-  assign _3392_ = _3386_ ? _3389_ : _3391_;
-  assign _3393_ = \u_xspi_b.ctrl.nrx  == 6'h0e;
-  assign _3394_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [183:176] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3395_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[151:144] : \u_xspi_b.ctrl.tampon [151:144];
-  assign _3396_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3395_;
-  assign _3397_ = _3393_ ? _3394_ : \u_xspi_b.ctrl.ligne [183:176];
-  assign _3398_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[151:144] : \u_xspi_b.ctrl.tampon [151:144];
-  assign _3399_ = _3393_ ? _3396_ : _3398_;
-  assign _3400_ = \u_xspi_b.ctrl.nrx  == 6'h0f;
-  assign _3401_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [191:184] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3402_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[159:152] : \u_xspi_b.ctrl.tampon [159:152];
-  assign _3403_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3402_;
-  assign _3404_ = _3400_ ? _3401_ : \u_xspi_b.ctrl.ligne [191:184];
-  assign _3405_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[159:152] : \u_xspi_b.ctrl.tampon [159:152];
-  assign _3406_ = _3400_ ? _3403_ : _3405_;
-  assign _3407_ = \u_xspi_b.ctrl.nrx  == 6'h10;
-  assign _3408_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [71:64] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3409_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[103:96] : \u_xspi_b.ctrl.tampon [103:96];
-  assign _3410_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3409_;
-  assign _3411_ = _3407_ ? _3408_ : \u_xspi_b.ctrl.ligne [71:64];
-  assign _3412_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[103:96] : \u_xspi_b.ctrl.tampon [103:96];
-  assign _3413_ = _3407_ ? _3410_ : _3412_;
-  assign _3414_ = \u_xspi_b.ctrl.nrx  == 6'h11;
-  assign _3415_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [79:72] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3416_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[111:104] : \u_xspi_b.ctrl.tampon [111:104];
-  assign _3417_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3416_;
-  assign _3418_ = _3414_ ? _3415_ : \u_xspi_b.ctrl.ligne [79:72];
-  assign _3419_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[111:104] : \u_xspi_b.ctrl.tampon [111:104];
-  assign _3420_ = _3414_ ? _3417_ : _3419_;
-  assign _3421_ = \u_xspi_b.ctrl.nrx  == 6'h12;
-  assign _3422_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [87:80] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3423_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[119:112] : \u_xspi_b.ctrl.tampon [119:112];
-  assign _3424_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3423_;
-  assign _3425_ = _3421_ ? _3422_ : \u_xspi_b.ctrl.ligne [87:80];
-  assign _3426_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[119:112] : \u_xspi_b.ctrl.tampon [119:112];
-  assign _3427_ = _3421_ ? _3424_ : _3426_;
-  assign _3428_ = \u_xspi_b.ctrl.nrx  == 6'h13;
-  assign _3429_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [95:88] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3430_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[127:120] : \u_xspi_b.ctrl.tampon [127:120];
-  assign _3431_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3430_;
-  assign _3432_ = _3428_ ? _3429_ : \u_xspi_b.ctrl.ligne [95:88];
-  assign _3433_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[127:120] : \u_xspi_b.ctrl.tampon [127:120];
-  assign _3434_ = _3428_ ? _3431_ : _3433_;
-  assign _3435_ = \u_xspi_b.ctrl.nrx  == 6'h14;
-  assign _3436_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [103:96] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3437_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[71:64] : \u_xspi_b.ctrl.tampon [71:64];
-  assign _3438_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3437_;
-  assign _3439_ = _3435_ ? _3436_ : \u_xspi_b.ctrl.ligne [103:96];
-  assign _3440_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[71:64] : \u_xspi_b.ctrl.tampon [71:64];
-  assign _3441_ = _3435_ ? _3438_ : _3440_;
-  assign _3442_ = \u_xspi_b.ctrl.nrx  == 6'h15;
-  assign _3443_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [111:104] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3444_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[79:72] : \u_xspi_b.ctrl.tampon [79:72];
-  assign _3445_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3444_;
-  assign _3446_ = _3442_ ? _3443_ : \u_xspi_b.ctrl.ligne [111:104];
-  assign _3447_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[79:72] : \u_xspi_b.ctrl.tampon [79:72];
-  assign _3448_ = _3442_ ? _3445_ : _3447_;
-  assign _3449_ = \u_xspi_b.ctrl.nrx  == 6'h16;
-  assign _3450_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [119:112] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3451_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[87:80] : \u_xspi_b.ctrl.tampon [87:80];
-  assign _3452_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3451_;
-  assign _3453_ = _3449_ ? _3450_ : \u_xspi_b.ctrl.ligne [119:112];
-  assign _3454_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[87:80] : \u_xspi_b.ctrl.tampon [87:80];
-  assign _3455_ = _3449_ ? _3452_ : _3454_;
-  assign _3456_ = \u_xspi_b.ctrl.nrx  == 6'h17;
-  assign _3457_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [127:120] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3458_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[95:88] : \u_xspi_b.ctrl.tampon [95:88];
-  assign _3459_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3458_;
-  assign _3460_ = _3456_ ? _3457_ : \u_xspi_b.ctrl.ligne [127:120];
-  assign _3461_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[95:88] : \u_xspi_b.ctrl.tampon [95:88];
-  assign _3462_ = _3456_ ? _3459_ : _3461_;
-  assign _3463_ = \u_xspi_b.ctrl.nrx  == 6'h18;
-  assign _3464_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [7:0] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3465_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[39:32] : \u_xspi_b.ctrl.tampon [39:32];
-  assign _3466_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3465_;
-  assign _3467_ = _3463_ ? _3464_ : \u_xspi_b.ctrl.ligne [7:0];
-  assign _3468_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[39:32] : \u_xspi_b.ctrl.tampon [39:32];
-  assign _3469_ = _3463_ ? _3466_ : _3468_;
-  assign _3470_ = \u_xspi_b.ctrl.nrx  == 6'h19;
-  assign _3471_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [15:8] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3472_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[47:40] : \u_xspi_b.ctrl.tampon [47:40];
-  assign _3473_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3472_;
-  assign _3474_ = _3470_ ? _3471_ : \u_xspi_b.ctrl.ligne [15:8];
-  assign _3475_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[47:40] : \u_xspi_b.ctrl.tampon [47:40];
-  assign _3476_ = _3470_ ? _3473_ : _3475_;
-  assign _3477_ = \u_xspi_b.ctrl.nrx  == 6'h1a;
-  assign _3478_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [23:16] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3479_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[55:48] : \u_xspi_b.ctrl.tampon [55:48];
-  assign _3480_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3479_;
-  assign _3481_ = _3477_ ? _3478_ : \u_xspi_b.ctrl.ligne [23:16];
-  assign _3482_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[55:48] : \u_xspi_b.ctrl.tampon [55:48];
-  assign _3483_ = _3477_ ? _3480_ : _3482_;
-  assign _3484_ = \u_xspi_b.ctrl.nrx  == 6'h1b;
-  assign _3485_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [31:24] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3486_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[63:56] : \u_xspi_b.ctrl.tampon [63:56];
-  assign _3487_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3486_;
-  assign _3488_ = _3484_ ? _3485_ : \u_xspi_b.ctrl.ligne [31:24];
-  assign _3489_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[63:56] : \u_xspi_b.ctrl.tampon [63:56];
-  assign _3490_ = _3484_ ? _3487_ : _3489_;
-  assign _3491_ = \u_xspi_b.ctrl.nrx  == 6'h1c;
-  assign _3492_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [39:32] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3493_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[7:0] : \u_xspi_b.ctrl.tampon [7:0];
-  assign _3494_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3493_;
-  assign _3495_ = _3491_ ? _3492_ : \u_xspi_b.ctrl.ligne [39:32];
-  assign _3496_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[7:0] : \u_xspi_b.ctrl.tampon [7:0];
-  assign _3497_ = _3491_ ? _3494_ : _3496_;
-  assign _3498_ = \u_xspi_b.ctrl.nrx  == 6'h1d;
-  assign _3499_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [47:40] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3500_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[15:8] : \u_xspi_b.ctrl.tampon [15:8];
-  assign _3501_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3500_;
-  assign _3502_ = _3498_ ? _3499_ : \u_xspi_b.ctrl.ligne [47:40];
-  assign _3503_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[15:8] : \u_xspi_b.ctrl.tampon [15:8];
-  assign _3504_ = _3498_ ? _3501_ : _3503_;
-  assign _3505_ = \u_xspi_b.ctrl.nrx  == 6'h1e;
-  assign _3506_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [55:48] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3507_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[23:16] : \u_xspi_b.ctrl.tampon [23:16];
-  assign _3508_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3507_;
-  assign _3509_ = _3505_ ? _3506_ : \u_xspi_b.ctrl.ligne [55:48];
-  assign _3510_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[23:16] : \u_xspi_b.ctrl.tampon [23:16];
-  assign _3511_ = _3505_ ? _3508_ : _3510_;
-  assign _3512_ = \u_xspi_b.ctrl.nrx  == 6'h1f;
-  assign _3513_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [63:56] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3514_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[31:24] : \u_xspi_b.ctrl.tampon [31:24];
-  assign _3515_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3514_;
-  assign _3516_ = _3512_ ? _3513_ : \u_xspi_b.ctrl.ligne [63:56];
-  assign _3517_ = \u_xspi_b.ctrl.reg_we_i  ? _3225_[31:24] : \u_xspi_b.ctrl.tampon [31:24];
-  assign _3518_ = _3512_ ? _3515_ : _3517_;
-  assign _3519_ = { 26'h0000000, \u_xspi_b.ctrl.nrx  } + 32'd1;
-  assign _3520_ = _3294_ ? { _3348_, _3341_, _3334_, _3327_, _3320_, _3313_, _3306_, _3299_, _3404_, _3397_, _3390_, _3383_, _3376_, _3369_, _3362_, _3355_, _3460_, _3453_, _3446_, _3439_, _3432_, _3425_, _3418_, _3411_, _3516_, _3509_, _3502_, _3495_, _3488_, _3481_, _3474_, _3467_ } : \u_xspi_b.ctrl.ligne ;
-  assign _3521_ = _3294_ ? _3519_[5:0] : \u_xspi_b.ctrl.nrx ;
-  assign _3522_ = _3294_ ? { _3322_, _3315_, _3308_, _3301_, _3350_, _3343_, _3336_, _3329_, _3378_, _3371_, _3364_, _3357_, _3406_, _3399_, _3392_, _3385_, _3434_, _3427_, _3420_, _3413_, _3462_, _3455_, _3448_, _3441_, _3490_, _3483_, _3476_, _3469_, _3518_, _3511_, _3504_, _3497_ } : _3232_;
-  assign _3523_ = { 29'h00000000, \u_xspi_b.ctrl.rendus  } + 32'd1;
-  assign _3524_ = \u_xspi_b.ctrl.mot_pret  ? _3523_[2:0] : \u_xspi_b.ctrl.rendus ;
-  assign _3525_ = \u_xspi_b.ctrl.slot  == \u_xspi_b.ctrl.n_tot ;
-  assign _3526_ = _3525_ & \u_xspi_b.ctrl.t_ecr ;
-  assign _3527_ = ~ \u_xspi_b.ctrl.ind ;
-  assign _3528_ = ~ \u_xspi_b.ctrl.ecr ;
-  assign _3529_ = _3528_ & _3527_;
-  assign _3530_ = \u_xspi_b.ctrl.rendus  == 3'h4;
-  assign _3531_ = _3530_ & _3529_;
-  assign _3532_ = _3526_ | _3531_;
-  assign _3533_ = ~ \u_xspi_b.ctrl.t_ecr ;
-  assign _3534_ = _3533_ & \u_xspi_b.ctrl.ind ;
-  assign _3535_ = \u_xspi_b.ctrl.slot  == \u_xspi_b.ctrl.n_tot ;
-  assign _3536_ = _3535_ & _3534_;
-  assign _3537_ = \u_xspi_b.ctrl.nrx  == \u_xspi_b.ctrl.t_ndon ;
-  assign _3538_ = _3537_ & _3536_;
-  assign _3539_ = _3532_ | _3538_;
-  assign _3540_ = _3539_ ? 2'h0 : \u_xspi_b.ctrl.etat ;
-  assign _3541_ = \u_xspi_b.ctrl.etat  == 2'h2;
-  function [1:0] \u_xspi_b.ctrl.13482 ;
+  assign _3656_ = \u_xspi_b.ctrl.14002 (\u_xspi_b.ctrl.tampon , { _3645_, \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon , \u_xspi_b.ctrl.tampon  }, { _3648_, _3642_, _3640_, _3634_, _3633_, _3632_ });
+  assign _3657_ = \u_xspi_b.ctrl.reg_we_i  ? _3649_ : \u_xspi_b.ctrl.ctrl ;
+  assign _3658_ = \u_xspi_b.ctrl.reg_we_i  ? { _3651_, _3650_ } : \u_xspi_b.ctrl.cfg ;
+  assign _3659_ = \u_xspi_b.ctrl.reg_we_i  ? _3652_ : \u_xspi_b.ctrl.ind_cmd ;
+  assign _3660_ = \u_xspi_b.ctrl.reg_we_i  ? _3653_ : \u_xspi_b.ctrl.ind_adr ;
+  assign _3661_ = \u_xspi_b.ctrl.reg_we_i  ? _3654_ : \u_xspi_b.ctrl.ind_dem ;
+  assign _3662_ = \u_xspi_b.ctrl.reg_we_i  ? _3655_ : \u_xspi_b.ctrl.ind_err ;
+  assign _3663_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_ : \u_xspi_b.ctrl.tampon ;
+  assign _3664_ = ~ \u_xspi_b.ctrl.phy_busy_i ;
+  assign _3665_ = _3664_ & \u_xspi_b.ctrl.ind_dem ;
+  assign _3666_ = \u_xspi_b.ctrl.pret  & \u_xspi_b.ctrl.s_req_i ;
+  assign _3667_ = ! \u_xspi_b.ctrl.c_type ;
+  assign _3668_ = ~ \u_xspi_b.ctrl.s_write_i ;
+  assign _3669_ = \u_xspi_b.ctrl.s_write_i  ? 2'h1 : 2'h2;
+  assign _3670_ = _3667_ ? 2'h3 : _3669_;
+  assign _3671_ = _3667_ ? _3668_ : 1'h0;
+  assign _3672_ = _3666_ ? _3670_ : \u_xspi_b.ctrl.etat ;
+  assign _3673_ = _3666_ ? \u_xspi_b.ctrl.s_write_i  : \u_xspi_b.ctrl.ecr ;
+  assign _3674_ = _3666_ ? \u_xspi_b.ctrl.s_cs_i  : \u_xspi_b.ctrl.cs_l ;
+  assign _3675_ = _3666_ ? \u_xspi_b.ctrl.s_addr_i [27:5] : \u_xspi_b.ctrl.base ;
+  assign _3676_ = _3666_ ? 3'h1 : \u_xspi_b.ctrl.acc ;
+  assign _3677_ = _3666_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [255:192];
+  assign _3678_ = _3666_ ? 6'h00 : \u_xspi_b.ctrl.nrx ;
+  assign _3679_ = _3666_ ? 3'h0 : \u_xspi_b.ctrl.rendus ;
+  assign _3680_ = _3666_ ? 9'h000 : \u_xspi_b.ctrl.slot ;
+  assign _3681_ = _3666_ ? _3671_ : 1'h0;
+  assign _3682_ = _3666_ ? 1'h0 : \u_xspi_b.ctrl.ind ;
+  assign _3683_ = _3665_ ? 2'h2 : _3672_;
+  assign _3684_ = _3665_ ? \u_xspi_b.ctrl.ind_cmd [19] : _3673_;
+  assign _3685_ = _3665_ ? \u_xspi_b.ctrl.ind_cmd [8] : _3674_;
+  assign _3686_ = _3665_ ? \u_xspi_b.ctrl.base  : _3675_;
+  assign _3687_ = _3665_ ? \u_xspi_b.ctrl.acc  : _3676_;
+  assign _3688_ = _3665_ ? \u_xspi_b.ctrl.ligne [255:192] : _3677_;
+  assign _3689_ = _3665_ ? 6'h00 : _3678_;
+  assign _3690_ = _3665_ ? \u_xspi_b.ctrl.rendus  : _3679_;
+  assign _3691_ = _3665_ ? 9'h000 : _3680_;
+  assign _3692_ = _3665_ ? 1'h0 : _3681_;
+  assign _3693_ = _3665_ ? 1'h1 : _3682_;
+  assign _3694_ = _3665_ ? 1'h0 : _3661_;
+  assign _3695_ = ! \u_xspi_b.ctrl.etat ;
+  assign _3696_ = \u_xspi_b.ctrl.pret  & \u_xspi_b.ctrl.s_req_i ;
+  assign _3697_ = 2'h3 - \u_xspi_b.ctrl.acc [1:0];
+  assign _3698_ = { 29'h00000000, \u_xspi_b.ctrl.acc  } + 32'd1;
+  assign _3699_ = \u_xspi_b.ctrl.acc  == 3'h3;
+  assign _3700_ = _3701_ ? 2'h2 : \u_xspi_b.ctrl.etat ;
+  assign _3701_ = _3699_ & _3696_;
+  assign _3702_ = _3696_ ? _3698_[2:0] : \u_xspi_b.ctrl.acc ;
+  assign _3703_ = _3696_ ? { _4051_, _4050_, _4049_, _4048_ } : \u_xspi_b.ctrl.ligne ;
+  assign _3704_ = \u_xspi_b.ctrl.etat  == 2'h1;
+  assign _3705_ = \u_xspi_b.ctrl.pret  & \u_xspi_b.ctrl.s_req_i ;
+  assign _3706_ = ~ \u_xspi_b.ctrl.ecr ;
+  assign _3707_ = { 29'h00000000, \u_xspi_b.ctrl.acc  } + 32'd1;
+  assign _3708_ = _3705_ ? _3707_[2:0] : \u_xspi_b.ctrl.acc ;
+  assign _3709_ = _3705_ ? _3706_ : 1'h0;
+  assign _3710_ = \u_xspi_b.ctrl.acc  == 3'h4;
+  assign _3711_ = ~ \u_xspi_b.ctrl.faute_r ;
+  assign _3712_ = _3711_ & _3710_;
+  assign _3713_ = _3712_ ? 2'h0 : \u_xspi_b.ctrl.etat ;
+  assign _3714_ = \u_xspi_b.ctrl.etat  == 2'h3;
+  assign _3715_ = ~ \u_xspi_b.ctrl.ind ;
+  assign _3716_ = ~ \u_xspi_b.ctrl.ecr ;
+  assign _3717_ = _3716_ & _3715_;
+  assign _3718_ = \u_xspi_b.ctrl.s_req_i  & _3717_;
+  assign _3719_ = \u_xspi_b.ctrl.pret  & _3718_;
+  assign _3720_ = { 29'h00000000, \u_xspi_b.ctrl.acc  } + 32'd1;
+  assign _3721_ = _3719_ ? _3720_[2:0] : \u_xspi_b.ctrl.acc ;
+  assign _3722_ = { 23'h000000, \u_xspi_b.ctrl.slot  } + 32'd1;
+  assign _3723_ = \u_xspi_b.ctrl.slot_take_i  ? _3722_[8:0] : \u_xspi_b.ctrl.slot ;
+  assign _3724_ = $signed({ 26'h0000000, \u_xspi_b.ctrl.nrx  }) < $signed(32'd32);
+  assign _3725_ = _3724_ & \u_xspi_b.ctrl.rx_valid_i ;
+  assign _3726_ = ! \u_xspi_b.ctrl.nrx ;
+  assign _3727_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [199:192] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3728_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[231:224] : \u_xspi_b.ctrl.tampon [231:224];
+  assign _3729_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3728_;
+  assign _3730_ = _3726_ ? _3727_ : \u_xspi_b.ctrl.ligne [199:192];
+  assign _3731_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[231:224] : \u_xspi_b.ctrl.tampon [231:224];
+  assign _3732_ = _3726_ ? _3729_ : _3731_;
+  assign _3733_ = \u_xspi_b.ctrl.nrx  == 6'h01;
+  assign _3734_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [207:200] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3735_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[239:232] : \u_xspi_b.ctrl.tampon [239:232];
+  assign _3736_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3735_;
+  assign _3737_ = _3733_ ? _3734_ : \u_xspi_b.ctrl.ligne [207:200];
+  assign _3738_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[239:232] : \u_xspi_b.ctrl.tampon [239:232];
+  assign _3739_ = _3733_ ? _3736_ : _3738_;
+  assign _3740_ = \u_xspi_b.ctrl.nrx  == 6'h02;
+  assign _3741_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [215:208] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3742_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[247:240] : \u_xspi_b.ctrl.tampon [247:240];
+  assign _3743_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3742_;
+  assign _3744_ = _3740_ ? _3741_ : \u_xspi_b.ctrl.ligne [215:208];
+  assign _3745_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[247:240] : \u_xspi_b.ctrl.tampon [247:240];
+  assign _3746_ = _3740_ ? _3743_ : _3745_;
+  assign _3747_ = \u_xspi_b.ctrl.nrx  == 6'h03;
+  assign _3748_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [223:216] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3749_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[255:248] : \u_xspi_b.ctrl.tampon [255:248];
+  assign _3750_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3749_;
+  assign _3751_ = _3747_ ? _3748_ : \u_xspi_b.ctrl.ligne [223:216];
+  assign _3752_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[255:248] : \u_xspi_b.ctrl.tampon [255:248];
+  assign _3753_ = _3747_ ? _3750_ : _3752_;
+  assign _3754_ = \u_xspi_b.ctrl.nrx  == 6'h04;
+  assign _3755_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [231:224] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3756_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[199:192] : \u_xspi_b.ctrl.tampon [199:192];
+  assign _3757_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3756_;
+  assign _3758_ = _3754_ ? _3755_ : \u_xspi_b.ctrl.ligne [231:224];
+  assign _3759_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[199:192] : \u_xspi_b.ctrl.tampon [199:192];
+  assign _3760_ = _3754_ ? _3757_ : _3759_;
+  assign _3761_ = \u_xspi_b.ctrl.nrx  == 6'h05;
+  assign _3762_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [239:232] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3763_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[207:200] : \u_xspi_b.ctrl.tampon [207:200];
+  assign _3764_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3763_;
+  assign _3765_ = _3761_ ? _3762_ : \u_xspi_b.ctrl.ligne [239:232];
+  assign _3766_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[207:200] : \u_xspi_b.ctrl.tampon [207:200];
+  assign _3767_ = _3761_ ? _3764_ : _3766_;
+  assign _3768_ = \u_xspi_b.ctrl.nrx  == 6'h06;
+  assign _3769_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [247:240] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3770_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[215:208] : \u_xspi_b.ctrl.tampon [215:208];
+  assign _3771_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3770_;
+  assign _3772_ = _3768_ ? _3769_ : \u_xspi_b.ctrl.ligne [247:240];
+  assign _3773_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[215:208] : \u_xspi_b.ctrl.tampon [215:208];
+  assign _3774_ = _3768_ ? _3771_ : _3773_;
+  assign _3775_ = \u_xspi_b.ctrl.nrx  == 6'h07;
+  assign _3776_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [255:248] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3777_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[223:216] : \u_xspi_b.ctrl.tampon [223:216];
+  assign _3778_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3777_;
+  assign _3779_ = _3775_ ? _3776_ : \u_xspi_b.ctrl.ligne [255:248];
+  assign _3780_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[223:216] : \u_xspi_b.ctrl.tampon [223:216];
+  assign _3781_ = _3775_ ? _3778_ : _3780_;
+  assign _3782_ = \u_xspi_b.ctrl.nrx  == 6'h08;
+  assign _3783_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [135:128] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3784_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[167:160] : \u_xspi_b.ctrl.tampon [167:160];
+  assign _3785_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3784_;
+  assign _3786_ = _3782_ ? _3783_ : \u_xspi_b.ctrl.ligne [135:128];
+  assign _3787_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[167:160] : \u_xspi_b.ctrl.tampon [167:160];
+  assign _3788_ = _3782_ ? _3785_ : _3787_;
+  assign _3789_ = \u_xspi_b.ctrl.nrx  == 6'h09;
+  assign _3790_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [143:136] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3791_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[175:168] : \u_xspi_b.ctrl.tampon [175:168];
+  assign _3792_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3791_;
+  assign _3793_ = _3789_ ? _3790_ : \u_xspi_b.ctrl.ligne [143:136];
+  assign _3794_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[175:168] : \u_xspi_b.ctrl.tampon [175:168];
+  assign _3795_ = _3789_ ? _3792_ : _3794_;
+  assign _3796_ = \u_xspi_b.ctrl.nrx  == 6'h0a;
+  assign _3797_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [151:144] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3798_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[183:176] : \u_xspi_b.ctrl.tampon [183:176];
+  assign _3799_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3798_;
+  assign _3800_ = _3796_ ? _3797_ : \u_xspi_b.ctrl.ligne [151:144];
+  assign _3801_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[183:176] : \u_xspi_b.ctrl.tampon [183:176];
+  assign _3802_ = _3796_ ? _3799_ : _3801_;
+  assign _3803_ = \u_xspi_b.ctrl.nrx  == 6'h0b;
+  assign _3804_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [159:152] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3805_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[191:184] : \u_xspi_b.ctrl.tampon [191:184];
+  assign _3806_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3805_;
+  assign _3807_ = _3803_ ? _3804_ : \u_xspi_b.ctrl.ligne [159:152];
+  assign _3808_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[191:184] : \u_xspi_b.ctrl.tampon [191:184];
+  assign _3809_ = _3803_ ? _3806_ : _3808_;
+  assign _3810_ = \u_xspi_b.ctrl.nrx  == 6'h0c;
+  assign _3811_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [167:160] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3812_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[135:128] : \u_xspi_b.ctrl.tampon [135:128];
+  assign _3813_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3812_;
+  assign _3814_ = _3810_ ? _3811_ : \u_xspi_b.ctrl.ligne [167:160];
+  assign _3815_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[135:128] : \u_xspi_b.ctrl.tampon [135:128];
+  assign _3816_ = _3810_ ? _3813_ : _3815_;
+  assign _3817_ = \u_xspi_b.ctrl.nrx  == 6'h0d;
+  assign _3818_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [175:168] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3819_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[143:136] : \u_xspi_b.ctrl.tampon [143:136];
+  assign _3820_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3819_;
+  assign _3821_ = _3817_ ? _3818_ : \u_xspi_b.ctrl.ligne [175:168];
+  assign _3822_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[143:136] : \u_xspi_b.ctrl.tampon [143:136];
+  assign _3823_ = _3817_ ? _3820_ : _3822_;
+  assign _3824_ = \u_xspi_b.ctrl.nrx  == 6'h0e;
+  assign _3825_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [183:176] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3826_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[151:144] : \u_xspi_b.ctrl.tampon [151:144];
+  assign _3827_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3826_;
+  assign _3828_ = _3824_ ? _3825_ : \u_xspi_b.ctrl.ligne [183:176];
+  assign _3829_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[151:144] : \u_xspi_b.ctrl.tampon [151:144];
+  assign _3830_ = _3824_ ? _3827_ : _3829_;
+  assign _3831_ = \u_xspi_b.ctrl.nrx  == 6'h0f;
+  assign _3832_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [191:184] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3833_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[159:152] : \u_xspi_b.ctrl.tampon [159:152];
+  assign _3834_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3833_;
+  assign _3835_ = _3831_ ? _3832_ : \u_xspi_b.ctrl.ligne [191:184];
+  assign _3836_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[159:152] : \u_xspi_b.ctrl.tampon [159:152];
+  assign _3837_ = _3831_ ? _3834_ : _3836_;
+  assign _3838_ = \u_xspi_b.ctrl.nrx  == 6'h10;
+  assign _3839_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [71:64] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3840_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[103:96] : \u_xspi_b.ctrl.tampon [103:96];
+  assign _3841_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3840_;
+  assign _3842_ = _3838_ ? _3839_ : \u_xspi_b.ctrl.ligne [71:64];
+  assign _3843_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[103:96] : \u_xspi_b.ctrl.tampon [103:96];
+  assign _3844_ = _3838_ ? _3841_ : _3843_;
+  assign _3845_ = \u_xspi_b.ctrl.nrx  == 6'h11;
+  assign _3846_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [79:72] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3847_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[111:104] : \u_xspi_b.ctrl.tampon [111:104];
+  assign _3848_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3847_;
+  assign _3849_ = _3845_ ? _3846_ : \u_xspi_b.ctrl.ligne [79:72];
+  assign _3850_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[111:104] : \u_xspi_b.ctrl.tampon [111:104];
+  assign _3851_ = _3845_ ? _3848_ : _3850_;
+  assign _3852_ = \u_xspi_b.ctrl.nrx  == 6'h12;
+  assign _3853_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [87:80] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3854_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[119:112] : \u_xspi_b.ctrl.tampon [119:112];
+  assign _3855_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3854_;
+  assign _3856_ = _3852_ ? _3853_ : \u_xspi_b.ctrl.ligne [87:80];
+  assign _3857_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[119:112] : \u_xspi_b.ctrl.tampon [119:112];
+  assign _3858_ = _3852_ ? _3855_ : _3857_;
+  assign _3859_ = \u_xspi_b.ctrl.nrx  == 6'h13;
+  assign _3860_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [95:88] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3861_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[127:120] : \u_xspi_b.ctrl.tampon [127:120];
+  assign _3862_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3861_;
+  assign _3863_ = _3859_ ? _3860_ : \u_xspi_b.ctrl.ligne [95:88];
+  assign _3864_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[127:120] : \u_xspi_b.ctrl.tampon [127:120];
+  assign _3865_ = _3859_ ? _3862_ : _3864_;
+  assign _3866_ = \u_xspi_b.ctrl.nrx  == 6'h14;
+  assign _3867_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [103:96] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3868_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[71:64] : \u_xspi_b.ctrl.tampon [71:64];
+  assign _3869_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3868_;
+  assign _3870_ = _3866_ ? _3867_ : \u_xspi_b.ctrl.ligne [103:96];
+  assign _3871_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[71:64] : \u_xspi_b.ctrl.tampon [71:64];
+  assign _3872_ = _3866_ ? _3869_ : _3871_;
+  assign _3873_ = \u_xspi_b.ctrl.nrx  == 6'h15;
+  assign _3874_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [111:104] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3875_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[79:72] : \u_xspi_b.ctrl.tampon [79:72];
+  assign _3876_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3875_;
+  assign _3877_ = _3873_ ? _3874_ : \u_xspi_b.ctrl.ligne [111:104];
+  assign _3878_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[79:72] : \u_xspi_b.ctrl.tampon [79:72];
+  assign _3879_ = _3873_ ? _3876_ : _3878_;
+  assign _3880_ = \u_xspi_b.ctrl.nrx  == 6'h16;
+  assign _3881_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [119:112] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3882_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[87:80] : \u_xspi_b.ctrl.tampon [87:80];
+  assign _3883_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3882_;
+  assign _3884_ = _3880_ ? _3881_ : \u_xspi_b.ctrl.ligne [119:112];
+  assign _3885_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[87:80] : \u_xspi_b.ctrl.tampon [87:80];
+  assign _3886_ = _3880_ ? _3883_ : _3885_;
+  assign _3887_ = \u_xspi_b.ctrl.nrx  == 6'h17;
+  assign _3888_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [127:120] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3889_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[95:88] : \u_xspi_b.ctrl.tampon [95:88];
+  assign _3890_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3889_;
+  assign _3891_ = _3887_ ? _3888_ : \u_xspi_b.ctrl.ligne [127:120];
+  assign _3892_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[95:88] : \u_xspi_b.ctrl.tampon [95:88];
+  assign _3893_ = _3887_ ? _3890_ : _3892_;
+  assign _3894_ = \u_xspi_b.ctrl.nrx  == 6'h18;
+  assign _3895_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [7:0] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3896_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[39:32] : \u_xspi_b.ctrl.tampon [39:32];
+  assign _3897_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3896_;
+  assign _3898_ = _3894_ ? _3895_ : \u_xspi_b.ctrl.ligne [7:0];
+  assign _3899_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[39:32] : \u_xspi_b.ctrl.tampon [39:32];
+  assign _3900_ = _3894_ ? _3897_ : _3899_;
+  assign _3901_ = \u_xspi_b.ctrl.nrx  == 6'h19;
+  assign _3902_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [15:8] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3903_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[47:40] : \u_xspi_b.ctrl.tampon [47:40];
+  assign _3904_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3903_;
+  assign _3905_ = _3901_ ? _3902_ : \u_xspi_b.ctrl.ligne [15:8];
+  assign _3906_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[47:40] : \u_xspi_b.ctrl.tampon [47:40];
+  assign _3907_ = _3901_ ? _3904_ : _3906_;
+  assign _3908_ = \u_xspi_b.ctrl.nrx  == 6'h1a;
+  assign _3909_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [23:16] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3910_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[55:48] : \u_xspi_b.ctrl.tampon [55:48];
+  assign _3911_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3910_;
+  assign _3912_ = _3908_ ? _3909_ : \u_xspi_b.ctrl.ligne [23:16];
+  assign _3913_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[55:48] : \u_xspi_b.ctrl.tampon [55:48];
+  assign _3914_ = _3908_ ? _3911_ : _3913_;
+  assign _3915_ = \u_xspi_b.ctrl.nrx  == 6'h1b;
+  assign _3916_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [31:24] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3917_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[63:56] : \u_xspi_b.ctrl.tampon [63:56];
+  assign _3918_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3917_;
+  assign _3919_ = _3915_ ? _3916_ : \u_xspi_b.ctrl.ligne [31:24];
+  assign _3920_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[63:56] : \u_xspi_b.ctrl.tampon [63:56];
+  assign _3921_ = _3915_ ? _3918_ : _3920_;
+  assign _3922_ = \u_xspi_b.ctrl.nrx  == 6'h1c;
+  assign _3923_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [39:32] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3924_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[7:0] : \u_xspi_b.ctrl.tampon [7:0];
+  assign _3925_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3924_;
+  assign _3926_ = _3922_ ? _3923_ : \u_xspi_b.ctrl.ligne [39:32];
+  assign _3927_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[7:0] : \u_xspi_b.ctrl.tampon [7:0];
+  assign _3928_ = _3922_ ? _3925_ : _3927_;
+  assign _3929_ = \u_xspi_b.ctrl.nrx  == 6'h1d;
+  assign _3930_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [47:40] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3931_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[15:8] : \u_xspi_b.ctrl.tampon [15:8];
+  assign _3932_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3931_;
+  assign _3933_ = _3929_ ? _3930_ : \u_xspi_b.ctrl.ligne [47:40];
+  assign _3934_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[15:8] : \u_xspi_b.ctrl.tampon [15:8];
+  assign _3935_ = _3929_ ? _3932_ : _3934_;
+  assign _3936_ = \u_xspi_b.ctrl.nrx  == 6'h1e;
+  assign _3937_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [55:48] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3938_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[23:16] : \u_xspi_b.ctrl.tampon [23:16];
+  assign _3939_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3938_;
+  assign _3940_ = _3936_ ? _3937_ : \u_xspi_b.ctrl.ligne [55:48];
+  assign _3941_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[23:16] : \u_xspi_b.ctrl.tampon [23:16];
+  assign _3942_ = _3936_ ? _3939_ : _3941_;
+  assign _3943_ = \u_xspi_b.ctrl.nrx  == 6'h1f;
+  assign _3944_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.ligne [63:56] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _3945_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[31:24] : \u_xspi_b.ctrl.tampon [31:24];
+  assign _3946_ = \u_xspi_b.ctrl.ind  ? \u_xspi_b.ctrl.rx_byte_i  : _3945_;
+  assign _3947_ = _3943_ ? _3944_ : \u_xspi_b.ctrl.ligne [63:56];
+  assign _3948_ = \u_xspi_b.ctrl.reg_we_i  ? _3656_[31:24] : \u_xspi_b.ctrl.tampon [31:24];
+  assign _3949_ = _3943_ ? _3946_ : _3948_;
+  assign _3950_ = { 26'h0000000, \u_xspi_b.ctrl.nrx  } + 32'd1;
+  assign _3951_ = _3725_ ? { _3779_, _3772_, _3765_, _3758_, _3751_, _3744_, _3737_, _3730_, _3835_, _3828_, _3821_, _3814_, _3807_, _3800_, _3793_, _3786_, _3891_, _3884_, _3877_, _3870_, _3863_, _3856_, _3849_, _3842_, _3947_, _3940_, _3933_, _3926_, _3919_, _3912_, _3905_, _3898_ } : \u_xspi_b.ctrl.ligne ;
+  assign _3952_ = _3725_ ? _3950_[5:0] : \u_xspi_b.ctrl.nrx ;
+  assign _3953_ = _3725_ ? { _3753_, _3746_, _3739_, _3732_, _3781_, _3774_, _3767_, _3760_, _3809_, _3802_, _3795_, _3788_, _3837_, _3830_, _3823_, _3816_, _3865_, _3858_, _3851_, _3844_, _3893_, _3886_, _3879_, _3872_, _3921_, _3914_, _3907_, _3900_, _3949_, _3942_, _3935_, _3928_ } : _3663_;
+  assign _3954_ = { 29'h00000000, \u_xspi_b.ctrl.rendus  } + 32'd1;
+  assign _3955_ = \u_xspi_b.ctrl.mot_pret  ? _3954_[2:0] : \u_xspi_b.ctrl.rendus ;
+  assign _3956_ = \u_xspi_b.ctrl.slot  == \u_xspi_b.ctrl.n_tot ;
+  assign _3957_ = _3956_ & \u_xspi_b.ctrl.t_ecr ;
+  assign _3958_ = ~ \u_xspi_b.ctrl.ind ;
+  assign _3959_ = ~ \u_xspi_b.ctrl.ecr ;
+  assign _3960_ = _3959_ & _3958_;
+  assign _3961_ = \u_xspi_b.ctrl.rendus  == 3'h4;
+  assign _3962_ = _3961_ & _3960_;
+  assign _3963_ = _3957_ | _3962_;
+  assign _3964_ = ~ \u_xspi_b.ctrl.t_ecr ;
+  assign _3965_ = _3964_ & \u_xspi_b.ctrl.ind ;
+  assign _3966_ = \u_xspi_b.ctrl.slot  == \u_xspi_b.ctrl.n_tot ;
+  assign _3967_ = _3966_ & _3965_;
+  assign _3968_ = \u_xspi_b.ctrl.nrx  == \u_xspi_b.ctrl.t_ndon ;
+  assign _3969_ = _3968_ & _3967_;
+  assign _3970_ = _3963_ | _3969_;
+  assign _3971_ = _3970_ ? 2'h0 : \u_xspi_b.ctrl.etat ;
+  assign _3972_ = \u_xspi_b.ctrl.etat  == 2'h2;
+  function [1:0] \u_xspi_b.ctrl.14647 ;
     input [1:0] a;
     input [7:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13482  = b[1:0];
+        \u_xspi_b.ctrl.14647  = b[1:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13482  = b[3:2];
+        \u_xspi_b.ctrl.14647  = b[3:2];
       4'b?1??:
-        \u_xspi_b.ctrl.13482  = b[5:4];
+        \u_xspi_b.ctrl.14647  = b[5:4];
       4'b1???:
-        \u_xspi_b.ctrl.13482  = b[7:6];
+        \u_xspi_b.ctrl.14647  = b[7:6];
       default:
-        \u_xspi_b.ctrl.13482  = a;
+        \u_xspi_b.ctrl.14647  = a;
     endcase
   endfunction
-  assign _3542_ = \u_xspi_b.ctrl.13482 (2'hx, { _3540_, _3282_, _3269_, _3252_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [0:0] \u_xspi_b.ctrl.13484 ;
+  assign _3973_ = \u_xspi_b.ctrl.14647 (2'hx, { _3971_, _3713_, _3700_, _3683_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [0:0] \u_xspi_b.ctrl.14649 ;
     input [0:0] a;
     input [3:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13484  = b[0:0];
+        \u_xspi_b.ctrl.14649  = b[0:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13484  = b[1:1];
+        \u_xspi_b.ctrl.14649  = b[1:1];
       4'b?1??:
-        \u_xspi_b.ctrl.13484  = b[2:2];
+        \u_xspi_b.ctrl.14649  = b[2:2];
       4'b1???:
-        \u_xspi_b.ctrl.13484  = b[3:3];
+        \u_xspi_b.ctrl.14649  = b[3:3];
       default:
-        \u_xspi_b.ctrl.13484  = a;
+        \u_xspi_b.ctrl.14649  = a;
     endcase
   endfunction
-  assign _3543_ = \u_xspi_b.ctrl.13484 (1'hx, { \u_xspi_b.ctrl.ecr , \u_xspi_b.ctrl.ecr , \u_xspi_b.ctrl.ecr , _3253_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [0:0] \u_xspi_b.ctrl.13486 ;
+  assign _3974_ = \u_xspi_b.ctrl.14649 (1'hx, { \u_xspi_b.ctrl.ecr , \u_xspi_b.ctrl.ecr , \u_xspi_b.ctrl.ecr , _3684_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [0:0] \u_xspi_b.ctrl.14651 ;
     input [0:0] a;
     input [3:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13486  = b[0:0];
+        \u_xspi_b.ctrl.14651  = b[0:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13486  = b[1:1];
+        \u_xspi_b.ctrl.14651  = b[1:1];
       4'b?1??:
-        \u_xspi_b.ctrl.13486  = b[2:2];
+        \u_xspi_b.ctrl.14651  = b[2:2];
       4'b1???:
-        \u_xspi_b.ctrl.13486  = b[3:3];
+        \u_xspi_b.ctrl.14651  = b[3:3];
       default:
-        \u_xspi_b.ctrl.13486  = a;
+        \u_xspi_b.ctrl.14651  = a;
     endcase
   endfunction
-  assign _3544_ = \u_xspi_b.ctrl.13486 (1'hx, { \u_xspi_b.ctrl.cs_l , \u_xspi_b.ctrl.cs_l , \u_xspi_b.ctrl.cs_l , _3254_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [22:0] \u_xspi_b.ctrl.13488 ;
+  assign _3975_ = \u_xspi_b.ctrl.14651 (1'hx, { \u_xspi_b.ctrl.cs_l , \u_xspi_b.ctrl.cs_l , \u_xspi_b.ctrl.cs_l , _3685_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [22:0] \u_xspi_b.ctrl.14653 ;
     input [22:0] a;
     input [91:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13488  = b[22:0];
+        \u_xspi_b.ctrl.14653  = b[22:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13488  = b[45:23];
+        \u_xspi_b.ctrl.14653  = b[45:23];
       4'b?1??:
-        \u_xspi_b.ctrl.13488  = b[68:46];
+        \u_xspi_b.ctrl.14653  = b[68:46];
       4'b1???:
-        \u_xspi_b.ctrl.13488  = b[91:69];
+        \u_xspi_b.ctrl.14653  = b[91:69];
       default:
-        \u_xspi_b.ctrl.13488  = a;
+        \u_xspi_b.ctrl.14653  = a;
     endcase
   endfunction
-  assign _3545_ = \u_xspi_b.ctrl.13488 (23'hxxxxxx, { \u_xspi_b.ctrl.base , \u_xspi_b.ctrl.base , \u_xspi_b.ctrl.base , _3255_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [2:0] \u_xspi_b.ctrl.13490 ;
+  assign _3976_ = \u_xspi_b.ctrl.14653 (23'hxxxxxx, { \u_xspi_b.ctrl.base , \u_xspi_b.ctrl.base , \u_xspi_b.ctrl.base , _3686_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [2:0] \u_xspi_b.ctrl.14655 ;
     input [2:0] a;
     input [11:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13490  = b[2:0];
+        \u_xspi_b.ctrl.14655  = b[2:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13490  = b[5:3];
+        \u_xspi_b.ctrl.14655  = b[5:3];
       4'b?1??:
-        \u_xspi_b.ctrl.13490  = b[8:6];
+        \u_xspi_b.ctrl.14655  = b[8:6];
       4'b1???:
-        \u_xspi_b.ctrl.13490  = b[11:9];
+        \u_xspi_b.ctrl.14655  = b[11:9];
       default:
-        \u_xspi_b.ctrl.13490  = a;
+        \u_xspi_b.ctrl.14655  = a;
     endcase
   endfunction
-  assign _3546_ = \u_xspi_b.ctrl.13490 (3'hx, { _3290_, _3277_, _3271_, _3256_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [191:0] \u_xspi_b.ctrl.13495 ;
+  assign _3977_ = \u_xspi_b.ctrl.14655 (3'hx, { _3721_, _3708_, _3702_, _3687_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [191:0] \u_xspi_b.ctrl.14660 ;
     input [191:0] a;
     input [767:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13495  = b[191:0];
+        \u_xspi_b.ctrl.14660  = b[191:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13495  = b[383:192];
+        \u_xspi_b.ctrl.14660  = b[383:192];
       4'b?1??:
-        \u_xspi_b.ctrl.13495  = b[575:384];
+        \u_xspi_b.ctrl.14660  = b[575:384];
       4'b1???:
-        \u_xspi_b.ctrl.13495  = b[767:576];
+        \u_xspi_b.ctrl.14660  = b[767:576];
       default:
-        \u_xspi_b.ctrl.13495  = a;
+        \u_xspi_b.ctrl.14660  = a;
     endcase
   endfunction
-  assign _3547_ = \u_xspi_b.ctrl.13495 (192'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _3520_[191:0], \u_xspi_b.ctrl.ligne [191:0], _3272_[191:0], \u_xspi_b.ctrl.ligne [191:0] }, { _3541_, _3283_, _3273_, _3264_ });
-  function [63:0] \u_xspi_b.ctrl.13500 ;
+  assign _3978_ = \u_xspi_b.ctrl.14660 (192'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _3951_[191:0], \u_xspi_b.ctrl.ligne [191:0], _3703_[191:0], \u_xspi_b.ctrl.ligne [191:0] }, { _3972_, _3714_, _3704_, _3695_ });
+  function [63:0] \u_xspi_b.ctrl.14665 ;
     input [63:0] a;
     input [255:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13500  = b[63:0];
+        \u_xspi_b.ctrl.14665  = b[63:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13500  = b[127:64];
+        \u_xspi_b.ctrl.14665  = b[127:64];
       4'b?1??:
-        \u_xspi_b.ctrl.13500  = b[191:128];
+        \u_xspi_b.ctrl.14665  = b[191:128];
       4'b1???:
-        \u_xspi_b.ctrl.13500  = b[255:192];
+        \u_xspi_b.ctrl.14665  = b[255:192];
       default:
-        \u_xspi_b.ctrl.13500  = a;
+        \u_xspi_b.ctrl.14665  = a;
     endcase
   endfunction
-  assign _3548_ = \u_xspi_b.ctrl.13500 (64'hxxxxxxxxxxxxxxxx, { _3520_[255:192], \u_xspi_b.ctrl.ligne [255:192], _3272_[255:192], _3257_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [5:0] \u_xspi_b.ctrl.13502 ;
+  assign _3979_ = \u_xspi_b.ctrl.14665 (64'hxxxxxxxxxxxxxxxx, { _3951_[255:192], \u_xspi_b.ctrl.ligne [255:192], _3703_[255:192], _3688_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [5:0] \u_xspi_b.ctrl.14667 ;
     input [5:0] a;
     input [23:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13502  = b[5:0];
+        \u_xspi_b.ctrl.14667  = b[5:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13502  = b[11:6];
+        \u_xspi_b.ctrl.14667  = b[11:6];
       4'b?1??:
-        \u_xspi_b.ctrl.13502  = b[17:12];
+        \u_xspi_b.ctrl.14667  = b[17:12];
       4'b1???:
-        \u_xspi_b.ctrl.13502  = b[23:18];
+        \u_xspi_b.ctrl.14667  = b[23:18];
       default:
-        \u_xspi_b.ctrl.13502  = a;
+        \u_xspi_b.ctrl.14667  = a;
     endcase
   endfunction
-  assign _3549_ = \u_xspi_b.ctrl.13502 (6'hxx, { _3521_, \u_xspi_b.ctrl.nrx , \u_xspi_b.ctrl.nrx , _3258_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [2:0] \u_xspi_b.ctrl.13504 ;
+  assign _3980_ = \u_xspi_b.ctrl.14667 (6'hxx, { _3952_, \u_xspi_b.ctrl.nrx , \u_xspi_b.ctrl.nrx , _3689_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [2:0] \u_xspi_b.ctrl.14669 ;
     input [2:0] a;
     input [11:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13504  = b[2:0];
+        \u_xspi_b.ctrl.14669  = b[2:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13504  = b[5:3];
+        \u_xspi_b.ctrl.14669  = b[5:3];
       4'b?1??:
-        \u_xspi_b.ctrl.13504  = b[8:6];
+        \u_xspi_b.ctrl.14669  = b[8:6];
       4'b1???:
-        \u_xspi_b.ctrl.13504  = b[11:9];
+        \u_xspi_b.ctrl.14669  = b[11:9];
       default:
-        \u_xspi_b.ctrl.13504  = a;
+        \u_xspi_b.ctrl.14669  = a;
     endcase
   endfunction
-  assign _3550_ = \u_xspi_b.ctrl.13504 (3'hx, { _3524_, \u_xspi_b.ctrl.rendus , \u_xspi_b.ctrl.rendus , _3259_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [8:0] \u_xspi_b.ctrl.13506 ;
+  assign _3981_ = \u_xspi_b.ctrl.14669 (3'hx, { _3955_, \u_xspi_b.ctrl.rendus , \u_xspi_b.ctrl.rendus , _3690_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [8:0] \u_xspi_b.ctrl.14671 ;
     input [8:0] a;
     input [35:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13506  = b[8:0];
+        \u_xspi_b.ctrl.14671  = b[8:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13506  = b[17:9];
+        \u_xspi_b.ctrl.14671  = b[17:9];
       4'b?1??:
-        \u_xspi_b.ctrl.13506  = b[26:18];
+        \u_xspi_b.ctrl.14671  = b[26:18];
       4'b1???:
-        \u_xspi_b.ctrl.13506  = b[35:27];
+        \u_xspi_b.ctrl.14671  = b[35:27];
       default:
-        \u_xspi_b.ctrl.13506  = a;
+        \u_xspi_b.ctrl.14671  = a;
     endcase
   endfunction
-  assign _3551_ = \u_xspi_b.ctrl.13506 (9'hxxx, { _3292_, \u_xspi_b.ctrl.slot , \u_xspi_b.ctrl.slot , _3260_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [0:0] \u_xspi_b.ctrl.13509 ;
+  assign _3982_ = \u_xspi_b.ctrl.14671 (9'hxxx, { _3723_, \u_xspi_b.ctrl.slot , \u_xspi_b.ctrl.slot , _3691_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [0:0] \u_xspi_b.ctrl.14674 ;
     input [0:0] a;
     input [3:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13509  = b[0:0];
+        \u_xspi_b.ctrl.14674  = b[0:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13509  = b[1:1];
+        \u_xspi_b.ctrl.14674  = b[1:1];
       4'b?1??:
-        \u_xspi_b.ctrl.13509  = b[2:2];
+        \u_xspi_b.ctrl.14674  = b[2:2];
       4'b1???:
-        \u_xspi_b.ctrl.13509  = b[3:3];
+        \u_xspi_b.ctrl.14674  = b[3:3];
       default:
-        \u_xspi_b.ctrl.13509  = a;
+        \u_xspi_b.ctrl.14674  = a;
     endcase
   endfunction
-  assign _3552_ = \u_xspi_b.ctrl.13509 (1'hx, { 1'h0, _3278_, 1'h0, _3261_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [0:0] \u_xspi_b.ctrl.13512 ;
+  assign _3983_ = \u_xspi_b.ctrl.14674 (1'hx, { 1'h0, _3709_, 1'h0, _3692_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [0:0] \u_xspi_b.ctrl.14677 ;
     input [0:0] a;
     input [3:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13512  = b[0:0];
+        \u_xspi_b.ctrl.14677  = b[0:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13512  = b[1:1];
+        \u_xspi_b.ctrl.14677  = b[1:1];
       4'b?1??:
-        \u_xspi_b.ctrl.13512  = b[2:2];
+        \u_xspi_b.ctrl.14677  = b[2:2];
       4'b1???:
-        \u_xspi_b.ctrl.13512  = b[3:3];
+        \u_xspi_b.ctrl.14677  = b[3:3];
       default:
-        \u_xspi_b.ctrl.13512  = a;
+        \u_xspi_b.ctrl.14677  = a;
     endcase
   endfunction
-  assign _3553_ = \u_xspi_b.ctrl.13512 (1'hx, { \u_xspi_b.ctrl.ind , \u_xspi_b.ctrl.ind , \u_xspi_b.ctrl.ind , _3262_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [0:0] \u_xspi_b.ctrl.13514 ;
+  assign _3984_ = \u_xspi_b.ctrl.14677 (1'hx, { \u_xspi_b.ctrl.ind , \u_xspi_b.ctrl.ind , \u_xspi_b.ctrl.ind , _3693_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [0:0] \u_xspi_b.ctrl.14679 ;
     input [0:0] a;
     input [3:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13514  = b[0:0];
+        \u_xspi_b.ctrl.14679  = b[0:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13514  = b[1:1];
+        \u_xspi_b.ctrl.14679  = b[1:1];
       4'b?1??:
-        \u_xspi_b.ctrl.13514  = b[2:2];
+        \u_xspi_b.ctrl.14679  = b[2:2];
       4'b1???:
-        \u_xspi_b.ctrl.13514  = b[3:3];
+        \u_xspi_b.ctrl.14679  = b[3:3];
       default:
-        \u_xspi_b.ctrl.13514  = a;
+        \u_xspi_b.ctrl.14679  = a;
     endcase
   endfunction
-  assign _3554_ = \u_xspi_b.ctrl.13514 (1'hx, { _3230_, _3230_, _3230_, _3263_ }, { _3541_, _3283_, _3273_, _3264_ });
-  function [255:0] \u_xspi_b.ctrl.13516 ;
+  assign _3985_ = \u_xspi_b.ctrl.14679 (1'hx, { _3661_, _3661_, _3661_, _3694_ }, { _3972_, _3714_, _3704_, _3695_ });
+  function [255:0] \u_xspi_b.ctrl.14681 ;
     input [255:0] a;
     input [1023:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        \u_xspi_b.ctrl.13516  = b[255:0];
+        \u_xspi_b.ctrl.14681  = b[255:0];
       4'b??1?:
-        \u_xspi_b.ctrl.13516  = b[511:256];
+        \u_xspi_b.ctrl.14681  = b[511:256];
       4'b?1??:
-        \u_xspi_b.ctrl.13516  = b[767:512];
+        \u_xspi_b.ctrl.14681  = b[767:512];
       4'b1???:
-        \u_xspi_b.ctrl.13516  = b[1023:768];
+        \u_xspi_b.ctrl.14681  = b[1023:768];
       default:
-        \u_xspi_b.ctrl.13516  = a;
+        \u_xspi_b.ctrl.14681  = a;
     endcase
   endfunction
-  assign _3555_ = \u_xspi_b.ctrl.13516 (256'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _3522_, _3232_, _3232_, _3232_ }, { _3541_, _3283_, _3273_, _3264_ });
-  assign _3556_ = \u_i2c.bits.reset_i  ? 6'h11 : _3226_;
-  assign _3557_ = \u_i2c.bits.reset_i  ? 64'h0000000000000000 : _3227_;
-  assign _3558_ = \u_i2c.bits.reset_i  ? 2'h0 : _3542_;
-  assign _3559_ = \u_i2c.bits.reset_i  ? 1'h0 : _3543_;
-  assign _3560_ = \u_i2c.bits.reset_i  ? 1'h0 : _3544_;
-  assign _3561_ = \u_i2c.bits.reset_i  ? \u_xspi_b.ctrl.base  : _3545_;
-  assign _3562_ = \u_i2c.bits.reset_i  ? 3'h0 : _3546_;
-  assign _3563_ = \u_i2c.bits.reset_i  ? \u_xspi_b.ctrl.ligne  : { _3548_, _3547_ };
-  assign _3564_ = \u_i2c.bits.reset_i  ? 6'h00 : _3549_;
-  assign _3565_ = \u_i2c.bits.reset_i  ? 3'h0 : _3550_;
-  assign _3566_ = \u_i2c.bits.reset_i  ? 9'h000 : _3551_;
-  assign _3567_ = \u_i2c.bits.reset_i  ? 1'h0 : _3552_;
-  assign _3568_ = \u_i2c.bits.reset_i  ? 1'h0 : _3553_;
-  assign _3569_ = \u_i2c.bits.reset_i  ? 31'h00000000 : _3228_;
-  assign _3570_ = \u_i2c.bits.reset_i  ? 32'd0 : _3229_;
-  assign _3571_ = \u_i2c.bits.reset_i  ? 1'h0 : _3554_;
-  assign _3572_ = \u_i2c.bits.reset_i  ? 1'h0 : _3231_;
-  assign _3573_ = \u_i2c.bits.reset_i  ? \u_xspi_b.ctrl.tampon  : _3555_;
-  assign _3574_ = \u_i2c.bits.reset_i  ? 7'h00 : _3198_;
-  assign _3575_ = \u_i2c.bits.reset_i  ? 1'h0 : _3199_;
-  assign _3576_ = \u_i2c.bits.reset_i  ? 1'h0 : _3200_;
+  assign _3986_ = \u_xspi_b.ctrl.14681 (256'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx, { _3953_, _3663_, _3663_, _3663_ }, { _3972_, _3714_, _3704_, _3695_ });
+  assign _3987_ = \u_i2c.bits.reset_i  ? 6'h11 : _3657_;
+  assign _3988_ = \u_i2c.bits.reset_i  ? 64'h0000000000000000 : _3658_;
+  assign _3989_ = \u_i2c.bits.reset_i  ? 2'h0 : _3973_;
+  assign _3990_ = \u_i2c.bits.reset_i  ? 1'h0 : _3974_;
+  assign _3991_ = \u_i2c.bits.reset_i  ? 1'h0 : _3975_;
+  assign _3992_ = \u_i2c.bits.reset_i  ? \u_xspi_b.ctrl.base  : _3976_;
+  assign _3993_ = \u_i2c.bits.reset_i  ? 3'h0 : _3977_;
+  assign _3994_ = \u_i2c.bits.reset_i  ? \u_xspi_b.ctrl.ligne  : { _3979_, _3978_ };
+  assign _3995_ = \u_i2c.bits.reset_i  ? 6'h00 : _3980_;
+  assign _3996_ = \u_i2c.bits.reset_i  ? 3'h0 : _3981_;
+  assign _3997_ = \u_i2c.bits.reset_i  ? 9'h000 : _3982_;
+  assign _3998_ = \u_i2c.bits.reset_i  ? 1'h0 : _3983_;
+  assign _3999_ = \u_i2c.bits.reset_i  ? 1'h0 : _3984_;
+  assign _4000_ = \u_i2c.bits.reset_i  ? 31'h00000000 : _3659_;
+  assign _4001_ = \u_i2c.bits.reset_i  ? 32'd0 : _3660_;
+  assign _4002_ = \u_i2c.bits.reset_i  ? 1'h0 : _3985_;
+  assign _4003_ = \u_i2c.bits.reset_i  ? 1'h0 : _3662_;
+  assign _4004_ = \u_i2c.bits.reset_i  ? \u_xspi_b.ctrl.tampon  : _3986_;
+  assign _4005_ = \u_i2c.bits.reset_i  ? 7'h00 : _3629_;
+  assign _4006_ = \u_i2c.bits.reset_i  ? 1'h0 : _3630_;
+  assign _4007_ = \u_i2c.bits.reset_i  ? 1'h0 : _3631_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ctrl  <= _3556_;
+    \u_xspi_b.ctrl.ctrl  <= _3987_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.cfg  <= _3557_;
+    \u_xspi_b.ctrl.cfg  <= _3988_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.etat  <= _3558_;
+    \u_xspi_b.ctrl.etat  <= _3989_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ecr  <= _3559_;
+    \u_xspi_b.ctrl.ecr  <= _3990_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.cs_l  <= _3560_;
+    \u_xspi_b.ctrl.cs_l  <= _3991_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.base  <= _3561_;
+    \u_xspi_b.ctrl.base  <= _3992_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.acc  <= _3562_;
+    \u_xspi_b.ctrl.acc  <= _3993_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ligne  <= _3563_;
+    \u_xspi_b.ctrl.ligne  <= _3994_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.nrx  <= _3564_;
+    \u_xspi_b.ctrl.nrx  <= _3995_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.rendus  <= _3565_;
+    \u_xspi_b.ctrl.rendus  <= _3996_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.slot  <= _3566_;
+    \u_xspi_b.ctrl.slot  <= _3997_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.faute_r  <= _3567_;
+    \u_xspi_b.ctrl.faute_r  <= _3998_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ind  <= _3568_;
+    \u_xspi_b.ctrl.ind  <= _3999_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ind_cmd  <= _3569_;
+    \u_xspi_b.ctrl.ind_cmd  <= _4000_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ind_adr  <= _3570_;
+    \u_xspi_b.ctrl.ind_adr  <= _4001_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ind_dem  <= _3571_;
+    \u_xspi_b.ctrl.ind_dem  <= _4002_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.ind_err  <= _3572_;
+    \u_xspi_b.ctrl.ind_err  <= _4003_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.tampon  <= _3573_;
+    \u_xspi_b.ctrl.tampon  <= _4004_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.t_ext  <= _3574_;
+    \u_xspi_b.ctrl.t_ext  <= _4005_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.sonde  <= _3575_;
+    \u_xspi_b.ctrl.sonde  <= _4006_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.rwds_ca  <= _3576_;
-  assign _3579_ = _2960_[2] ? _3578_ : _3577_;
-  assign _3580_ = _2974_ ? \u_xspi_b.ctrl.cfg [57:56] : \u_xspi_b.ctrl.cfg [25:24];
-  assign _3581_ = _2977_ ? \u_xspi_b.ctrl.cfg [57:56] : \u_xspi_b.ctrl.cfg [25:24];
-  assign \u_xspi_b.ctrl.c_lat  = _2979_ ? \u_xspi_b.ctrl.cfg [38:33] : \u_xspi_b.ctrl.cfg [6:1];
-  assign _3582_ = _2985_ ? \u_xspi_b.ctrl.cfg [32] : \u_xspi_b.ctrl.cfg [0];
-  assign _3583_ = _2987_ ? \u_xspi_b.ctrl.cfg [47:40] : \u_xspi_b.ctrl.cfg [15:8];
-  assign _3584_ = _2989_ ? \u_xspi_b.ctrl.cfg [55:48] : \u_xspi_b.ctrl.cfg [23:16];
-  assign _3585_ = _2992_ ? \u_xspi_b.ctrl.cfg [63] : \u_xspi_b.ctrl.cfg [31];
-  assign _3586_ = _2997_ ? \u_xspi_b.ctrl.cfg [39] : \u_xspi_b.ctrl.cfg [7];
-  assign _3588_ = ~ _3213_[2];
-  assign _3589_ = ~ _3213_[1];
-  assign _3590_ = _3588_ & _3589_;
-  assign _3591_ = _3588_ & _3213_[1];
-  assign _3592_ = _3213_[2] & _3589_;
-  assign _3593_ = _3213_[2] & _3213_[1];
-  assign _3594_ = ~ _3213_[0];
-  assign _3595_ = _3590_ & _3594_;
-  assign _3596_ = _3590_ & _3213_[0];
-  assign _3597_ = _3591_ & _3594_;
-  assign _3598_ = _3591_ & _3213_[0];
-  assign _3599_ = _3592_ & _3594_;
-  assign _3600_ = _3592_ & _3213_[0];
-  assign _3601_ = _3593_ & _3594_;
-  assign _3602_ = _3593_ & _3213_[0];
-  assign _3603_ = _3595_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [31:0];
-  assign _3604_ = _3596_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [63:32];
-  assign _3605_ = _3597_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [95:64];
-  assign _3606_ = _3598_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [127:96];
-  assign _3607_ = _3599_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [159:128];
-  assign _3608_ = _3600_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [191:160];
-  assign _3609_ = _3601_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [223:192];
-  assign _3610_ = _3602_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [255:224];
-  assign _3611_ = ~ _3266_[1];
-  assign _3612_ = ~ _3266_[0];
-  assign _3613_ = _3611_ & _3612_;
-  assign _3614_ = _3611_ & _3266_[0];
-  assign _3615_ = _3266_[1] & _3612_;
-  assign _3616_ = _3266_[1] & _3266_[0];
-  assign _3617_ = _3613_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [63:0];
-  assign _3618_ = _3614_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [127:64];
-  assign _3619_ = _3615_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [191:128];
-  assign _3620_ = _3616_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [255:192];
-  assign _3621_ = ! \u_xspi_b.phy.etat ;
-  assign \u_xspi_b.ctrl.phy_busy_i  = _3621_ ? 1'h0 : 1'h1;
+    \u_xspi_b.ctrl.rwds_ca  <= _4007_;
+  assign _4010_ = _3391_[2] ? _4009_ : _4008_;
+  assign _4011_ = _3405_ ? \u_xspi_b.ctrl.cfg [57:56] : \u_xspi_b.ctrl.cfg [25:24];
+  assign _4012_ = _3408_ ? \u_xspi_b.ctrl.cfg [57:56] : \u_xspi_b.ctrl.cfg [25:24];
+  assign \u_xspi_b.ctrl.c_lat  = _3410_ ? \u_xspi_b.ctrl.cfg [38:33] : \u_xspi_b.ctrl.cfg [6:1];
+  assign _4013_ = _3416_ ? \u_xspi_b.ctrl.cfg [32] : \u_xspi_b.ctrl.cfg [0];
+  assign _4014_ = _3418_ ? \u_xspi_b.ctrl.cfg [47:40] : \u_xspi_b.ctrl.cfg [15:8];
+  assign _4015_ = _3420_ ? \u_xspi_b.ctrl.cfg [55:48] : \u_xspi_b.ctrl.cfg [23:16];
+  assign _4016_ = _3423_ ? \u_xspi_b.ctrl.cfg [63] : \u_xspi_b.ctrl.cfg [31];
+  assign _4017_ = _3428_ ? \u_xspi_b.ctrl.cfg [39] : \u_xspi_b.ctrl.cfg [7];
+  assign _4019_ = ~ _3644_[2];
+  assign _4020_ = ~ _3644_[1];
+  assign _4021_ = _4019_ & _4020_;
+  assign _4022_ = _4019_ & _3644_[1];
+  assign _4023_ = _3644_[2] & _4020_;
+  assign _4024_ = _3644_[2] & _3644_[1];
+  assign _4025_ = ~ _3644_[0];
+  assign _4026_ = _4021_ & _4025_;
+  assign _4027_ = _4021_ & _3644_[0];
+  assign _4028_ = _4022_ & _4025_;
+  assign _4029_ = _4022_ & _3644_[0];
+  assign _4030_ = _4023_ & _4025_;
+  assign _4031_ = _4023_ & _3644_[0];
+  assign _4032_ = _4024_ & _4025_;
+  assign _4033_ = _4024_ & _3644_[0];
+  assign _4034_ = _4026_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [31:0];
+  assign _4035_ = _4027_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [63:32];
+  assign _4036_ = _4028_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [95:64];
+  assign _4037_ = _4029_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [127:96];
+  assign _4038_ = _4030_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [159:128];
+  assign _4039_ = _4031_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [191:160];
+  assign _4040_ = _4032_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [223:192];
+  assign _4041_ = _4033_ ? \u_i2c.wdata_i  : \u_xspi_b.ctrl.tampon [255:224];
+  assign _4042_ = ~ _3697_[1];
+  assign _4043_ = ~ _3697_[0];
+  assign _4044_ = _4042_ & _4043_;
+  assign _4045_ = _4042_ & _3697_[0];
+  assign _4046_ = _3697_[1] & _4043_;
+  assign _4047_ = _3697_[1] & _3697_[0];
+  assign _4048_ = _4044_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [63:0];
+  assign _4049_ = _4045_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [127:64];
+  assign _4050_ = _4046_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [191:128];
+  assign _4051_ = _4047_ ? \u_xspi_a.ctrl.s_wdata_i  : \u_xspi_b.ctrl.ligne [255:192];
+  assign _4052_ = ! \u_xspi_b.phy.etat ;
+  assign \u_xspi_b.ctrl.phy_busy_i  = _4052_ ? 1'h0 : 1'h1;
   assign XB_SCLK_o = \u_xspi_b.ctrl.c_8d  ? \u_xspi_b.phy.sclk_f  : \u_xspi_b.phy.sclk_s ;
-  assign _3622_ = ~ \u_xspi_b.ctrl.c_8d ;
-  assign _3623_ = \u_xspi_b.phy.slot_valid_i  & _3622_;
-  assign _3624_ = ! \u_xspi_b.phy.etat ;
-  assign _3625_ = \u_xspi_b.phy.etat  == 2'h3;
-  assign _3626_ = ! \u_xspi_b.phy.div_cnt ;
-  assign _3627_ = _3626_ & _3625_;
-  assign _3628_ = \u_xspi_b.phy.haut  & _3627_;
-  assign _3629_ = \u_xspi_b.phy.bit_cnt  == 3'h7;
-  assign _3630_ = _3629_ & _3628_;
-  assign _3631_ = ~ \u_xspi_b.phy.last_s ;
-  assign _3632_ = _3631_ & _3630_;
-  assign _3633_ = _3624_ | _3632_;
-  assign _3634_ = _3633_ & _3623_;
-  assign \u_xspi_b.phy.spi_load  = _3634_ ? 1'h1 : 1'h0;
-  assign _3635_ = ! \u_xspi_b.phy.etat ;
-  assign _3636_ = \u_xspi_b.phy.etat  == 2'h1;
-  assign _3637_ = _3635_ | _3636_;
-  assign _3638_ = _3637_ & \u_xspi_b.ctrl.c_8d ;
-  assign \u_xspi_b.ctrl.slot_take_i  = _3638_ ? \u_xspi_b.phy.slot_valid_i  : \u_xspi_b.phy.spi_load ;
-  assign _3639_ = ~ \u_xspi_b.phy.run_r ;
-  assign _3640_ = \u_i2c.bits.reset_i  | _3639_;
-  assign _3641_ = ~ \u_xspi_b.phy.sclk_f ;
-  assign _3642_ = _3640_ ? 1'h0 : _3641_;
-  assign _3643_ = ! \u_xspi_b.ctrl.ctrl [5:4];
-  assign _3644_ = \u_xspi_b.ctrl.ctrl [5:4] == 2'h1;
-  function [8:0] \u_xspi_b.phy.11626 ;
+  assign _4053_ = ~ \u_xspi_b.ctrl.c_8d ;
+  assign _4054_ = \u_xspi_b.phy.slot_valid_i  & _4053_;
+  assign _4055_ = ! \u_xspi_b.phy.etat ;
+  assign _4056_ = \u_xspi_b.phy.etat  == 2'h3;
+  assign _4057_ = ! \u_xspi_b.phy.div_cnt ;
+  assign _4058_ = _4057_ & _4056_;
+  assign _4059_ = \u_xspi_b.phy.haut  & _4058_;
+  assign _4060_ = \u_xspi_b.phy.bit_cnt  == 3'h7;
+  assign _4061_ = _4060_ & _4059_;
+  assign _4062_ = ~ \u_xspi_b.phy.last_s ;
+  assign _4063_ = _4062_ & _4061_;
+  assign _4064_ = _4055_ | _4063_;
+  assign _4065_ = _4064_ & _4054_;
+  assign \u_xspi_b.phy.spi_load  = _4065_ ? 1'h1 : 1'h0;
+  assign _4066_ = ! \u_xspi_b.phy.etat ;
+  assign _4067_ = \u_xspi_b.phy.etat  == 2'h1;
+  assign _4068_ = _4066_ | _4067_;
+  assign _4069_ = _4068_ & \u_xspi_b.ctrl.c_8d ;
+  assign \u_xspi_b.ctrl.slot_take_i  = _4069_ ? \u_xspi_b.phy.slot_valid_i  : \u_xspi_b.phy.spi_load ;
+  assign _4070_ = ~ \u_xspi_b.phy.run_r ;
+  assign _4071_ = \u_i2c.bits.reset_i  | _4070_;
+  assign _4072_ = ~ \u_xspi_b.phy.sclk_f ;
+  assign _4073_ = _4071_ ? 1'h0 : _4072_;
+  assign _4074_ = ! \u_xspi_b.ctrl.ctrl [5:4];
+  assign _4075_ = \u_xspi_b.ctrl.ctrl [5:4] == 2'h1;
+  function [8:0] \u_xspi_b.phy.12791 ;
     input [8:0] a;
     input [17:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        \u_xspi_b.phy.11626  = b[8:0];
+        \u_xspi_b.phy.12791  = b[8:0];
       2'b1?:
-        \u_xspi_b.phy.11626  = b[17:9];
+        \u_xspi_b.phy.12791  = b[17:9];
       default:
-        \u_xspi_b.phy.11626  = a;
+        \u_xspi_b.phy.12791  = a;
     endcase
   endfunction
-  assign _3645_ = \u_xspi_b.phy.11626 (\u_xspi_b.phy.r2 , { \u_xspi_b.phy.f1q , \u_xspi_b.phy.r1q  }, { _3644_, _3643_ });
-  assign _3646_ = \u_xspi_b.phy.m2  ? 1'h1 : 1'h0;
-  assign _3647_ = \u_xspi_b.phy.m2  ? _3645_[7:0] : \u_xspi_b.ctrl.rx_byte_i ;
-  assign _3648_ = \u_xspi_b.phy.p2  ? _3645_[8] : \u_xspi_b.ctrl.probe_rwds_i ;
-  assign _3649_ = ! \u_xspi_b.phy.etat ;
-  assign _3650_ = \u_xspi_b.phy.slot_valid_i  & _3649_;
-  assign _3651_ = ~ \u_xspi_b.ctrl.c_8d ;
-  assign _3652_ = _3651_ & _3650_;
-  assign _3653_ = ~ \u_xspi_b.ctrl.cs_l ;
-  assign _3654_ = \u_xspi_b.ctrl.c_8d  & \u_xspi_b.phy.slot_valid_i ;
-  assign _3655_ = ~ \u_xspi_b.ctrl.cs_l ;
-  assign _3656_ = ! \u_xspi_b.phy.slot_kind_i ;
-  assign _3657_ = \u_xspi_b.phy.slot_kind_i  == 2'h2;
-  assign _3658_ = _3657_ ? 1'h1 : 1'h0;
-  assign _3659_ = _3671_ ? \u_xspi_b.phy.slot_byte_i  : \u_xspi_b.phy.dq_r ;
-  assign _3660_ = _3656_ ? 8'hff : 8'h00;
-  assign _3661_ = _3673_ ? \u_xspi_b.phy.slot_mask_i  : \u_xspi_b.phy.rwds_r ;
-  assign _3662_ = _3656_ ? \u_xspi_b.phy.slot_rwds_i  : 1'h0;
-  assign _3663_ = _3656_ ? 1'h0 : _3658_;
-  assign _3664_ = \u_xspi_b.phy.slot_kind_i  == 2'h2;
-  assign _3665_ = _3664_ ? 2'h2 : 2'h0;
-  assign _3666_ = \u_xspi_b.phy.slot_last_i  ? 2'h2 : 2'h1;
-  assign _3667_ = _3675_ ? _3665_ : \u_xspi_b.phy.fin_cnt ;
-  assign _3668_ = _3654_ ? _3666_ : \u_xspi_b.phy.etat ;
-  assign _3669_ = _3654_ ? { _3655_, \u_xspi_b.ctrl.cs_l  } : \u_xspi_b.phy.cs_n ;
-  assign _3670_ = _3654_ ? 1'h1 : 1'h0;
-  assign _3671_ = _3656_ & _3654_;
-  assign _3672_ = _3654_ ? _3660_ : 8'h00;
-  assign _3673_ = _3656_ & _3654_;
-  assign _3674_ = _3654_ ? _3662_ : 1'h0;
-  assign _3675_ = \u_xspi_b.phy.slot_last_i  & _3654_;
-  assign _3676_ = _3654_ ? _3663_ : 1'h0;
-  assign _3677_ = _3654_ ? \u_xspi_b.phy.slot_probe_i  : 1'h0;
-  assign _3678_ = _3652_ ? 2'h3 : _3668_;
-  assign _3679_ = _3652_ ? { _3653_, \u_xspi_b.ctrl.cs_l  } : _3669_;
-  assign _3680_ = _3652_ ? 1'h0 : _3670_;
-  assign _3681_ = _3652_ ? 1'h0 : \u_xspi_b.phy.sclk_s ;
-  assign _3682_ = _3652_ ? { 7'h06, \u_xspi_b.phy.slot_byte_i [7] } : _3659_;
-  assign _3683_ = _3652_ ? 8'h0d : _3672_;
-  assign _3684_ = _3652_ ? \u_xspi_b.phy.rwds_r  : _3661_;
-  assign _3685_ = _3652_ ? 1'h0 : _3674_;
-  assign _3686_ = _3652_ ? \u_xspi_b.phy.fin_cnt  : _3667_;
-  assign _3687_ = _3652_ ? 1'h0 : _3676_;
-  assign _3688_ = _3652_ ? 1'h0 : _3677_;
-  assign _3689_ = _3652_ ? \u_xspi_b.ctrl.ctrl [3:0] : \u_xspi_b.phy.div_cnt ;
-  assign _3690_ = _3652_ ? 3'h0 : \u_xspi_b.phy.bit_cnt ;
-  assign _3691_ = _3652_ ? 1'h0 : \u_xspi_b.phy.haut ;
-  assign _3692_ = _3652_ ? \u_xspi_b.phy.slot_byte_i  : \u_xspi_b.phy.sh_tx ;
-  assign _3693_ = _3652_ ? \u_xspi_b.phy.slot_kind_i  : \u_xspi_b.phy.kind_s ;
-  assign _3694_ = _3652_ ? \u_xspi_b.phy.slot_last_i  : \u_xspi_b.phy.last_s ;
-  assign _3695_ = ! \u_xspi_b.phy.etat ;
-  assign _3696_ = \u_xspi_b.phy.etat  == 2'h1;
-  assign _3697_ = _3695_ | _3696_;
-  assign _3698_ = ! \u_xspi_b.phy.fin_cnt ;
-  assign _3699_ = { 30'h00000000, \u_xspi_b.phy.fin_cnt  } - 32'd1;
-  assign _3700_ = _3698_ ? 2'h0 : \u_xspi_b.phy.etat ;
-  assign _3701_ = _3698_ ? 2'h3 : \u_xspi_b.phy.cs_n ;
-  assign _3702_ = _3698_ ? \u_xspi_b.phy.fin_cnt  : _3699_[1:0];
-  assign _3703_ = \u_xspi_b.phy.etat  == 2'h2;
-  assign _3704_ = | \u_xspi_b.phy.div_cnt ;
-  assign _3705_ = \u_xspi_b.phy.div_cnt  - 4'h1;
-  assign _3706_ = \u_xspi_b.phy.bit_cnt  == 3'h7;
-  assign _3707_ = \u_xspi_b.phy.kind_s  == 2'h2;
-  assign _3708_ = _3731_ ? 1'h1 : _3646_;
-  assign _3709_ = _3732_ ? \u_xspi_b.phy.sh_rx  : _3647_;
-  assign _3710_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.etat  : 2'h0;
-  assign _3711_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.cs_n  : 2'h3;
-  assign _3712_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_byte_i [7] : \u_xspi_b.phy.dq_r [0];
-  assign _3713_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.oe_r  : 8'h00;
-  assign _3714_ = \u_xspi_b.phy.slot_valid_i  ? 3'h0 : \u_xspi_b.phy.bit_cnt ;
-  assign _3715_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_byte_i  : \u_xspi_b.phy.sh_tx ;
-  assign _3716_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_kind_i  : \u_xspi_b.phy.kind_s ;
-  assign _3717_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_last_i  : \u_xspi_b.phy.last_s ;
-  assign _3718_ = \u_xspi_b.phy.last_s  ? 2'h0 : _3710_;
-  assign _3719_ = \u_xspi_b.phy.last_s  ? 2'h3 : _3711_;
-  assign _3720_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.dq_r [0] : _3712_;
-  assign _3721_ = \u_xspi_b.phy.last_s  ? 8'h00 : _3713_;
-  assign _3722_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.bit_cnt  : _3714_;
-  assign _3723_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.sh_tx  : _3715_;
-  assign _3724_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.kind_s  : _3716_;
-  assign _3725_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.last_s  : _3717_;
-  assign _3726_ = { 29'h00000000, \u_xspi_b.phy.bit_cnt  } + 32'd1;
-  assign _3727_ = _3706_ ? _3718_ : \u_xspi_b.phy.etat ;
-  assign _3728_ = _3706_ ? _3719_ : \u_xspi_b.phy.cs_n ;
-  assign _3729_ = _3706_ ? _3720_ : \u_xspi_b.phy.sh_tx [6];
-  assign _3730_ = _3706_ ? _3721_ : \u_xspi_b.phy.oe_r ;
-  assign _3731_ = _3707_ & _3706_;
-  assign _3732_ = _3707_ & _3706_;
-  assign _3733_ = _3706_ ? _3722_ : _3726_[2:0];
-  assign _3734_ = _3706_ ? _3723_ : { \u_xspi_b.phy.sh_tx [6:0], 1'h0 };
-  assign _3735_ = _3706_ ? _3724_ : \u_xspi_b.phy.kind_s ;
-  assign _3736_ = _3706_ ? _3725_ : \u_xspi_b.phy.last_s ;
-  assign _3737_ = \u_xspi_b.phy.haut  ? _3727_ : \u_xspi_b.phy.etat ;
-  assign _3738_ = \u_xspi_b.phy.haut  ? _3728_ : \u_xspi_b.phy.cs_n ;
-  assign _3739_ = \u_xspi_b.phy.haut  ? 1'h0 : 1'h1;
-  assign _3740_ = \u_xspi_b.phy.haut  ? _3729_ : \u_xspi_b.phy.dq_r [0];
-  assign _3741_ = \u_xspi_b.phy.haut  ? _3730_ : \u_xspi_b.phy.oe_r ;
-  assign _3742_ = \u_xspi_b.phy.haut  ? _3708_ : _3646_;
-  assign _3743_ = \u_xspi_b.phy.haut  ? _3709_ : _3647_;
-  assign _3744_ = \u_xspi_b.phy.haut  ? _3733_ : \u_xspi_b.phy.bit_cnt ;
-  assign _3745_ = \u_xspi_b.phy.haut  ? 1'h0 : 1'h1;
-  assign _3746_ = \u_xspi_b.phy.haut  ? _3734_ : \u_xspi_b.phy.sh_tx ;
-  assign _3747_ = \u_xspi_b.phy.haut  ? \u_xspi_b.phy.sh_rx  : { \u_xspi_b.phy.sh_rx [6:0], XB_DQ_i[1] };
-  assign _3748_ = \u_xspi_b.phy.haut  ? _3735_ : \u_xspi_b.phy.kind_s ;
-  assign _3749_ = \u_xspi_b.phy.haut  ? _3736_ : \u_xspi_b.phy.last_s ;
-  assign _3750_ = _3704_ ? \u_xspi_b.phy.etat  : _3737_;
-  assign _3751_ = _3704_ ? \u_xspi_b.phy.cs_n  : _3738_;
-  assign _3752_ = _3704_ ? \u_xspi_b.phy.sclk_s  : _3739_;
-  assign _3753_ = _3704_ ? \u_xspi_b.phy.dq_r [0] : _3740_;
-  assign _3754_ = _3704_ ? \u_xspi_b.phy.oe_r  : _3741_;
-  assign _3755_ = _3704_ ? _3646_ : _3742_;
-  assign _3756_ = _3704_ ? _3647_ : _3743_;
-  assign _3757_ = _3704_ ? _3705_ : \u_xspi_b.ctrl.ctrl [3:0];
-  assign _3758_ = _3704_ ? \u_xspi_b.phy.bit_cnt  : _3744_;
-  assign _3759_ = _3704_ ? \u_xspi_b.phy.haut  : _3745_;
-  assign _3760_ = _3704_ ? \u_xspi_b.phy.sh_tx  : _3746_;
-  assign _3761_ = _3704_ ? \u_xspi_b.phy.sh_rx  : _3747_;
-  assign _3762_ = _3704_ ? \u_xspi_b.phy.kind_s  : _3748_;
-  assign _3763_ = _3704_ ? \u_xspi_b.phy.last_s  : _3749_;
-  assign _3764_ = \u_xspi_b.phy.etat  == 2'h3;
-  function [1:0] \u_xspi_b.phy.11843 ;
+  assign _4076_ = \u_xspi_b.phy.12791 (\u_xspi_b.phy.r2 , { \u_xspi_b.phy.f1q , \u_xspi_b.phy.r1q  }, { _4075_, _4074_ });
+  assign _4077_ = \u_xspi_b.phy.m2  ? 1'h1 : 1'h0;
+  assign _4078_ = \u_xspi_b.phy.m2  ? _4076_[7:0] : \u_xspi_b.ctrl.rx_byte_i ;
+  assign _4079_ = \u_xspi_b.phy.p2  ? _4076_[8] : \u_xspi_b.ctrl.probe_rwds_i ;
+  assign _4080_ = ! \u_xspi_b.phy.etat ;
+  assign _4081_ = \u_xspi_b.phy.slot_valid_i  & _4080_;
+  assign _4082_ = ~ \u_xspi_b.ctrl.c_8d ;
+  assign _4083_ = _4082_ & _4081_;
+  assign _4084_ = ~ \u_xspi_b.ctrl.cs_l ;
+  assign _4085_ = \u_xspi_b.ctrl.c_8d  & \u_xspi_b.phy.slot_valid_i ;
+  assign _4086_ = ~ \u_xspi_b.ctrl.cs_l ;
+  assign _4087_ = ! \u_xspi_b.phy.slot_kind_i ;
+  assign _4088_ = \u_xspi_b.phy.slot_kind_i  == 2'h2;
+  assign _4089_ = _4088_ ? 1'h1 : 1'h0;
+  assign _4090_ = _4102_ ? \u_xspi_b.phy.slot_byte_i  : \u_xspi_b.phy.dq_r ;
+  assign _4091_ = _4087_ ? 8'hff : 8'h00;
+  assign _4092_ = _4104_ ? \u_xspi_b.phy.slot_mask_i  : \u_xspi_b.phy.rwds_r ;
+  assign _4093_ = _4087_ ? \u_xspi_b.phy.slot_rwds_i  : 1'h0;
+  assign _4094_ = _4087_ ? 1'h0 : _4089_;
+  assign _4095_ = \u_xspi_b.phy.slot_kind_i  == 2'h2;
+  assign _4096_ = _4095_ ? 2'h2 : 2'h0;
+  assign _4097_ = \u_xspi_b.phy.slot_last_i  ? 2'h2 : 2'h1;
+  assign _4098_ = _4106_ ? _4096_ : \u_xspi_b.phy.fin_cnt ;
+  assign _4099_ = _4085_ ? _4097_ : \u_xspi_b.phy.etat ;
+  assign _4100_ = _4085_ ? { _4086_, \u_xspi_b.ctrl.cs_l  } : \u_xspi_b.phy.cs_n ;
+  assign _4101_ = _4085_ ? 1'h1 : 1'h0;
+  assign _4102_ = _4087_ & _4085_;
+  assign _4103_ = _4085_ ? _4091_ : 8'h00;
+  assign _4104_ = _4087_ & _4085_;
+  assign _4105_ = _4085_ ? _4093_ : 1'h0;
+  assign _4106_ = \u_xspi_b.phy.slot_last_i  & _4085_;
+  assign _4107_ = _4085_ ? _4094_ : 1'h0;
+  assign _4108_ = _4085_ ? \u_xspi_b.phy.slot_probe_i  : 1'h0;
+  assign _4109_ = _4083_ ? 2'h3 : _4099_;
+  assign _4110_ = _4083_ ? { _4084_, \u_xspi_b.ctrl.cs_l  } : _4100_;
+  assign _4111_ = _4083_ ? 1'h0 : _4101_;
+  assign _4112_ = _4083_ ? 1'h0 : \u_xspi_b.phy.sclk_s ;
+  assign _4113_ = _4083_ ? { 7'h06, \u_xspi_b.phy.slot_byte_i [7] } : _4090_;
+  assign _4114_ = _4083_ ? 8'h0d : _4103_;
+  assign _4115_ = _4083_ ? \u_xspi_b.phy.rwds_r  : _4092_;
+  assign _4116_ = _4083_ ? 1'h0 : _4105_;
+  assign _4117_ = _4083_ ? \u_xspi_b.phy.fin_cnt  : _4098_;
+  assign _4118_ = _4083_ ? 1'h0 : _4107_;
+  assign _4119_ = _4083_ ? 1'h0 : _4108_;
+  assign _4120_ = _4083_ ? \u_xspi_b.ctrl.ctrl [3:0] : \u_xspi_b.phy.div_cnt ;
+  assign _4121_ = _4083_ ? 3'h0 : \u_xspi_b.phy.bit_cnt ;
+  assign _4122_ = _4083_ ? 1'h0 : \u_xspi_b.phy.haut ;
+  assign _4123_ = _4083_ ? \u_xspi_b.phy.slot_byte_i  : \u_xspi_b.phy.sh_tx ;
+  assign _4124_ = _4083_ ? \u_xspi_b.phy.slot_kind_i  : \u_xspi_b.phy.kind_s ;
+  assign _4125_ = _4083_ ? \u_xspi_b.phy.slot_last_i  : \u_xspi_b.phy.last_s ;
+  assign _4126_ = ! \u_xspi_b.phy.etat ;
+  assign _4127_ = \u_xspi_b.phy.etat  == 2'h1;
+  assign _4128_ = _4126_ | _4127_;
+  assign _4129_ = ! \u_xspi_b.phy.fin_cnt ;
+  assign _4130_ = { 30'h00000000, \u_xspi_b.phy.fin_cnt  } - 32'd1;
+  assign _4131_ = _4129_ ? 2'h0 : \u_xspi_b.phy.etat ;
+  assign _4132_ = _4129_ ? 2'h3 : \u_xspi_b.phy.cs_n ;
+  assign _4133_ = _4129_ ? \u_xspi_b.phy.fin_cnt  : _4130_[1:0];
+  assign _4134_ = \u_xspi_b.phy.etat  == 2'h2;
+  assign _4135_ = | \u_xspi_b.phy.div_cnt ;
+  assign _4136_ = \u_xspi_b.phy.div_cnt  - 4'h1;
+  assign _4137_ = \u_xspi_b.phy.bit_cnt  == 3'h7;
+  assign _4138_ = \u_xspi_b.phy.kind_s  == 2'h2;
+  assign _4139_ = _4162_ ? 1'h1 : _4077_;
+  assign _4140_ = _4163_ ? \u_xspi_b.phy.sh_rx  : _4078_;
+  assign _4141_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.etat  : 2'h0;
+  assign _4142_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.cs_n  : 2'h3;
+  assign _4143_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_byte_i [7] : \u_xspi_b.phy.dq_r [0];
+  assign _4144_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.oe_r  : 8'h00;
+  assign _4145_ = \u_xspi_b.phy.slot_valid_i  ? 3'h0 : \u_xspi_b.phy.bit_cnt ;
+  assign _4146_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_byte_i  : \u_xspi_b.phy.sh_tx ;
+  assign _4147_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_kind_i  : \u_xspi_b.phy.kind_s ;
+  assign _4148_ = \u_xspi_b.phy.slot_valid_i  ? \u_xspi_b.phy.slot_last_i  : \u_xspi_b.phy.last_s ;
+  assign _4149_ = \u_xspi_b.phy.last_s  ? 2'h0 : _4141_;
+  assign _4150_ = \u_xspi_b.phy.last_s  ? 2'h3 : _4142_;
+  assign _4151_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.dq_r [0] : _4143_;
+  assign _4152_ = \u_xspi_b.phy.last_s  ? 8'h00 : _4144_;
+  assign _4153_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.bit_cnt  : _4145_;
+  assign _4154_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.sh_tx  : _4146_;
+  assign _4155_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.kind_s  : _4147_;
+  assign _4156_ = \u_xspi_b.phy.last_s  ? \u_xspi_b.phy.last_s  : _4148_;
+  assign _4157_ = { 29'h00000000, \u_xspi_b.phy.bit_cnt  } + 32'd1;
+  assign _4158_ = _4137_ ? _4149_ : \u_xspi_b.phy.etat ;
+  assign _4159_ = _4137_ ? _4150_ : \u_xspi_b.phy.cs_n ;
+  assign _4160_ = _4137_ ? _4151_ : \u_xspi_b.phy.sh_tx [6];
+  assign _4161_ = _4137_ ? _4152_ : \u_xspi_b.phy.oe_r ;
+  assign _4162_ = _4138_ & _4137_;
+  assign _4163_ = _4138_ & _4137_;
+  assign _4164_ = _4137_ ? _4153_ : _4157_[2:0];
+  assign _4165_ = _4137_ ? _4154_ : { \u_xspi_b.phy.sh_tx [6:0], 1'h0 };
+  assign _4166_ = _4137_ ? _4155_ : \u_xspi_b.phy.kind_s ;
+  assign _4167_ = _4137_ ? _4156_ : \u_xspi_b.phy.last_s ;
+  assign _4168_ = \u_xspi_b.phy.haut  ? _4158_ : \u_xspi_b.phy.etat ;
+  assign _4169_ = \u_xspi_b.phy.haut  ? _4159_ : \u_xspi_b.phy.cs_n ;
+  assign _4170_ = \u_xspi_b.phy.haut  ? 1'h0 : 1'h1;
+  assign _4171_ = \u_xspi_b.phy.haut  ? _4160_ : \u_xspi_b.phy.dq_r [0];
+  assign _4172_ = \u_xspi_b.phy.haut  ? _4161_ : \u_xspi_b.phy.oe_r ;
+  assign _4173_ = \u_xspi_b.phy.haut  ? _4139_ : _4077_;
+  assign _4174_ = \u_xspi_b.phy.haut  ? _4140_ : _4078_;
+  assign _4175_ = \u_xspi_b.phy.haut  ? _4164_ : \u_xspi_b.phy.bit_cnt ;
+  assign _4176_ = \u_xspi_b.phy.haut  ? 1'h0 : 1'h1;
+  assign _4177_ = \u_xspi_b.phy.haut  ? _4165_ : \u_xspi_b.phy.sh_tx ;
+  assign _4178_ = \u_xspi_b.phy.haut  ? \u_xspi_b.phy.sh_rx  : { \u_xspi_b.phy.sh_rx [6:0], XB_DQ_i[1] };
+  assign _4179_ = \u_xspi_b.phy.haut  ? _4166_ : \u_xspi_b.phy.kind_s ;
+  assign _4180_ = \u_xspi_b.phy.haut  ? _4167_ : \u_xspi_b.phy.last_s ;
+  assign _4181_ = _4135_ ? \u_xspi_b.phy.etat  : _4168_;
+  assign _4182_ = _4135_ ? \u_xspi_b.phy.cs_n  : _4169_;
+  assign _4183_ = _4135_ ? \u_xspi_b.phy.sclk_s  : _4170_;
+  assign _4184_ = _4135_ ? \u_xspi_b.phy.dq_r [0] : _4171_;
+  assign _4185_ = _4135_ ? \u_xspi_b.phy.oe_r  : _4172_;
+  assign _4186_ = _4135_ ? _4077_ : _4173_;
+  assign _4187_ = _4135_ ? _4078_ : _4174_;
+  assign _4188_ = _4135_ ? _4136_ : \u_xspi_b.ctrl.ctrl [3:0];
+  assign _4189_ = _4135_ ? \u_xspi_b.phy.bit_cnt  : _4175_;
+  assign _4190_ = _4135_ ? \u_xspi_b.phy.haut  : _4176_;
+  assign _4191_ = _4135_ ? \u_xspi_b.phy.sh_tx  : _4177_;
+  assign _4192_ = _4135_ ? \u_xspi_b.phy.sh_rx  : _4178_;
+  assign _4193_ = _4135_ ? \u_xspi_b.phy.kind_s  : _4179_;
+  assign _4194_ = _4135_ ? \u_xspi_b.phy.last_s  : _4180_;
+  assign _4195_ = \u_xspi_b.phy.etat  == 2'h3;
+  function [1:0] \u_xspi_b.phy.13008 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11843  = b[1:0];
+        \u_xspi_b.phy.13008  = b[1:0];
       3'b?1?:
-        \u_xspi_b.phy.11843  = b[3:2];
+        \u_xspi_b.phy.13008  = b[3:2];
       3'b1??:
-        \u_xspi_b.phy.11843  = b[5:4];
+        \u_xspi_b.phy.13008  = b[5:4];
       default:
-        \u_xspi_b.phy.11843  = a;
+        \u_xspi_b.phy.13008  = a;
     endcase
   endfunction
-  assign _3765_ = \u_xspi_b.phy.11843 (2'hx, { _3750_, _3700_, _3678_ }, { _3764_, _3703_, _3697_ });
-  function [1:0] \u_xspi_b.phy.11845 ;
+  assign _4196_ = \u_xspi_b.phy.13008 (2'hx, { _4181_, _4131_, _4109_ }, { _4195_, _4134_, _4128_ });
+  function [1:0] \u_xspi_b.phy.13010 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11845  = b[1:0];
+        \u_xspi_b.phy.13010  = b[1:0];
       3'b?1?:
-        \u_xspi_b.phy.11845  = b[3:2];
+        \u_xspi_b.phy.13010  = b[3:2];
       3'b1??:
-        \u_xspi_b.phy.11845  = b[5:4];
+        \u_xspi_b.phy.13010  = b[5:4];
       default:
-        \u_xspi_b.phy.11845  = a;
+        \u_xspi_b.phy.13010  = a;
     endcase
   endfunction
-  assign _3766_ = \u_xspi_b.phy.11845 (2'hx, { _3751_, _3701_, _3679_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11850 ;
+  assign _4197_ = \u_xspi_b.phy.13010 (2'hx, { _4182_, _4132_, _4110_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13015 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11850  = b[0:0];
+        \u_xspi_b.phy.13015  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11850  = b[1:1];
+        \u_xspi_b.phy.13015  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11850  = b[2:2];
+        \u_xspi_b.phy.13015  = b[2:2];
       default:
-        \u_xspi_b.phy.11850  = a;
+        \u_xspi_b.phy.13015  = a;
     endcase
   endfunction
-  assign _3767_ = \u_xspi_b.phy.11850 (1'hx, { \u_xspi_b.phy.run_r , 1'h0, _3680_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11852 ;
+  assign _4198_ = \u_xspi_b.phy.13015 (1'hx, { \u_xspi_b.phy.run_r , 1'h0, _4111_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13017 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11852  = b[0:0];
+        \u_xspi_b.phy.13017  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11852  = b[1:1];
+        \u_xspi_b.phy.13017  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11852  = b[2:2];
+        \u_xspi_b.phy.13017  = b[2:2];
       default:
-        \u_xspi_b.phy.11852  = a;
+        \u_xspi_b.phy.13017  = a;
     endcase
   endfunction
-  assign _3768_ = \u_xspi_b.phy.11852 (1'hx, { _3752_, \u_xspi_b.phy.sclk_s , _3681_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11856 ;
+  assign _4199_ = \u_xspi_b.phy.13017 (1'hx, { _4183_, \u_xspi_b.phy.sclk_s , _4112_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13021 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11856  = b[0:0];
+        \u_xspi_b.phy.13021  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11856  = b[1:1];
+        \u_xspi_b.phy.13021  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11856  = b[2:2];
+        \u_xspi_b.phy.13021  = b[2:2];
       default:
-        \u_xspi_b.phy.11856  = a;
+        \u_xspi_b.phy.13021  = a;
     endcase
   endfunction
-  assign _3769_ = \u_xspi_b.phy.11856 (1'hx, { _3753_, \u_xspi_b.phy.dq_r [0], _3682_[0] }, { _3764_, _3703_, _3697_ });
-  function [6:0] \u_xspi_b.phy.11860 ;
+  assign _4200_ = \u_xspi_b.phy.13021 (1'hx, { _4184_, \u_xspi_b.phy.dq_r [0], _4113_[0] }, { _4195_, _4134_, _4128_ });
+  function [6:0] \u_xspi_b.phy.13025 ;
     input [6:0] a;
     input [20:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11860  = b[6:0];
+        \u_xspi_b.phy.13025  = b[6:0];
       3'b?1?:
-        \u_xspi_b.phy.11860  = b[13:7];
+        \u_xspi_b.phy.13025  = b[13:7];
       3'b1??:
-        \u_xspi_b.phy.11860  = b[20:14];
+        \u_xspi_b.phy.13025  = b[20:14];
       default:
-        \u_xspi_b.phy.11860  = a;
+        \u_xspi_b.phy.13025  = a;
     endcase
   endfunction
-  assign _3770_ = \u_xspi_b.phy.11860 (7'hxx, { \u_xspi_b.phy.dq_r [7:1], \u_xspi_b.phy.dq_r [7:1], _3682_[7:1] }, { _3764_, _3703_, _3697_ });
-  function [7:0] \u_xspi_b.phy.11863 ;
+  assign _4201_ = \u_xspi_b.phy.13025 (7'hxx, { \u_xspi_b.phy.dq_r [7:1], \u_xspi_b.phy.dq_r [7:1], _4113_[7:1] }, { _4195_, _4134_, _4128_ });
+  function [7:0] \u_xspi_b.phy.13028 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11863  = b[7:0];
+        \u_xspi_b.phy.13028  = b[7:0];
       3'b?1?:
-        \u_xspi_b.phy.11863  = b[15:8];
+        \u_xspi_b.phy.13028  = b[15:8];
       3'b1??:
-        \u_xspi_b.phy.11863  = b[23:16];
+        \u_xspi_b.phy.13028  = b[23:16];
       default:
-        \u_xspi_b.phy.11863  = a;
+        \u_xspi_b.phy.13028  = a;
     endcase
   endfunction
-  assign _3771_ = \u_xspi_b.phy.11863 (8'hxx, { _3754_, 8'h00, _3683_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11865 ;
+  assign _4202_ = \u_xspi_b.phy.13028 (8'hxx, { _4185_, 8'h00, _4114_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13030 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11865  = b[0:0];
+        \u_xspi_b.phy.13030  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11865  = b[1:1];
+        \u_xspi_b.phy.13030  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11865  = b[2:2];
+        \u_xspi_b.phy.13030  = b[2:2];
       default:
-        \u_xspi_b.phy.11865  = a;
+        \u_xspi_b.phy.13030  = a;
     endcase
   endfunction
-  assign _3772_ = \u_xspi_b.phy.11865 (1'hx, { \u_xspi_b.phy.rwds_r , \u_xspi_b.phy.rwds_r , _3684_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11868 ;
+  assign _4203_ = \u_xspi_b.phy.13030 (1'hx, { \u_xspi_b.phy.rwds_r , \u_xspi_b.phy.rwds_r , _4115_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13033 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11868  = b[0:0];
+        \u_xspi_b.phy.13033  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11868  = b[1:1];
+        \u_xspi_b.phy.13033  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11868  = b[2:2];
+        \u_xspi_b.phy.13033  = b[2:2];
       default:
-        \u_xspi_b.phy.11868  = a;
+        \u_xspi_b.phy.13033  = a;
     endcase
   endfunction
-  assign _3773_ = \u_xspi_b.phy.11868 (1'hx, { \u_xspi_b.phy.rwds_oe_r , 1'h0, _3685_ }, { _3764_, _3703_, _3697_ });
-  function [1:0] \u_xspi_b.phy.11870 ;
+  assign _4204_ = \u_xspi_b.phy.13033 (1'hx, { \u_xspi_b.phy.rwds_oe_r , 1'h0, _4116_ }, { _4195_, _4134_, _4128_ });
+  function [1:0] \u_xspi_b.phy.13035 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11870  = b[1:0];
+        \u_xspi_b.phy.13035  = b[1:0];
       3'b?1?:
-        \u_xspi_b.phy.11870  = b[3:2];
+        \u_xspi_b.phy.13035  = b[3:2];
       3'b1??:
-        \u_xspi_b.phy.11870  = b[5:4];
+        \u_xspi_b.phy.13035  = b[5:4];
       default:
-        \u_xspi_b.phy.11870  = a;
+        \u_xspi_b.phy.13035  = a;
     endcase
   endfunction
-  assign _3774_ = \u_xspi_b.phy.11870 (2'hx, { \u_xspi_b.phy.fin_cnt , _3702_, _3686_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11873 ;
+  assign _4205_ = \u_xspi_b.phy.13035 (2'hx, { \u_xspi_b.phy.fin_cnt , _4133_, _4117_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13038 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11873  = b[0:0];
+        \u_xspi_b.phy.13038  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11873  = b[1:1];
+        \u_xspi_b.phy.13038  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11873  = b[2:2];
+        \u_xspi_b.phy.13038  = b[2:2];
       default:
-        \u_xspi_b.phy.11873  = a;
+        \u_xspi_b.phy.13038  = a;
     endcase
   endfunction
-  assign _3775_ = \u_xspi_b.phy.11873 (1'hx, { 2'h0, _3687_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11876 ;
+  assign _4206_ = \u_xspi_b.phy.13038 (1'hx, { 2'h0, _4118_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13041 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11876  = b[0:0];
+        \u_xspi_b.phy.13041  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11876  = b[1:1];
+        \u_xspi_b.phy.13041  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11876  = b[2:2];
+        \u_xspi_b.phy.13041  = b[2:2];
       default:
-        \u_xspi_b.phy.11876  = a;
+        \u_xspi_b.phy.13041  = a;
     endcase
   endfunction
-  assign _3776_ = \u_xspi_b.phy.11876 (1'hx, { 2'h0, _3688_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11878 ;
+  assign _4207_ = \u_xspi_b.phy.13041 (1'hx, { 2'h0, _4119_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13043 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11878  = b[0:0];
+        \u_xspi_b.phy.13043  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11878  = b[1:1];
+        \u_xspi_b.phy.13043  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11878  = b[2:2];
+        \u_xspi_b.phy.13043  = b[2:2];
       default:
-        \u_xspi_b.phy.11878  = a;
+        \u_xspi_b.phy.13043  = a;
     endcase
   endfunction
-  assign _3777_ = \u_xspi_b.phy.11878 (1'hx, { _3755_, _3646_, _3646_ }, { _3764_, _3703_, _3697_ });
-  function [7:0] \u_xspi_b.phy.11880 ;
+  assign _4208_ = \u_xspi_b.phy.13043 (1'hx, { _4186_, _4077_, _4077_ }, { _4195_, _4134_, _4128_ });
+  function [7:0] \u_xspi_b.phy.13045 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11880  = b[7:0];
+        \u_xspi_b.phy.13045  = b[7:0];
       3'b?1?:
-        \u_xspi_b.phy.11880  = b[15:8];
+        \u_xspi_b.phy.13045  = b[15:8];
       3'b1??:
-        \u_xspi_b.phy.11880  = b[23:16];
+        \u_xspi_b.phy.13045  = b[23:16];
       default:
-        \u_xspi_b.phy.11880  = a;
+        \u_xspi_b.phy.13045  = a;
     endcase
   endfunction
-  assign _3778_ = \u_xspi_b.phy.11880 (8'hxx, { _3756_, _3647_, _3647_ }, { _3764_, _3703_, _3697_ });
-  function [3:0] \u_xspi_b.phy.11882 ;
+  assign _4209_ = \u_xspi_b.phy.13045 (8'hxx, { _4187_, _4078_, _4078_ }, { _4195_, _4134_, _4128_ });
+  function [3:0] \u_xspi_b.phy.13047 ;
     input [3:0] a;
     input [11:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11882  = b[3:0];
+        \u_xspi_b.phy.13047  = b[3:0];
       3'b?1?:
-        \u_xspi_b.phy.11882  = b[7:4];
+        \u_xspi_b.phy.13047  = b[7:4];
       3'b1??:
-        \u_xspi_b.phy.11882  = b[11:8];
+        \u_xspi_b.phy.13047  = b[11:8];
       default:
-        \u_xspi_b.phy.11882  = a;
+        \u_xspi_b.phy.13047  = a;
     endcase
   endfunction
-  assign _3779_ = \u_xspi_b.phy.11882 (4'hx, { _3757_, \u_xspi_b.phy.div_cnt , _3689_ }, { _3764_, _3703_, _3697_ });
-  function [2:0] \u_xspi_b.phy.11884 ;
+  assign _4210_ = \u_xspi_b.phy.13047 (4'hx, { _4188_, \u_xspi_b.phy.div_cnt , _4120_ }, { _4195_, _4134_, _4128_ });
+  function [2:0] \u_xspi_b.phy.13049 ;
     input [2:0] a;
     input [8:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11884  = b[2:0];
+        \u_xspi_b.phy.13049  = b[2:0];
       3'b?1?:
-        \u_xspi_b.phy.11884  = b[5:3];
+        \u_xspi_b.phy.13049  = b[5:3];
       3'b1??:
-        \u_xspi_b.phy.11884  = b[8:6];
+        \u_xspi_b.phy.13049  = b[8:6];
       default:
-        \u_xspi_b.phy.11884  = a;
+        \u_xspi_b.phy.13049  = a;
     endcase
   endfunction
-  assign _3780_ = \u_xspi_b.phy.11884 (3'hx, { _3758_, \u_xspi_b.phy.bit_cnt , _3690_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11886 ;
+  assign _4211_ = \u_xspi_b.phy.13049 (3'hx, { _4189_, \u_xspi_b.phy.bit_cnt , _4121_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13051 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11886  = b[0:0];
+        \u_xspi_b.phy.13051  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11886  = b[1:1];
+        \u_xspi_b.phy.13051  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11886  = b[2:2];
+        \u_xspi_b.phy.13051  = b[2:2];
       default:
-        \u_xspi_b.phy.11886  = a;
+        \u_xspi_b.phy.13051  = a;
     endcase
   endfunction
-  assign _3781_ = \u_xspi_b.phy.11886 (1'hx, { _3759_, \u_xspi_b.phy.haut , _3691_ }, { _3764_, _3703_, _3697_ });
-  function [7:0] \u_xspi_b.phy.11888 ;
+  assign _4212_ = \u_xspi_b.phy.13051 (1'hx, { _4190_, \u_xspi_b.phy.haut , _4122_ }, { _4195_, _4134_, _4128_ });
+  function [7:0] \u_xspi_b.phy.13053 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11888  = b[7:0];
+        \u_xspi_b.phy.13053  = b[7:0];
       3'b?1?:
-        \u_xspi_b.phy.11888  = b[15:8];
+        \u_xspi_b.phy.13053  = b[15:8];
       3'b1??:
-        \u_xspi_b.phy.11888  = b[23:16];
+        \u_xspi_b.phy.13053  = b[23:16];
       default:
-        \u_xspi_b.phy.11888  = a;
+        \u_xspi_b.phy.13053  = a;
     endcase
   endfunction
-  assign _3782_ = \u_xspi_b.phy.11888 (8'hxx, { _3760_, \u_xspi_b.phy.sh_tx , _3692_ }, { _3764_, _3703_, _3697_ });
-  function [7:0] \u_xspi_b.phy.11890 ;
+  assign _4213_ = \u_xspi_b.phy.13053 (8'hxx, { _4191_, \u_xspi_b.phy.sh_tx , _4123_ }, { _4195_, _4134_, _4128_ });
+  function [7:0] \u_xspi_b.phy.13055 ;
     input [7:0] a;
     input [23:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11890  = b[7:0];
+        \u_xspi_b.phy.13055  = b[7:0];
       3'b?1?:
-        \u_xspi_b.phy.11890  = b[15:8];
+        \u_xspi_b.phy.13055  = b[15:8];
       3'b1??:
-        \u_xspi_b.phy.11890  = b[23:16];
+        \u_xspi_b.phy.13055  = b[23:16];
       default:
-        \u_xspi_b.phy.11890  = a;
+        \u_xspi_b.phy.13055  = a;
     endcase
   endfunction
-  assign _3783_ = \u_xspi_b.phy.11890 (8'hxx, { _3761_, \u_xspi_b.phy.sh_rx , \u_xspi_b.phy.sh_rx  }, { _3764_, _3703_, _3697_ });
-  function [1:0] \u_xspi_b.phy.11892 ;
+  assign _4214_ = \u_xspi_b.phy.13055 (8'hxx, { _4192_, \u_xspi_b.phy.sh_rx , \u_xspi_b.phy.sh_rx  }, { _4195_, _4134_, _4128_ });
+  function [1:0] \u_xspi_b.phy.13057 ;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11892  = b[1:0];
+        \u_xspi_b.phy.13057  = b[1:0];
       3'b?1?:
-        \u_xspi_b.phy.11892  = b[3:2];
+        \u_xspi_b.phy.13057  = b[3:2];
       3'b1??:
-        \u_xspi_b.phy.11892  = b[5:4];
+        \u_xspi_b.phy.13057  = b[5:4];
       default:
-        \u_xspi_b.phy.11892  = a;
+        \u_xspi_b.phy.13057  = a;
     endcase
   endfunction
-  assign _3784_ = \u_xspi_b.phy.11892 (2'hx, { _3762_, \u_xspi_b.phy.kind_s , _3693_ }, { _3764_, _3703_, _3697_ });
-  function [0:0] \u_xspi_b.phy.11894 ;
+  assign _4215_ = \u_xspi_b.phy.13057 (2'hx, { _4193_, \u_xspi_b.phy.kind_s , _4124_ }, { _4195_, _4134_, _4128_ });
+  function [0:0] \u_xspi_b.phy.13059 ;
     input [0:0] a;
     input [2:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        \u_xspi_b.phy.11894  = b[0:0];
+        \u_xspi_b.phy.13059  = b[0:0];
       3'b?1?:
-        \u_xspi_b.phy.11894  = b[1:1];
+        \u_xspi_b.phy.13059  = b[1:1];
       3'b1??:
-        \u_xspi_b.phy.11894  = b[2:2];
+        \u_xspi_b.phy.13059  = b[2:2];
       default:
-        \u_xspi_b.phy.11894  = a;
+        \u_xspi_b.phy.13059  = a;
     endcase
   endfunction
-  assign _3785_ = \u_xspi_b.phy.11894 (1'hx, { _3763_, \u_xspi_b.phy.last_s , _3694_ }, { _3764_, _3703_, _3697_ });
-  assign _3786_ = \u_i2c.bits.reset_i  ? 2'h0 : _3765_;
-  assign _3787_ = \u_i2c.bits.reset_i  ? 2'h3 : _3766_;
-  assign _3788_ = \u_i2c.bits.reset_i  ? 1'h0 : _3767_;
-  assign _3789_ = \u_i2c.bits.reset_i  ? 1'h0 : _3768_;
-  assign _3790_ = \u_i2c.bits.reset_i  ? 8'h00 : { _3770_, _3769_ };
-  assign _3791_ = \u_i2c.bits.reset_i  ? 8'h00 : _3771_;
-  assign _3792_ = \u_i2c.bits.reset_i  ? 1'h0 : _3772_;
-  assign _3793_ = \u_i2c.bits.reset_i  ? 1'h0 : _3773_;
-  assign _3794_ = \u_i2c.bits.reset_i  ? 2'h0 : _3774_;
-  assign _3795_ = \u_i2c.bits.reset_i  ? 1'h0 : _3775_;
-  assign _3796_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.m0 ;
-  assign _3797_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.m1 ;
-  assign _3798_ = \u_i2c.bits.reset_i  ? 1'h0 : _3776_;
-  assign _3799_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.p0 ;
-  assign _3800_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.p1 ;
-  assign _3801_ = \u_i2c.bits.reset_i  ? 1'h0 : _3777_;
-  assign _3802_ = \u_i2c.bits.reset_i  ? _3647_ : _3778_;
-  assign _3803_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.p2 ;
-  assign _3804_ = \u_i2c.bits.reset_i  ? 1'h0 : _3648_;
-  assign _3805_ = \u_i2c.bits.reset_i  ? 4'h0 : _3779_;
-  assign _3806_ = \u_i2c.bits.reset_i  ? 3'h0 : _3780_;
-  assign _3807_ = \u_i2c.bits.reset_i  ? 1'h0 : _3781_;
-  assign _3808_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.sh_tx  : _3782_;
-  assign _3809_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.sh_rx  : _3783_;
-  assign _3810_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.kind_s  : _3784_;
-  assign _3811_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.last_s  : _3785_;
+  assign _4216_ = \u_xspi_b.phy.13059 (1'hx, { _4194_, \u_xspi_b.phy.last_s , _4125_ }, { _4195_, _4134_, _4128_ });
+  assign _4217_ = \u_i2c.bits.reset_i  ? 2'h0 : _4196_;
+  assign _4218_ = \u_i2c.bits.reset_i  ? 2'h3 : _4197_;
+  assign _4219_ = \u_i2c.bits.reset_i  ? 1'h0 : _4198_;
+  assign _4220_ = \u_i2c.bits.reset_i  ? 1'h0 : _4199_;
+  assign _4221_ = \u_i2c.bits.reset_i  ? 8'h00 : { _4201_, _4200_ };
+  assign _4222_ = \u_i2c.bits.reset_i  ? 8'h00 : _4202_;
+  assign _4223_ = \u_i2c.bits.reset_i  ? 1'h0 : _4203_;
+  assign _4224_ = \u_i2c.bits.reset_i  ? 1'h0 : _4204_;
+  assign _4225_ = \u_i2c.bits.reset_i  ? 2'h0 : _4205_;
+  assign _4226_ = \u_i2c.bits.reset_i  ? 1'h0 : _4206_;
+  assign _4227_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.m0 ;
+  assign _4228_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.m1 ;
+  assign _4229_ = \u_i2c.bits.reset_i  ? 1'h0 : _4207_;
+  assign _4230_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.p0 ;
+  assign _4231_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.p1 ;
+  assign _4232_ = \u_i2c.bits.reset_i  ? 1'h0 : _4208_;
+  assign _4233_ = \u_i2c.bits.reset_i  ? _4078_ : _4209_;
+  assign _4234_ = \u_i2c.bits.reset_i  ? 1'h0 : \u_xspi_b.phy.p2 ;
+  assign _4235_ = \u_i2c.bits.reset_i  ? 1'h0 : _4079_;
+  assign _4236_ = \u_i2c.bits.reset_i  ? 4'h0 : _4210_;
+  assign _4237_ = \u_i2c.bits.reset_i  ? 3'h0 : _4211_;
+  assign _4238_ = \u_i2c.bits.reset_i  ? 1'h0 : _4212_;
+  assign _4239_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.sh_tx  : _4213_;
+  assign _4240_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.sh_rx  : _4214_;
+  assign _4241_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.kind_s  : _4215_;
+  assign _4242_ = \u_i2c.bits.reset_i  ? \u_xspi_b.phy.last_s  : _4216_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.etat  <= _3786_;
+    \u_xspi_b.phy.etat  <= _4217_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.cs_n  <= _3787_;
+    \u_xspi_b.phy.cs_n  <= _4218_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.run_r  <= _3788_;
+    \u_xspi_b.phy.run_r  <= _4219_;
   always @(negedge CLK_i)
-    \u_xspi_b.phy.sclk_f  <= _3642_;
+    \u_xspi_b.phy.sclk_f  <= _4073_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.sclk_s  <= _3789_;
+    \u_xspi_b.phy.sclk_s  <= _4220_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.dq_r  <= _3790_;
+    \u_xspi_b.phy.dq_r  <= _4221_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.oe_r  <= _3791_;
+    \u_xspi_b.phy.oe_r  <= _4222_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.rwds_r  <= _3792_;
+    \u_xspi_b.phy.rwds_r  <= _4223_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.rwds_oe_r  <= _3793_;
+    \u_xspi_b.phy.rwds_oe_r  <= _4224_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.fin_cnt  <= _3794_;
+    \u_xspi_b.phy.fin_cnt  <= _4225_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.m0  <= _3795_;
+    \u_xspi_b.phy.m0  <= _4226_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.m1  <= _3796_;
+    \u_xspi_b.phy.m1  <= _4227_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.m2  <= _3797_;
+    \u_xspi_b.phy.m2  <= _4228_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.p0  <= _3798_;
+    \u_xspi_b.phy.p0  <= _4229_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.p1  <= _3799_;
+    \u_xspi_b.phy.p1  <= _4230_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.p2  <= _3800_;
+    \u_xspi_b.phy.p2  <= _4231_;
   always @(posedge CLK_i)
     \u_xspi_b.phy.r1  <= { XB_DQS_i, XB_DQ_i };
   always @(posedge CLK_i)
@@ -16823,31 +17815,57 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   always @(posedge CLK_i)
     \u_xspi_b.phy.f1q  <= \u_xspi_b.phy.f1 ;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.rx_valid_i  <= _3801_;
+    \u_xspi_b.ctrl.rx_valid_i  <= _4232_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.rx_byte_i  <= _3802_;
+    \u_xspi_b.ctrl.rx_byte_i  <= _4233_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.probe_valid_i  <= _3803_;
+    \u_xspi_b.ctrl.probe_valid_i  <= _4234_;
   always @(posedge CLK_i)
-    \u_xspi_b.ctrl.probe_rwds_i  <= _3804_;
+    \u_xspi_b.ctrl.probe_rwds_i  <= _4235_;
   always @(posedge CLK_i)
     \u_xspi_b.phy.rw_s1  <= XB_DQS_i;
   always @(posedge CLK_i)
     \u_xspi_b.ctrl.rwds_level_i  <= \u_xspi_b.phy.rw_s1 ;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.div_cnt  <= _3805_;
+    \u_xspi_b.phy.div_cnt  <= _4236_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.bit_cnt  <= _3806_;
+    \u_xspi_b.phy.bit_cnt  <= _4237_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.haut  <= _3807_;
+    \u_xspi_b.phy.haut  <= _4238_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.sh_tx  <= _3808_;
+    \u_xspi_b.phy.sh_tx  <= _4239_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.sh_rx  <= _3809_;
+    \u_xspi_b.phy.sh_rx  <= _4240_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.kind_s  <= _3810_;
+    \u_xspi_b.phy.kind_s  <= _4241_;
   always @(posedge CLK_i)
-    \u_xspi_b.phy.last_s  <= _3811_;
+    \u_xspi_b.phy.last_s  <= _4242_;
+  assign \u_xspi_a.s_mask  = \u_xspi_a.phy.slot_mask_i ;
+  assign \u_xspi_a.s_last  = \u_xspi_a.phy.slot_last_i ;
+  assign \u_xspi_a.s_fault_o  = \u_xspi_a.ctrl.faute_r ;
+  assign \u_xspi_a.s_cs_i  = \u_xspi_a.ctrl.s_cs_i ;
+  assign \u_xspi_a.s_addr_i  = \u_xspi_a.ctrl.s_addr_i ;
+  assign \u_xspi_a.rx_valid  = \u_xspi_a.ctrl.rx_valid_i ;
+  assign \u_xspi_a.rx_byte  = \u_xspi_a.ctrl.rx_byte_i ;
+  assign \u_xspi_a.rwds_oe_o  = \u_xspi_a.phy.rwds_oe_r ;
+  assign \u_xspi_a.rwds_o  = \u_xspi_a.phy.rwds_r ;
+  assign \u_xspi_a.rwds_lvl  = \u_xspi_a.ctrl.rwds_level_i ;
+  assign \u_xspi_a.rwds_i  = XA_DQS_i;
+  assign \u_xspi_a.reset_i  = \u_i2c.bits.reset_i ;
+  assign \u_xspi_a.reg_we_i  = \u_xspi_a.ctrl.reg_we_i ;
+  assign \u_xspi_a.reg_wdata_i  = \u_i2c.wdata_i ;
+  assign \u_xspi_a.reg_rdata_o  = \u_registres.rdata_i [159:128];
+  assign _2565_[8:0] = \u_xspi_a.ctrl.n_tot ;
+  assign _2564_[8:0] = \u_xspi_a.ctrl.n_att ;
+  assign _2562_[8:0] = \u_xspi_a.ctrl.n_adr ;
+  assign \u_xspi_a.reg_addr_i  = \u_registres.num [3:0];
+  assign \u_xspi_a.pr_valid  = \u_xspi_a.ctrl.probe_valid_i ;
+  assign \u_xspi_a.pr_rwds  = \u_xspi_a.ctrl.probe_rwds_i ;
+  assign \u_xspi_a.mode_8d  = \u_xspi_a.ctrl.c_8d ;
+  assign \u_xspi_a.kind  = \u_xspi_a.phy.slot_kind_i ;
+  assign \u_xspi_a.dq_oe_o  = \u_xspi_a.phy.oe_r ;
+  assign \u_xspi_a.dq_o  = \u_xspi_a.phy.dq_r ;
+  assign \u_xspi_a.dq_i  = XA_DQ_i;
   assign \u_xspi_a.div  = \u_xspi_a.ctrl.ctrl [3:0];
   assign \u_xspi_a.cs_type_o  = { \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] };
   assign \u_xspi_a.cs_size_o  = { \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] };
@@ -16856,22 +17874,6 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_xspi_a.clk_i  = CLK_i;
   assign \u_xspi_a.byte  = \u_xspi_a.phy.slot_byte_i ;
   assign \u_xspi_a.busy  = \u_xspi_a.ctrl.phy_busy_i ;
-  assign \u_xspi_a.s_mask  = \u_xspi_a.phy.slot_mask_i ;
-  assign \u_xspi_a.s_probe  = \u_xspi_a.phy.slot_probe_i ;
-  assign \u_xspi_a.s_rdata_o  = \u_xspi_a.ctrl.s_rdata_o ;
-  assign \u_xspi_a.s_ready_o  = \u_xspi_a.ctrl.pret ;
-  assign \u_xspi_a.s_req_i  = \u_xspi_a.ctrl.s_req_i ;
-  assign \u_xspi_a.s_rvalid_o  = \u_xspi_a.ctrl.rvalid ;
-  assign \u_xspi_a.s_rwds  = \u_xspi_a.phy.slot_rwds_i ;
-  assign _2134_[8:0] = \u_xspi_a.ctrl.n_tot ;
-  assign _2133_[8:0] = \u_xspi_a.ctrl.n_att ;
-  assign _2131_[8:0] = \u_xspi_a.ctrl.n_adr ;
-  assign \u_xspi_a.s_take  = \u_xspi_a.ctrl.slot_take_i ;
-  assign \u_xspi_a.s_valid  = \u_xspi_a.phy.slot_valid_i ;
-  assign \u_xspi_a.s_wdata_i  = \u_xspi_a.ctrl.s_wdata_i ;
-  assign \u_xspi_a.s_write_i  = \u_xspi_a.ctrl.s_write_i ;
-  assign \u_xspi_a.sclk_o  = XA_SCLK_o;
-  assign \u_xspi_a.smp  = \u_xspi_a.ctrl.ctrl [5:4];
   assign \u_xspi_a.ctrl.slot_valid_o  = \u_xspi_a.phy.slot_valid_i ;
   assign \u_xspi_a.phy.slot_take_o  = \u_xspi_a.ctrl.slot_take_i ;
   assign \u_xspi_a.phy.sclk_o  = XA_SCLK_o;
@@ -16906,6 +17908,13 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_xspi_a.ctrl.slot_kind_o  = \u_xspi_a.phy.slot_kind_i ;
   assign \u_xspi_a.ctrl.slot_byte_o  = \u_xspi_a.phy.slot_byte_i ;
   assign \u_xspi_a.ctrl.sample_o  = \u_xspi_a.ctrl.ctrl [5:4];
+  assign \u_xspi_a.ctrl.s_rvalid_o  = \u_xspi_a.ctrl.rvalid ;
+  assign \u_xspi_a.ctrl.s_ready_o  = \u_xspi_a.ctrl.pret ;
+  assign \u_xspi_a.ctrl.s_fault_o  = \u_xspi_a.ctrl.faute_r ;
+  assign \u_xspi_a.ctrl.reset_i  = \u_i2c.bits.reset_i ;
+  assign \u_xspi_a.ctrl.reg_wdata_i  = \u_i2c.wdata_i ;
+  assign \u_xspi_a.ctrl.reg_rdata_o  = \u_registres.rdata_i [159:128];
+  assign \u_xspi_a.ctrl.reg_addr_i  = \u_registres.num [3:0];
   assign \u_uart.addr_i  = \u_registres.num [1:0];
   assign \u_uart.clk_i  = CLK_i;
   assign \u_uart.rdata_o  = { 13'h0000, \u_registres.rdata_i [82:64] };
@@ -16941,13 +17950,6 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tap.tms_i  = TMS_i;
   assign \u_tap.wdata  = { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] };
   assign \u_tap.wdata_o  = { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] };
-  assign \u_xspi_a.ctrl.s_rvalid_o  = \u_xspi_a.ctrl.rvalid ;
-  assign \u_xspi_a.ctrl.s_ready_o  = \u_xspi_a.ctrl.pret ;
-  assign \u_xspi_a.ctrl.s_fault_o  = \u_xspi_a.ctrl.faute_r ;
-  assign \u_xspi_a.ctrl.reset_i  = \u_i2c.bits.reset_i ;
-  assign \u_xspi_a.ctrl.reg_wdata_i  = \u_i2c.wdata_i ;
-  assign \u_xspi_a.ctrl.reg_rdata_o  = \u_registres.rdata_i [159:128];
-  assign \u_xspi_a.ctrl.reg_addr_i  = \u_registres.num [3:0];
   assign \u_tahx_1.attr_en_i  = 1'h1;
   assign \u_tahx_1.boot_block_i  = \u_tahx_1.u_core.boot_block_i ;
   assign \u_tahx_1.boot_sel_i  = \u_matrice.boot_sel_i ;
@@ -16964,11 +17966,12 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tahx_1.d_write_o  = \u_matrice.d_write_i ;
   assign \u_tahx_1.d_wstrb_o  = 8'hff;
   assign \u_tahx_1.dbg_addr_i  = \u_debug.adr_i ;
-  assign \u_tahx_1.dbg_fault_o  = \u_tahx_1.dbg_rsp [65];
-  assign \u_tahx_1.dbg_rdata_o  = \u_tahx_1.dbg_rsp [64:1];
+  assign \u_tahx_1.dbg_fault_o  = \u_debug.m_fault_i ;
+  assign \u_tahx_1.dbg_rdata_o  = \u_tahx_1.u_attributs.rsp [64:1];
   assign \u_tahx_1.dbg_ready_o  = \u_debug.m_ready_i ;
   assign \u_tahx_1.dbg_req_i  = \u_tahx_1.u_attributs.g_req_i ;
-  assign \u_tahx_1.dbg_rvalid_o  = \u_tahx_1.dbg_rsp [0];
+  assign \u_tahx_1.dbg_rsp  = { \u_debug.m_fault_i , \u_tahx_1.u_attributs.rsp [64:1], \u_debug.m_rvalid_i  };
+  assign \u_tahx_1.dbg_rvalid_o  = \u_debug.m_rvalid_i ;
   assign \u_tahx_1.dbg_size_i  = \u_debug.ctl [7:6];
   assign \u_tahx_1.dbg_wdata_i  = { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] };
   assign \u_tahx_1.dbg_write_i  = \u_debug.ctl [5];
@@ -16979,6 +17982,7 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tahx_1.dq_block  = { \u_tahx_1.u_core.decode_block_i [827:807], 32'h00000000, \u_tahx_1.u_core.decode_block_i [774:742], 32'h00000000, \u_tahx_1.u_core.decode_block_i [709:622], \u_tahx_1.dq_slot [0], 621'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
   assign \u_tahx_1.dq_count  = \u_tahx_1.u_core.decode_count_i ;
   assign \u_tahx_1.dq_slot [142:1] = { \u_tahx_1.u_core.decode_block_i [827:807], \u_tahx_1.u_core.decode_block_i [774:742], \u_tahx_1.u_core.decode_block_i [709:622] };
+  assign \u_tahx_1.exec_mem_rsp  = { \u_tahx_1.u_core.exec_mem_rsp_i.fault , \u_tahx_1.u_attributs.rsp [64:1], \u_tahx_1.u_core.exec_mem_rsp_i.valid  };
   assign \u_tahx_1.exit_code_o  = \u_systeme.exit_code_i ;
   assign \u_tahx_1.fcode_o  = \u_systeme.fcode_i ;
   assign \u_tahx_1.fe_block  = { \u_tahx_1.u_instruction.dp_block [571:551], 32'h00000000, \u_tahx_1.u_instruction.dp_block [550:518], 32'h00000000, \u_tahx_1.u_instruction.dp_block [517:408], 32'h00000000, \u_tahx_1.u_instruction.dp_block [407:375], 32'h00000000, \u_tahx_1.u_instruction.dp_block [374:265], 32'h00000000, \u_tahx_1.u_instruction.dp_block [264:232], 32'h00000000, \u_tahx_1.u_instruction.dp_block [231:122], 32'h00000000, \u_tahx_1.u_instruction.dp_block [121:89], 32'h00000000, \u_tahx_1.u_instruction.dp_block [88:0] };
@@ -17025,14 +18029,13 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tahx_1.u_attributs.r_fault_i  = \u_registres.faute ;
   assign \u_tahx_1.u_attributs.r_addr_o  = \u_tahx_1.u_attributs.req [22:3];
   assign \u_tahx_1.u_attributs.null_guard_i  = \u_systeme.ng ;
-  assign \u_tahx_1.u_attributs.hors  = \u_tahx_1.u_attributs.dc_req_o.outside ;
   assign \u_tahx_1.u_attributs.halted_i  = \u_debug.halted_i ;
   assign \u_tahx_1.u_attributs.g_write_i  = \u_debug.ctl [5];
   assign \u_tahx_1.u_attributs.g_wdata_i [31:0] = \u_debug.wdata_i [31:0];
   assign \u_tahx_1.u_attributs.g_size_i  = \u_debug.ctl [7:6];
-  assign \u_tahx_1.u_attributs.g_rsp_o.valid  = \u_tahx_1.dbg_rsp [0];
-  assign \u_tahx_1.u_attributs.g_rsp_o.rdata  = \u_tahx_1.dbg_rsp [64:1];
-  assign \u_tahx_1.u_attributs.g_rsp_o.fault  = \u_tahx_1.dbg_rsp [65];
+  assign \u_tahx_1.u_attributs.g_rsp_o.valid  = \u_debug.m_rvalid_i ;
+  assign \u_tahx_1.u_attributs.g_rsp_o.rdata  = \u_tahx_1.u_attributs.rsp [64:1];
+  assign \u_tahx_1.u_attributs.g_rsp_o.fault  = \u_debug.m_fault_i ;
   assign \u_tahx_1.u_attributs.g_ready_o  = \u_debug.m_ready_i ;
   assign \u_tahx_1.u_attributs.g_addr_i  = \u_debug.adr_i ;
   assign \u_tahx_1.u_attributs.dc_req_o.write  = \u_tahx_1.u_attributs.req [1];
@@ -17043,9 +18046,9 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tahx_1.u_attributs.cs_type_i  = { \u_xspi_b.ctrl.cfg [25:24], \u_xspi_b.ctrl.cfg [57:56], \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] };
   assign \u_tahx_1.u_attributs.cs_size_i  = { \u_xspi_b.ctrl.cfg [30:26], \u_xspi_b.ctrl.cfg [62:58], \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] };
   assign \u_tahx_1.u_attributs.clk_i  = CLK_i;
-  assign \u_tahx_1.u_attributs.c_rsp_o.valid  = \u_tahx_1.exec_mem_rsp [0];
-  assign \u_tahx_1.u_attributs.c_rsp_o.rdata  = \u_tahx_1.exec_mem_rsp [64:1];
-  assign \u_tahx_1.u_attributs.c_rsp_o.fault  = \u_tahx_1.exec_mem_rsp [65];
+  assign \u_tahx_1.u_attributs.c_rsp_o.valid  = \u_tahx_1.u_core.exec_mem_rsp_i.valid ;
+  assign \u_tahx_1.u_attributs.c_rsp_o.rdata  = \u_tahx_1.u_attributs.rsp [64:1];
+  assign \u_tahx_1.u_attributs.c_rsp_o.fault  = \u_tahx_1.u_core.exec_mem_rsp_i.fault ;
   assign \u_tahx_1.u_attributs.c_req_i.write  = \u_tahx_1.exec_mem_req [1];
   assign \u_tahx_1.u_attributs.c_req_i.wdata  = \u_tahx_1.exec_mem_req [132:69];
   assign \u_tahx_1.u_attributs.c_req_i.valid  = \u_tahx_1.exec_mem_req [0];
@@ -17056,6 +18059,11 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tahx_1.u_attributs.boot_sel_i  = \u_matrice.boot_sel_i ;
   assign \u_tahx_1.u_attributs.attr_en_i  = 1'h1;
   assign \u_xspi_a.ctrl.mode_8d_o  = \u_xspi_a.ctrl.c_8d ;
+  assign \u_xspi_a.ctrl.div_o  = \u_xspi_a.ctrl.ctrl [3:0];
+  assign \u_xspi_a.ctrl.cs_type_o  = { \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] };
+  assign \u_xspi_a.ctrl.cs_size_o  = { \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] };
+  assign \u_xspi_a.ctrl.cs_sel_o  = \u_xspi_a.ctrl.cs_l ;
+  assign \u_xspi_a.ctrl.clk_i  = CLK_i;
   assign \u_xspi_b.phy.busy_o  = \u_xspi_b.ctrl.phy_busy_i ;
   assign \u_xspi_b.phy.clk_i  = CLK_i;
   assign \u_xspi_b.phy.cs_n_o  = \u_xspi_b.phy.cs_n ;
@@ -17086,9 +18094,9 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tahx_1.u_core.u_backend.frame_rsp_i  = \u_tahx_1.u_core.stack_rsp_pa_s ;
   assign \u_tahx_1.u_core.u_backend.issue_ready_o  = \u_tahx_1.u_core.backend_issue_ready_s ;
   assign \u_tahx_1.u_core.u_backend.mem_ready_i  = \u_tahx_1.u_core.exec_mem_ready_i ;
-  assign \u_tahx_1.u_core.u_backend.mem_rsp_i.fault  = \u_tahx_1.exec_mem_rsp [65];
-  assign \u_tahx_1.u_core.u_backend.mem_rsp_i.rdata  = \u_tahx_1.exec_mem_rsp [64:1];
-  assign \u_tahx_1.u_core.u_backend.mem_rsp_i.valid  = \u_tahx_1.exec_mem_rsp [0];
+  assign \u_tahx_1.u_core.u_backend.mem_rsp_i.fault  = \u_tahx_1.u_core.exec_mem_rsp_i.fault ;
+  assign \u_tahx_1.u_core.u_backend.mem_rsp_i.rdata  = \u_tahx_1.u_attributs.rsp [64:1];
+  assign \u_tahx_1.u_core.u_backend.mem_rsp_i.valid  = \u_tahx_1.u_core.exec_mem_rsp_i.valid ;
   assign \u_tahx_1.u_core.u_backend.reset_i  = \u_tahx_1.reset_i ;
   assign \u_tahx_1.u_core.u_backend.stack_maint_done_i  = \u_tahx_1.u_core.stack_maint_done_s ;
   assign \u_tahx_1.u_core.u_backend.sync_valid_i  = \u_tahx_1.u_core.sync_valid_s ;
@@ -17130,9 +18138,7 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_tahx_1.u_core.fpc_o  = { 32'h00000000, \u_debug.fpc_i  };
   assign \u_tahx_1.u_core.fcode_o  = \u_systeme.fcode_i ;
   assign \u_tahx_1.u_core.exit_code_o  = \u_systeme.exit_code_i ;
-  assign \u_tahx_1.u_core.exec_mem_rsp_i.valid  = \u_tahx_1.exec_mem_rsp [0];
-  assign \u_tahx_1.u_core.exec_mem_rsp_i.rdata  = \u_tahx_1.exec_mem_rsp [64:1];
-  assign \u_tahx_1.u_core.exec_mem_rsp_i.fault  = \u_tahx_1.exec_mem_rsp [65];
+  assign \u_tahx_1.u_core.exec_mem_rsp_i.rdata  = \u_tahx_1.u_attributs.rsp [64:1];
   assign \u_tahx_1.u_core.exec_mem_req_o.write  = \u_tahx_1.exec_mem_req [1];
   assign \u_tahx_1.u_core.exec_mem_req_o.wdata  = \u_tahx_1.exec_mem_req [132:69];
   assign \u_tahx_1.u_core.exec_mem_req_o.valid  = \u_tahx_1.exec_mem_req [0];
@@ -17164,14 +18170,9 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_xspi_b.phy.sample_i  = \u_xspi_b.ctrl.ctrl [5:4];
   assign \u_xspi_b.phy.sclk_o  = XB_SCLK_o;
   assign \u_xspi_b.phy.slot_take_o  = \u_xspi_b.ctrl.slot_take_i ;
-  assign \u_xspi_a.ctrl.div_o  = \u_xspi_a.ctrl.ctrl [3:0];
-  assign \u_xspi_a.ctrl.cs_type_o  = { \u_xspi_a.ctrl.cfg [25:24], \u_xspi_a.ctrl.cfg [57:56] };
-  assign \u_xspi_a.ctrl.cs_size_o  = { \u_xspi_a.ctrl.cfg [30:26], \u_xspi_a.ctrl.cfg [62:58] };
-  assign \u_xspi_a.ctrl.cs_sel_o  = \u_xspi_a.ctrl.cs_l ;
-  assign \u_xspi_a.ctrl.clk_i  = CLK_i;
-  assign _2999_[8:0] = \u_xspi_b.ctrl.n_adr ;
-  assign _3001_[8:0] = \u_xspi_b.ctrl.n_att ;
-  assign _3002_[8:0] = \u_xspi_b.ctrl.n_tot ;
+  assign _3430_[8:0] = \u_xspi_b.ctrl.n_adr ;
+  assign _3432_[8:0] = \u_xspi_b.ctrl.n_att ;
+  assign _3433_[8:0] = \u_xspi_b.ctrl.n_tot ;
   assign \u_tahx_1.u_frontend_control.system_redirect_pc_i  = { 32'h00000000, \u_tahx_1.u_core.system_redirect_pc_pa_s  };
   assign \u_tahx_1.u_frontend_control.stack_idle_i  = \u_tahx_1.u_core.stack_idle_s ;
   assign \u_tahx_1.u_frontend_control.retire_o  = { \u_tahx_1.retire [623:617], \u_tahx_1.u_instruction.retire_i [616:608], \u_tahx_1.retire [607:544], \u_tahx_1.u_instruction.retire_i [543:541], 1'h0, \u_tahx_1.retire [539:485], \u_tahx_1.u_instruction.retire_i [484:476], 7'h00, \u_tahx_1.u_instruction.retire_i [468], 468'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
@@ -17270,6 +18271,10 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_matrice.s_rvalid_i  = { \u_xspi_a.ctrl.rvalid , \u_xspi_b.ctrl.rvalid  };
   assign \u_matrice.s_wdata_o  = { \u_xspi_a.ctrl.s_wdata_i , \u_xspi_a.ctrl.s_wdata_i  };
   assign \u_matrice.s_write_o  = { \u_xspi_a.ctrl.s_write_i , \u_xspi_b.ctrl.s_write_i  };
+  assign \u_xspi_a.smp  = \u_xspi_a.ctrl.ctrl [5:4];
+  assign \u_xspi_a.sclk_o  = XA_SCLK_o;
+  assign \u_xspi_a.s_write_i  = \u_xspi_a.ctrl.s_write_i ;
+  assign \u_xspi_a.s_wdata_i  = \u_xspi_a.ctrl.s_wdata_i ;
   assign \u_i2c.addr_i  = \u_registres.num [1:0];
   assign \u_i2c.b_bit  = \u_i2c.bits.cmd_bit_i ;
   assign \u_i2c.b_cmd  = \u_i2c.bits.cmd_i ;
@@ -17315,10 +18320,8 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_debug.halt_cause_i  = { 5'h00, \u_systeme.halt_cause_i  };
   assign \u_debug.halt_req_o  = \u_tahx_1.u_core.halt_req_i ;
   assign \u_debug.m_addr_o  = \u_debug.adr_i ;
-  assign \u_debug.m_fault_i  = \u_tahx_1.dbg_rsp [65];
-  assign \u_debug.m_rdata_i  = \u_tahx_1.dbg_rsp [64:1];
+  assign \u_debug.m_rdata_i  = \u_tahx_1.u_attributs.rsp [64:1];
   assign \u_debug.m_req_o  = \u_tahx_1.u_attributs.g_req_i ;
-  assign \u_debug.m_rvalid_i  = \u_tahx_1.dbg_rsp [0];
   assign \u_debug.m_size_o  = \u_debug.ctl [7:6];
   assign \u_debug.m_wdata_o  = { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] };
   assign \u_debug.m_write_o  = \u_debug.ctl [5];
@@ -17396,12 +18399,12 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign dbg_write = \u_debug.ctl [5];
   assign dbg_wdata = { \u_tahx_1.u_attributs.g_wdata_i [63:32], \u_debug.wdata_i [31:0] };
   assign dbg_size = \u_debug.ctl [7:6];
-  assign dbg_rvalid = \u_tahx_1.dbg_rsp [0];
+  assign dbg_rvalid = \u_debug.m_rvalid_i ;
   assign dbg_resume_pc = \u_debug.dpc ;
   assign dbg_req = \u_tahx_1.u_attributs.g_req_i ;
   assign dbg_ready = \u_debug.m_ready_i ;
-  assign dbg_rdata = \u_tahx_1.dbg_rsp [64:1];
-  assign dbg_fault = \u_tahx_1.dbg_rsp [65];
+  assign dbg_rdata = \u_tahx_1.u_attributs.rsp [64:1];
+  assign dbg_fault = \u_debug.m_fault_i ;
   assign dbg_addr = { 32'h00000000, \u_debug.adr_i  };
   assign d_write = \u_matrice.d_write_i ;
   assign d_wdata = \u_xspi_a.ctrl.s_wdata_i ;
@@ -17488,26 +18491,12 @@ module TAHX_SOC(CLK_i, RESET_i, XA_DQ_i, XA_DQS_i, XB_DQ_i, XB_DQS_i, UART_RX_i,
   assign \u_xspi_b.clk_i  = CLK_i;
   assign \u_xspi_b.byte  = \u_xspi_b.phy.slot_byte_i ;
   assign \u_xspi_b.busy  = \u_xspi_b.ctrl.phy_busy_i ;
-  assign \u_xspi_a.s_last  = \u_xspi_a.phy.slot_last_i ;
-  assign \u_xspi_a.s_fault_o  = \u_xspi_a.ctrl.faute_r ;
-  assign \u_xspi_a.s_cs_i  = \u_xspi_a.ctrl.s_cs_i ;
-  assign \u_xspi_a.s_addr_i  = \u_xspi_a.ctrl.s_addr_i ;
-  assign \u_xspi_a.rx_valid  = \u_xspi_a.ctrl.rx_valid_i ;
-  assign \u_xspi_a.rx_byte  = \u_xspi_a.ctrl.rx_byte_i ;
-  assign \u_xspi_a.rwds_oe_o  = \u_xspi_a.phy.rwds_oe_r ;
-  assign \u_xspi_a.rwds_o  = \u_xspi_a.phy.rwds_r ;
-  assign \u_xspi_a.rwds_lvl  = \u_xspi_a.ctrl.rwds_level_i ;
-  assign \u_xspi_a.rwds_i  = XA_DQS_i;
-  assign \u_xspi_a.reset_i  = \u_i2c.bits.reset_i ;
-  assign \u_xspi_a.reg_we_i  = \u_xspi_a.ctrl.reg_we_i ;
-  assign \u_xspi_a.reg_wdata_i  = \u_i2c.wdata_i ;
-  assign \u_xspi_a.reg_rdata_o  = \u_registres.rdata_i [159:128];
-  assign \u_xspi_a.reg_addr_i  = \u_registres.num [3:0];
-  assign \u_xspi_a.pr_valid  = \u_xspi_a.ctrl.probe_valid_i ;
-  assign \u_xspi_a.pr_rwds  = \u_xspi_a.ctrl.probe_rwds_i ;
-  assign \u_xspi_a.mode_8d  = \u_xspi_a.ctrl.c_8d ;
-  assign \u_xspi_a.kind  = \u_xspi_a.phy.slot_kind_i ;
-  assign \u_xspi_a.dq_oe_o  = \u_xspi_a.phy.oe_r ;
-  assign \u_xspi_a.dq_o  = \u_xspi_a.phy.dq_r ;
-  assign \u_xspi_a.dq_i  = XA_DQ_i;
+  assign \u_xspi_a.s_valid  = \u_xspi_a.phy.slot_valid_i ;
+  assign \u_xspi_a.s_take  = \u_xspi_a.ctrl.slot_take_i ;
+  assign \u_xspi_a.s_rwds  = \u_xspi_a.phy.slot_rwds_i ;
+  assign \u_xspi_a.s_rvalid_o  = \u_xspi_a.ctrl.rvalid ;
+  assign \u_xspi_a.s_req_i  = \u_xspi_a.ctrl.s_req_i ;
+  assign \u_xspi_a.s_ready_o  = \u_xspi_a.ctrl.pret ;
+  assign \u_xspi_a.s_rdata_o  = \u_xspi_a.ctrl.s_rdata_o ;
+  assign \u_xspi_a.s_probe  = \u_xspi_a.phy.slot_probe_i ;
 endmodule
