@@ -2,7 +2,7 @@
 
 Document pour reprendre dans une nouvelle conversation. Il remplace la passation du
 16 novembre ; le soir du 18, § 5.3 (la puce : `pnr_InO/puce`) ; le 21, § 5.4 (essais de
-la puce chez Vincent), § 5.5 (RWDS, latence variable des PSRAM), § 5.6 à § 5.8 (STA
+la puce chez Vincent), § 5.5 (RWDS, latence variable des PSRAM), § 5.6 à § 5.9 (STA
 de la puce routée). Références :
 - architecture : `ARCHI_SOC_TAHX.md` (§ 3-6 SoC, § 8 plan et STA d'assemblage) ;
 - budget de timing à deux niveaux : `synth_InO/sta/assemblage/BUDGET_TIMING.md`
@@ -505,7 +505,34 @@ l'écart sur tous les chemins macro → registre. Les 300 µm venaient de la
 configuration d'assemblage, où l'arbre était petit. Essai :
 `generer_puce.py ... --var CTS_CLK_MAX_WIRE_LENGTH=2000`.
 
-Reste pour achever la puce : arbre d'horloge et derniers chemins de setup (§ 5.8) ;
+### 5.9 Quatrième STA (22 novembre, `CTS_CLK_MAX_WIRE_LENGTH` = 2000 ; patch 0018)
+
+| coin | setup | hold |
+|---|---|---|
+| lent | **−0,91 ns**, TNS −3,60, 22 violations | +0,38 |
+| typique | +0,81 | +0,24 |
+| rapide | +0,78 | +0,12 |
+
+Max cap 0, max slew 20. `repair_clock_nets` : 13 tampons dans 7 nets (318 dans 124
+avant).
+- 19 des 22 violations, dont les trois pires (−0,91, −0,78, −0,43) : system →
+  entier → READY du cache → **`dm_rdata`** (64 bascules du module de débogage), avec
+  encore 17 cellules de retard de hold (10,5 ns). Cône bit à bit sur la netlist
+  extraite : `exec_ready_o` du cache atteint 143 bascules, dont 128 entrées de
+  `dm_rdata` (donnée et validation). Cause : `DEBUG_MODULE` prenait la réponse sur
+  `M_RVALID and (attente or M_READY)`, pour une réponse dans le cycle même de
+  l'acceptation, impossible par `INO_ATTRIBUTS` (réponse au plus tôt au cycle
+  suivant). **0018 : `M_RVALID and attente`** ; bancs S9 et S13 inchangés, suite
+  complète 60 tests OK ; `exec_ready_o` n'atteint plus que 10 bascules (états
+  d'`INO_ATTRIBUTS`, de `SOC_REGISTRES` et du débogueur). `generer_puce.py` écrit
+  désormais `CTS_CLK_MAX_WIRE_LENGTH: 2000`.
+- Restent : stack `commit_o.slot` → `u_frontend_control` −0,18 (cellules de hold),
+  cache → stack −0,09 (donnée chargée), system → stack −0,05 (tour de READY).
+- `arbre_horloge.py` ne sortait rien après la racine (exception sur la sortie
+  d'erreur) : 0018 écrit la trace sur la sortie standard, ligne à ligne.
+
+Reste pour achever la puce : arbre d'horloge et derniers chemins de setup (§ 5.8,
+§ 5.9) ;
 antennes ; budget d'E/S xSPI (horloge générée
 sur SCLK, temps des mémoires, plots) ; délai de garde xSPI ; cellules BSR et BSDL
 (liste des plots : `plots.py --md`) ; `RESUME_PC_i` sur 32 bits ; signoff complet (DRC,
@@ -540,7 +567,9 @@ entrée, latence variable ; 0013 cette passation ; 0014 READY indépendant de l'
 `--marge-hold`, passation § 5.6 ; 0015 `outside` par masques en bascules,
 réparations après routage global activées, passation § 5.7 ; 0016
 `arbre_horloge.py`, `generer_puce.py --var`, passation § 5.8 ; 0017 contrôle du
-fichier dans `arbre_horloge.py`, passation (cause de l'écart d'horloge).
+fichier dans `arbre_horloge.py`, passation (cause de l'écart d'horloge) ; 0018
+`DEBUG_MODULE` sans `M_READY` dans la prise de la réponse, `generer_puce.py` :
+`CTS_CLK_MAX_WIRE_LENGTH` = 2000 par défaut, passation § 5.9.
 
 ## 8. Outils
 

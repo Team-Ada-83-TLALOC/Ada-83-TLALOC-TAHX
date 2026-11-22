@@ -22,7 +22,8 @@ use ieee.numeric_std.all;
         -- Acces memoire : coeur arrete seulement (sinon ACC_REFUSE), par le port maitre
         -- M_* (vers le port EXEC du cache de donnees au sommet : il voit les lignes sales,
         -- ARCHI § 6) : requete tenue jusqu'a M_READY, puis une reponse M_RVALID (donnee,
-        -- M_FAULT), pour une lecture comme pour une ecriture.
+        -- M_FAULT), pour une lecture comme pour une ecriture, au plus tot le cycle qui
+        -- suit l'acceptation.
         -- Registres internes (INTERNE) : 0 DPC (lecture, ecriture ; charge depuis
         -- HALT_PC_i a chaque arret, presente sur RESUME_PC_o), 1 HALT_PC, 2 FPC, 3 FCODE,
         -- 4 HALT_CAUSE. Autres numeros : faute.
@@ -164,7 +165,10 @@ begin
                if attente = '0' and M_READY_i = '1' then
                   attente <= '1';
                end if;
-               if M_RVALID_i = '1' and ( attente = '1' or M_READY_i = '1' ) then
+               -- reponse au plus tot le cycle qui suit l'acceptation (port EXEC du
+               -- cache par INO_ATTRIBUTS) : M_READY_i n'entre pas ici (STA de la puce,
+               -- 22 novembre : READY, tard dans le cycle, validait les 64 bascules de rdata)
+               if M_RVALID_i = '1' and attente = '1' then
                   occupe <= '0'; attente <= '0'; fait <= '1'; faute <= M_FAULT_i;
                   if ctl( 5 ) = '0' then rdata <= M_RDATA_i; end if;
                end if;

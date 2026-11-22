@@ -54,8 +54,8 @@ def xy(it, um):
         bx = it.getBBox()
     except Exception:
         bx = None
-    if bx is None or bx.dx() == 0 and bx.dy() == 0:
-        bx = it.getInst().getBBox()
+    if bx is None or bx.xMax() - bx.xMin() == 0 and bx.yMax() - bx.yMin() == 0:
+        bx = it.getInst().getBBox()     # dbBox : xMin, xMax, yMin, yMax
     return (bx.xMin() + bx.xMax()) / 2 / um, (bx.yMin() + bx.yMax()) / 2 / um
 
 
@@ -86,6 +86,10 @@ def pct(v, p):
 
 
 def main():
+    try:
+        sys.stdout.reconfigure(line_buffering=True)   # rien de perdu si OpenROAD s'arrete
+    except Exception:
+        pass
     chemin, racine, seuil = args()
     if not os.path.isfile(chemin):
         # read_db s'arrete sinon sur une exception C++ (basic_ios::clear) sans message clair
@@ -164,4 +168,9 @@ def main():
         print(f"  {dp:7.0f} um  pilote {pil:32s} {nc:3d} charges  net {net}")
 
 
-main()
+try:
+    main()
+except Exception:                       # trace sur la sortie standard, avec le reste
+    import traceback
+    traceback.print_exc(file=sys.stdout)
+    sys.exit(1)

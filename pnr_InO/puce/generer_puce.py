@@ -224,7 +224,11 @@ def main():
       "    Metal4: { res: 6.31424E-04, cap: 1.66454E-04 }")
     w("DESIGN_REPAIR_MAX_WIRE_LENGTH: 500\nGRT_DESIGN_REPAIR_MAX_WIRE_LENGTH: 500")
     w("DESIGN_REPAIR_MAX_SLEW_PCT: 25\nGRT_DESIGN_REPAIR_MAX_SLEW_PCT: 25")
-    w("CTS_CLK_MAX_WIRE_LENGTH: 300\nCTS_DISTANCE_BETWEEN_BUFFERS: 300")
+    # 300 um (assemblage) : repair_clock_nets coupait apres l'equilibrage de la CTS
+    # l'arbre des registres, qui couvre la puce (318 tampons, registres ~3 ns en
+    # retard, cellules de hold en masse ; RSZ-0065 : optimum ~2 278 um). 2000 : 13
+    # tampons (STA du 22 novembre, passation § 5.8 - 5.9).
+    w("CTS_CLK_MAX_WIRE_LENGTH: 2000\nCTS_DISTANCE_BETWEEN_BUFFERS: 300")
     w("DIODE_CELL: sg13cmos5l_antennanp/A")
     w(f"DRT_ANTENNA_REPAIR_ITERS: {a.drt_antennes}")
     if not a.sans_reparations_grt:
