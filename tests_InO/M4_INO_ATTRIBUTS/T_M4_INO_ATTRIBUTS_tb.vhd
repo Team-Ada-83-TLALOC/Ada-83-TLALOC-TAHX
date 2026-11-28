@@ -102,8 +102,11 @@ begin
 
    -- cache : READY combinatoire au repos (comme INO_DCACHE_CORE en LIBRE)
    dc_ready <= dc_req.valid and not dc_occupe and not dc_bloque;
-   dc_rsp   <= ( valid => '1', rdata => not ( x"00000000" & std_logic_vector( dc_der.address ) ),
-                 fault => dc_der.outside ) when dc_occupe = '1' and dc_cpt = lat else NO_MEM_RESPONSE;
+   -- donnee nulle pour une faute, comme INO_DCACHE_CORE (result remis a 0)
+   dc_rsp   <= ( valid => '1', rdata => ( others => '0' ), fault => '1' )
+               when dc_occupe = '1' and dc_cpt = lat and dc_der.outside = '1' else
+               ( valid => '1', rdata => not ( x"00000000" & std_logic_vector( dc_der.address ) ),
+                 fault => '0' ) when dc_occupe = '1' and dc_cpt = lat else NO_MEM_RESPONSE;
    CACHE : process( clk )
    begin
       if rising_edge( clk ) then

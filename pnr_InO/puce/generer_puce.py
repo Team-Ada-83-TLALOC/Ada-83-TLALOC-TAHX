@@ -12,6 +12,8 @@ Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 27.5] [--anneau 380]
                                      [--decale MACRO=dx,dy ...] [--drt-antennes 3]
                                      [--diodes] [--marge-hold 0.15]
                                      [--sans-reparations-grt] [--var CLE=VALEUR ...]
+                                     [--remplissage dense|pdk] [--ecart-remplissage 0.42]
+                                     [--origine-remplissage auto|fixe|multi] [--barres-remplissage 12,8,4]
 Ecrit pnr_InO/puce/config_puce_<plan>.yaml (plan v11h par defaut). Avant :
   pnr_InO/puce/extraire_soc.sh     # src/tahx_soc_sommet.v (TAHX_SOC hors macros)
   pnr_InO/puce/plots.py            # src/tahx_puce.v (plots), listes PAD_*
@@ -42,11 +44,17 @@ Antennes (21 novembre, RUN_2026-11-19_11-35-08) : le premier routage detaille fi
   diodes). Corriger les antennes AVANT le routage detaille (--avec-antennes, ou
   --diodes) et limiter --drt-antennes ; --drt-antennes 0 donne en 40 min une puce
   routee sans DRC pour lire la STA, antennes non corrigees.
+Remplissage (KLayout.Filler) : par defaut remplissage/remplir.py, plus dense que celui
+  du PDK en Metal2 a Metal4 (barres de 1 x 12, 8 et 4 um dans le sens prefere puis carres de 1 um,
+  a 0,42 um, origine par ilot : couloirs libres de 1,84 um au lieu de 3,34 um) ; le PDK laissait 61 / 41 / 37 fenetres de 800 um sous
+  25 % (MxFil.h) et Metal2 a 32,7 % (M2.j), dans les zones routees (passation § 5.13).
+  --remplissage pdk revient au script du PDK.
 Etapes sautees : celles de l'assemblage (sans LVS, sans DRC Magic / KLayout pour un
   premier essai ; --verif les garde), OpenROAD.RepairAntennas (GRT-0183, comme
   l'assemblage ; --avec-antennes le garde), Checker.IllegalOverlap (gabarit d'IHP).
 """
 import argparse
+import json
 import math
 import os
 import sys
@@ -88,7 +96,8 @@ def dimension(minimum, cotes):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("plan", nargs="?", default="v11h")
-    ap.add_argument("--periode", type=float, default=27.5)
+    ap.add_argument("--periode", type=float, default=28.5,
+                    help="ns ; 28,5 retenu le 22 novembre (passation § 5.12)")
     ap.add_argument("--anneau", type=float, default=380.0,
                     help="um du bord de la puce au coeur, de chaque cote")
     ap.add_argument("--marge", type=float, default=150.0)
@@ -127,6 +136,22 @@ def main():
                     help="variable LibreLane ajoutee telle quelle a la fin de la configuration "
                          "(essais : CTS_DELAY_BUFFER_DERATE_PCT=..., CTS_CLK_MAX_WIRE_LENGTH=...) ; "
                          "remplace une variable deja ecrite")
+    ap.add_argument("--remplissage", default="dense", choices=["dense", "pdk"],
+                    help="KLayout.Filler : dense (remplissage/remplir.py) ou script du PDK")
+    ap.add_argument("--ecart-remplissage", type=float, default=0.42, metavar="UM",
+                    help="remplissage dense : ecart au metal dessine (>= 0,42, MxFil.c ; plus "
+                         "grand = moins de capacite ajoutee aux fils)")
+    ap.add_argument("--origine-remplissage", default="multi", choices=["auto", "fixe", "multi"],
+                    help="remplissage dense, petits carres : origine par ilot (auto), grille "
+                         "fixe, ou origines multiples (multi, plus long)")
+    ap.add_argument("--barres-remplissage", default="12,8,4", metavar="L1,L2,...",
+                    help="remplissage dense : longueurs (um) des barres de 1 um dans le sens "
+                         "prefere de la couche, posees de la plus longue a la plus courte "
+                         "avant les carres (0 = sans)")
+    ap.add_argument("--activ-partout", action="store_true",
+                    help="remplissage dense : Activ / GatPoly aussi dans le coeur (mode deep, "
+                         "tres lent sur cette puce) ; par defaut, seulement entre le coeur et "
+                         "l'anneau de garde")
     ap.add_argument("--verif", action="store_true",
                     help="garder DRC KLayout / Magic, LVS (sautes par defaut au premier essai)")
     a = ap.parse_args()
@@ -201,6 +226,10 @@ def main():
     w("DESIGN_NAME: tahx_puce")
     w("VERILOG_FILES:\n  - dir::src/tahx_puce.v\n  - dir::src/tahx_soc_sommet.v")
     w("PRIMARY_GDSII_STREAMOUT_TOOL: klayout")
+    # GDS des macros ecrits par KLayout, sans contour PR (189/4) : Magic.StreamOut s'arrete
+    # (« Failed to extract PR boundary from GDSII view of macro »). DRC de signature par
+    # KLayout (jeu de regles d'IHP) ; ni flux Magic, ni DRC Magic, ni XOR Magic / KLayout.
+    w("RUN_MAGIC_STREAMOUT: false\nRUN_MAGIC_DRC: false\nRUN_KLAYOUT_XOR: false")
     w(f"CLOCK_PORT: CLK\nCLOCK_NET: p_clk/p2c\nCLOCK_PERIOD: {a.periode:g}")
     w("PNR_SDC_FILE: dir::tahx_puce.sdc\nSIGNOFF_SDC_FILE: dir::tahx_puce.sdc\n"
       "FALLBACK_SDC: dir::tahx_puce.sdc")
@@ -227,8 +256,10 @@ def main():
     # 300 um (assemblage) : repair_clock_nets coupait apres l'equilibrage de la CTS
     # l'arbre des registres, qui couvre la puce (318 tampons, registres ~3 ns en
     # retard, cellules de hold en masse ; RSZ-0065 : optimum ~2 278 um). 2000 : 13
-    # tampons (STA du 22 novembre, passation § 5.8 - 5.9).
-    w("CTS_CLK_MAX_WIRE_LENGTH: 2000\nCTS_DISTANCE_BETWEEN_BUFFERS: 300")
+    # tampons (STA du 22 novembre, passation § 5.8 - 5.9), mais des nets de feuille
+    # longs (0,72 pF) et du hold entre registres. 1000 : 50 tampons, 12 delaybuf vers
+    # les macros, hold propre (passation § 5.11).
+    w("CTS_CLK_MAX_WIRE_LENGTH: 1000\nCTS_DISTANCE_BETWEEN_BUFFERS: 300")
     w("DIODE_CELL: sg13cmos5l_antennanp/A")
     w(f"DRT_ANTENNA_REPAIR_ITERS: {a.drt_antennes}")
     if not a.sans_reparations_grt:
@@ -237,6 +268,26 @@ def main():
         w("RUN_POST_GRT_DESIGN_REPAIR: true\nRUN_POST_GRT_RESIZER_TIMING: true")
     if a.marge_hold is not None:
         w(f"GRT_RESIZER_HOLD_SLACK_MARGIN: {a.marge_hold:g}")
+    if a.remplissage == "dense":
+        try:
+            barres = sorted((float(x) for x in a.barres_remplissage.split(",")), reverse=True)
+        except ValueError:
+            sys.exit(f"--barres-remplissage : liste de longueurs en um ({a.barres_remplissage})")
+        a.barres_remplissage = ",".join(f"{x:g}" for x in barres)
+        if a.ecart_remplissage < 0.42:
+            sys.exit("--ecart-remplissage : 0,42 um au moins (MxFil.c)")
+        # reglages dans remplissage/reglages.json, lu par remplir.py : toutes les versions
+        # de LibreLane n'ont pas KLAYOUT_FILLER_DEFINES (« Unknown key »)
+        with open(os.path.join(ICI, "remplissage", "reglages.json"), "w") as f:
+            reg = {"ecart_metal": a.ecart_remplissage, "origine": a.origine_remplissage,
+                   "barres": a.barres_remplissage}
+            if not a.activ_partout:
+                # Activ / GatPoly seulement hors du coeur (remplissage_activ.lym)
+                reg["coeur"] = [OX, OY, round(OX + CW, 2), round(OY + CH, 2)]
+            json.dump(reg, f)
+            f.write("\n")
+        w("# remplissage metal dense (remplissage/remplir.py et reglages.json, passation § 5.13)")
+        w("KLAYOUT_FILLER_SCRIPT: dir::remplissage/remplir.py")
     for kv in a.var:
         if "=" not in kv:
             sys.exit(f"--var {kv} : CLE=VALEUR attendu")
@@ -309,6 +360,10 @@ def main():
           + (f" ; marge de hold {a.marge_hold:g} ns" if a.marge_hold is not None else "")
           + (" ; SANS reparations apres le routage global" if a.sans_reparations_grt else
              " ; reparations apres le routage global"))
+    print(f"   remplissage : " + (f"dense, ecart au metal {a.ecart_remplissage:g} um, origine "
+                                  f"{a.origine_remplissage}, barres {a.barres_remplissage} um, Activ "
+                                  + ("partout" if a.activ_partout else "hors du coeur")
+                                  if a.remplissage == "dense" else "PDK"))
     print(f"   plots : " + ", ".join(f"{c} {nb}" for c, nb in n.items())
           + f" ; sautees : {', '.join(etapes + sans)}")
     for m in plan["R"]:

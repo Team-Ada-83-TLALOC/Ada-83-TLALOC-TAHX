@@ -111,6 +111,7 @@ architecture RTL of INO_ATTRIBUTS is
    signal r_pret    : std_logic;                                 -- R_* pret (sans R_* : toujours)
    signal acc       : std_logic;
    signal rsp       : mem_response_t;
+   signal rsp_v, rsp_f : std_logic;
 
    -- masques de la configuration (bascules), par fenetre 0..3 (bits 29..28 de
    -- l'adresse, apres l'echange de BOOT_SEL)
@@ -223,7 +224,15 @@ begin
 
    -- reponses, vers la source de la requete en attente ; celle du cache est ignoree
    -- pour une requete vers R_* ; rdata passe sans masque (lue avec valid seulement)
-   rsp <= ( valid => R_RVALID_i, rdata => R_RDATA_i, fault => R_FAULT_i ) when att_r = '1' else DC_RSP_i;
+   -- rdata par OU, sans multiplexeur (STA de la puce, 22 novembre : donnee chargee
+   -- cache -> entier -> stack a -0,19 ns, dont 0,44 ns de mux2) : la donnee du cache
+   -- est nulle hors reponse et pour une faute (INO_DCACHE_CORE : NO_MEM_RESPONSE, et
+   -- result remis a 0 a l'acceptation ; outside donne une faute), celle de R_* est
+   -- masquee ici par R_RVALID ; les deux ne portent jamais une donnee au meme cycle.
+   rsp_v <= R_RVALID_i when att_r = '1' else DC_RSP_i.valid;
+   rsp_f <= R_FAULT_i  when att_r = '1' else DC_RSP_i.fault;
+   rsp   <= ( valid => rsp_v, rdata => DC_RSP_i.rdata or ( R_RDATA_i and ( R_RDATA_i'range => R_RVALID_i ) ),
+              fault => rsp_f );
    C_RSP_o <= ( valid => rsp.valid and not att_dbg, rdata => rsp.rdata, fault => rsp.fault and not att_dbg );
    G_RSP_o <= ( valid => rsp.valid and att_dbg,     rdata => rsp.rdata, fault => rsp.fault and att_dbg );
 

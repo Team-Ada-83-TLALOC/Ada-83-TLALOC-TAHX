@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<klayout-macro>
+ <description>Remplissage Activ / GatPoly (TAHX, d'apres sg13cmos5l_filler_ActGatP.lym)</description>
+ <version>0.1</version>
+ <category>filler</category>
+ <prolog/>
+ <epilog/>
+ <doc/>
+ <autorun>false</autorun>
+ <autorun-early>false</autorun-early>
+ <priority>0</priority>
+ <shortcut/>
+ <show-in-menu>false</show-in-menu>
+ <group-name>filler</group-name>
+ <menu-path/>
+ <interpreter>dsl</interpreter>
+ <dsl-interpreter-name>drc-dsl-xml</dsl-interpreter-name>
+ <text>
+# Remplissage Activ et GatPoly de sg13cmos5l pour la puce TAHX.
+#
+# Memes regles, memes motifs, meme grille fixe et meme zone que
+# sg13cmos5l_filler_ActGatP.lym du PDK ouvert d'IHP (Apache 2.0, IHP PDK Authors).
+# La macro du PDK travaille a plat sur toute la puce et garde toutes ses copies :
+# plus de 56 Go (25 novembre). Le mode hierarchique n'aide pas : les 1,1 million de
+# cellules de decouplage se touchent, leurs zones interdites (1,1 um) se rejoignent et
+# remontent au sommet (15 millions de polygones, une nuit sur une union).
+#
+# Avec $coeur = "x1,y1,x2,y2" (CORE_AREA, ecrit par generer_puce.py dans
+# reglages.json) : pas de remplissage Activ / GatPoly dans le coeur, couvert de rangees
+# de cellules (decouplage et remplissage) ou il n'y a pas de place ; on remplit les
+# quatre bandes entre le coeur et l'anneau de garde (plots, coins, bord), chacune avec
+# une source decoupee a la bande + 5 um : peu de geometrie, a plat, rapide. Les bandes
+# sont disjointes et la grille des motifs est fixe (origine 0, comme le PDK) : le
+# resultat est celui du PDK restreint aux bandes.
+# Sans $coeur : toute la puce, zones interdites en mode deep (lent sur cette puce).
+
+verbose(true)
+$stdout.sync = true
+
+def agrandie(couche, d)
+  x = couche.dup
+  x.size(d, d, "square_limit")
+  x
+end
+
+def anneau(couche, d)
+  dehors = agrandie(couche, d)
+  dedans = agrandie(couche, -d)
+  r = dehors - dedans
+  dehors.forget
+  dedans.forget
+  r
+end
+
+# Zones interdites du PDK (AFil.c, c1, d, i pour Activ ; GFil.c, d, e pour GatPoly),
+# calculees sur la source s ; renvoie leur union (le PDK remplit Activ et GatPoly sur
+# la meme zone, cellframe - excl_act - excl_gp).
+def interdit(s)
+  activ = s.input("1/0")
+  gatpoly = s.input("5/0")
+  cont = s.input("6/0")
+  pc = gatpoly | cont
+  afil_c = agrandie(pc, 1.1)                  # AFil.c
+  pc.forget
+  afil_c1 = agrandie(activ, 0.42)             # AFil.c1
+  nwell = s.input("31/0")
+  pwell_block = s.input("46/21")
+  afil_d = anneau(nwell, 1.0)                 # AFil.d
+  afil_i = anneau(pwell_block, 1.5)           # AFil.i
+  pwell_block.forget
+  excl = afil_c | afil_c1 | afil_d | afil_i | s.input("1/23")
+  [afil_c, afil_c1, afil_d, afil_i].each { |c| c.forget }
+  gfil_c = agrandie(s.input("5/22"), 0.8)     # GFil.c
+  gd = activ | gatpoly | cont | s.input("14/0") | s.input("7/21") | s.input("28/0")
+  [activ, gatpoly, cont].each { |c| c.forget }
+  gfil_d = agrandie(gd, 1.1)                  # GFil.d
+  gd.forget
+  gfil_e = anneau(nwell, 1.1)                 # GFil.e
+  nwell.forget
+  excl2 = excl | gfil_c | gfil_d | gfil_e | s.input("5/23")
+  [excl, gfil_c, gfil_d, gfil_e].each { |c| c.forget }
+  excl2
+end
+
+act_fill = fill_pattern("Act_FILL_CELL")
+act_fill.shape(1, 22, box(0, 0, 3.4, 3.4))
+act_fill.origin(-0.8, 0)
+act_fill.dim(5, 3.4)
+gp_fill = fill_pattern("GatP_FILL_CELL")
+gp_fill.shape(5, 22, box(0, 0, 5, 1.4))
+gp_fill.origin(0, -1)
+gp_fill.dim(5, 3.4)
+
+def remplir_zone(zone, act_fill, gp_fill)
+  zone.fill(act_fill, hstep(3.4 + 1.6, 2.5), vstep(0, 3.4 + 1.6))
+  zone.fill(gp_fill, hstep(5 + 5, 0), vstep(5, 1.4 + 1.1))
+end
+
+cadre = source.input("39/0").holes
+
+if $coeur &amp;&amp; $coeur.to_s != ""
+  cx1, cy1, cx2, cy2 = $coeur.to_s.split(",").map(&amp;:to_f)
+  b = source.layout.top_cell.dbbox
+  x0, y0, x1, y1 = b.left, b.bottom, b.right, b.top
+  print("Remplissage TAHX Activ / GatPoly : bandes hors du coeur (#{cx1}, #{cy1}, #{cx2}, #{cy2}), puce (#{x0}, #{y0}, #{x1}, #{y1})\n")
+  flat
+  bandes = [["sud", x0, y0, x1, cy1], ["nord", x0, cy2, x1, y1],
+            ["ouest", x0, cy1, cx1, cy2], ["est", cx2, cy1, x1, cy2]]
+  bandes.each do |nom, bx1, by1, bx2, by2|
+    next if bx2 &lt;= bx1 || by2 &lt;= by1
+    m = 5.0
+    s = source.clip(bx1 - m, by1 - m, bx2 + m, by2 + m)
+    exc = interdit(s)
+    boite = polygon_layer
+    boite.insert(box(bx1, by1, bx2, by2))
+    zone = (cadre &amp; boite) - exc
+    [exc, boite].each { |c| c.forget }
+    remplir_zone(zone, act_fill, gp_fill)
+    zone.forget
+    GC.start
+    log("bande #{nom} remplie")
+  end
+else
+  print("Remplissage TAHX Activ / GatPoly : toute la puce, zones interdites en mode deep\n")
+  deep
+  exc = interdit(source)
+  zone = cadre - exc
+  exc.forget
+  GC.start
+  flat
+  remplir_zone(zone, act_fill, gp_fill)
+  zone.forget
+end
+log("Activ et GatPoly remplis")
+ </text>
+</klayout-macro>

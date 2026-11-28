@@ -2,7 +2,7 @@
 
 Document pour reprendre dans une nouvelle conversation. Il remplace la passation du
 16 novembre ; le soir du 18, § 5.3 (la puce : `pnr_InO/puce`) ; le 21, § 5.4 (essais de
-la puce chez Vincent), § 5.5 (RWDS, latence variable des PSRAM), § 5.6 à § 5.9 (STA
+la puce chez Vincent), § 5.5 (RWDS, latence variable des PSRAM), § 5.6 à § 5.12 (STA
 de la puce routée). Références :
 - architecture : `ARCHI_SOC_TAHX.md` (§ 3-6 SoC, § 8 plan et STA d'assemblage) ;
 - budget de timing à deux niveaux : `synth_InO/sta/assemblage/BUDGET_TIMING.md`
@@ -531,12 +531,282 @@ avant).
 - `arbre_horloge.py` ne sortait rien après la racine (exception sur la sortie
   d'erreur) : 0018 écrit la trace sur la sortie standard, ligne à ligne.
 
-Reste pour achever la puce : arbre d'horloge et derniers chemins de setup (§ 5.8,
-§ 5.9) ;
-antennes ; budget d'E/S xSPI (horloge générée
+### 5.10 Cinquième STA (22 novembre, avec 0018 ; patch 0019)
+
+| coin | setup | hold |
+|---|---|---|
+| lent | **−0,19 ns**, TNS −0,36, 3 violations | −0,05 (1) |
+| typique | +0,40 | −0,36 (4) |
+| rapide | +0,45 | **−0,52**, TNS −2,06, 8 |
+
+Max cap 1, max slew 24. `repair_clock_nets` : 10 tampons dans 6 nets.
+- **Setup** : les 3 violations sont la donnée chargée, cache `exec_rsp_o.rdata`
+  (16 ns après l'horloge) → multiplexeur de réponse d'`INO_ATTRIBUTS` (`mux2_1`,
+  0,44 ns) → entier `mem_rsp_i` → `complete_o` (2,9 – 3,1 ns) → multiplexeur
+  `complete_s` du cœur → stack (setup 6,2 – 6,7 ns) : −0,19, −0,13, −0,05.
+  **0019** : `rdata` de la réponse par OU au lieu du multiplexeur. La donnée du cache
+  est nulle hors réponse (`NO_MEM_RESPONSE`) et pour une faute (`result` remis à 0 à
+  l'acceptation ; une requête vers `R_*` est une faute `outside`) ; celle de `R_*` est
+  masquée par `R_RVALID` dans `INO_ATTRIBUTS` (`SOC_REGISTRES` garde la dernière
+  lecture). Faute injectée (masque retiré) : vue par S13.
+- **Hold** : entre bascules du SoC (compteur du temporisateur, et `_3685x_` →
+  `_362xx_`), par écart d'horloge local : un net de feuille de l'arbre des registres
+  (`clknet_6_44__leaf_s_clk_i_regs`, 0,72 pF, 1,5 ns de transition au coin rapide,
+  0,76 ns de fil) arrive tard sur `clkbuf_leaf_189`. Avec 2 000 µm, `repair_clock_nets`
+  ne coupe plus certains nets de feuille longs. Essai : `--var
+  CTS_CLK_MAX_WIRE_LENGTH=1000` (entre 300, qui retardait les registres de 3 ns, et
+  2 000).
+- `arbre_horloge.py` : `dbNet` n'a pas `getId` en Python ; 0019 identifie nets et
+  broches par leurs noms.
+
+### 5.11 Sixième STA (22 novembre, 0019 et `CTS_CLK_MAX_WIRE_LENGTH` = 1000 ; patch 0020)
+
+| coin | setup (pire / entre bascules) | hold |
+|---|---|---|
+| lent | **−0,61 ns**, TNS −1,17, 4 violations | +0,42 |
+| typique | +1,00 / +8,47 | +0,23 |
+| rapide | +0,83 / +10,16 | +0,12 |
+
+Max cap 0, max slew 16. CTS : 12 `delaybuf` vers les macros (3 – 4 avant),
+`repair_clock_nets` 50 tampons dans 22 nets. **Hold propre** : 1000 µm devient la
+valeur par défaut de `generer_puce.py` (0020).
+- Setup : tour de READY system → entier → cache → entier → stack −0,61 (dont une
+  cellule de hold de 0,77 ns) ; donnée chargée cache → OU d'`INO_ATTRIBUTS`
+  (`a21oi` + tampon + `inv`, ≈ 0,6 ns) → entier → stack −0,43 (setup de stack
+  8,8 ns sur `complete_i.result[49]`), −0,08, −0,05. Horloges : cache 2,58 ns,
+  stack 2,63 ns au coin lent.
+- **Fréquence** : la même puce passe le setup au coin lent à ≈ 28,2 ns (35,5 MHz) ;
+  coin typique entre bascules +8,5 ns (≈ 19 ns, 52 MHz). Les pires chemins des
+  coins typique et rapide sont des entrées xSPI vers les bascules du front
+  descendant (budget d'E/S à écrire).
+- `arbre_horloge.py` (premier passage réel) : macros à 19 – 21 étages, registres 22 –
+  26 (longueur médiane 10 mm, 13 mm au plus) ; les premiers niveaux de l'arbre des
+  registres vont et viennent entre x ≈ 2 770 et 3 890 µm (1,1 mm par segment) :
+  tampons de la CTS légalisés de part et d'autre d'une macro. Piste si l'on veut
+  raccourcir l'arbre : `CTS_DISTANCE_BETWEEN_BUFFERS` plus grand.
+
+### 5.12 Septième STA (22 novembre, `--periode 28 --verif`) : un mauvais tirage
+
+Même configuration que § 5.11 sauf la période : setup **−17,9 ns** au coin lent, 832
+violations (793 entre bascules), hold propre. Chemins : sorties du cache (`d_wdata_o`,
+port D_ vers la matrice) → jusqu'à **58 cellules de hold (37,8 ns)** → bascules du SoC.
+- `arbre_horloge.py` sur l'ODB de la CTS : `clkbuf_regs_0_clk`, racine de l'arbre des
+  registres, est placé **par la CTS** en (3 884 ; 1 885), au sud, au lieu de la racine
+  du H (3 902 ; 2 973) comme au § 5.11 : deux nets de tronc sans tampon (1 556 et
+  1 110 µm, 0,6 pF chacun, 1,6 – 1,85 ns de transition), registres à ≈ 3,9 ns au coin
+  rapide (1,6 ns au § 5.11). Ce n'est pas un déplacement ultérieur (même position
+  après `ResizerTimingPostGRT`).
+- Journaux : après la CTS, 225 extrémités en violation de hold, 254 cellules de hold ;
+  après le routage global, **2 103 extrémités en violation**, « Unable to repair all
+  hold checks », 45 cellules. Les chaînes se concentrent sur quelques nets partagés
+  (≈ 60 cellules sur un même chemin), dimensionnées sur des latences d'horloge
+  estimées avant routage et bien plus grandes que celles du routage final.
+- `d_wdata_o` du cache sort 4,3 ns au plus tôt après l'horloge au coin rapide : ce
+  chemin n'a pas besoin de cellules de hold avec l'arbre final ; il les a reçues pour
+  les latences estimées.
+- **Conclusion** : la CTS de LibreLane place la racine de l'arbre des registres d'un
+  run à l'autre de façon instable, et la réparation du hold amplifie l'écart. Correctif
+  durable (plus tard) : étape après la CTS qui ramène `clkbuf_regs_0_clk` sur le tronc
+  ou tamponne le tronc. Décision du 22 novembre : reprendre la puce du § 5.11 (hold
+  propre, −0,61 ns à 27,5 ns) à partir de `OpenROAD.STAPostPNR` avec `--periode 28.5`
+  (≈ +0,39 ns attendus au coin lent, 35,1 MHz) et `--verif`.
+
+**Résultat (reprise à `OpenROAD.STAPostPNR`, 28,5 ns)** : setup **+0,388 ns** au coin
+lent (+1,20 typique, +1,03 rapide), hold +0,115 ns au pire (coin rapide), max cap 0,
+16 max slew : **STA propre à 28,5 ns (35,1 MHz)**. `generer_puce.py` prend 28,5 ns
+par défaut (0022).
+
+Ensuite, `Magic.StreamOut` s'arrête : « Failed to extract PR boundary from GDSII view
+of macro 'ino_fetch' » (GDS des macros écrits par KLayout, sans contour PR 189/4).
+0022 : `RUN_MAGIC_STREAMOUT`, `RUN_MAGIC_DRC`, `RUN_KLAYOUT_XOR` à faux, comme
+l'assemblage ; DRC de signature par KLayout (jeu de règles d'IHP). Pour avoir aussi
+le flux et le DRC Magic : ajouter un rectangle 189/4 aux GDS des macros (copies).
+
+Reste pour achever la puce : DRC KLayout et LVS sur cette puce, puis antennes ; budget d'E/S xSPI (horloge générée
 sur SCLK, temps des mémoires, plots) ; délai de garde xSPI ; cellules BSR et BSDL
 (liste des plots : `plots.py --md`) ; `RESUME_PC_i` sur 32 bits ; signoff complet (DRC,
 LVS).
+
+### 5.13 Vérification finale (23-28 novembre ; patchs 0023 à 0040)
+
+Reprise de la puce du § 5.12 (`RUN_2026-11-22_14-00_repris`, puis `…_repris2`) après
+0022 ; patchs 0023 et 0024. Timing inchangé (même layout) ; chute IR 0,34 % sur VDD, 0,23 % sur VSS (coin
+rapide, sans `VSRC_LOC_FILES`), VDD et VSS entièrement connectés.
+
+- **DRC KLayout dans LibreLane** : plus de 18 h sur un seul cœur dans « DRC
+  connectivity setup » (mode deep, 12 Go), sans indication d'avancement. Arrêté ;
+  `--var RUN_KLAYOUT_DRC=false` pour laisser passer le LVS. DRC à faire hors flux
+  avec le `run_drc.py` d'IHP sur le GDS de `*-klayout-streamout`, en trois
+  processus : `--no_beol --no_density`, `--no_feol --no_density`, `--density_only`
+  (pistes si le BEOL traîne : `--disable_extra_rules`, `--table=`). Pas de `--run_mode
+  flat` sur la puce entière (mémoire).
+- **Extraction Magic** : « Improper layer order » / « No cut layer specified in
+  VIARULE » sur les 22 vias de la section `VIAS` du DEF, c'est-à-dire **toutes les vias
+  du PDN** (`via1Array` à `via3Array`, `viaTop1Array`) ; extraction sans valeur pour le
+  LVS (rails isolés, et la section extraction de la techno elle-même douteuse). Cause :
+  la techno `ihp-sg13cmos5l.tech` exige **Magic ≥ 8.3.657**, LibreLane (nix) fournit
+  8.3.618 (« The following sections … contained errors »). Les noms LEF sont bons
+  (`cut via1 Via1` … `cut via4 TopVia1`). Remède : Magic 8.3.706 compilé dans
+  `~/opt/magic-8.3.706` ; le lanceur nix `librelane` remet ses outils en tête du PATH,
+  donc lancer `python3 -m librelane …` après `export PATH=$HOME/opt/magic-8.3.706/bin:$PATH`.
+  Relance de `Magic.SpiceExtraction` sans erreur.
+- **LVS (Netgen) propre** (`RUN_…_repris2`, Magic 8.3.706) : « Circuits match
+  uniquely », 45 108 éléments, 48 361 nets. Extraction LibreLane depuis le DEF et les
+  vues abstraites : cellules, plots et macros en boîtes noires ; vérifie le câblage du
+  sommet jusqu'aux broches des macros (leur contenu relève de leurs propres runs).
+- Retours de l'extraction (`magic__illegal_overlap__count` 233, contrôle sauté par
+  `--verif`) : « Label VSS / VDD / IOVSS / IOVDD attached to more than one unconnected
+  node » sur le TopMetal1 des plots d'alimentation (plusieurs plots par net, reliés
+  plus bas ; sans effet, LVS propre) ; « Illegal overlap between obsm3 and metal3 » le
+  long du bord intérieur des plots (y ≈ 318 – 320 µm de x ≈ 1 120 à 1 704 et vers
+  x ≈ 6 275 ; x ≈ 320 et 7 520 µm à gauche et à droite) : Metal3 du routage contre l'OBS
+  Metal3 du LEF des plots. À regarder dans le DRC KLayout (BEOL) sur le GDS, seul juge.
+- **Densité** : 140 erreurs après `KLayout.Filler` : `M2Fil.h` 61, `M3Fil.h` 41,
+  `M4Fil.h` 37 (couverture < 25 % sur des fenêtres de 800 × 800 µm décalées de 400 µm)
+  et `M2.j` (Metal2 global 32,71 % < 35 % ; Metal3 35,49 %, Metal4 38,93 %). Carte
+  (`outils/carte_densite.py`) : **pas la couronne**, mais le cœur : fenêtres sur les
+  macros à 60 – 70 % en moyenne (ino_system, stack, entier, arith, data_cache,
+  decode_*) et entre elles, où le SoC est routé ; couverture la plus basse 17,65 – 19 %.
+  Cause : le remplissage du PDK (`sg13cmos5l_filler_Metal.lym`) pose des carrés de
+  3,5 µm (4 µm en Metal3 et Metal4) puis de 1 µm au pas de 2,5 µm, en bas à gauche de
+  leur empreinte, à 0,42 µm du métal : il lui faut des couloirs libres de 3,3 µm, rares
+  dans les zones routées. **0024 : remplissage dense** (`pnr_InO/puce/remplissage/`,
+  défaut de `generer_puce.py`) : grands carrés centrés, puis carrés de 1 µm à 0,42 µm
+  les uns des autres, centrés, origine par îlot (`auto_origin`) : couloirs de 1,84 µm.
+  Essai sur un GDS de synthèse (KLayout 0.28) : zone routée en Metal2 de 10,5 % à 32 %,
+  en Metal3 de 8,4 % à 25,4 %, zones libres inchangées (49 %) ; espaces
+  remplissage – remplissage, remplissage – métal (0,42) et largeur vérifiés. Règles des
+  remplissages : largeur ≤ 5 µm (MxFil.a2), 0,42 µm du métal (MxFil.c), 25 – 75 % par
+  fenêtre. Risque : un peu plus de capacité sur les fils (la STA ne voit pas le
+  remplissage) ; `--ecart-remplissage` l'éloigne. Relance depuis `KLayout.Filler`.
+  0025 : le LibreLane de Vincent refuse `KLAYOUT_FILLER_DEFINES` (« Unknown key »,
+  version plus ancienne que la 3.0.17 où la variable existe) ; réglages dans
+  `remplissage/reglages.json` (écrit par `generer_puce.py`, lu par `remplir.py`, passés à
+  la macro en variables globales Ruby).
+  Résultat (`…_repris2`, remplissage en 3 h 15) : **16 erreurs** au lieu de 140, toutes
+  `M2Fil.h` (23,8 – 24,5 %, sur entier / system / stack, arith, decode_predict) ;
+  Metal3, Metal4 et Metal2 global passent ; LVS toujours propre. **0026 : barres** de
+  1 × 4 µm dans le sens préféré (Metal2 et Metal4 verticales, Metal3 horizontale) avant
+  les carrés de 1 µm (`--barres-remplissage`, 0 = sans) : sur le GDS de synthèse, couloirs
+  routés de 32 % à 38,3 % en Metal2 et de 25,4 % à 40,8 % en Metal3, sans violation ;
+  `multi_origin` n'apporte presque rien en plus.
+  Premier essai de 0026 arrêté : la machine de Vincent (64 Go) est passée en swap.
+  En mode plat, chaque région intermédiaire de la puce pèse plusieurs Go, la passe des
+  barres en ajoute une par couche, et Ruby ne libère pas les régions (mémoire C++
+  invisible à son ramasse-miettes). **0027** : `forget` sur chaque région dès qu'elle a
+  servi, `GC.start` après chaque couche, `verbose` (mémoire après chaque opération dans
+  le journal) ; résultat identique sur le GDS de synthèse. Garde-fou conseillé :
+  `systemd-run --user --scope -p MemoryMax=56G -p MemorySwapMax=0 python3 -m librelane …`
+  (arrêt net au lieu du swap) ; repli `--barres-remplissage 0`.
+  Relance avec ce plafond : arrêt au bout de 17 min dans `KLayout.Filler`, journal
+  vide (sorties Python tamponnées, perdues à l'arrêt) : on ne sait pas si c'est
+  l'Activ du PDK, Metal1 (inchangé) ou les barres. **0028** : sortie ligne à ligne et pic
+  de mémoire du processus à chaque phase (`[remplir … s, pic … Go]`) ; mesure hors flux,
+  Activ et métal séparément (`-rd no_metal` / `-rd no_activ`).
+  Mesure (25 novembre) : **métal seul 9,9 Go de pic, 83 min** (barres comprises ;
+  Metal3 : 15 min de barres et 42 min de carrés) ; **Activ / GatPoly seul (macro du
+  PDK, inchangée) : arrêté par le plafond de 56 Go**. C'est la macro
+  `sg13cmos5l_filler_ActGatP.lym` du PDK qui sature la machine : à plat, elle garde
+  ensemble une quinzaine de copies agrandies d'Activ, GatPoly, Cont, pSD… des
+  1,1 million de cellules de découplage (le swap du 24 au soir venait de là, pas des
+  barres). **0029** : `remplissage/remplissage_activ.lym`, mêmes règles (AFil.c, c1, d,
+  i ; GFil.c, d, e), mêmes motifs, même zone, mais zones interdites calculées en mode
+  hiérarchique (`deep`) avec `forget`, seul le remplissage à plat ; sur un GDS
+  hiérarchique de synthèse, XOR nul avec la macro du PDK (2 071 carrés Activ, 2 072
+  GatPoly). `-rd activ_pdk` pour revenir à la macro du PDK. Le GDS rempli fait ≈ 0,5 Go.
+  Sur la puce, le mode `deep` ne suffit pas : l'union GatPoly | Cont (97 millions de
+  contacts à plat) remonte au sommet (15 millions de polygones hiérarchiques, les
+  cellules de découplage se touchant et leurs zones interdites se rejoignant), puis
+  une union a tourné toute la nuit (8,4 Go, sans fin). **0030** : Activ / GatPoly
+  seulement **hors du cœur** (`coeur` = `CORE_AREA` dans `reglages.json`) : le cœur est
+  couvert de rangées de cellules, sans place pour ces motifs (Activ global à 43,98 %
+  avec le remplissage du PDK, dont ≈ 6 points de remplissage, surtout entre le cœur et
+  les plots) ; quatre bandes disjointes entre le cœur et l'anneau de garde, chacune
+  avec une source découpée à la bande + 5 µm, à plat. Grille fixe comme le PDK : sur
+  le GDS de synthèse, chaque carré posé est un carré du PDK (aucun en trop), 24 / 31
+  carrés de bord de bande en moins sur ≈ 1 770. `--activ-partout` : toute la puce en
+  mode deep. À vérifier au rapport de densité : AFil.g2 / g3 (25 – 65 % par fenêtre)
+  et AFil.g (≥ 35 % global) sans remplissage Activ dans le cœur.
+  Résultat (26 novembre) : remplissage complet en **1 h 35, 11,4 Go de pic** (Activ par
+  bandes 9 min) ; **1 erreur de densité** : une fenêtre `M2Fil.h` à 24,72 %
+  (4 000 – 4 800 × 800 – 1 600, entièrement sur ino_exec_arith). Densités globales :
+  Activ 43,14 %, GatPoly 27,98 %, Metal1 46,27 %, Metal2 39,34 %, Metal3 43,41 %,
+  Metal4 48,56 %, TopMetal1 34,38 % (toutes dans leurs limites ; Activ sans
+  remplissage dans le cœur : AFil.g, g2, g3 passent). LVS propre, timing inchangé.
+  **0031** : barres de plusieurs longueurs, de la plus longue à la plus courte, par
+  défaut 12, 8 puis 4 µm (`--barres-remplissage 12,8,4`) : sur le GDS de synthèse,
+  couloirs routés en Metal2 de 38,3 % (4 µm) à 40,3 %, en Metal3 de 40,8 % à 43,2 %.
+  Résultat : remplissage en 44 min (métal 35 min), Metal2 global 40,26 %, Metal4
+  49,72 % ; la fenêtre d'arith passe de 24,72 à **24,92 %** (seule erreur). GDS de
+  synthèse « routage » (segments verticaux de Metal2 de 2 à 40 µm, 16 % dessiné) qui
+  reproduit ce cas : 24,7 % avec barres et origine par îlot, 24,9 % avec en plus des
+  barres en travers, **25,4 % avec `multi_origin`** (+10 % de temps). **0032** :
+  `--origine-remplissage multi` par défaut.
+  **Résultat (26 novembre au soir) : densité propre (0 erreur)**, LVS propre, timing
+  inchangé ; restent les 16 max slew des plots lents (connus) et le DRC complet.
+- **DRC KLayout hors flux : `pnr_InO/puce/drc_puce.sh GDS`** (0033). Lecture du jeu
+  d'IHP : la « connectivity setup » (le calcul de 18 h sur un cœur) se fait dès que le
+  FEOL est vérifié, mais ses seuls usages sont NW.b et NW.b1 (NWell par net), sautés en
+  DRC minimal (`--minimum_drc`, règles du contrôle d'IHP). Le script copie le jeu
+  dans `pnr_InO/puce/drc/<date>/jeu` et n'y change que
+  `CONNECTIVITY_RULES = (FEOL && !PRECHECK_DRC) || …`, puis lance `run_drc.py
+  --minimum_drc --no_density --mp N` (jeu découpé en N processus) et résume le
+  rapport (`outils/resume_lyrdb.py` : par règle, exemples, cartes). `--complet` :
+  toutes les règles, jeu non modifié ; `--antennes` : `--antenna_only`. Le jeu exige
+  KLayout ≥ 0.29.11 (non essayé chez Claude, KLayout 0.28).
+  Mise au point chez Vincent (0034 – 0036) : `--precheck_drc` (ancien nom de
+  `--minimum_drc`), copie du jeu en suivant les liens symboliques (les `rule_decks`
+  de sg13cmos5l sont des liens relatifs vers ceux de sg13g2). **Premier DRC minimal
+  (26 – 27 novembre, `--mp 8`)** : 29 parties en ≈ 3 h (`angle` 2 h 20, 26 Go) ;
+  la partie `nwell` reste dans la « connectivity setup » (la condition demandait aussi
+  la connectivité pour la table `nwell`), le jeu `maximal` (règles en plus) aussi.
+  Violations : `metal3_filler_Offgrid` 123 960 et `metal4_filler_Offgrid` 177 828,
+  toutes dans la bande entre le cœur et l'anneau de garde : l'origine des motifs
+  choisie par îlot part des coins des îlots, hors de la grille de 5 nm le long de
+  l'anneau de garde et des plots ; `TM1.b` 1 (espace TopMetal1 < 1,64 µm, en
+  (5 436,85 ; 1 981,48), entre entier et stack). Rien d'autre dans les 29 parties.
+  **0037** : zones de remplissage ramenées sur la grille de 5 nm (retrait de 5 nm,
+  accrochage ; essai : 0 forme hors grille au lieu de 4 145, densités inchangées) ;
+  `drc_puce.sh` : connectivité sautée pour toute la condition en DRC minimal, jeu
+  `maximal` sauté (`--disable_extra_rules`), `--table T` ; `outils/zoom_gds.py`
+  (formes d'un GDS autour d'un point, par couche et cellule).
+  `TM1.b` vu par `zoom_gds.py` : un fil de signal de TopMetal1 (1,64 µm) routé au
+  sommet fait un coude ; entre le haut du coude (y 1 980,82) et le fil horizontal au-
+  dessus (y 1 982,14), une encoche de 1,32 µm dans la même forme, donc le même net (le
+  LEF n'a pas de règle d'encoche, le routeur ne la voit pas). **0038** : le remplissage
+  comble d'abord les encoches de TopMetal1 < 1,64 µm (`notch(1.64, projection)`,
+  insérées dans la cellule du sommet ; `-rd sans_encoches` pour ne pas le faire) ;
+  essai sur la géométrie relevée : 0 violation, formes fusionnées inchangées (pas de
+  pont entre nets). Piège : `output(126, 0)` vers la disposition source vide d'abord
+  la couche (tout TopMetal1 effacé à l'essai) : insertion directe des formes.
+  **DRC minimal du 27 novembre (après 0037 et 0038)** : plus que
+  `metal3_filler_Offgrid` 81 172 et `metal4_filler_Offgrid` 115 140, toujours dans la
+  bande (haut, droite, coins). `zoom_gds.py` : petits carrés de la passe 2b à
+  x = 7 645,149… (1 nm hors grille), sur les coins de plots `sg13cmos5l_Corner`, au
+  métal à 45° : même sur une zone accrochée, l'origine multiple tombe hors grille
+  près des bords obliques. **0039** : origine choisie par îlot seulement dans le cœur
+  (`coeur` de `reglages.json`), grille fixe dehors (zones disjointes, empreintes
+  centrées) ; essai avec coins à 45° : 60 carrés hors grille → 0, aucun espace
+  violé, densités inchangées dans le cœur. `drc_puce.sh` écrit le résumé même quand
+  `run_drc.py` sort en erreur (violations). Tout le reste du DRC minimal est propre
+  (TM1.b corrigé, `nwell` sans connectivité).
+  Attention : le DRC du 28 au matin, qui semblait valider 0039, avait lu
+  `…_repris2/60-klayout-sealring/tahx_puce.gds` (avant le remplissage) : 0039 n'est
+  pas encore vérifié sur la puce. **0040** : `drc_puce.sh` accepte un dossier de run
+  (prend `final/gds/*.gds`), affiche date et taille du GDS, et prévient si ce n'est
+  pas un `final/gds`.
+- **Antennes** (27 – 28 novembre). Avant : 918 réseaux (TopMetal1 jusqu'à 17 fois la
+  limite, longs fils du SoC entre macros). `--avec-antennes --drt-antennes 1`, repris
+  après le routage global : 1 385 diodes, 148 restants, mais setup −1,38 ns et 252 max
+  slew : la reprise à `OpenROAD.RepairAntennas` depuis l'état du **routage global**
+  sautait `OpenROAD.RepairDesignPostGRT` (≈ 4 900 tampons). Reprise depuis l'état de
+  `…-openroad-repairdesignpostgrt` (`RUN_2026-11-28_antennes`) : 911 diodes, **48
+  antennes**, routage en 5 passes, densité et LVS propres, max slew 16 ; setup lent
+  −0,091 ns (tour de READY, avec une cellule de hold de 0,77 ns), hold rapide
+  −0,074 ns (`_37197_ → _37205_`, `_37198_ → _37206_`, voisines à 2 portes, entrées D
+  à longues antennes Metal2). Dernier run `RUN_2026-11-28b_antennes` : même état,
+  `--drt-antennes 2 --marge-hold 0.2`, 28,5 ns (le setup se rattrape au besoin par
+  la seule STA à 28,6 ns).
 
 ## 6. Plus tard : au-delà de 36 MHz (option 2)
 
@@ -569,7 +839,13 @@ réparations après routage global activées, passation § 5.7 ; 0016
 `arbre_horloge.py`, `generer_puce.py --var`, passation § 5.8 ; 0017 contrôle du
 fichier dans `arbre_horloge.py`, passation (cause de l'écart d'horloge) ; 0018
 `DEBUG_MODULE` sans `M_READY` dans la prise de la réponse, `generer_puce.py` :
-`CTS_CLK_MAX_WIRE_LENGTH` = 2000 par défaut, passation § 5.9.
+`CTS_CLK_MAX_WIRE_LENGTH` = 2000 par défaut, passation § 5.9 ; 0019 `rdata` de la
+réponse par OU (`INO_ATTRIBUTS`), `arbre_horloge.py` sans `getId`, passation § 5.10 ;
+0020 `CTS_CLK_MAX_WIRE_LENGTH` = 1000 par défaut, passation § 5.11 ; 0021 passation
+§ 5.12 ; 0022 28,5 ns par défaut, sans flux ni DRC Magic ; 0023 `carte_densite.py`,
+passation § 5.13 ; 0024 remplissage dense, LVS propre (§ 5.13) ;
+0025 réglages du remplissage sans `KLAYOUT_FILLER_DEFINES` ; 0026 barres de remplissage ; 0027 mémoire du remplissage ; 0028 journal du remplissage ; 0029 remplissage Activ en mode hiérarchique ; 0030 Activ / GatPoly hors du cœur ; 0031 barres de plusieurs longueurs ; 0032 origine multiple par défaut ; 0033 `drc_puce.sh`, `resume_lyrdb.py` ; 0034 – 0036 mise au point de `drc_puce.sh` ;
+0037 remplissage sur la grille de 5 nm, `zoom_gds.py` ; 0038 encoches de TopMetal1 comblées ; 0039 origine par îlot seulement dans le cœur ; 0040 `drc_puce.sh` prend un dossier de run.
 
 ## 8. Outils
 
@@ -590,9 +866,14 @@ fichier dans `arbre_horloge.py`, passation (cause de l'écart d'horloge) ; 0018
 | `pnr_InO/outils/essai_peigne/` | essai du peigne sans LibreLane (`PDK_ROOT=... ./lancer.sh`) |
 | `pnr_InO/puce/extraire_soc.sh` | sommet `TAHX_SOC` hors macros, contrôle des boîtes noires (§ 5.3) |
 | `pnr_InO/puce/plots.py [--md]` | brochage, `src/tahx_puce.v` (§ 5.3) |
-| `pnr_InO/puce/generer_puce.py` | configuration de la puce, flux Chip : `--anneau`, `--marge`, `--verif`, `--avec-antennes`, `--molle x1,y1,x2,y2`, `--decale M=dx,dy`, `--densite`, `--padding`, `--drt-antennes N`, `--diodes`, `--marge-hold NS`, `--sans-reparations-grt`, `--var CLE=VALEUR` |
+| `pnr_InO/puce/generer_puce.py` | configuration de la puce, flux Chip : `--anneau`, `--marge`, `--verif`, `--avec-antennes`, `--molle x1,y1,x2,y2`, `--decale M=dx,dy`, `--densite`, `--padding`, `--drt-antennes N`, `--diodes`, `--marge-hold NS`, `--sans-reparations-grt`, `--var CLE=VALEUR`, `--remplissage dense\|pdk`, `--ecart-remplissage`, `--origine-remplissage` |
+| `pnr_InO/puce/remplissage/remplir.py` (KLayout) | remplissage dense de la puce (`KLAYOUT_FILLER_SCRIPT`, § 5.13) |
+| `pnr_InO/puce/drc_puce.sh GDS [--mp N] [--complet] [--antennes]` | DRC KLayout d'IHP hors flux, minimal par défaut sans la connectivité inutile (§ 5.13) |
+| `pnr_InO/outils/resume_lyrdb.py rapport.lyrdb` | rapport DRC KLayout : violations par règle, exemples, cartes |
+| `klayout -b -r pnr_InO/outils/zoom_gds.py -rd gds=F -rd x=X -rd y=Y [-rd r=6] [-rd couches=126/0,…]` | formes d'un GDS autour d'un point, par couche, avec leur cellule |
 | `pnr_InO/outils/arbre_horloge.py -- odb [--racine p_clk/p2c] [--long 800]` (OpenROAD) | arbre d'horloge : étages et longueur vers chaque macro, registres (répartition, plus loin), nets longs de l'arbre |
 | `pnr_InO/outils/hierarchie_zone.py -- odb [--zone x1,y1,x2,y2] [--nets]` (OpenROAD) | marqueurs et surface par bloc RTL dans une zone ; `--nets` : nets par extrémités réelles (tampons traversés) |
+| `pnr_InO/outils/carte_densite.py rapport.lyrdb [--config yaml] [--case 200]` | densité KLayout : fenêtres en défaut par règle, couverture, part sur les macros, cartes (§ 5.13) |
 
 ## 9. À retenir du flux LibreLane
 
@@ -605,6 +886,12 @@ fichier dans `arbre_horloge.py`, passation (cause de l'écart d'horloge) ; 0018
   reliée (un `p2c` de plot inutilisé suffit à arrêter le flux).
 - `DRT_ANTENNA_REPAIR_ITERS` (3 par défaut) relance un routage détaillé complet à
   chaque tour.
+- La techno Magic de sg13cmos5l exige Magic ≥ 8.3.657 ; LibreLane (nix) fournit
+  8.3.618, qui charge mal la techno sans s'arrêter (vias du PDN perdues à
+  l'extraction). Magic plus récent en tête du PATH et `python3 -m librelane` (le
+  lanceur `librelane` remet les outils nix en tête). Le DRC KLayout de la puce entière
+  ne tient pas dans le flux (connectivité sur un cœur) : `RUN_KLAYOUT_DRC` à faux et
+  `run_drc.py` d'IHP à part.
 - `RUN_POST_GRT_DESIGN_REPAIR` et `RUN_POST_GRT_RESIZER_TIMING` sont faux par défaut :
   sans eux, les variables `GRT_DESIGN_REPAIR_*` et `GRT_RESIZER_*` n'ont aucun effet.
 - Ne pas reprendre (`--from`) un run d'un dossier de macro renommé (chemins absolus).

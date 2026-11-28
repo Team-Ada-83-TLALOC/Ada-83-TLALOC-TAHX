@@ -129,7 +129,10 @@ ignorée) et part aussi vers `R_*` (`R_REQ` attend le READY du cache : prise par
 ou aucun). `READY` = READY du cache et de `R_*` (prêt au repos ; toujours prêt sans
 `ATTR_EN_i`, `R_READY_i` valant 0 par défaut dans `TAHX_1`). La requête suivante attend
 les deux réponses (deux gardes : réponse de `R_*` attendue, `R_READY`). `rdata` passe vers
-le cœur et le débogueur sans masque (valid et fault seuls sont masqués). Côté
+le cœur et le débogueur sans masque (valid et fault seuls sont masqués) ; depuis
+la cinquième STA (22 novembre), elle est le OU de la donnée du cache (nulle hors
+réponse et pour une faute) et de celle de `R_*` masquée par `R_RVALID`, sans
+multiplexeur. Côté
 `SOC_REGISTRES`, adresse et donnée sont prises à chaque cycle de repos, `R_REQ` ne
 commande que l'état. Contrôle sur la netlist extraite (cône combinatoire bit à bit) :
 l'adresse d'`ino_system` et d'entier n'atteint plus la validité du cache ni `mem_ready`

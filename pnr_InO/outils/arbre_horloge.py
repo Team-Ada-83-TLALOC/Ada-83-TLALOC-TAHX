@@ -80,6 +80,11 @@ def est_tampon(inst):
     return None
 
 
+def cle(it):
+    """Identite d'une broche (sans getId) : instance / broche du modele."""
+    return it.getInst().getName() + "/" + it.getMTerm().getName()
+
+
 def pct(v, p):
     v = sorted(v)
     return v[min(len(v) - 1, int(p * (len(v) - 1) + 0.5))]
@@ -114,12 +119,12 @@ def main():
     while pile:
         pil, n, lg, ch = pile.pop()
         net = pil.getNet()
-        if net is None or net.getId() in vus:
+        if net is None or net.getName() in vus:              # dbNet n'a pas getId en Python
             continue
-        vus.add(net.getId())
+        vus.add(net.getName())
         x0, y0 = xy(pil, um)
         charges = [it for it in net.getITerms() if it.isInputSignal() or not it.isOutputSignal()]
-        charges = [it for it in charges if it.getId() != pil.getId()]
+        charges = [it for it in charges if cle(it) != cle(pil)]
         pts = [xy(it, um) for it in charges] + [(x0, y0)]
         dp = (max(p[0] for p in pts) - min(p[0] for p in pts)) + (max(p[1] for p in pts) - min(p[1] for p in pts))
         if dp > seuil:

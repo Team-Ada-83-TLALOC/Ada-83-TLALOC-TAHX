@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<klayout-macro>
+ <description>Remplissage metal dense (TAHX, d'apres sg13cmos5l_filler_Metal.lym)</description>
+ <version>0.1</version>
+ <category>filler</category>
+ <prolog/>
+ <epilog/>
+ <doc/>
+ <autorun>false</autorun>
+ <autorun-early>false</autorun-early>
+ <priority>0</priority>
+ <shortcut/>
+ <show-in-menu>false</show-in-menu>
+ <group-name>filler</group-name>
+ <menu-path/>
+ <interpreter>dsl</interpreter>
+ <dsl-interpreter-name>drc-dsl-xml</dsl-interpreter-name>
+ <text>
+# Remplissage des couches metal de sg13cmos5l pour la puce TAHX.
+#
+# D'apres sg13cmos5l_filler_Metal.lym du PDK ouvert d'IHP (Apache 2.0, IHP PDK
+# Authors). Metal1 et TopMetal1 : remplissage du PDK, inchange. Metal2 a Metal4 :
+#   passe 1 : carres de 3,5 um (4 um en Metal3 et Metal4) comme le PDK, mais centres
+#             dans leur empreinte (demi-ecart de chaque cote) ;
+#   passe 2 : sur ce qui reste, carres de 1 um a 0,42 um les uns des autres
+#             (MxFil.b), centres, origine choisie par ilot (auto_origin) : ils
+#             entrent dans tout couloir libre d'au moins 1,84 um (0,42 + 1 + 0,42),
+#             au lieu de 3,34 um avec le petit motif du PDK (1 um au pas de 2,5 um,
+#             carre en bas a gauche de son empreinte).
+#   avant les carres de 1 um, si $barres (longueurs en um, "8,4" par defaut, 0 = sans) :
+#             barres de 1 um de large dans le sens prefere de la couche (Metal2 et
+#             Metal4 verticales, Metal3 horizontale), a 0,42 um : un couloir de routage
+#             libre est couvert a ~90 % au lieu de ~70 % avec des carres.
+# Ecart au metal dessine : $ecart_metal (0,42 par defaut, MxFil.c). Le remplissage
+# existant (Metal(n):filler) est tenu a 0,42 um.
+# Options (-rd) : ecart_metal=X ; origine=fixe|auto|multi (passe 2) ; barres=L1,L2 ;
+# sans_passe2 ; sans_encoches (ne pas combler les encoches de TopMetal1).
+
+Metal1 = source.input("8/0")
+Metal1_filler = source.input("8/22")
+Metal1_nofill = source.input("8/23")
+Metal1_slit = source.input("8/24")
+Metal2 = source.input("10/0")
+Metal2_filler = source.input("10/22")
+Metal2_nofill = source.input("10/23")
+Metal2_slit = source.input("10/24")
+Metal3 = source.input("30/0")
+Metal3_filler = source.input("30/22")
+Metal3_nofill = source.input("30/23")
+Metal3_slit = source.input("30/24")
+Metal4 = source.input("50/0")
+Metal4_filler = source.input("50/22")
+Metal4_nofill = source.input("50/23")
+Metal4_slit = source.input("50/24")
+TopMetal1 = source.input("126/0")
+TopMetal1_filler = source.input("126/22")
+TopMetal1_nofill = source.input("126/23")
+TopMetal1_slit = source.input("126/24")
+EdgeSeal = source.input("39/0")
+NoMetFiller = source.input("160/0")
+
+ecart_metal = ($ecart_metal || "0.42").to_f
+ecart_metal = 0.42 if ecart_metal &lt; 0.42
+origine = ($origine || "multi").to_s
+barres = ($barres || "12,8,4").to_s.split(",").map(&amp;:to_f).sort.reverse
+passe2 = !$sans_passe2
+zone = EdgeSeal.holes
+# coeur (CORE_AREA, reglages.json) : la seule zone ou l'origine des petits motifs est
+# choisie par ilot (voir la passe 2)
+coeur_boite = nil
+if $coeur &amp;&amp; $coeur.to_s != ""
+  cx1, cy1, cx2, cy2 = $coeur.to_s.split(",").map(&amp;:to_f)
+  coeur_boite = polygon_layer
+  coeur_boite.insert(box(cx1, cy1, cx2, cy2))
+end
+# Memoire : en mode plat, chaque region intermediaire de la puce entiere pese plusieurs
+# Go ; Ruby ne voit pas la memoire C++ des regions et ne les libere pas a temps. Chaque
+# region est donc oubliee (forget) des qu'elle a servi, et GC.start apres chaque couche ;
+# verbose donne la memoire apres chaque operation dans le journal.
+verbose(true)
+$stdout.sync = true
+print("Remplissage TAHX : ecart au metal #{ecart_metal} um, passe 2 #{passe2 ? origine : 'non'}#{coeur_boite ? ' (coeur), fixe (hors coeur)' : ''}, barres #{barres.join(', ')} um\n")
+
+# Zone ramenee sur la grille de 5 nm (regle OffGrid) : retrait de 5 nm puis
+# accrochage des sommets. L'origine des motifs choisie par ilot (auto / multi_origin)
+# part des coins des ilots : une zone hors grille (anneau de garde, bords des plots)
+# donnait 300 000 carres hors grille en Metal3 et Metal4 (27 novembre). Le retrait
+# garde l'ecart au metal (les sommets bougent de moins de 5 nm vers l'interieur).
+def sur_grille(r)
+  x = r.sized(-0.005)
+  g = x.snapped(0.005)
+  x.forget
+  r.forget
+  g
+end
+
+# Couche agrandie de d (rien si d &lt;= 0)
+def agrandie(couche, d)
+  x = couche.dup
+  x.size(d, d, "square_limit") if d &gt; 0.0
+  x
+end
+
+# --- Metal1 : remplissage du PDK, inchange ---
+print("Filling M1\n")
+p1_s = fill_pattern("Met1_S_FILL_CELL").shape(8, 22, box(0.0, 0.0, 1.0, 1.0))
+p1_m = fill_pattern("Met1_M_FILL_CELL").shape(8, 22, box(0.0, 0.0, 3.5, 3.5))
+m1 = zone - (agrandie(Metal1_filler, 0.42) | agrandie(Metal1, 0.42) | Metal1_nofill | Metal1_slit | NoMetFiller)
+m1_reste = m1.fill_with_left(p1_m, hstep(5.0), vstep(5.0))
+m1.forget
+m1_reste.fill(p1_s, hstep(2.5), vstep(2.5))
+m1_reste.forget
+[Metal1, Metal1_filler, Metal1_nofill, Metal1_slit].each { |c| c.forget }
+GC.start
+
+# --- Metal2 a Metal4 : deux passes, motifs centres ---
+[[2, 10, "Metal2", Metal2, Metal2_filler, Metal2_nofill, Metal2_slit, 1.0, 1.5, true],
+ [3, 30, "Metal3", Metal3, Metal3_filler, Metal3_nofill, Metal3_slit, 1.0, 2.0, false],
+ [4, 50, "Metal4", Metal4, Metal4_filler, Metal4_nofill, Metal4_slit, 1.0, 2.0, true]].each do |n, num, nom, drw, fil, nofill, slit, w_s, d_m, vert|
+  print("Filling M#{n}\n")
+  w_m = w_s + d_m + w_s                    # grand carre du PDK : 3,5 ou 4 um
+  d_s = 0.42                                # MxFil.b
+  interdit = nofill | slit | NoMetFiller
+  # passe 1 : empreinte w_m + d_m, carre centre (d_m / 2 de chaque cote)
+  r1 = sur_grille(zone - (agrandie(drw, ecart_metal - d_m / 2) | agrandie(fil, 0.42 - d_m / 2) | interdit))
+  pm = fill_pattern("Met#{n}_M_FILL_CELL").shape(num, 22, box(0.0, 0.0, w_m, w_m)).origin(-d_m / 2, -d_m / 2)
+  reste = r1.fill_with_left(pm, hstep(w_m + d_m), vstep(w_m + d_m))
+  r1.forget
+  if passe2
+    # passe 2 : zone tenue a ecart_metal - d_s / 2, empreintes centrees (d_s / 2)
+    hors = agrandie(drw, ecart_metal - d_s / 2) | agrandie(fil, 0.42 - d_s / 2) | interdit
+    [drw, fil, nofill, slit].each { |c| c.forget }
+    r2 = sur_grille(reste - hors)
+    reste.forget
+    hors.forget
+    orig_coeur = case origine
+                 when "fixe" then nil
+                 when "multi" then multi_origin
+                 else auto_origin
+                 end
+    # Origine choisie par ilot seulement dans le coeur : hors du coeur (plots, coins
+    # a 45 degres, anneau de garde), elle tombe hors de la grille de 5 nm meme sur une
+    # zone accrochee (196 000 carres hors grille le 27 novembre, tous dans la bande) ;
+    # la grille fixe (origine 0, pas multiples de 5 nm) y est sure. Les deux zones
+    # sont disjointes et les empreintes centrees : pas de conflit a la frontiere.
+    if coeur_boite
+      dedans = r2 &amp; coeur_boite
+      dehors = r2 - coeur_boite
+      r2.forget
+      parts = [[dedans, orig_coeur], [dehors, nil]]
+    else
+      parts = [[r2, orig_coeur]]
+    end
+    parts.each do |rz, orig|
+      # passe 2a : barres de w_s x barres dans le sens prefere
+      #   (plusieurs longueurs, de la plus grande a la plus petite : "12,8,4")
+      barres.select { |lb| lb &gt; w_s }.each_with_index do |lb, ib|
+        bw, bh = vert ? [w_s, lb] : [lb, w_s]
+        pb = fill_pattern("Met#{n}_B#{ib}_FILL_CELL").shape(num, 22, box(0.0, 0.0, bw, bh)).origin(-d_s / 2, -d_s / 2)
+        rb = orig ? rz.fill_with_left(pb, hstep(bw + d_s), vstep(bh + d_s), orig) :
+                    rz.fill_with_left(pb, hstep(bw + d_s), vstep(bh + d_s))
+        rz.forget
+        rz = rb
+      end
+      # passe 2b : carres de w_s
+      ps = fill_pattern("Met#{n}_S2_FILL_CELL").shape(num, 22, box(0.0, 0.0, w_s, w_s)).origin(-d_s / 2, -d_s / 2)
+      orig ? rz.fill(ps, hstep(w_s + d_s), vstep(w_s + d_s), orig) :
+             rz.fill(ps, hstep(w_s + d_s), vstep(w_s + d_s))
+      rz.forget
+    end
+  else
+    reste.forget
+  end
+  [drw, fil, nofill, slit, interdit].each { |c| c.forget }
+  GC.start
+  log("Metal#{n} rempli")
+end
+
+# --- TopMetal1 : encoches du routage comblees (TM1.b) ---
+# Le routeur laisse des encoches de moins de 1,64 um dans un meme fil de TopMetal1
+# (coude d'un fil de 1,64 um : TM1.b, 27 novembre, en 5436,85 ; 1981,48) ; son LEF n'a
+# pas de regle d'encoche. Une encoche est un ecart a l'interieur d'une meme forme
+# fusionnee, donc d'un meme net : la combler ne peut pas faire de court-circuit.
+if !$sans_encoches
+  enc = TopMetal1.notch(1.64, projection).polygons
+  print("TopMetal1 : #{enc.count} encoche(s) &lt; 1,64 um comblee(s)\n")
+  if enc.count &gt; 0
+    # insertion directe dans la cellule du sommet : output(126, 0) vers la meme
+    # disposition viderait d'abord la couche (tout le TopMetal1 dessine)
+    ly = source.layout
+    source.cell_obj.shapes(ly.layer(126, 0)).insert(enc.data)
+    TopMetal1 = TopMetal1 | enc
+  end
+end
+
+# --- TopMetal1 : remplissage du PDK, inchange ---
+print("Filling TM1\n")
+ptm = fill_pattern("TM1_FILL_CELL").shape(126, 22, box(0.0, 0.0, 5.0, 10.0))
+tm1 = zone - (agrandie(TopMetal1, 3.0) | TopMetal1_filler | TopMetal1_nofill | TopMetal1_slit | NoMetFiller)
+tm1.fill(ptm, hstep(5.0 + 3.05), vstep(10.0 + 3.05))
+ </text>
+</klayout-macro>

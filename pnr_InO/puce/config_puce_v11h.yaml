@@ -4,22 +4,21 @@ meta:
   version: 2
   flow: Chip
   substituting_steps:
-    Magic.SpiceExtraction: null
     Checker.IllegalOverlap: null
-    Netgen.LVS: null
-    Checker.LVS: null
     KLayout.Antenna: null
     Checker.KLayoutAntenna: null
-    OpenROAD.RepairAntennas: null
 PDK: ihp-sg13cmos5l
 DESIGN_NAME: tahx_puce
 VERILOG_FILES:
   - dir::src/tahx_puce.v
   - dir::src/tahx_soc_sommet.v
 PRIMARY_GDSII_STREAMOUT_TOOL: klayout
+RUN_MAGIC_STREAMOUT: false
+RUN_MAGIC_DRC: false
+RUN_KLAYOUT_XOR: false
 CLOCK_PORT: CLK
 CLOCK_NET: p_clk/p2c
-CLOCK_PERIOD: 27.5
+CLOCK_PERIOD: 28.5
 PNR_SDC_FILE: dir::tahx_puce.sdc
 SIGNOFF_SDC_FILE: dir::tahx_puce.sdc
 FALLBACK_SDC: dir::tahx_puce.sdc
@@ -43,13 +42,16 @@ DESIGN_REPAIR_MAX_WIRE_LENGTH: 500
 GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH: 500
 DESIGN_REPAIR_MAX_SLEW_PCT: 25
 GRT_DESIGN_REPAIR_MAX_SLEW_PCT: 25
-CTS_CLK_MAX_WIRE_LENGTH: 2000
+CTS_CLK_MAX_WIRE_LENGTH: 1000
 CTS_DISTANCE_BETWEEN_BUFFERS: 300
 DIODE_CELL: sg13cmos5l_antennanp/A
-DRT_ANTENNA_REPAIR_ITERS: 0
+DRT_ANTENNA_REPAIR_ITERS: 2
 RUN_POST_GRT_DESIGN_REPAIR: true
 RUN_POST_GRT_RESIZER_TIMING: true
-GRT_RESIZER_HOLD_SLACK_MARGIN: 0.15
+GRT_RESIZER_HOLD_SLACK_MARGIN: 0.2
+# remplissage metal dense (remplissage/remplir.py et reglages.json, passation § 5.13)
+KLAYOUT_FILLER_SCRIPT: dir::remplissage/remplir.py
+RUN_KLAYOUT_DRC: false
 # coeur = puce de l'assemblage (7079.52 x 4238.64, marges 149.76 / 149.94 / haut 550.2), decale de (380.16, 380.1)
 FP_SIZING: absolute
 DIE_AREA: [0, 0, 7840, 4999]
@@ -302,9 +304,4 @@ MACROS:
       "u_soc.u_tahx_1.u_core.u_system":
         location: [6610.08, 530.04]
         orientation: N
-RUN_LVS: false
-RUN_KLAYOUT_DRC: false
-RUN_MAGIC_STREAMOUT: false
-RUN_MAGIC_DRC: false
-RUN_KLAYOUT_XOR: false
 RUN_MAGIC_WRITE_LEF: false

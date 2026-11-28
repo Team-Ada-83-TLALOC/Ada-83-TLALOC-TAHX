@@ -23,7 +23,7 @@
 
 
 -- Running command `
-read_rtlil /tmp/tmp.7Ip3s0rbZg/brut.il
+read_rtlil /tmp/tmp.far6lsy3RP/brut.il
 hierarchy -check -top TAHX_SOC
 blackbox stack_unit_16_8 ino_decode_queue ino_decode_predict ino_exec_entier ino_exec_arith ino_system ino_data_cache ino_fetch
 hierarchy -top TAHX_SOC
@@ -31,13 +31,13 @@ chformal -remove
 proc
 flatten
 opt_clean
-tee -q -o /tmp/tmp.7Ip3s0rbZg/sommet.stat stat
+tee -q -o /tmp/tmp.far6lsy3RP/sommet.stat stat
 write_verilog -noattr /home/vmo/Documents/ada83_git/Ada-83-TLALOC-TAHX/pnr_InO/puce/src/tahx_soc_sommet.v
-write_verilog -noattr -blackboxes /tmp/tmp.7Ip3s0rbZg/macros_bb.v
+write_verilog -noattr -blackboxes /tmp/tmp.far6lsy3RP/macros_bb.v
 ' --
 
 1. Executing RTLIL frontend.
-Input filename: /tmp/tmp.7Ip3s0rbZg/brut.il
+Input filename: /tmp/tmp.far6lsy3RP/brut.il
 
 2. Executing HIERARCHY pass (managing design hierarchy).
 
@@ -329,7 +329,7 @@ Deleting now unused module debug_module_1.
 
 6. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \TAHX_SOC..
-Removed 496 unused cells and 1419 unused wires.
+Removed 496 unused cells and 1421 unused wires.
 <suppressed ~501 debug messages>
 8. Executing Verilog backend.
 
@@ -352,6 +352,6 @@ Dumping module `\ino_fetch'.
 Dumping module `\ino_system'.
 Dumping module `\stack_unit_16_8'.
 
-End of script. Logfile hash: 9e4cf1a4ee, CPU: user 1.03s system 0.05s, MEM: 129.57 MB peak
+End of script. Logfile hash: a66d38b40d, CPU: user 1.01s system 0.05s, MEM: 129.73 MB peak
 Yosys 0.33 (git sha1 2584903a060)
 Time spent: 50% 2x read_rtlil (0 sec), 13% 1x opt_clean (0 sec), ...

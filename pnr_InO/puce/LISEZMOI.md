@@ -23,6 +23,7 @@ librelane config_puce_v11h.yaml
 | `generer_puce.py` | configuration LibreLane (flux Chip) ; reprend de `assemblage/generer_config.py` les positions des macros, les LEF à OBS peigne, les GDS et les `.lib` |
 | `tahx_puce.sdc` | SDC de la puce (horloges `clk`, `tck`, E/S) |
 | `ip/bondpad_70x70/` | plot de soudure 70 × 70 µm à 5 couches, du gabarit de puce d'IHP (`PROVENANCE.txt`) |
+| `remplissage/` | remplissage dense (`KLAYOUT_FILLER_SCRIPT`), d'après celui du PDK (Apache-2.0) ; voir ci-dessous |
 
 ## Géométrie
 
@@ -92,6 +93,43 @@ sans effet). `--sans-reparations-grt` les laisse à faux.
 - RESET, UART_RX, GPIO, SCL, SDA : faux chemins depuis le plot (deux bascules de
   resynchronisation derrière chaque entrée).
 - JTAG : TMS, TDI, TDO à 30 % de la période de TCK.
+
+## Remplissage (`remplissage/`)
+
+Le remplissage du PDK laisse Metal2 à Metal4 sous 25 % (MxFil.h) dans les fenêtres de
+800 µm routées (cellules du SoC, intérieur des macros) : ses carrés n'entrent que dans
+des couloirs libres de 3,3 µm au moins. `remplissage/remplir.py`, `remplissage_activ.lym` (Activ
+et GatPoly : règles et motifs du PDK, seulement entre le cœur et l'anneau de garde, par
+bandes ; la macro du PDK, à plat sur toute la puce, dépasse 56 Go ; `--activ-partout`
+pour remplir aussi le cœur, en mode hiérarchique, très lent) et `remplissage_metal.lym` : Metal1 et TopMetal1 inchangés ; Metal2 à
+Metal4, grands carrés du PDK centrés, puis barres de 1 × 12, 8 puis 4 µm dans le sens
+préféré de la couche (`--barres-remplissage 12,8,4`, 0 pour sans) et carrés de 1 µm, à 0,42 µm les uns des
+autres, origine choisie par îlot : ils entrent dans les couloirs de 1,84 µm. Écart au métal
+dessiné : 0,42 µm (`--ecart-remplissage`, plus grand pour moins de capacité ajoutée) ;
+origine des motifs : multiple par défaut (`--origine-remplissage multi`), `auto` (une par
+îlot) ou `fixe` si c'est trop lent ; `--remplissage pdk`
+pour le script du PDK. Avant le remplissage de TopMetal1, les encoches de moins de
+1,64 µm laissées par le routeur dans un même fil (TM1.b) sont comblées. Ces réglages sont écrits dans `remplissage/reglages.json` (non
+suivi), que `remplir.py` lit : toutes les versions de LibreLane n'acceptent pas
+`KLAYOUT_FILLER_DEFINES`. Essai hors flux :
+
+```
+klayout -b -zz -r remplissage/remplir.py -rd output_file=rempli.gds -rd no_activ entree.gds
+```
+
+## DRC KLayout hors flux (`drc_puce.sh`)
+
+Le DRC KLayout dans LibreLane ne finit pas sur la puce (calcul de connectivité de
+toute la puce, un seul cœur) : `--var RUN_KLAYOUT_DRC=false` dans le flux, puis
+
+```
+./drc_puce.sh runs/<run>/final/gds/tahx_puce.gds --mp 6
+```
+
+Règles minimales d'IHP (`--minimum_drc`), sans la densité (vérifiée par le flux), jeu
+copié dans `drc/<date>/jeu` où seule la connectivité, inutile en DRC minimal, est
+sautée ; résumé dans `drc/<date>/min.resume.txt`. `--complet` (toutes les règles, jeu
+intact), `--antennes`.
 
 ## Contrôles faits sans LibreLane (18 novembre)
 
