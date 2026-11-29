@@ -1,9 +1,10 @@
-# Passation TAHX_SOC : assemblage v11h clos à 27,5 ns, SoC complet au RTL, puce routée (21 novembre 2026)
+# Passation TAHX_SOC : puce vérifiée à 28,7 ns — DRC, antennes, densité, LVS propres (29 novembre 2026)
 
 Document pour reprendre dans une nouvelle conversation. Il remplace la passation du
 16 novembre ; le soir du 18, § 5.3 (la puce : `pnr_InO/puce`) ; le 21, § 5.4 (essais de
 la puce chez Vincent), § 5.5 (RWDS, latence variable des PSRAM), § 5.6 à § 5.12 (STA
-de la puce routée). Références :
+de la puce routée) ; du 23 au 29, § 5.13 (vérification finale : Magic, remplissage,
+DRC, antennes) et **§ 5.14 (état final de la puce)**. Références :
 - architecture : `ARCHI_SOC_TAHX.md` (§ 3-6 SoC, § 8 plan et STA d'assemblage) ;
 - budget de timing à deux niveaux : `synth_InO/sta/assemblage/BUDGET_TIMING.md`
   (aussi `claude/BUDGET_TIMING_TAHX.md` dans le Project) ;
@@ -622,12 +623,12 @@ of macro 'ino_fetch' » (GDS des macros écrits par KLayout, sans contour PR 189
 l'assemblage ; DRC de signature par KLayout (jeu de règles d'IHP). Pour avoir aussi
 le flux et le DRC Magic : ajouter un rectangle 189/4 aux GDS des macros (copies).
 
-Reste pour achever la puce : DRC KLayout et LVS sur cette puce, puis antennes ; budget d'E/S xSPI (horloge générée
+Reste pour achever la puce (au 22 novembre ; fait depuis : § 5.13 – 5.14) : DRC KLayout et LVS sur cette puce, puis antennes ; budget d'E/S xSPI (horloge générée
 sur SCLK, temps des mémoires, plots) ; délai de garde xSPI ; cellules BSR et BSDL
 (liste des plots : `plots.py --md`) ; `RESUME_PC_i` sur 32 bits ; signoff complet (DRC,
 LVS).
 
-### 5.13 Vérification finale (23-28 novembre ; patchs 0023 à 0040)
+### 5.13 Vérification finale (23-29 novembre ; patchs 0023 à 0041)
 
 Reprise de la puce du § 5.12 (`RUN_2026-11-22_14-00_repris`, puis `…_repris2`) après
 0022 ; patchs 0023 et 0024. Timing inchangé (même layout) ; chute IR 0,34 % sur VDD, 0,23 % sur VSS (coin
@@ -807,6 +808,66 @@ rapide, sans `VSRC_LOC_FILES`), VDD et VSS entièrement connectés.
   à longues antennes Metal2). Dernier run `RUN_2026-11-28b_antennes` : même état,
   `--drt-antennes 2 --marge-hold 0.2`, 28,5 ns (le setup se rattrape au besoin par
   la seule STA à 28,6 ns).
+  Le 28b avait gardé l'ancienne configuration (`generer_puce.py` non relancé : son
+  `metrics.json` était celui du 28 au chiffre près) ; refait en
+  `RUN_2026-11-28c_antennes` (§ 5.14).
+
+### 5.14 État final de la puce (29 novembre ; patch 0041)
+
+**Run final : `pnr_InO/puce/runs/RUN_2026-11-28c_antennes`**, GDS
+`final/gds/tahx_puce.gds` (rempli). Chaîne des runs :
+1. `RUN_2026-11-22_14-00-44` : placement, CTS (`CTS_CLK_MAX_WIRE_LENGTH` = 1000),
+   routage global, `RepairDesignPostGRT`, routage (§ 5.11) ;
+2. `RUN_2026-11-22_14-00_repris` puis `_repris2` : reprises à `STAPostPNR` à 28,5 ns,
+   remplissage, densité, LVS (§ 5.12 – 5.13) ;
+3. `RUN_2026-11-28c_antennes` : `--with-initial-state` = `state_out.json` de
+   `…-openroad-repairdesignpostgrt` (du run 1), `--from OpenROAD.RepairAntennas`,
+   `--avec-antennes --drt-antennes 2 --marge-hold 0.2`, 28,5 ns ; puis STA seule à
+   28,7 ns (`--from OpenROAD.STAPostPNR --to OpenROAD.STAPostPNR`).
+   À garder : runs 1, `_repris2` (référence avant antennes) et 28c ; `_27_antennes`,
+   `_28_antennes`, `_28b_antennes` peuvent partir (vérifier qu'aucun `state_in.json`
+   ne pointe vers `_repris` avant de le supprimer).
+
+| contrôle | résultat |
+|---|---|
+| STA (28,7 ns, 34,8 MHz) | setup +0,0706 ns (coin lent), hold +0,0517 ns (coin rapide), 0 violation de timing |
+| max slew / max cap | 18 max slew au coin lent, acceptés (voir plus bas) |
+| antennes (contrôle d'IHP, `drc_puce.sh --antennes`) | **0** (971 diodes ; 5 réseaux au-dessus de la règle du LEF d'OpenROAD, de 0 à 47 %, acceptés par le jeu d'IHP) |
+| DRC minimal d'IHP (`drc_puce.sh`) | **0** violation (hors grille, TM1.b corrigés) |
+| densité (`KLayout.Density`) | **0** erreur (remplissage `remplir.py` : environ 51 min, 11,4 Go) |
+| LVS (Magic 8.3.706 + Netgen, connexions des cellules et macros) | propre |
+| chute IR | 0,34 % sur VDD, 0,23 % sur VSS (mesurée sur `_repris2`, § 5.13) |
+
+Max slew acceptés : 12 plots lents à 4 mA chargés de 5 pF (GPIO0-7, MEM_RESET_A/B#,
+TDO, UART_TX ; jusqu'à 7,7 ns pour 3,5 de limite : charge supposée du SDC, § 5.6) ;
+`p_scl` (7 ps au-delà ; en I2C le front montant vient du rappel) ; deux réseaux internes au
+coin lent seulement (`_26848_` → `wire32711` / `max_length21665` 2,92 ns, `_21419_` →
+`_21423_` 2,57 ns pour 2,51), chemins avec marge et fronts comptés par la STA ; les
+corriger demanderait une retouche après routage que le flux ne fait pas.
+
+Refaire la puce depuis la configuration (0041 : défauts de `generer_puce.py` = 28,7 ns,
+`RepairAntennas` gardée, `--drt-antennes 2`, `--marge-hold 0.2`, DRC KLayout hors
+flux même avec `--verif`) :
+```
+./extraire_soc.sh            # sous bash
+python3 plots.py
+python3 generer_puce.py --decale ino_exec_arith=0,-120 \
+   --molle 3730,1609,5231,1897 --molle 5055,1897,5231,2369 --verif
+export PATH=$HOME/opt/magic-8.3.706/bin:$PATH      # Magic >= 8.3.657 pour le LVS
+systemd-run --user --scope -p MemoryMax=56G -p MemorySwapMax=0 \
+   python3 -m librelane config_puce_v11h.yaml
+./drc_puce.sh runs/<run> --mp 8                # DRC minimal, 2 h 30 à 3 h, 40 Go
+./drc_puce.sh runs/<run> --antennes --mp 8 --sortie drc/antennes_<run>   # environ 4 h, 21 Go
+```
+Le flux n'est pas reproductible au bit près d'un run complet à l'autre (racine de
+l'arbre des registres placée de façon instable par la CTS, § 5.12) : pour retoucher la
+puce actuelle, repartir des états du run 1 comme au point 3.
+
+Reste (hors vérification) : budget d'E/S xSPI (horloge générée sur SCLK, temps des
+mémoires, plots) ; délai de garde xSPI ; cellules BSR et BSDL (`plots.py --md`) ;
+`RESUME_PC_i` sur 32 bits ; réponse d'IHP sur la cavité du QFN64 (puce 7,84 × 5,00 mm,
+§ 1) ; correctif durable de la racine de l'arbre des registres (§ 5.12) ; étape après
+routage pour les deux max slew internes, si on veut les supprimer.
 
 ## 6. Plus tard : au-delà de 36 MHz (option 2)
 
@@ -845,7 +906,8 @@ réponse par OU (`INO_ATTRIBUTS`), `arbre_horloge.py` sans `getId`, passation §
 § 5.12 ; 0022 28,5 ns par défaut, sans flux ni DRC Magic ; 0023 `carte_densite.py`,
 passation § 5.13 ; 0024 remplissage dense, LVS propre (§ 5.13) ;
 0025 réglages du remplissage sans `KLAYOUT_FILLER_DEFINES` ; 0026 barres de remplissage ; 0027 mémoire du remplissage ; 0028 journal du remplissage ; 0029 remplissage Activ en mode hiérarchique ; 0030 Activ / GatPoly hors du cœur ; 0031 barres de plusieurs longueurs ; 0032 origine multiple par défaut ; 0033 `drc_puce.sh`, `resume_lyrdb.py` ; 0034 – 0036 mise au point de `drc_puce.sh` ;
-0037 remplissage sur la grille de 5 nm, `zoom_gds.py` ; 0038 encoches de TopMetal1 comblées ; 0039 origine par îlot seulement dans le cœur ; 0040 `drc_puce.sh` prend un dossier de run.
+0037 remplissage sur la grille de 5 nm, `zoom_gds.py` ; 0038 encoches de TopMetal1 comblées ; 0039 origine par îlot seulement dans le cœur ; 0040 `drc_puce.sh` prend un dossier de run ; 0041 défauts finaux de
+`generer_puce.py`, passation § 5.14.
 
 ## 8. Outils
 

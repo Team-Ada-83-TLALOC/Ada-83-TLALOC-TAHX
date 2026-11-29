@@ -9,7 +9,7 @@ densité). Les macros ne changent pas : mêmes vues, GDS et `.lib` que l'assembl
 ```
 pnr_InO/puce/extraire_soc.sh        # src/tahx_soc_sommet.v (GHDL + Yosys, ~5 s)
 pnr_InO/puce/plots.py               # src/tahx_puce.v (plots), brochage
-pnr_InO/puce/generer_puce.py        # config_puce_v11h.yaml (27,5 ns)
+pnr_InO/puce/generer_puce.py        # config_puce_v11h.yaml (28,7 ns ; état final : PASSATION_SOC_TAHX.md § 5.14)
 cd pnr_InO/puce
 librelane config_puce_v11h.yaml
 ```

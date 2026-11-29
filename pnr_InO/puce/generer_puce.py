@@ -4,13 +4,13 @@
 """Configuration LibreLane de la puce TAHX : TAHX_SOC (8 macros + logique du SoC) dans
 sa couronne de plots, flux Chip de LibreLane 3.
 
-Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 27.5] [--anneau 380]
+Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 28.7] [--anneau 380]
                                      [--marge 150] [--marge-haut M] [--lef vues]
                                      [--gds auto|vues|fantome] [--sans ETAPE ...]
-                                     [--avec-antennes] [--verif] [--densite 60]
+                                     [--sans-antennes] [--verif] [--densite 60]
                                      [--padding 0] [--molle x1,y1,x2,y2 ...]
-                                     [--decale MACRO=dx,dy ...] [--drt-antennes 3]
-                                     [--diodes] [--marge-hold 0.15]
+                                     [--decale MACRO=dx,dy ...] [--drt-antennes 2]
+                                     [--diodes] [--marge-hold 0.2]
                                      [--sans-reparations-grt] [--var CLE=VALEUR ...]
                                      [--remplissage dense|pdk] [--ecart-remplissage 0.42]
                                      [--origine-remplissage auto|fixe|multi] [--barres-remplissage 12,8,4]
@@ -50,8 +50,12 @@ Remplissage (KLayout.Filler) : par defaut remplissage/remplir.py, plus dense que
   25 % (MxFil.h) et Metal2 a 32,7 % (M2.j), dans les zones routees (passation § 5.13).
   --remplissage pdk revient au script du PDK.
 Etapes sautees : celles de l'assemblage (sans LVS, sans DRC Magic / KLayout pour un
-  premier essai ; --verif les garde), OpenROAD.RepairAntennas (GRT-0183, comme
-  l'assemblage ; --avec-antennes le garde), Checker.IllegalOverlap (gabarit d'IHP).
+  premier essai ; --verif garde le LVS), Checker.IllegalOverlap (gabarit d'IHP).
+  Le DRC KLayout reste saute meme avec --verif (il ne finit pas sur la puce : calcul de
+  connectivite sur un coeur) : DRC par drc_puce.sh (minimal, antennes) sur le GDS final ;
+  --drc-dans-flux pour le garder. Le LVS Magic exige Magic >= 8.3.657 (passation § 5.13).
+Antennes (29 novembre) : OpenROAD.RepairAntennas gardee par defaut (--sans-antennes),
+  --drt-antennes 2, --marge-hold 0.2 : 971 diodes, 0 violation au controle d'IHP.
 """
 import argparse
 import json
@@ -96,8 +100,9 @@ def dimension(minimum, cotes):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("plan", nargs="?", default="v11h")
-    ap.add_argument("--periode", type=float, default=28.5,
-                    help="ns ; 28,5 retenu le 22 novembre (passation § 5.12)")
+    ap.add_argument("--periode", type=float, default=28.7,
+                    help="ns ; 28,7 : puce verifiee du 29 novembre (passation § 5.14) ; "
+                         "le layout final a ete fait a 28,5 puis la STA reprise a 28,7")
     ap.add_argument("--anneau", type=float, default=380.0,
                     help="um du bord de la puce au coeur, de chaque cote")
     ap.add_argument("--marge", type=float, default=150.0)
@@ -106,7 +111,10 @@ def main():
     ap.add_argument("--gds", default="auto", choices=["auto", "fantome", "vues"])
     ap.add_argument("--sans", action="append", default=[], metavar="ETAPE")
     ap.add_argument("--avec-antennes", action="store_true",
-                    help="garder OpenROAD.RepairAntennas (saute par defaut, GRT-0183)")
+                    help="(par defaut depuis le 29 novembre, garde pour compatibilite)")
+    ap.add_argument("--sans-antennes", action="store_true",
+                    help="sauter OpenROAD.RepairAntennas (diodes apres le routage global) ; "
+                         "par defaut gardee (918 antennes sans elle, 0 au controle d'IHP avec)")
     ap.add_argument("--densite", type=int, default=60,
                     help="PL_TARGET_DENSITY_PCT (densite locale maximale du placement global)")
     ap.add_argument("--padding", type=int, default=0,
@@ -117,14 +125,14 @@ def main():
     ap.add_argument("--decale", action="append", default=[], metavar="MACRO=dx,dy",
                     help="deplace une macro du plan (um, arrondi a 0,48 / 0,42), ex. "
                          "ino_exec_arith=0,-120 ; verifie halos et coeur")
-    ap.add_argument("--drt-antennes", type=int, default=3, metavar="N",
+    ap.add_argument("--drt-antennes", type=int, default=2, metavar="N",
                     help="DRT_ANTENNA_REPAIR_ITERS : tours de reparation d'antennes apres le routage "
                          "detaille (chacun insere des diodes puis RELANCE tout le routage detaille) ; "
                          "0 : aucun")
     ap.add_argument("--diodes", action="store_true",
                     help="RUN_HEURISTIC_DIODE_INSERTION : diodes placees avant le routage "
                          "(Odb.HeuristicDiodeInsertion)")
-    ap.add_argument("--marge-hold", type=float, default=None, metavar="NS",
+    ap.add_argument("--marge-hold", type=float, default=0.2, metavar="NS",
                     help="GRT_RESIZER_HOLD_SLACK_MARGIN (defaut de LibreLane : 0,05 ns), marge de "
                          "la reparation du hold apres le routage global")
     ap.add_argument("--sans-reparations-grt", action="store_true",
@@ -153,7 +161,10 @@ def main():
                          "tres lent sur cette puce) ; par defaut, seulement entre le coeur et "
                          "l'anneau de garde")
     ap.add_argument("--verif", action="store_true",
-                    help="garder DRC KLayout / Magic, LVS (sautes par defaut au premier essai)")
+                    help="garder le LVS (saute par defaut au premier essai)")
+    ap.add_argument("--drc-dans-flux", action="store_true",
+                    help="avec --verif, garder aussi KLayout.DRC dans le flux (ne finit pas sur "
+                         "la puce ; drc_puce.sh a la place)")
     a = ap.parse_args()
 
     for f in ("tahx_puce.v", "tahx_soc_sommet.v"):
@@ -208,7 +219,7 @@ def main():
     hors = [m for m in plan["R"]
             if not (G.sur_grille(position(m)[0], G.PAS) and G.sur_grille(position(m)[1], G.PAS_Y))]
     sans = list(a.sans)
-    if not a.avec_antennes and "OpenROAD.RepairAntennas" not in sans:
+    if a.sans_antennes and "OpenROAD.RepairAntennas" not in sans:
         sans.append("OpenROAD.RepairAntennas")
 
     L = []
@@ -347,13 +358,15 @@ def main():
     if not a.verif:
         w("RUN_LVS: false\nRUN_KLAYOUT_DRC: false\nRUN_MAGIC_STREAMOUT: false")
         w("RUN_MAGIC_DRC: false\nRUN_KLAYOUT_XOR: false")
+    elif not a.drc_dans_flux:
+        w("RUN_KLAYOUT_DRC: false")
     w("RUN_MAGIC_WRITE_LEF: false")
 
     sortie = os.path.join(ICI, f"config_puce_{a.plan}.yaml")
     open(sortie, "w").write("\n".join(L) + "\n")
     print(f"{sortie} : puce {DW} x {DH} um ({DW / 1000:.2f} x {DH / 1000:.2f} mm), "
           f"coeur [{OX}, {OY}] + {CW} x {CH}, periode {a.periode:g} ns")
-    print(f"   antennes : RepairAntennas {'oui' if a.avec_antennes else 'non'}, diodes heuristiques "
+    print(f"   antennes : RepairAntennas {'non' if a.sans_antennes else 'oui'}, diodes heuristiques "
           f"{'oui' if a.diodes else 'non'}, tours apres DRT {a.drt_antennes}")
     print(f"   placement : densite {a.densite} %, padding {a.padding}, zones molles {len(a.molle)}"
           + (" ; deplacees : " + ", ".join(f"{m} {d}" for m, d in decale.items()) if decale else "")
