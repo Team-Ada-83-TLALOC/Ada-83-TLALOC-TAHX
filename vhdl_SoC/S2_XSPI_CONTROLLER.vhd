@@ -57,8 +57,11 @@ use work.SOC_TYPES.all;
         --               depuis le tampon ; 0 : recues dans le tampon), 25..20 NDATA (0 a
         --               32 octets), 26 INV (octal : second octet de commande = complement),
         --               27 RWDS (octal, ecriture : RWDS pilote a 0, masque des PSRAM),
-        --               28 LAT_VAR (octal : RWDS a 1 pendant l'adresse double ATTENTE),
-        --               31 GO (ecrire 1 lance la transaction)
+        --               28 LAT_VAR (octal : RWDS a 1 pendant l'adresse double ATTENTE,
+        --               ou ajoute LAT_SUPPL de CFG2), 29 CMD2 (octal : second octet de
+        --               commande = CFG2[23..16] de la selection), 31 GO (ecrire 1 lance la
+        --               transaction)
+        --   6, 7        CFG2_CS0, CFG2_CS1 (voir plus bas)
         --   5  IND_ADR  adresse envoyee (ses NADR octets de poids faible, fort d'abord)
         --   8..15       IND_DONNEES : tampon de 32 octets, l'octet 0 dans les bits 7..0 de
         --               IND_DONNEES0 ; a ecrire avant GO, a lire apres la fin (bit 1 de
@@ -73,7 +76,23 @@ use work.SOC_TYPES.all;
         -- code qui les pilote ne s'execute pas depuis cette flash.
         -- Au RESET, port de demarrage (BOOT_G) : CS0 flash de 16 Mio, SPI 1S, 0x03 ;
         -- CS1 absente. Autre port : les deux selections absentes. DIV = 1, SAMPLE = 1.
-        -- A venir : delai de garde, adresse en mots de 16 bits de certaines PSRAM.
+        -- Formats des PSRAM (4 decembre, NOTE_AVANT_FABRICATION_TAHX.md § 1.7 et 1.8) :
+        -- registres CFG2_CS0 / CFG2_CS1 (6, 7), nuls au RESET (comportement ci-dessus) :
+        --   5..0   LAT_ECRITURE : attente des ecritures du mode memoire (octal), en cycles
+        --          de SCLK, si LAT_ECR (bit 6) ; sinon LATENCE (APS12808L : lecture 2 LC,
+        --          ecriture WLC) ;
+        --   6      LAT_ECR ;
+        --   7      CMD2 : en octal, second octet de commande = CFG2[23..16] au lieu du code
+        --          repete ou complemente (OctalRAM ISSI : 00h) ; en mode indirect, IND_CMD
+        --          bit 29 fait de meme avec le CFG2 de la selection visee ;
+        --   9..8   ADR_FMT : 00 adresse lineaire ; 01 ligne / colonne des OctalRAM ISSI
+        --          (octets {0, A24..A18}, {A17..A10}, {A9..A4, 00}, {0000, A3..A0}, A0 = 0) ;
+        --          10, 11 reserves (comme 00) ;
+        --   15..10 LAT_SUPPL : latence variable, attente ajoutee si RWDS = 1, en cycles de
+        --          SCLK ; 0 : ATTENTE (doublement). L'OctalRAM ISSI compte sa latence depuis
+        --          l'adresse de ligne : LATENCE = LC - 1 et LAT_SUPPL = LC ;
+        --   23..16 octet de CMD2.
+        -- Le delai de garde est laisse au logiciel (ARCHI § 4.4, 29 novembre).
         --------------------------------------------------------------------------------
 
 entity XSPI_CONTROLLER is
@@ -149,6 +168,7 @@ architecture RTL of XSPI_CONTROLLER is
 
    signal ctrl    : std_logic_vector( 5 downto 0 );
    signal cfg     : cfg_array_t;
+   signal cfg2    : cfg_array_t;                                 -- CFG2_CS0, CFG2_CS1 (bits 23..0)
 
    type etat_t is ( LIBRE, COLLECTE, TRANSFERT, FAUTE );
    signal etat    : etat_t;
@@ -178,6 +198,9 @@ architecture RTL of XSPI_CONTROLLER is
    signal c_type  : std_logic_vector( 1 downto 0 );
    signal t_cmd   : std_logic_vector( 7 downto 0 );
    signal t_inv   : std_logic;
+   signal t_c2    : std_logic;                                   -- second octet = t_cmd2
+   signal t_cmd2  : std_logic_vector( 7 downto 0 );
+   signal t_sup   : natural range 0 to 127;                      -- attente ajoutee (latence variable)
    signal t_nadr  : natural range 0 to 7;
    signal t_att   : natural range 0 to 127;
    signal t_ndon  : natural range 0 to 63;
@@ -228,6 +251,8 @@ begin
                                                     & ( PHY_BUSY_i or occupe );
          when 4      => REG_RDATA_o( 30 downto 0 ) <= ind_cmd;
          when 5      => REG_RDATA_o <= ind_adr;
+         when 6      => REG_RDATA_o( 23 downto 0 ) <= cfg2( 0 )( 23 downto 0 );
+         when 7      => REG_RDATA_o( 23 downto 0 ) <= cfg2( 1 )( 23 downto 0 );
          when 8 to 15 => REG_RDATA_o <= tampon( j - 8 );
          when others => null;
       end case;
@@ -247,17 +272,24 @@ begin
 
    PARAMETRES : process( all )
       variable m8d : std_logic;
+      variable c2  : std_logic_vector( 31 downto 0 );
+      variable off : std_logic_vector( 27 downto 0 );
+      variable att : natural range 0 to 127;
    begin
+      c2     := cfg2( CS_IDX( cs_l ) );
+      t_cmd2 <= c2( 23 downto 16 );
       if ind = '1' then
          m8d    := ind_cmd( 9 );
          t_cmd  <= ind_cmd( 7 downto 0 );
          t_inv  <= ind_cmd( 26 );
+         t_c2   <= ind_cmd( 29 ) and m8d;
          t_nadr <= to_integer( unsigned( ind_cmd( 12 downto 10 ) ) );
          if m8d = '1' then
-            t_att <= 2 * to_integer( unsigned( ind_cmd( 18 downto 13 ) ) );
+            att := 2 * to_integer( unsigned( ind_cmd( 18 downto 13 ) ) );
          else
-            t_att <= to_integer( unsigned( ind_cmd( 18 downto 13 ) ) );
+            att := to_integer( unsigned( ind_cmd( 18 downto 13 ) ) );
          end if;
+         t_att <= att;
          t_ndon <= to_integer( unsigned( ind_cmd( 25 downto 20 ) ) );
          t_ecr  <= ind_cmd( 19 );
          t_rwds <= ind_cmd( 27 ) and m8d;
@@ -271,16 +303,35 @@ begin
             t_cmd <= cfg( CS_IDX( cs_l ) )( 23 downto 16 );
          end if;
          t_inv  <= cfg( CS_IDX( cs_l ) )( 31 );
+         t_c2   <= c2( 7 ) and m8d;
          if m8d = '1' then
-            t_nadr <= 4; t_att <= 2 * c_lat;
+            t_nadr <= 4;
+            if ecr = '1' and c2( 6 ) = '1' then
+               att := 2 * to_integer( unsigned( c2( 5 downto 0 ) ) );
+            else
+               att := 2 * c_lat;
+            end if;
          else
-            t_nadr <= 3; t_att <= 0;
+            t_nadr <= 3; att := 0;
          end if;
+         t_att  <= att;
          t_ndon <= 32;
          t_ecr  <= ecr;
          t_rwds <= m8d;
          t_lvar <= cfg( CS_IDX( cs_l ) )( 7 ) and m8d;
-         t_adr  <= "0000" & std_logic_vector( base ) & "00000";
+         off    := std_logic_vector( base ) & "00000";
+         if m8d = '1' and c2( 9 downto 8 ) = "01" then           -- ligne / colonne (OctalRAM ISSI)
+            t_adr <= '0' & off( 24 downto 18 ) & off( 17 downto 10 )
+                     & off( 9 downto 4 ) & "00" & "0000" & off( 3 downto 0 );
+         else
+            t_adr <= "0000" & off;
+         end if;
+      end if;
+      -- latence variable : attente ajoutee si RWDS = 1 pendant l'adresse
+      if unsigned( c2( 15 downto 10 ) ) /= 0 then
+         t_sup <= 2 * to_integer( unsigned( c2( 15 downto 10 ) ) );
+      else
+         t_sup <= att;
       end if;
       c_8d <= m8d;
    end process;
@@ -316,7 +367,11 @@ begin
          if c_8d = '1' and t_nadr > 0 and k = n_adr - 1 then SLOT_PROBE_o <= '1'; end if;
          if k < n_cmd then
             SLOT_BYTE_o <= t_cmd;
-            if k = 1 and t_inv = '1' then SLOT_BYTE_o <= not t_cmd; end if;
+            if k = 1 and t_c2 = '1' then
+               SLOT_BYTE_o <= t_cmd2;
+            elsif k = 1 and t_inv = '1' then
+               SLOT_BYTE_o <= not t_cmd;
+            end if;
          elsif k < n_adr then
             o := n_adr - 1 - k;                                  -- octet d'adresse, poids fort d'abord
             for i in 0 to 3 loop
@@ -365,6 +420,7 @@ begin
             ctrl <= "010001";                                    -- SAMPLE = 1, DIV = 1
             cfg( 0 ) <= CFG_INIT( 0 );
             cfg( 1 ) <= CFG_INIT( 1 );
+            cfg2 <= ( others => ( others => '0' ) );
             etat <= LIBRE; acc <= 0; nrx <= 0; rendus <= 0; slot <= 0;
             ecr <= '0'; cs_l <= '0'; faute_r <= '0';
             ind <= '0'; ind_dem <= '0'; ind_err <= '0';
@@ -384,7 +440,7 @@ begin
                   sonde <= '0';
                   rwds_ca <= PROBE_RWDS_i;
                   if PROBE_RWDS_i = '1' and t_lvar = '1' and t_att >= 4 then
-                     t_ext <= t_att;
+                     t_ext <= t_sup;
                   end if;
                end if;
             end if;
@@ -394,6 +450,8 @@ begin
                   when 0      => ctrl <= REG_WDATA_i( 5 downto 0 );
                   when 1      => cfg( 0 ) <= REG_WDATA_i;
                   when 2      => cfg( 1 ) <= REG_WDATA_i;
+                  when 6      => cfg2( 0 ) <= x"00" & REG_WDATA_i( 23 downto 0 );
+                  when 7      => cfg2( 1 ) <= x"00" & REG_WDATA_i( 23 downto 0 );
                   when 4      =>
                      if ind_act = '0' then
                         ind_cmd <= REG_WDATA_i( 30 downto 0 );

@@ -8,10 +8,12 @@ use ieee.numeric_std.all;
 --
 use work.TB_UTILS.all;
 use work.MEMOIRE_XSPI_PKG.all;
+use work.SOC_BSR_TABLE.all;
 
         --------------------------------------------------------------------------------
         -- Banc d'integration de TAHX_SOC : la puce entiere, vue de ses plots, avec une
-        -- flash xSPI (modele MEMOIRE_XSPI_OCTALE, SPI 1S au RESET, contenu MOTIF) sur
+        -- flash xSPI (modele MEMOIRE_XSPI_OCTALE, profil de la flash de reference ISSI
+        -- IS25LX512M depuis le 29 novembre, SPI 1S au RESET, contenu MOTIF) sur
         -- CS0 du port A, et pilotee par JTAG comme le ferait une sonde.
         -- La flash ne contient qu'un bloc de demarrage valide (vecteurs/boot_s13.txt : PC
         -- = 0x1000, piles et tables dans les 64 premiers Kio) ; le reste est le MOTIF du
@@ -30,7 +32,13 @@ use work.MEMOIRE_XSPI_PKG.all;
         --      de donnees), fautes (ecriture en flash, au-dela de 16 Mio, selection absente,
         --      bloc de registres inexistant) ;
         --   5. peripheriques : octet emis par l'UART, GPIO en sortie, interruption du
-        --      temporisateur vue dans IRQ_SOURCES.
+        --      temporisateur vue dans IRQ_SOURCES ;
+        --   6. registre de balayage des plots (BSR, 4 decembre) : SAMPLE en marche (entrees,
+        --      sorties et validations du coeur capturees), longueur de la chaine (101),
+        --      PRELOAD puis EXTEST (GPIO, CS1# du port A, MEM_RESET#, UART_TX, DQ du port A
+        --      pilotes par le BSR ; DQ relus par leurs cellules d'entree a travers les
+        --      plots), EXTEST apres un PRELOAD nul (plots non valides), retour en IDCODE
+        --      (plots rendus au coeur).
         --------------------------------------------------------------------------------
 
 entity T_S13_TAHX_SOC_tb is
@@ -112,7 +120,8 @@ begin
    a_dq <= ( others => 'L' );
 
    FLASH : entity work.MEMOIRE_XSPI_OCTALE
-      generic map ( PSRAM_G => false, TAILLE_LOG2_G => 16, GRAINE_G => 0, NOM_G => "flash A0",
+      generic map ( PSRAM_G => false, TAILLE_LOG2_G => 16, GRAINE_G => 0, NOM_G => "IS25LX A0",
+                    PROFIL_G => "IS25LX", ID_G => x"9D5A1A",
                     IMAGE_G => "boot_s13.txt", IMAGE_BASE_G => 0 )
       port map ( SCLK_i => a_sclk, CS_N_i => a_cs0, DQ_io => a_dq, RWDS_io => a_dqs,
                  MODE_8D_i => '0', T_AR_i => 10 ns,
@@ -161,6 +170,19 @@ begin
       variable s32 : std_logic_vector( 31 downto 0 );
       variable att : std_logic_vector( 63 downto 0 );
       variable n0, n1, l0 : natural;
+      variable bv, bs : std_logic_vector( BSR_LONGUEUR - 1 downto 0 );
+      variable lv, ls : std_logic_vector( 2 * BSR_LONGUEUR - 1 downto 0 );
+
+      type plots_t is array( 0 to 7 ) of natural;
+      constant PG : plots_t := ( P_GPIO0, P_GPIO1, P_GPIO2, P_GPIO3, P_GPIO4, P_GPIO5, P_GPIO6, P_GPIO7 );
+
+      function ENTREE_DE( p : natural ) return natural is
+      begin
+         for i in 0 to BSR_LONGUEUR - 1 loop
+            if BSR_GENRE( i ) = CEL_ENTREE and BSR_PLOT( i ) = p then return i; end if;
+         end loop;
+         return 0;
+      end function;
 
       ---------------------------------------------------------------- JTAG
       procedure COUP( m, d : std_logic; o : out std_logic ) is
@@ -401,6 +423,82 @@ begin
       ECRIRE32( x"F0000028", x"00000040", "5 : GPIO_IT_EN" );
       MEM( x"F000000C", T32, false );
       CHECK( c, lu( 4 downto 0 ) = "10001", "5 : IRQ_SOURCES : GPIO sur le bit 4", "11", HEX( lu( 31 downto 0 ) ) );
+
+      ----------------------------------------------------------------- 6
+      -- SAMPLE en marche
+      IR( "0010" );
+      bv := ( others => '0' );
+      DR( bv, bs );
+      CHECK( c, bs( ENTREE_DE( P_UART_RX ) ) = '1' and bs( ENTREE_DE( P_RESET ) ) = '0'
+                and bs( ENTREE_DE( P_GPIO6 ) ) = '1' and bs( ENTREE_DE( P_GPIO5 ) ) = '0',
+             "6 : SAMPLE : entrees UART_RX, RESET, GPIO6, GPIO5", "1 0 1 0",
+             to_string( bs( ENTREE_DE( P_UART_RX ) ) ) & to_string( bs( ENTREE_DE( P_RESET ) ) )
+             & to_string( bs( ENTREE_DE( P_GPIO6 ) ) ) & to_string( bs( ENTREE_DE( P_GPIO5 ) ) ) );
+      for k in 0 to 3 loop
+         CHECK( c, bs( PLOT_SORTIE( PG( k ) ) ) = gpio_o( k ) and bs( PLOT_CONTROLE( PG( k ) ) ) = '1',
+                "6 : SAMPLE : sortie et validation de GPIO" & to_string( k ) );
+      end loop;
+      for k in 0 to 7 loop
+         CHECK( c, bs( ENTREE_DE( PG( k ) ) ) = gpio_i( k ), "6 : SAMPLE : entree de GPIO" & to_string( k ),
+                to_string( gpio_i( k ) ), to_string( bs( ENTREE_DE( PG( k ) ) ) ) );
+      end loop;
+      CHECK( c, bs( PLOT_SORTIE( P_XA_CS0_N ) ) = xa_cs_n( 0 ) and bs( PLOT_CONTROLE( P_XA_CS0_N ) ) = xa_cs_oe
+                and PLOT_CONTROLE( P_XA_CS0_N ) = PLOT_CONTROLE( P_XA_CS1_N ),
+             "6 : SAMPLE : CS0# du port A et sa validation, partagee avec CS1#" );
+      CHECK( c, bs( PLOT_SORTIE( P_UART_TX ) ) = tx, "6 : SAMPLE : UART_TX" );
+      -- longueur de la chaine : ce qui entre ressort apres BSR_LONGUEUR coups
+      for i in 0 to BSR_LONGUEUR - 1 loop
+         if i mod 3 = 0 or i mod 7 = 1 then lv( i ) := '1'; else lv( i ) := '0'; end if;
+      end loop;
+      lv( 2 * BSR_LONGUEUR - 1 downto BSR_LONGUEUR ) := ( others => '0' );
+      DR( lv, ls );
+      CHECK( c, ls( 2 * BSR_LONGUEUR - 1 downto BSR_LONGUEUR ) = lv( BSR_LONGUEUR - 1 downto 0 ),
+             "6 : longueur de la chaine : " & to_string( BSR_LONGUEUR ) & " cellules" );
+      -- PRELOAD puis EXTEST
+      bv := ( others => '0' );
+      for k in 0 to 7 loop
+         bv( PLOT_CONTROLE( PG( k ) ) ) := '1';
+      end loop;
+      bv( PLOT_SORTIE( P_GPIO0 ) ) := '1';  bv( PLOT_SORTIE( P_GPIO2 ) ) := '1';
+      bv( PLOT_SORTIE( P_GPIO5 ) ) := '1';  bv( PLOT_SORTIE( P_GPIO7 ) ) := '1';
+      bv( PLOT_CONTROLE( P_XA_CS0_N ) ) := '1';
+      bv( PLOT_SORTIE( P_XA_CS0_N ) ) := '1'; bv( PLOT_SORTIE( P_XA_CS1_N ) ) := '0';
+      bv( PLOT_CONTROLE( P_MEM_RESET_A_N ) ) := '1';
+      bv( PLOT_SORTIE( P_MEM_RESET_A_N ) ) := '0'; bv( PLOT_SORTIE( P_MEM_RESET_B_N ) ) := '1';
+      bv( PLOT_SORTIE( P_UART_TX ) ) := '0';
+      bv( PLOT_CONTROLE( P_XA_DQ0 ) ) := '1'; bv( PLOT_SORTIE( P_XA_DQ0 ) ) := '0';
+      bv( PLOT_CONTROLE( P_XA_DQ1 ) ) := '1'; bv( PLOT_SORTIE( P_XA_DQ1 ) ) := '1';
+      bv( PLOT_CONTROLE( P_XA_DQ2 ) ) := '1'; bv( PLOT_SORTIE( P_XA_DQ2 ) ) := '1';
+      bv( PLOT_CONTROLE( P_XA_DQ7 ) ) := '1'; bv( PLOT_SORTIE( P_XA_DQ7 ) ) := '1';
+      DR( bv, bs );                                                -- PRELOAD (SAMPLE choisie)
+      IR( "0000" );                                                -- EXTEST
+      CHECK( c, gpio_oe = x"FF" and gpio_o = "10100101", "6 : EXTEST : GPIO pilotes par le BSR",
+             "FF A5", HEX( gpio_oe ) & " " & HEX( gpio_o ) );
+      CHECK( c, xa_cs_oe = '1' and xa_cs_n = "01", "6 : EXTEST : CS1# du port A a 0, CS0# a 1",
+             "1 01", to_string( xa_cs_oe ) & " " & to_string( xa_cs_n ) );
+      CHECK( c, mr_oe = '1' and mr_a = '0' and mr_b = '1' and pin_mr_a = '0', "6 : EXTEST : MEM_RESET_A# a 0, B# a 1" );
+      CHECK( c, tx = '0', "6 : EXTEST : UART_TX a 0" );
+      CHECK( c, xa_dq_oe = "10000111" and xb_dq_oe = x"00", "6 : EXTEST : DQ 0, 1, 2, 7 du port A pilotes, port B libre",
+             "87 00", HEX( xa_dq_oe ) & " " & HEX( xb_dq_oe ) );
+      DR( bv, bs );                                                -- capture sous EXTEST
+      CHECK( c, bs( ENTREE_DE( P_XA_DQ0 ) ) = '0' and bs( ENTREE_DE( P_XA_DQ1 ) ) = '1'
+                and bs( ENTREE_DE( P_XA_DQ2 ) ) = '1' and bs( ENTREE_DE( P_XA_DQ7 ) ) = '1'
+                and bs( ENTREE_DE( P_XA_DQ3 ) ) = '0',
+             "6 : EXTEST : DQ du port A relus a travers les plots (0 1 1 . 1, DQ3 tire a 0)" );
+      -- PRELOAD nul : plus rien n'est pilote
+      IR( "0010" );
+      bv := ( others => '0' );
+      DR( bv, bs );
+      IR( "0000" );
+      CHECK( c, gpio_oe = x"00" and xa_cs_oe = '0' and mr_oe = '0' and xa_dq_oe = x"00"
+                and xa_sclk_oe = '0' and scl_oe = '0' and sda_oe = '0',
+             "6 : EXTEST apres PRELOAD nul : plots non valides" );
+      -- retour au coeur
+      IR( "0001" );
+      CHECK( c, gpio_oe( 7 ) = '1' and gpio_o( 7 ) = '1' and gpio_oe( 3 downto 0 ) = "1111"
+                and gpio_o( 3 downto 0 ) = "0101" and xa_cs_oe = '1' and xa_cs_n = "11",
+             "6 : IDCODE : plots rendus au coeur", "", HEX( gpio_oe ) & " " & HEX( gpio_o ) );
+      CHECK( c, mem_err = 0, "6 : flash : aucune erreur de protocole", "0", to_string( mem_err ) );
 
       fin <= true;
       FINISH( c, "T_S13_TAHX_SOC_tb" );

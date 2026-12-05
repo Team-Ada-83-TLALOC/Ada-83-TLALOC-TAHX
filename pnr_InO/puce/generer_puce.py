@@ -11,7 +11,7 @@ Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 28.7] [--anneau 380]
                                      [--padding 0] [--molle x1,y1,x2,y2 ...]
                                      [--decale MACRO=dx,dy ...] [--drt-antennes 2]
                                      [--diodes] [--marge-hold 0.2]
-                                     [--sans-reparations-grt] [--var CLE=VALEUR ...]
+                                     [--sans-reparations-grt] [--sdc-xspi] [--var CLE=VALEUR ...]
                                      [--remplissage dense|pdk] [--ecart-remplissage 0.42]
                                      [--origine-remplissage auto|fixe|multi] [--barres-remplissage 12,8,4]
 Ecrit pnr_InO/puce/config_puce_<plan>.yaml (plan v11h par defaut). Avant :
@@ -35,7 +35,7 @@ Alimentation : nets VDD / VSS (coeur), IOVDD / IOVSS (plots) ; grille du PDK, an
   assemblage/pdn_peigne.tcl pour les macros (VPWR / VGND des macros sur VDD / VSS,
   PDN_MACRO_CONNECTIONS), OBS peigne des LEF (generer_config.py).
 Macros : memes vues, GDS et .lib que l'assemblage (generer_config.py), instances
-  u_soc.u_tahx_1.<...>.
+  u_soc.u_noyau.u_tahx_1.<...> (u_noyau depuis le BSR, 4 decembre).
 Antennes (21 novembre, RUN_2026-11-19_11-35-08) : le premier routage detaille finit a 0
   violation en 5 iterations (40 min) ; puis la boucle d'antennes de LibreLane
   (DRT_ANTENNA_REPAIR_ITERS, 3 par defaut) insere 1 317 diodes apres coup
@@ -71,7 +71,7 @@ import generer_config as G          # noqa: E402  (assemblage : vues, OBS, GDS)
 import plots as P                   # noqa: E402
 
 C = G.C
-PREFIXE_INST = "u_soc.u_tahx_1."
+PREFIXE_INST = "u_soc.u_noyau.u_tahx_1."   # TAHX_SOC = noyau + BSR (4 decembre)
 BORD = 140.0          # PAD_EDGE_SPACING du PDK
 COIN = 180.0          # sg13cmos5l_Corner
 PLOT_L, SITE = 80.0, 1.0
@@ -140,6 +140,9 @@ def main():
                          "(faux par defaut dans LibreLane, vrais dans les configurations des "
                          "macros) : sans eux, ni slew ni hold ne sont repares apres la CTS "
                          "avec les fils du routage global")
+    ap.add_argument("--sdc-xspi", action="store_true",
+                    help="STA de signature avec tahx_puce_xspi.sdc (budget d'E/S xSPI, "
+                         "budget_xspi/budget_xspi.py sdc) ; placement et routage gardent tahx_puce.sdc")
     ap.add_argument("--var", action="append", default=[], metavar="CLE=VALEUR",
                     help="variable LibreLane ajoutee telle quelle a la fin de la configuration "
                          "(essais : CTS_DELAY_BUFFER_DERATE_PCT=..., CTS_CLK_MAX_WIRE_LENGTH=...) ; "
@@ -242,7 +245,13 @@ def main():
     # KLayout (jeu de regles d'IHP) ; ni flux Magic, ni DRC Magic, ni XOR Magic / KLayout.
     w("RUN_MAGIC_STREAMOUT: false\nRUN_MAGIC_DRC: false\nRUN_KLAYOUT_XOR: false")
     w(f"CLOCK_PORT: CLK\nCLOCK_NET: p_clk/p2c\nCLOCK_PERIOD: {a.periode:g}")
-    w("PNR_SDC_FILE: dir::tahx_puce.sdc\nSIGNOFF_SDC_FILE: dir::tahx_puce.sdc\n"
+    signoff = "tahx_puce.sdc"
+    if a.sdc_xspi:
+        # STA de signature avec le budget d'E/S xSPI (budget_xspi/budget_xspi.py sdc)
+        if not os.path.exists(os.path.join(ICI, "tahx_puce_xspi.sdc")):
+            sys.exit("--sdc-xspi : tahx_puce_xspi.sdc absent (python3 budget_xspi/budget_xspi.py sdc)")
+        signoff = "tahx_puce_xspi.sdc"
+    w(f"PNR_SDC_FILE: dir::tahx_puce.sdc\nSIGNOFF_SDC_FILE: dir::{signoff}\n"
       "FALLBACK_SDC: dir::tahx_puce.sdc")
     w("SYNTH_STRATEGY: \"DELAY 1\"\nSYNTH_CORNER: nom_slow_1p08V_125C")
     w("PNR_CORNERS: [nom_slow_1p08V_125C, nom_fast_1p32V_m40C]")

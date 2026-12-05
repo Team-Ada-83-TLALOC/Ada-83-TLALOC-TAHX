@@ -16,8 +16,9 @@ Les bancs sont dans `tests_InO/` (même lanceur, `sources` en `../vhdl_SoC/...`)
 | `S1_SOC_MATRICE.vhd` | `SOC_MATRICE` : matrice 2 × 2 (I, D → xSPI A, B) | fait, banc `S1_SOC_MATRICE` (60 vérifications) |
 | `S2_XSPI_CONTROLLER.vhd` | `XSPI_CONTROLLER` : automate xSPI, ligne de 32 octets, registres | fait (1re version), banc `S2_XSPI` |
 | `S3_XSPI_PHY.vhd` | `XSPI_PHY` : SCLK = CLK / 2, DQ en DTR, échantillonnage par CLK, CS# ; SPI 1S ; RWDS lu comme un 9e bit de DQ | fait, banc `S2_XSPI` |
-| `S4_XSPI_PORT.vhd` | `XSPI_PORT` : contrôleur + PHY, un port | fait, banc `S2_XSPI` (163 vérifications) |
-| `tests/commun/MEMOIRE_XSPI_OCTALE.vhd` | modèle de flash (SPI 1S / octal DTR, identifiant, état, WREN, CR2, effacement, programmation) et de PSRAM octale, aller-retour réglable | fait |
+| `S4_XSPI_PORT.vhd` | `XSPI_PORT` : contrôleur + PHY, un port | fait, banc `S2_XSPI` (163 vérifications) ; banc `S2b_XSPI_IS25LX` (84) avec la flash de référence ; banc `S2c_XSPI_PSRAM` (65) avec les PSRAM de référence (formats CFG2, 4 décembre) |
+| `tests/commun/MEMOIRE_XSPI_OCTALE.vhd` | modèle de flash (SPI 1S / octal DTR, identifiant, état, WREN, CR2, effacement, programmation) et de PSRAM octale, aller-retour réglable ; profil `IS25LX` (flash de référence) | fait |
+| `tests/commun/PSRAM_XSPI_REELLE.vhd` | modèle des PSRAM de référence d'après leurs fiches : OctalRAM ISSI IS66WVO32M8DBLL, AP Memory APS12808L-3OBM (format, latences, registres, DQS, tCSM, tRWR / tCPH) | fait |
 | `vhdl_InO/V1_INO_ATTRIBUTS.vhd` | `INO_ATTRIBUTS` : attributs mémoire, port `R_*`, accès du débogueur, devant le port EXEC du cache de données (dans `TAHX_1`) | fait, banc `M4_INO_ATTRIBUTS` (165 vérifications) |
 | `S5_UART.vhd` | `UART` : 8N1, diviseur 16 bits, FIFO de 8 octets, boucle interne | fait, banc `S5_UART` (51 vérifications) |
 | `S6_I2C_BITS.vhd` | `I2C_BITS` : couche de bits (START, STOP, bits, étirement, arbitrage, bus occupé) | fait, banc `S7_I2C` |
@@ -27,8 +28,11 @@ Les bancs sont dans `tests_InO/` (même lanceur, `sources` en `../vhdl_SoC/...`)
 | `S10_SOC_REGISTRES.vhd` | `SOC_REGISTRES` : décodeur du port `R_*` vers le bus de registres (un `SEL` par bloc) | fait, banc `S10_REGISTRES` |
 | `S11_TEMPORISATEUR.vhd` | `TEMPORISATEUR` : compteur de 64 bits, prédiviseur, deux comparateurs | fait, banc `S10_REGISTRES` |
 | `S12_SYSTEME.vhd` | `SYSTEME` : identifiant, démarrage (`MEM_RESET#`, `BOOT_SEL`, `CORE_HOLD`), `NULL_GUARD`, masque des IRQ, invalidation du cache d'instructions, GPIO, état du cœur | fait, banc `S10_REGISTRES` (172 vérifications avec les deux précédents) |
-| `S13_TAHX_SOC.vhd` | `TAHX_SOC` : sommet, toutes les pièces reliées, plots en triplets | fait, banc d'intégration `S13_TAHX_SOC` (115 vérifications) |
-| BSR (cellules de plots), BSDL | | à faire, avec la liste des plots |
+| `S13_TAHX_SOC.vhd` | `TAHX_SOC_NOYAU` : toutes les pièces reliées, plots en triplets, ports `BSR_*` du TAP | fait |
+| `S14a_SOC_BSR_TABLE.vhd` | `SOC_BSR_TABLE` : cellules du BSR et plots, écrit par `pnr_InO/puce/plots.py --bsr` | fait (4 décembre) |
+| `S14_SOC_BSR.vhd` | `SOC_BSR` : registre de balayage des plots, 101 cellules (BC_1, BC_4) | fait (4 décembre) |
+| `S15_TAHX_SOC.vhd` | `TAHX_SOC` : sommet = noyau + BSR, mêmes ports qu'avant ; écrit par `plots.py --bsr` | fait, banc d'intégration `S13_TAHX_SOC` (140 vérifications, dont le BSR) |
+| `pnr_InO/puce/tahx_puce.bsdl` | BSDL de la puce (`plots.py --bsdl`), brochage du boîtier à confirmer | fait (4 décembre) |
 
 ## Bus de registres des périphériques
 
@@ -218,7 +222,24 @@ TAP IEEE 1149.1 (domaine TCK, pas de TRST# : cinq TCK avec TMS = 1, ou RESET de 
 IR de 4 bits capturé `0001` : `0000` EXTEST, `0001` IDCODE (par défaut, `0x1ADA8301` à
 choisir), `0010` SAMPLE/PRELOAD, `1000` DBG_CONTROL, `1001` DBG_ADDRESS, `1010` DBG_DATA
 (64 bits), `1011` DBG_STATUS, autres BYPASS. La chaîne BSR est hors du TAP (impulsions
-`BSR_CAPTURE` / `SHIFT` / `UPDATE`, `EXTEST_o`) : elle viendra avec la liste des plots.
+`BSR_CAPTURE` / `SHIFT` / `UPDATE`, `EXTEST_o`) : `SOC_BSR`, dans `TAHX_SOC` (ci-dessous).
+
+**Registre de balayage (4 décembre).** `TAHX_SOC` = `TAHX_SOC_NOYAU` + `SOC_BSR`, entre les
+triplets du noyau et les ports (les plots). 101 cellules pour les 40 plots de signal hors
+JTAG : par plot bidirectionnel, une cellule d'entrée (BC_4), une de sortie et une de
+validation (BC_1) ; par sortie à trois états, sortie et validation, la validation étant
+partagée quand elle l'est dans le RTL (CS0# et CS1# d'un port, les deux MEM_RESET#) ;
+UART_TX en sortie à deux états ; CLK (fonction `clock`), RESET et UART_RX en entrée.
+Chaîne dans l'ordre du tour des plots, de TDI (en haut de l'est) vers le nord, l'ouest,
+le sud et l'est, jusqu'à GPIO7 puis TDO ; cellule 0 près de TDO (numérotation BSDL).
+Registres de mise à jour remis à 0 par RESET (plots non validés si EXTEST suit sans
+PRELOAD). Hors EXTEST : un multiplexeur sur chaque sortie et chaque validation, rien sur
+les entrées (pas d'INTEST). Table, sommet et BSDL écrits par `pnr_InO/puce/plots.py
+--bsr --bsdl` depuis le brochage (seule source) ; le BSDL est contrôlé par
+`verifier_bsdl` (numéros, cellules de contrôle, genres, 64 broches), pas encore par un
+outil BSDL. Coût (Yosys + ABC, bibliothèque typique) : avec CFG2 du xSPI, 20 316 → 21 818
+cellules, 0,333 → 0,358 mm² pour le sommet hors macros. Les instances des macros
+deviennent `u_soc.u_noyau.u_tahx_1.*` (`generer_puce.py`).
 
 DBG_CONTROL : 0 HALT, 1 RESUME, 2 CORE_RESET, 3 HALT_ON_RESET, 4 ACCES, 5 ECRITURE, 7..6
 TAILLE (8 à 64 bits), 8 INTERNE. Registres internes : 0 DPC (chargé à chaque arrêt,
@@ -323,8 +344,29 @@ banc `S2_XSPI` (scénario 10, modèle `MEMOIRE_XSPI_OCTALE` avec `RWDS_CA_G` et
 SAMPLE = 2, mode indirect, niveau de RWDS ; chaque vérification nouvelle est éprouvée
 par une faute injectée (6 fautes, toutes vues).
 
-A venir : délai de garde, adresse en mots de 16 bits de certaines PSRAM, mot critique en
-premier, capture sur DQS (SCLK = CLK).
+**Formats des PSRAM (4 décembre, registres CFG2_CS0 / CFG2_CS1, 6 et 7, nuls au RESET).**
+Latence d'écriture distincte (LAT_ECRITURE, LAT_ECR : APS12808L, lecture 2 LC et
+écriture WLC) ; second octet de commande constant (CMD2, 00h pour l'OctalRAM ISSI ;
+IND_CMD bit 29 en mode indirect) ; adresse ligne / colonne de l'OctalRAM ISSI (ADR_FMT
+= 01 : octets {0, A24..A18}, {A17..A10}, {A9..A4, 00}, {0000, A3..A0}) ; attente ajoutée
+par la latence variable (LAT_SUPPL, 0 : doublement). Réglages vérifiés par le banc
+`S2c_XSPI_PSRAM` (modèle `PSRAM_XSPI_REELLE`, d'après les fiches) :
+
+| PSRAM | mémoire | CFG du port | CFG2 |
+|---|---|---|---|
+| OctalRAM ISSI, latence variable | CR = F002h (LC = 3) | LATENCE = LC − 1 = 2, LAT_VAR, A0h / 20h | CMD2 00h, ADR_FMT 01, LAT_SUPPL = LC = 3 |
+| OctalRAM ISSI, latence fixe | CR = F00Ah | LATENCE = 2 LC − 1 = 5 | CMD2 00h, ADR_FMT 01 |
+| APS12808L-3OBM | MR0 = 20h (fixe, LC = 3), MR4 = 00h (WLC = 3) | LATENCE = 2 LC − 1 = 5, 20h / A0h | LAT_ECR, LAT_ECRITURE = WLC − 1 = 2 |
+
+Les deux PSRAM comptent leur latence depuis l'adresse (ISSI : depuis l'adresse de ligne ;
+APS : depuis le cycle 3) : premier octet au cycle 3 + L, d'où LATENCE = L − 1. Registres
+de l'OctalRAM : C0h / 40h, second octet 00h, adresse 0000_0000h (identifiant) ou
+0004_0000h (CR), 0 latence en écriture. Registres de l'APS : 40h / C0h, MR à l'adresse
+0, 1, 4. Sans LAT_ECR, une ligne écrite dans l'APS est fausse (vérifié).
+
+Délai de garde matériel : sans objet avec ce PHY, laissé au logiciel (décision du 29 novembre,
+ARCHI § 4.4). A venir : adresse en mots de 16 bits de certaines PSRAM (HyperBus), mot
+critique en premier, capture sur DQS (SCLK = CLK).
 
 ## Décision prise (18 novembre) : horloge du PHY xSPI
 

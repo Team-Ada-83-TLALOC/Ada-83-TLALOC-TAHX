@@ -70,6 +70,8 @@ GENERE = re.compile(r"^(_\d+_|net\d+|ANTENNA.*|clknet.*|split\d+|rebuffer\d+|hol
 
 def prefixe(nom, niveaux):
     parts = nom.replace("\\", "").split(".")
+    if len(parts) > 1 and parts[1] == "u_noyau":                # TAHX_SOC entoure du BSR (4 decembre)
+        parts = parts[:1] + parts[2:]
     if len(parts) < 2:
         return None
     if parts[0] != "u_soc":

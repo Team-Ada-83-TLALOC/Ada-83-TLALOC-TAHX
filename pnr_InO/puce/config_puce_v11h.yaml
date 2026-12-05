@@ -18,7 +18,7 @@ RUN_MAGIC_DRC: false
 RUN_KLAYOUT_XOR: false
 CLOCK_PORT: CLK
 CLOCK_NET: p_clk/p2c
-CLOCK_PERIOD: 28.7
+CLOCK_PERIOD: 31.25
 PNR_SDC_FILE: dir::tahx_puce.sdc
 SIGNOFF_SDC_FILE: dir::tahx_puce.sdc
 FALLBACK_SDC: dir::tahx_puce.sdc
@@ -51,7 +51,6 @@ RUN_POST_GRT_RESIZER_TIMING: true
 GRT_RESIZER_HOLD_SLACK_MARGIN: 0.2
 # remplissage metal dense (remplissage/remplir.py et reglages.json, passation § 5.13)
 KLAYOUT_FILLER_SCRIPT: dir::remplissage/remplir.py
-RUN_KLAYOUT_DRC: false
 # coeur = puce de l'assemblage (7079.52 x 4238.64, marges 149.76 / 149.94 / haut 550.2), decale de (380.16, 380.1)
 FP_SIZING: absolute
 DIE_AREA: [0, 0, 7840, 4999]
@@ -151,14 +150,14 @@ PDN_CORE_RING_HWIDTH: 15
 PDN_CORE_RING_VSPACING: 5
 PDN_CORE_RING_HSPACING: 5
 PDN_MACRO_CONNECTIONS:
-  - "u_soc.u_tahx_1.u_instruction.u_fetch VDD VSS VPWR VGND"
-  - "u_soc.u_tahx_1.u_instruction.u_decode_predict VDD VSS VPWR VGND"
-  - "u_soc.u_tahx_1.u_decode_queue VDD VSS VPWR VGND"
-  - "u_soc.u_tahx_1.u_core.u_stack VDD VSS VPWR VGND"
-  - "u_soc.u_tahx_1.u_data_cache VDD VSS VPWR VGND"
-  - "u_soc.u_tahx_1.u_core.u_backend.u_arith VDD VSS VPWR VGND"
-  - "u_soc.u_tahx_1.u_core.u_backend.u_entier VDD VSS VPWR VGND"
-  - "u_soc.u_tahx_1.u_core.u_system VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_instruction.u_fetch VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_instruction.u_decode_predict VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_decode_queue VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_core.u_stack VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_data_cache VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_core.u_backend.u_arith VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_core.u_backend.u_entier VDD VSS VPWR VGND"
+  - "u_soc.u_noyau.u_tahx_1.u_core.u_system VDD VSS VPWR VGND"
 MACROS:
   ino_fetch:
     lef:          # OBS peigne (177 couloirs TopMetal1)
@@ -175,7 +174,7 @@ MACROS:
       "*_fast_*":
         - dir::../macros/ino_fetch/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_instruction.u_fetch":
+      "u_soc.u_noyau.u_tahx_1.u_instruction.u_fetch":
         location: [529.92, 1868.16]
         orientation: N
   ino_decode_predict:
@@ -193,7 +192,7 @@ MACROS:
       "*_fast_*":
         - dir::../macros/ino_decode_predict/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_instruction.u_decode_predict":
+      "u_soc.u_noyau.u_tahx_1.u_instruction.u_decode_predict":
         location: [2780.16, 2968.56]
         orientation: N
   ino_decode_queue:
@@ -211,7 +210,7 @@ MACROS:
       "*_fast_*":
         - dir::../macros/ino_decode_queue/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_decode_queue":
+      "u_soc.u_noyau.u_tahx_1.u_decode_queue":
         location: [3980.16, 2968.56]
         orientation: N
   stack_unit_16_8:
@@ -229,7 +228,7 @@ MACROS:
       "*_fast_*":
         - dir::../macros/stack_unit_16_8/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_core.u_stack":
+      "u_soc.u_noyau.u_tahx_1.u_core.u_stack":
         location: [5230.08, 2368.8]
         orientation: N
   ino_data_cache:
@@ -247,7 +246,7 @@ MACROS:
       "*_fast_*":
         - dir::../macros/ino_data_cache/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_data_cache":
+      "u_soc.u_noyau.u_tahx_1.u_data_cache":
         location: [2780.16, 1896.72]
         orientation: N
   ino_exec_arith:
@@ -265,7 +264,7 @@ MACROS:
       "*_fast_*":
         - dir::../macros/ino_exec_arith/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_core.u_backend.u_arith":
+      "u_soc.u_noyau.u_tahx_1.u_core.u_backend.u_arith":
         location: [3730.08, 459.48]
         orientation: N
   ino_exec_entier:
@@ -283,7 +282,7 @@ MACROS:
       "*_fast_*":
         - dir::../macros/ino_exec_entier/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_core.u_backend.u_entier":
+      "u_soc.u_noyau.u_tahx_1.u_core.u_backend.u_entier":
         location: [5209.92, 530.04]
         orientation: N
   ino_system:
@@ -301,7 +300,8 @@ MACROS:
       "*_fast_*":
         - dir::../macros/ino_system/vues/lib/nom_fast_1p32V_m40C.lib
     instances:
-      "u_soc.u_tahx_1.u_core.u_system":
+      "u_soc.u_noyau.u_tahx_1.u_core.u_system":
         location: [6610.08, 530.04]
         orientation: N
+RUN_KLAYOUT_DRC: false
 RUN_MAGIC_WRITE_LEF: false

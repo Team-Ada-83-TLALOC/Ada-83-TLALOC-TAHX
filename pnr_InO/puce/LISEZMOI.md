@@ -131,6 +131,31 @@ copié dans `drc/<date>/jeu` où seule la connectivité, inutile en DRC minimal,
 sautée ; résumé dans `drc/<date>/min.resume.txt`. `--complet` (toutes les règles, jeu
 intact), `--antennes`.
 
+## Budget d'E/S xSPI (`budget_xspi/`)
+
+SCLK en horloge générée sur le port, et DQ, DQS, CS# contraints par rapport à ses deux
+fronts, avec les temps des mémoires et de la carte de `budget_xspi/memoires.json`.
+Explications et choix des mémoires : `NOTE_AVANT_FABRICATION_TAHX.md` § 1.
+
+```
+python3 budget_xspi/budget_xspi.py sdc                 # écrit tahx_puce_xspi.sdc
+python3 budget_xspi/budget_xspi.py pente --pdk $PDK_ROOT
+python3 generer_puce.py ... --sdc-xspi                  # STA de signature avec ce SDC
+# STA seule : --with-initial-state <étape STAPostPNR du run>/state_in.json
+#             --from OpenROAD.STAPostPNR --to OpenROAD.STAPostPNR
+python3 budget_xspi/budget_xspi.py marges runs/<run>/<NN>-openroad-stapostpnr
+```
+
+`tahx_puce_xspi.sdc` est généré : modifier `memoires.json`, puis relancer `sdc`.
+
+## Balayage des plots (`plots.py --bsr --bsdl`)
+
+`plots.py --bsr` écrit `vhdl_SoC/S14a_SOC_BSR_TABLE.vhd` (cellules du BSR) et
+`vhdl_SoC/S15_TAHX_SOC.vhd` (`TAHX_SOC` = noyau + BSR) depuis le brochage ; `--bsdl` écrit
+`tahx_puce.bsdl` et le contrôle (`verifier_bsdl`). Chaîne : `ORDRE_BSR`, tour des plots de
+TDI à TDO. Brochage du boîtier : `broche()`, hypothèse de câblage direct à confirmer.
+Après un changement du brochage : `plots.py --bsr --bsdl`, puis `extraire_soc.sh`.
+
 ## Contrôles faits sans LibreLane (18 novembre)
 
 - `extraire_soc.sh` : boîtes noires identiques à celles de l'assemblage (8 macros).

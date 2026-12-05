@@ -1,0 +1,254 @@
+-- tahx_puce.bsdl : TAHX_SOC (QFN64), ecrit par pnr_InO/puce/plots.py --bsdl.
+-- Brochage du boitier : HYPOTHESE (plots.py, broche()) a confirmer avec le schema
+-- de cablage d'IHP. IDCODE : champ fabricant provisoire (pas de code JEDEC).
+-- RESET (actif haut) remet le TAP a zero : COMPLIANCE_PATTERNS.
+
+entity tahx_puce is
+
+   generic (PHYSICAL_PIN_MAP : string := "QFN64");
+
+   port (
+      CLK           : in     bit;
+      GPIO0         : inout  bit;
+      GPIO1         : inout  bit;
+      GPIO2         : inout  bit;
+      GPIO3         : inout  bit;
+      GPIO4         : inout  bit;
+      GPIO5         : inout  bit;
+      GPIO6         : inout  bit;
+      GPIO7         : inout  bit;
+      MEM_RESET_A_N : out    bit;
+      MEM_RESET_B_N : out    bit;
+      RESET         : in     bit;
+      SCL           : inout  bit;
+      SDA           : inout  bit;
+      TCK           : in     bit;
+      TDI           : in     bit;
+      TDO           : out    bit;
+      TMS           : in     bit;
+      UART_RX       : in     bit;
+      UART_TX       : out    bit;
+      XA_CS0_N      : out    bit;
+      XA_CS1_N      : out    bit;
+      XA_DQ0        : inout  bit;
+      XA_DQ1        : inout  bit;
+      XA_DQ2        : inout  bit;
+      XA_DQ3        : inout  bit;
+      XA_DQ4        : inout  bit;
+      XA_DQ5        : inout  bit;
+      XA_DQ6        : inout  bit;
+      XA_DQ7        : inout  bit;
+      XA_DQS        : inout  bit;
+      XA_SCLK       : out    bit;
+      XB_CS0_N      : out    bit;
+      XB_CS1_N      : out    bit;
+      XB_DQ0        : inout  bit;
+      XB_DQ1        : inout  bit;
+      XB_DQ2        : inout  bit;
+      XB_DQ3        : inout  bit;
+      XB_DQ4        : inout  bit;
+      XB_DQ5        : inout  bit;
+      XB_DQ6        : inout  bit;
+      XB_DQ7        : inout  bit;
+      XB_DQS        : inout  bit;
+      XB_SCLK       : out    bit;
+      IOVDD         : linkage bit_vector(1 to 5);
+      IOVSS         : linkage bit_vector(1 to 5);
+      VDD           : linkage bit_vector(1 to 5);
+      VSS           : linkage bit_vector(1 to 5)
+   );
+
+   use STD_1149_1_2001.all;
+
+   attribute COMPONENT_CONFORMANCE of tahx_puce : entity is "STD_1149_1_2001";
+   attribute PIN_MAP of tahx_puce : entity is PHYSICAL_PIN_MAP;
+
+   constant QFN64 : PIN_MAP_STRING :=
+      "CLK:56," &
+      "GPIO0:62," &
+      "GPIO1:61," &
+      "GPIO2:52," &
+      "GPIO3:51," &
+      "GPIO4:39," &
+      "GPIO5:40," &
+      "GPIO6:43," &
+      "GPIO7:44," &
+      "MEM_RESET_A_N:16," &
+      "MEM_RESET_B_N:32," &
+      "RESET:55," &
+      "SCL:35," &
+      "SDA:36," &
+      "TCK:45," &
+      "TDI:47," &
+      "TDO:48," &
+      "TMS:46," &
+      "UART_RX:34," &
+      "UART_TX:33," &
+      "XA_CS0_N:14," &
+      "XA_CS1_N:15," &
+      "XA_DQ0:13," &
+      "XA_DQ1:12," &
+      "XA_DQ2:11," &
+      "XA_DQ3:10," &
+      "XA_DQ4:5," &
+      "XA_DQ5:4," &
+      "XA_DQ6:3," &
+      "XA_DQ7:2," &
+      "XA_DQS:6," &
+      "XA_SCLK:7," &
+      "XB_CS0_N:30," &
+      "XB_CS1_N:31," &
+      "XB_DQ0:29," &
+      "XB_DQ1:28," &
+      "XB_DQ2:27," &
+      "XB_DQ3:26," &
+      "XB_DQ4:21," &
+      "XB_DQ5:20," &
+      "XB_DQ6:19," &
+      "XB_DQ7:18," &
+      "XB_DQS:22," &
+      "XB_SCLK:23," &
+      "IOVDD:(8,24,41,60,54)," &
+      "IOVSS:(9,25,42,59,53)," &
+      "VDD:(1,37,64,58,50)," &
+      "VSS:(17,38,63,57,49)";
+
+   attribute TAP_SCAN_IN    of TDI : signal is true;
+   attribute TAP_SCAN_OUT   of TDO : signal is true;
+   attribute TAP_SCAN_MODE  of TMS : signal is true;
+   attribute TAP_SCAN_CLOCK of TCK : signal is (10.0e6, BOTH);
+
+   attribute COMPLIANCE_PATTERNS of tahx_puce : entity is "(RESET) (0)";
+
+   attribute INSTRUCTION_LENGTH of tahx_puce : entity is 4;
+   attribute INSTRUCTION_OPCODE of tahx_puce : entity is
+      "EXTEST      (0000), " &
+      "IDCODE      (0001), " &
+      "SAMPLE      (0010), " &
+      "PRELOAD     (0010), " &
+      "DBG_CONTROL (1000), " &
+      "DBG_ADDRESS (1001), " &
+      "DBG_DATA    (1010), " &
+      "DBG_STATUS  (1011), " &
+      "BYPASS      (1111, 0011, 0100, 0101, 0110, 0111, 1100, 1101, 1110)";
+   attribute INSTRUCTION_CAPTURE of tahx_puce : entity is "0001";
+   attribute INSTRUCTION_PRIVATE of tahx_puce : entity is
+      "DBG_CONTROL, DBG_ADDRESS, DBG_DATA, DBG_STATUS";
+
+   attribute IDCODE_REGISTER of tahx_puce : entity is
+      "0001" &  -- version
+      "1010110110101000" &  -- piece
+      "00110000000" &  -- fabricant (provisoire)
+      "1";
+
+   attribute REGISTER_ACCESS of tahx_puce : entity is
+      "BOUNDARY (EXTEST, SAMPLE, PRELOAD), " &
+      "DEVICE_ID (IDCODE), " &
+      "BYPASS (BYPASS)";
+
+   attribute BOUNDARY_LENGTH of tahx_puce : entity is 101;
+   attribute BOUNDARY_REGISTER of tahx_puce : entity is
+   -- num  cellule  port  fonction  sure  [controle  inactif  etat]
+      "   0 (BC_4, GPIO7, input, X)," &
+      "   1 (BC_1, GPIO7, output3, X, 2, 0, Z)," &
+      "   2 (BC_1, *, control, 0)," &
+      "   3 (BC_4, GPIO6, input, X)," &
+      "   4 (BC_1, GPIO6, output3, X, 5, 0, Z)," &
+      "   5 (BC_1, *, control, 0)," &
+      "   6 (BC_4, GPIO5, input, X)," &
+      "   7 (BC_1, GPIO5, output3, X, 8, 0, Z)," &
+      "   8 (BC_1, *, control, 0)," &
+      "   9 (BC_4, GPIO4, input, X)," &
+      "  10 (BC_1, GPIO4, output3, X, 11, 0, Z)," &
+      "  11 (BC_1, *, control, 0)," &
+      "  12 (BC_4, SDA, input, X)," &
+      "  13 (BC_1, SDA, output3, X, 14, 0, Z)," &
+      "  14 (BC_1, *, control, 0)," &
+      "  15 (BC_4, SCL, input, X)," &
+      "  16 (BC_1, SCL, output3, X, 17, 0, Z)," &
+      "  17 (BC_1, *, control, 0)," &
+      "  18 (BC_4, UART_RX, input, X)," &
+      "  19 (BC_1, UART_TX, output2, X)," &
+      "  20 (BC_1, MEM_RESET_B_N, output3, X, 54, 0, Z)," &
+      "  21 (BC_1, XB_CS1_N, output3, X, 23, 0, Z)," &
+      "  22 (BC_1, XB_CS0_N, output3, X, 23, 0, Z)," &
+      "  23 (BC_1, *, control, 0)," &
+      "  24 (BC_4, XB_DQ0, input, X)," &
+      "  25 (BC_1, XB_DQ0, output3, X, 26, 0, Z)," &
+      "  26 (BC_1, *, control, 0)," &
+      "  27 (BC_4, XB_DQ1, input, X)," &
+      "  28 (BC_1, XB_DQ1, output3, X, 29, 0, Z)," &
+      "  29 (BC_1, *, control, 0)," &
+      "  30 (BC_4, XB_DQ2, input, X)," &
+      "  31 (BC_1, XB_DQ2, output3, X, 32, 0, Z)," &
+      "  32 (BC_1, *, control, 0)," &
+      "  33 (BC_4, XB_DQ3, input, X)," &
+      "  34 (BC_1, XB_DQ3, output3, X, 35, 0, Z)," &
+      "  35 (BC_1, *, control, 0)," &
+      "  36 (BC_1, XB_SCLK, output3, X, 37, 0, Z)," &
+      "  37 (BC_1, *, control, 0)," &
+      "  38 (BC_4, XB_DQS, input, X)," &
+      "  39 (BC_1, XB_DQS, output3, X, 40, 0, Z)," &
+      "  40 (BC_1, *, control, 0)," &
+      "  41 (BC_4, XB_DQ4, input, X)," &
+      "  42 (BC_1, XB_DQ4, output3, X, 43, 0, Z)," &
+      "  43 (BC_1, *, control, 0)," &
+      "  44 (BC_4, XB_DQ5, input, X)," &
+      "  45 (BC_1, XB_DQ5, output3, X, 46, 0, Z)," &
+      "  46 (BC_1, *, control, 0)," &
+      "  47 (BC_4, XB_DQ6, input, X)," &
+      "  48 (BC_1, XB_DQ6, output3, X, 49, 0, Z)," &
+      "  49 (BC_1, *, control, 0)," &
+      "  50 (BC_4, XB_DQ7, input, X)," &
+      "  51 (BC_1, XB_DQ7, output3, X, 52, 0, Z)," &
+      "  52 (BC_1, *, control, 0)," &
+      "  53 (BC_1, MEM_RESET_A_N, output3, X, 54, 0, Z)," &
+      "  54 (BC_1, *, control, 0)," &
+      "  55 (BC_1, XA_CS1_N, output3, X, 57, 0, Z)," &
+      "  56 (BC_1, XA_CS0_N, output3, X, 57, 0, Z)," &
+      "  57 (BC_1, *, control, 0)," &
+      "  58 (BC_4, XA_DQ0, input, X)," &
+      "  59 (BC_1, XA_DQ0, output3, X, 60, 0, Z)," &
+      "  60 (BC_1, *, control, 0)," &
+      "  61 (BC_4, XA_DQ1, input, X)," &
+      "  62 (BC_1, XA_DQ1, output3, X, 63, 0, Z)," &
+      "  63 (BC_1, *, control, 0)," &
+      "  64 (BC_4, XA_DQ2, input, X)," &
+      "  65 (BC_1, XA_DQ2, output3, X, 66, 0, Z)," &
+      "  66 (BC_1, *, control, 0)," &
+      "  67 (BC_4, XA_DQ3, input, X)," &
+      "  68 (BC_1, XA_DQ3, output3, X, 69, 0, Z)," &
+      "  69 (BC_1, *, control, 0)," &
+      "  70 (BC_1, XA_SCLK, output3, X, 71, 0, Z)," &
+      "  71 (BC_1, *, control, 0)," &
+      "  72 (BC_4, XA_DQS, input, X)," &
+      "  73 (BC_1, XA_DQS, output3, X, 74, 0, Z)," &
+      "  74 (BC_1, *, control, 0)," &
+      "  75 (BC_4, XA_DQ4, input, X)," &
+      "  76 (BC_1, XA_DQ4, output3, X, 77, 0, Z)," &
+      "  77 (BC_1, *, control, 0)," &
+      "  78 (BC_4, XA_DQ5, input, X)," &
+      "  79 (BC_1, XA_DQ5, output3, X, 80, 0, Z)," &
+      "  80 (BC_1, *, control, 0)," &
+      "  81 (BC_4, XA_DQ6, input, X)," &
+      "  82 (BC_1, XA_DQ6, output3, X, 83, 0, Z)," &
+      "  83 (BC_1, *, control, 0)," &
+      "  84 (BC_4, XA_DQ7, input, X)," &
+      "  85 (BC_1, XA_DQ7, output3, X, 86, 0, Z)," &
+      "  86 (BC_1, *, control, 0)," &
+      "  87 (BC_4, GPIO0, input, X)," &
+      "  88 (BC_1, GPIO0, output3, X, 89, 0, Z)," &
+      "  89 (BC_1, *, control, 0)," &
+      "  90 (BC_4, GPIO1, input, X)," &
+      "  91 (BC_1, GPIO1, output3, X, 92, 0, Z)," &
+      "  92 (BC_1, *, control, 0)," &
+      "  93 (BC_4, CLK, clock, X)," &
+      "  94 (BC_4, RESET, input, X)," &
+      "  95 (BC_4, GPIO2, input, X)," &
+      "  96 (BC_1, GPIO2, output3, X, 97, 0, Z)," &
+      "  97 (BC_1, *, control, 0)," &
+      "  98 (BC_4, GPIO3, input, X)," &
+      "  99 (BC_1, GPIO3, output3, X, 100, 0, Z)," &
+      " 100 (BC_1, *, control, 0)";
+
+end tahx_puce;

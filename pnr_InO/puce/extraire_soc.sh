@@ -4,7 +4,7 @@
 #
 # RTL du sommet TAHX_SOC pour la puce : toute la logique hors macros (liaison de
 # TAHX_1, attributs, matrice, ports xSPI, peripheriques, debogage) a plat, les huit
-# macros en boites noires (instances u_tahx_1.u_core.u_stack, ...).
+# macros en boites noires (instances u_noyau.u_tahx_1.u_core.u_stack, ...).
 #
 # Usage : pnr_InO/puce/extraire_soc.sh [--brut brut.il]
 #   sans --brut : analyse GHDL de vhdl_InO (Z_analyze.sh 08) puis de vhdl_SoC (ordre
@@ -31,7 +31,7 @@ M="stack_unit_16_8 ino_decode_queue ino_decode_predict ino_exec_entier ino_exec_
 # ordre d'analyse de vhdl_SoC : celui des sources du banc S13_TAHX_SOC
 SOC="S0_SOC_TYPES S1_SOC_MATRICE S3_XSPI_PHY S2_XSPI_CONTROLLER S4_XSPI_PORT S5_UART
      S6_I2C_BITS S7_I2C S8_JTAG_TAP S9_DEBUG_MODULE S10_SOC_REGISTRES S11_TEMPORISATEUR
-     S12_SYSTEME S13_TAHX_SOC"
+     S12_SYSTEME S13_TAHX_SOC S14a_SOC_BSR_TABLE S14_SOC_BSR S15_TAHX_SOC"
 
 BRUT=""
 if [ "${1:-}" = "--brut" ]; then BRUT=$2; fi

@@ -24,7 +24,7 @@ use ieee.numeric_std.all;
         --   autres, dont 1111    BYPASS
         -- Chaine de balayage des plots (BSR) : hors du TAP, pilotee par BSR_CAPTURE_o,
         -- BSR_SHIFT_o, BSR_UPDATE_o (impulsions d'un TCK, au front montant) ; elle decale
-        -- TDI vers BSR_TDO_i. Elle viendra avec le sommet TAHX_SOC (liste des plots).
+        -- TDI vers BSR_TDO_i : SOC_BSR (S14_SOC_BSR.vhd), dans TAHX_SOC.
         --
         -- Vers le domaine du coeur (DEBUG_MODULE) : CTL_o, ADR_o, WDATA_o, stables, et
         -- CMD_BASCULE_o qui change a chaque Update-DR de DBG_CONTROL. Le module de debogage

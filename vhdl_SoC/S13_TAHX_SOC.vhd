@@ -10,7 +10,9 @@ use work.TAHX_1_ISA.all;
 use work.SOC_TYPES.all;
 
         --------------------------------------------------------------------------------
-        -- TAHX_SOC : sommet du SoC (ARCHI_SOC_TAHX.md § 2 a § 7).
+        -- TAHX_SOC_NOYAU : le SoC sans le registre de balayage des plots (ARCHI_SOC_TAHX.md
+        --   § 2 a § 7). TAHX_SOC (S15_TAHX_SOC.vhd) l'entoure du BSR (S14_SOC_BSR.vhd) ;
+        --   les ports BSR_* relient le TAP a la chaine.
         --
         --                 I_*  ┌──────────┐  S_*(0) ┌────────────┐
         --   ┌────────┐ ───────>│          │────────>│ XSPI_PORT A│── plots xSPI A
@@ -36,8 +38,8 @@ use work.SOC_TYPES.all;
         --   memoires, ARCHI § 4.5).
         -- Plots : pendant rst_sys, xSPI (SCLK, CS#, DQ, DQS) et MEM_RESET# en haute
         --   impedance (programmation en circuit, ARCHI § 4.3). Chaque plot est decrit par
-        --   un triplet (sortie, validation, entree) ; le registre de balayage (BSR) viendra
-        --   entre ces triplets et les plots (BSR_TDO du TAP a 0 en attendant).
+        --   un triplet (sortie, validation, entree) ; le registre de balayage (BSR) est
+        --   entre ces triplets et les plots, dans TAHX_SOC (4 decembre).
         -- Interruptions (bit i de IRQ_SOURCES, code 32 + i ; le plus petit est servi
         --   d'abord) : 0 temporisateur CMP0, 1 temporisateur CMP1, 2 UART, 3 I2C, 4 GPIO.
         --   SYSTEME.IRQ_MASQUE filtre avant le coeur, qui masque encore par IMASK.
@@ -45,7 +47,7 @@ use work.SOC_TYPES.all;
         --   reste sur CS0 du port A, ARCHI § 4.3).
         --------------------------------------------------------------------------------
 
-entity TAHX_SOC is
+entity TAHX_SOC_NOYAU is
    generic (
       MR_IMPULSION_G : positive := 36;                           -- MEM_RESET# : 1 us a 36 MHz
       MR_REPRISE_G   : positive := 3600;                         -- reprise des memoires : 100 us
@@ -101,11 +103,18 @@ entity TAHX_SOC is
       TMS_i          : in  std_logic;
       TDI_i          : in  std_logic;
       TDO_o          : out std_logic;
-      TDO_OE_o       : out std_logic
-   );
-end entity TAHX_SOC;
+      TDO_OE_o       : out std_logic;
 
-architecture STRUCTURE of TAHX_SOC is
+      -- registre de balayage des plots (TAHX_SOC, S14_SOC_BSR)
+      BSR_EXTEST_o   : out std_logic;
+      BSR_CAPTURE_o  : out std_logic;
+      BSR_SHIFT_o    : out std_logic;
+      BSR_UPDATE_o   : out std_logic;
+      BSR_TDO_i      : in  std_logic
+   );
+end entity TAHX_SOC_NOYAU;
+
+architecture STRUCTURE of TAHX_SOC_NOYAU is
 
    constant NB_BLOCS : positive := 6;
 
@@ -329,8 +338,8 @@ begin
       port map (
          TCK_i => TCK_i, TMS_i => TMS_i, TDI_i => TDI_i, TDO_o => TDO_o, TDO_OE_o => TDO_OE_o,
          RESET_i => RESET_i,
-         EXTEST_o => open, BSR_CAPTURE_o => open, BSR_SHIFT_o => open, BSR_UPDATE_o => open,
-         BSR_TDO_i => '0',
+         EXTEST_o => BSR_EXTEST_o, BSR_CAPTURE_o => BSR_CAPTURE_o, BSR_SHIFT_o => BSR_SHIFT_o,
+         BSR_UPDATE_o => BSR_UPDATE_o, BSR_TDO_i => BSR_TDO_i,
          CTL_o => tap_ctl, ADR_o => tap_adr, WDATA_o => tap_wdata, CMD_BASCULE_o => tap_bascule,
          STATUS_i => dm_status, RDATA_i => dm_rdata );
 

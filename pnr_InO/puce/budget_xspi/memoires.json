@@ -1,0 +1,57 @@
+{
+  "_lisezmoi": [
+    "Temps en ns, capacites en pF, pentes en V/ns. Lu par budget_xspi.py.",
+    "tIS / tIH : etablissement / maintien de DQ (et RWDS) a la memoire, en DTR, autour de chaque front de SCLK.",
+    "tCLQV / tCLQX : donnee de la memoire valide au plus tard / encore tenue au plus tot, apres un front de SCLK.",
+    "tCSS : CS# bas avant le premier front (et CS# haut avant le front suivant, pour les flashs) ; tCSH : CS# tenu apres le dernier front.",
+    "tSHSL : CS# haut minimal entre deux transactions (verifie au banc, pas par la STA).",
+    "pente_horloge_min : pente minimale de SCLK exigee par la memoire (null : pas d'exigence publiee)."
+  ],
+  "memoires": {
+    "IS25LX512M": {
+      "genre": "flash",
+      "source": "ISSI IS25LX/WX512M, Rev. A2 du 28/08/2025, § 9.2 et tableau AC de l'IS25LX (3,0 V, DDR 133 MHz)",
+      "tIS": 0.7, "tIH": 0.7,
+      "tCLQV": 6.0, "tCLQV_charge": 12.0, "tCLQX": 2.0,
+      "tCSS": 6.75, "tCSH": 2.0,
+      "tSHSL": 12.0, "tSHSL_apres_ecriture": 50.0,
+      "pente_horloge_min": 1.1, "pente_horloge_min_sdr": 1.3,
+      "C_horloge": 10.0, "C_cs": 9.0, "C_dq": 8.0,
+      "notes": "tCSS = max(tSLCH 4, tSHCH DDR 6,75). Demarrage en SPI, 03h jusqu'a 54 MHz ; octal DDR par 81h, adresse 0, valeur E7h ; commande + octet repete (CMD_INV = 0) ; octets dans l'ordre naturel."
+    },
+    "IS66WVO32M8BLL": {
+      "genre": "psram",
+      "source": "ISSI IS66/67WVO32M8DALL/BLL, Rev. A3 du 16/05/2024, § 7.5, 7.6.2 et 7.6.4 (3,0 V, colonne 166 MHz)",
+      "tIS": 0.6, "tIH": 0.6,
+      "tCLQV": 6.5, "tCLQV_charge": 20.0, "tCLQX": 1.0,
+      "tCSS": 3.0, "tCSH": 2.0,
+      "tSHSL": 36.0,
+      "tCSM_us": 4.0, "tCSM_us_105C": 1.0,
+      "pente_horloge_min": null,
+      "C_horloge": 4.5, "C_cs": 4.5, "C_dq": 4.0,
+      "notes": "tSHSL = tRWR. Second octet 00h et adresse ligne / colonne : CFG2 du controleur (4 decembre, CMD2 et ADR_FMT = 01) ; LATENCE = LC - 1, LAT_SUPPL = LC (vhdl_SoC/LISEZMOI.md)."
+    },
+    "APS12808L-3OBM": {
+      "genre": "psram",
+      "source": "AP Memory APS12808L-3OBMx (fiche en ligne d'AP Memory, tableaux 22, 28 et 29 ; VDD = VDDQ = 2,7 a 3,6 V)",
+      "tIS": 1.1, "tIH": 1.1,
+      "tCLQV": 6.1, "tCLQV_charge": null, "tCLQX": 1.0,
+      "tCSS": 2.5, "tCSH": 2.5,
+      "tSHSL": 18.0,
+      "tCSM_us": 8.0, "tCSM_us_105C": 3.0,
+      "pente_horloge_min": null,
+      "C_horloge": 8.0, "C_cs": 8.0, "C_dq": 10.0,
+      "notes": "tCLQV = tDQSCK max 5,5 + tDQSQ 0,6 ; tCLQX pris a 1,0 (tDQSCK min a confirmer). Latence fixe (MR0[5] = 1) ; lecture 2 LC, ecriture WLC : LAT_ECR de CFG2 (4 decembre), LATENCE = 2 LC - 1, LAT_ECRITURE = WLC - 1."
+    }
+  },
+  "ports": {
+    "A": { "CS0": "IS25LX512M", "CS1": "IS66WVO32M8BLL" },
+    "B": { "CS0": "IS66WVO32M8BLL", "CS1": null }
+  },
+  "carte": {
+    "_lisezmoi": "Hypotheses de carte. tampon_sclk : tampon rapide 3,3 V sur SCLK, pres des memoires (exige par la pente de l'IS25LX).",
+    "tampon_sclk": true,
+    "tampon_tpd_min": 1.0, "tampon_tpd_max": 4.0, "tampon_C_entree": 4.0,
+    "piste_min": 0.05, "piste_max": 0.5, "C_piste": 2.0
+  }
+}
