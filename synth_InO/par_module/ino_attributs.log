@@ -87,15 +87,15 @@ Cleaned up 0 empty switches.
 
 3.2.12. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
-<suppressed ~9 debug messages>
+<suppressed ~27 debug messages>
 
 3.3. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
 
 3.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 2 unused cells and 19 unused wires.
-<suppressed ~3 debug messages>
+Removed 1 unused cells and 44 unused wires.
+<suppressed ~2 debug messages>
 
 3.5. Executing CHECK pass (checking for obvious problems).
 Checking module ino_attributs...
@@ -108,18 +108,28 @@ Optimizing module ino_attributs.
 
 3.6.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\ino_attributs'.
-<suppressed ~18 debug messages>
-Removed a total of 6 cells.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
 
 3.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \ino_attributs..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
-      Replacing known input bits on port A of cell \4968: \attente -> 1'1
-      Replacing known input bits on port A of cell \4963: \attente -> 1'0
   Analyzing evaluation results.
-Removed 0 multiplexer ports.
-<suppressed ~15 debug messages>
+    dead port 1/4 on $pmux \4799.
+    dead port 2/4 on $pmux \4799.
+    dead port 4/4 on $pmux \4799.
+    dead port 1/4 on $pmux \4800.
+    dead port 2/4 on $pmux \4800.
+    dead port 4/4 on $pmux \4800.
+    dead port 1/4 on $pmux \4999.
+    dead port 2/4 on $pmux \4999.
+    dead port 3/4 on $pmux \4999.
+    dead port 1/4 on $pmux \5000.
+    dead port 2/4 on $pmux \5000.
+    dead port 3/4 on $pmux \5000.
+Removed 12 multiplexer ports.
+<suppressed ~172 debug messages>
 
 3.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \ino_attributs.
@@ -133,7 +143,7 @@ Removed a total of 0 cells.
 
 3.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 0 unused cells and 6 unused wires.
+Removed 0 unused cells and 11 unused wires.
 <suppressed ~1 debug messages>
 
 3.6.8. Executing OPT_EXPR pass (perform const folding).
@@ -147,7 +157,7 @@ Running muxtree optimizer on module \ino_attributs..
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
 Removed 0 multiplexer ports.
-<suppressed ~15 debug messages>
+<suppressed ~168 debug messages>
 
 3.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \ino_attributs.
@@ -170,6 +180,14 @@ Optimizing module ino_attributs.
 3.7. Executing FSM pass (extract and optimize FSM).
 
 3.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking ino_attributs.m_abs as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking ino_attributs.m_flash as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking ino_attributs.m_garde as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking ino_attributs.m_loin as FSM state register:
+    Users of register don't seem to benefit from recoding.
 
 3.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
 
@@ -201,7 +219,7 @@ Running muxtree optimizer on module \ino_attributs..
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
 Removed 0 multiplexer ports.
-<suppressed ~15 debug messages>
+<suppressed ~168 debug messages>
 
 3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \ino_attributs.
@@ -212,19 +230,23 @@ Finding identical cells in module `\ino_attributs'.
 Removed a total of 0 cells.
 
 3.8.6. Executing OPT_DFF pass (perform DFF optimizations).
-Adding SRST signal on \4984 ($dff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1238, Q = \att_dbg, rval = 1'0).
-Adding EN signal on $auto$ff.cc:266:slice$69654 ($sdff) from module ino_attributs (D = \dbg, Q = \att_dbg).
-Adding SRST signal on \4983 ($dff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1237, Q = \att_r, rval = 1'0).
-Adding EN signal on $auto$ff.cc:266:slice$69656 ($sdff) from module ino_attributs (D = \vers_r, Q = \att_r).
-Adding SRST signal on \4982 ($dff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1240, Q = \attente, rval = 1'0).
+Adding SRST signal on \6178 ($dff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1691, Q = \att_dbg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$70116 ($sdff) from module ino_attributs (D = \dbg, Q = \att_dbg).
+Adding SRST signal on \6177 ($dff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1690, Q = \att_r, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$70118 ($sdff) from module ino_attributs (D = \vers_r, Q = \att_r).
+Adding SRST signal on \6176 ($dff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1695, Q = \att_rr, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$70120 ($sdff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1695, Q = \att_rr).
+Adding SRST signal on \6175 ($dff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1694, Q = \att_dc, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$70128 ($sdff) from module ino_attributs (D = $auto$ghdl.cc:806:import_module$1694, Q = \att_dc).
 
 3.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 5 unused cells and 5 unused wires.
-<suppressed ~6 debug messages>
+Removed 6 unused cells and 6 unused wires.
+<suppressed ~7 debug messages>
 
 3.8.8. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
+<suppressed ~2 debug messages>
 
 3.8.9. Rerunning OPT passes. (Maybe there is more to do..)
 
@@ -234,7 +256,7 @@ Running muxtree optimizer on module \ino_attributs..
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
 Removed 0 multiplexer ports.
-<suppressed ~13 debug messages>
+<suppressed ~166 debug messages>
 
 3.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \ino_attributs.
@@ -242,469 +264,1083 @@ Performed a total of 0 changes.
 
 3.8.12. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\ino_attributs'.
-Removed a total of 0 cells.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
 
 3.8.13. Executing OPT_DFF pass (perform DFF optimizations).
 
 3.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
 
 3.8.15. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
 
-3.8.16. Finished OPT passes. (There is nothing left to do.)
+3.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ino_attributs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~166 debug messages>
+
+3.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ino_attributs.
+Performed a total of 0 changes.
+
+3.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ino_attributs'.
+Removed a total of 0 cells.
+
+3.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ino_attributs..
+
+3.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ino_attributs.
+
+3.8.23. Finished OPT passes. (There is nothing left to do.)
 
 3.9. Executing WREDUCE pass (reducing word size of cells).
-Removed top 29 bits (of 32) from port A of cell ino_attributs.\4393 ($lt).
-Removed top 29 bits (of 32) from port B of cell ino_attributs.\4393 ($lt).
-Converting cell ino_attributs.\4393 ($lt) from signed to unsigned.
-Removed top 1 bits (of 3) from port A of cell ino_attributs.\4393 ($lt).
-Removed top 1 bits (of 3) from port B of cell ino_attributs.\4393 ($lt).
-Removed top 31 bits (of 32) from port A of cell ino_attributs.\4397 ($sub).
-Removed top 30 bits (of 32) from port B of cell ino_attributs.\4397 ($sub).
-Removed top 30 bits (of 32) from port Y of cell ino_attributs.\4397 ($sub).
-Removed top 1 bits (of 2) from port B of cell ino_attributs.\4409 ($eq).
-Removed top 1 bits (of 2) from port B of cell ino_attributs.\4424 ($eq).
-Removed top 31 bits (of 32) from port A of cell ino_attributs.\4429 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4429 ($ge).
-Converting cell ino_attributs.\4429 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4429 ($ge).
-Removed top 30 bits (of 32) from port A of cell ino_attributs.\4438 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4438 ($ge).
-Converting cell ino_attributs.\4438 ($ge) from signed to unsigned.
-Removed top 1 bits (of 2) from port A of cell ino_attributs.\4438 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4438 ($ge).
-Removed top 29 bits (of 32) from port A of cell ino_attributs.\4445 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4445 ($ge).
-Converting cell ino_attributs.\4445 ($ge) from signed to unsigned.
-Removed top 1 bits (of 3) from port A of cell ino_attributs.\4445 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4445 ($ge).
-Removed top 29 bits (of 32) from port A of cell ino_attributs.\4452 ($ge).
+Removed top 1 bits (of 2) from mux cell ino_attributs.\4373 ($mux).
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\4384 ($eq).
+Removed top 1 bits (of 2) from port B of cell ino_attributs.\4384 ($eq).
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\4389 ($eq).
+Removed top 31 bits (of 32) from port A of cell ino_attributs.\4398 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4398 ($ge).
+Converting cell ino_attributs.\4398 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4398 ($ge).
+Removed top 30 bits (of 32) from port A of cell ino_attributs.\4404 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4404 ($ge).
+Converting cell ino_attributs.\4404 ($ge) from signed to unsigned.
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\4404 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4404 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\4410 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4410 ($ge).
+Converting cell ino_attributs.\4410 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\4410 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4410 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\4416 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4416 ($ge).
+Converting cell ino_attributs.\4416 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\4416 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4416 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4422 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4422 ($ge).
+Converting cell ino_attributs.\4422 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4422 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4422 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4428 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4428 ($ge).
+Converting cell ino_attributs.\4428 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4428 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4428 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4434 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4434 ($ge).
+Converting cell ino_attributs.\4434 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4434 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4434 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4440 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4440 ($ge).
+Converting cell ino_attributs.\4440 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4440 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4440 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4446 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4446 ($ge).
+Converting cell ino_attributs.\4446 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4446 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4446 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4452 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4452 ($ge).
 Converting cell ino_attributs.\4452 ($ge) from signed to unsigned.
-Removed top 1 bits (of 3) from port A of cell ino_attributs.\4452 ($ge).
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4452 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4452 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4459 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4459 ($ge).
-Converting cell ino_attributs.\4459 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4459 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4459 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4466 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4466 ($ge).
-Converting cell ino_attributs.\4466 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4466 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4466 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4473 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4473 ($ge).
-Converting cell ino_attributs.\4473 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4473 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4473 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4480 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4480 ($ge).
-Converting cell ino_attributs.\4480 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4480 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4480 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4487 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4487 ($ge).
-Converting cell ino_attributs.\4487 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4487 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4487 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4494 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4458 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4458 ($ge).
+Converting cell ino_attributs.\4458 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4458 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4458 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4464 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4464 ($ge).
+Converting cell ino_attributs.\4464 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4464 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4464 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4470 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4470 ($ge).
+Converting cell ino_attributs.\4470 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4470 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4470 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4476 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4476 ($ge).
+Converting cell ino_attributs.\4476 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4476 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4476 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4482 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4482 ($ge).
+Converting cell ino_attributs.\4482 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4482 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4482 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4488 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4488 ($ge).
+Converting cell ino_attributs.\4488 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4488 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4488 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4494 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4494 ($ge).
 Converting cell ino_attributs.\4494 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4494 ($ge).
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4494 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4494 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4501 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4501 ($ge).
-Converting cell ino_attributs.\4501 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4501 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4501 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4508 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4508 ($ge).
-Converting cell ino_attributs.\4508 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4508 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4508 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4515 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4515 ($ge).
-Converting cell ino_attributs.\4515 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4515 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4515 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4522 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4522 ($ge).
-Converting cell ino_attributs.\4522 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4522 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4522 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4529 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4529 ($ge).
-Converting cell ino_attributs.\4529 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4529 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4529 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4536 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4500 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4500 ($ge).
+Converting cell ino_attributs.\4500 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4500 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4500 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4506 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4506 ($ge).
+Converting cell ino_attributs.\4506 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4506 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4506 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4512 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4512 ($ge).
+Converting cell ino_attributs.\4512 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4512 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4512 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4518 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4518 ($ge).
+Converting cell ino_attributs.\4518 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4518 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4518 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4524 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4524 ($ge).
+Converting cell ino_attributs.\4524 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4524 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4524 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4530 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4530 ($ge).
+Converting cell ino_attributs.\4530 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4530 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4530 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4536 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4536 ($ge).
 Converting cell ino_attributs.\4536 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4536 ($ge).
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4536 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4536 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4543 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4543 ($ge).
-Converting cell ino_attributs.\4543 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4543 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4543 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4550 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4550 ($ge).
-Converting cell ino_attributs.\4550 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4550 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4550 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4557 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4557 ($ge).
-Converting cell ino_attributs.\4557 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4557 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4557 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4564 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4564 ($ge).
-Converting cell ino_attributs.\4564 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4564 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4564 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4571 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4571 ($ge).
-Converting cell ino_attributs.\4571 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4571 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4571 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4578 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4578 ($ge).
-Converting cell ino_attributs.\4578 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4578 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4578 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4585 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4585 ($ge).
-Converting cell ino_attributs.\4585 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4585 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4585 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4592 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4592 ($ge).
-Converting cell ino_attributs.\4592 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4592 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4592 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4599 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4599 ($ge).
-Converting cell ino_attributs.\4599 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4599 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4599 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4606 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4606 ($ge).
-Converting cell ino_attributs.\4606 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4606 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4606 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4613 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4613 ($ge).
-Converting cell ino_attributs.\4613 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4613 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4613 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4620 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4620 ($ge).
-Converting cell ino_attributs.\4620 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4620 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4620 ($ge).
-Removed top 31 bits (of 32) from port A of cell ino_attributs.\4633 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4542 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4542 ($ge).
+Converting cell ino_attributs.\4542 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4542 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4542 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4548 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4548 ($ge).
+Converting cell ino_attributs.\4548 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4548 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4548 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4554 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4554 ($ge).
+Converting cell ino_attributs.\4554 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4554 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4554 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4560 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4560 ($ge).
+Converting cell ino_attributs.\4560 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4560 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4560 ($ge).
+Removed top 1 bits (of 2) from port B of cell ino_attributs.\4570 ($eq).
+Removed top 1 bits (of 2) from mux cell ino_attributs.\4578 ($mux).
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\4589 ($eq).
+Removed top 1 bits (of 2) from port B of cell ino_attributs.\4589 ($eq).
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\4594 ($eq).
+Removed top 31 bits (of 32) from port A of cell ino_attributs.\4603 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4603 ($ge).
+Converting cell ino_attributs.\4603 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4603 ($ge).
+Removed top 30 bits (of 32) from port A of cell ino_attributs.\4609 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4609 ($ge).
+Converting cell ino_attributs.\4609 ($ge) from signed to unsigned.
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\4609 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4609 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\4615 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4615 ($ge).
+Converting cell ino_attributs.\4615 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\4615 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4615 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\4621 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4621 ($ge).
+Converting cell ino_attributs.\4621 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\4621 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4621 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4627 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4627 ($ge).
+Converting cell ino_attributs.\4627 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4627 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4627 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4633 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4633 ($ge).
 Converting cell ino_attributs.\4633 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4633 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4633 ($ge).
-Removed top 30 bits (of 32) from port A of cell ino_attributs.\4642 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4642 ($ge).
-Converting cell ino_attributs.\4642 ($ge) from signed to unsigned.
-Removed top 1 bits (of 2) from port A of cell ino_attributs.\4642 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4642 ($ge).
-Removed top 29 bits (of 32) from port A of cell ino_attributs.\4649 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4649 ($ge).
-Converting cell ino_attributs.\4649 ($ge) from signed to unsigned.
-Removed top 1 bits (of 3) from port A of cell ino_attributs.\4649 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4649 ($ge).
-Removed top 29 bits (of 32) from port A of cell ino_attributs.\4656 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4656 ($ge).
-Converting cell ino_attributs.\4656 ($ge) from signed to unsigned.
-Removed top 1 bits (of 3) from port A of cell ino_attributs.\4656 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4656 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4663 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4639 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4639 ($ge).
+Converting cell ino_attributs.\4639 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4639 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4639 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4645 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4645 ($ge).
+Converting cell ino_attributs.\4645 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4645 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4645 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4651 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4651 ($ge).
+Converting cell ino_attributs.\4651 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4651 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4651 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4657 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4657 ($ge).
+Converting cell ino_attributs.\4657 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4657 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4657 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4663 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4663 ($ge).
 Converting cell ino_attributs.\4663 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4663 ($ge).
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4663 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4663 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4670 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4670 ($ge).
-Converting cell ino_attributs.\4670 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4670 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4670 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4677 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4677 ($ge).
-Converting cell ino_attributs.\4677 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4677 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4677 ($ge).
-Removed top 28 bits (of 32) from port A of cell ino_attributs.\4684 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4684 ($ge).
-Converting cell ino_attributs.\4684 ($ge) from signed to unsigned.
-Removed top 1 bits (of 4) from port A of cell ino_attributs.\4684 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4684 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4691 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4691 ($ge).
-Converting cell ino_attributs.\4691 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4691 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4691 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4698 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4698 ($ge).
-Converting cell ino_attributs.\4698 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4698 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4698 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4705 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4669 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4669 ($ge).
+Converting cell ino_attributs.\4669 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4669 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4669 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4675 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4675 ($ge).
+Converting cell ino_attributs.\4675 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4675 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4675 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4681 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4681 ($ge).
+Converting cell ino_attributs.\4681 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4681 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4681 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4687 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4687 ($ge).
+Converting cell ino_attributs.\4687 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4687 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4687 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4693 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4693 ($ge).
+Converting cell ino_attributs.\4693 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4693 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4693 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4699 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4699 ($ge).
+Converting cell ino_attributs.\4699 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4699 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4699 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4705 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4705 ($ge).
 Converting cell ino_attributs.\4705 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4705 ($ge).
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4705 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4705 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4712 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4712 ($ge).
-Converting cell ino_attributs.\4712 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4712 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4712 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4719 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4719 ($ge).
-Converting cell ino_attributs.\4719 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4719 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4719 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4726 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4726 ($ge).
-Converting cell ino_attributs.\4726 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4726 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4726 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4733 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4733 ($ge).
-Converting cell ino_attributs.\4733 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4733 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4733 ($ge).
-Removed top 27 bits (of 32) from port A of cell ino_attributs.\4740 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4740 ($ge).
-Converting cell ino_attributs.\4740 ($ge) from signed to unsigned.
-Removed top 1 bits (of 5) from port A of cell ino_attributs.\4740 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4740 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4711 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4711 ($ge).
+Converting cell ino_attributs.\4711 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4711 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4711 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4717 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4717 ($ge).
+Converting cell ino_attributs.\4717 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4717 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4717 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4723 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4723 ($ge).
+Converting cell ino_attributs.\4723 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4723 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4723 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4729 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4729 ($ge).
+Converting cell ino_attributs.\4729 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4729 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4729 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4735 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4735 ($ge).
+Converting cell ino_attributs.\4735 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4735 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4735 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4741 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4741 ($ge).
+Converting cell ino_attributs.\4741 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4741 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4741 ($ge).
 Removed top 26 bits (of 32) from port A of cell ino_attributs.\4747 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4747 ($ge).
 Converting cell ino_attributs.\4747 ($ge) from signed to unsigned.
 Removed top 1 bits (of 6) from port A of cell ino_attributs.\4747 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4747 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4754 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4754 ($ge).
-Converting cell ino_attributs.\4754 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4754 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4754 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4761 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4761 ($ge).
-Converting cell ino_attributs.\4761 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4761 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4761 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4768 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4768 ($ge).
-Converting cell ino_attributs.\4768 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4768 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4768 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4775 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4775 ($ge).
-Converting cell ino_attributs.\4775 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4775 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4775 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4782 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4782 ($ge).
-Converting cell ino_attributs.\4782 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4782 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4782 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4789 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4789 ($ge).
-Converting cell ino_attributs.\4789 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4789 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4789 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4796 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4796 ($ge).
-Converting cell ino_attributs.\4796 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4796 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4796 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4803 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4753 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4753 ($ge).
+Converting cell ino_attributs.\4753 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4753 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4753 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4759 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4759 ($ge).
+Converting cell ino_attributs.\4759 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4759 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4759 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4765 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4765 ($ge).
+Converting cell ino_attributs.\4765 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4765 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4765 ($ge).
+Removed top 1 bits (of 2) from port B of cell ino_attributs.\4775 ($eq).
+Removed top 31 bits (of 32) from port A of cell ino_attributs.\4803 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4803 ($ge).
 Converting cell ino_attributs.\4803 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4803 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4803 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4810 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4810 ($ge).
-Converting cell ino_attributs.\4810 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4810 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4810 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4817 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4817 ($ge).
-Converting cell ino_attributs.\4817 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4817 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4817 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4824 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4824 ($ge).
-Converting cell ino_attributs.\4824 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4824 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4824 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4831 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4831 ($ge).
-Converting cell ino_attributs.\4831 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4831 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4831 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4838 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4838 ($ge).
-Converting cell ino_attributs.\4838 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4838 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4838 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4845 ($ge).
+Removed top 30 bits (of 32) from port A of cell ino_attributs.\4809 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4809 ($ge).
+Converting cell ino_attributs.\4809 ($ge) from signed to unsigned.
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\4809 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4809 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\4815 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4815 ($ge).
+Converting cell ino_attributs.\4815 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\4815 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4815 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\4821 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4821 ($ge).
+Converting cell ino_attributs.\4821 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\4821 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4821 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4827 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4827 ($ge).
+Converting cell ino_attributs.\4827 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4827 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4827 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4833 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4833 ($ge).
+Converting cell ino_attributs.\4833 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4833 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4833 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4839 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4839 ($ge).
+Converting cell ino_attributs.\4839 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4839 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4839 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\4845 ($ge).
 Removed top 26 bits (of 32) from port B of cell ino_attributs.\4845 ($ge).
 Converting cell ino_attributs.\4845 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4845 ($ge).
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\4845 ($ge).
 Removed top 1 bits (of 6) from port B of cell ino_attributs.\4845 ($ge).
-Removed top 26 bits (of 32) from port A of cell ino_attributs.\4852 ($ge).
-Removed top 26 bits (of 32) from port B of cell ino_attributs.\4852 ($ge).
-Converting cell ino_attributs.\4852 ($ge) from signed to unsigned.
-Removed top 1 bits (of 6) from port A of cell ino_attributs.\4852 ($ge).
-Removed top 1 bits (of 6) from port B of cell ino_attributs.\4852 ($ge).
-Removed top 30 bits (of 32) from wire ino_attributs.$auto$ghdl.cc:806:import_module$1012.
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4851 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4851 ($ge).
+Converting cell ino_attributs.\4851 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4851 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4851 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4857 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4857 ($ge).
+Converting cell ino_attributs.\4857 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4857 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4857 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4863 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4863 ($ge).
+Converting cell ino_attributs.\4863 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4863 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4863 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4869 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4869 ($ge).
+Converting cell ino_attributs.\4869 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4869 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4869 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4875 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4875 ($ge).
+Converting cell ino_attributs.\4875 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4875 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4875 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4881 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4881 ($ge).
+Converting cell ino_attributs.\4881 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4881 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4881 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4887 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4887 ($ge).
+Converting cell ino_attributs.\4887 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4887 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4887 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\4893 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4893 ($ge).
+Converting cell ino_attributs.\4893 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\4893 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4893 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4899 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4899 ($ge).
+Converting cell ino_attributs.\4899 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4899 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4899 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4905 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4905 ($ge).
+Converting cell ino_attributs.\4905 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4905 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4905 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4911 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4911 ($ge).
+Converting cell ino_attributs.\4911 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4911 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4911 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4917 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4917 ($ge).
+Converting cell ino_attributs.\4917 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4917 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4917 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4923 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4923 ($ge).
+Converting cell ino_attributs.\4923 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4923 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4923 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4929 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4929 ($ge).
+Converting cell ino_attributs.\4929 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4929 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4929 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4935 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4935 ($ge).
+Converting cell ino_attributs.\4935 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4935 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4935 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4941 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4941 ($ge).
+Converting cell ino_attributs.\4941 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4941 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4941 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4947 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4947 ($ge).
+Converting cell ino_attributs.\4947 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4947 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4947 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4953 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4953 ($ge).
+Converting cell ino_attributs.\4953 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4953 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4953 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4959 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4959 ($ge).
+Converting cell ino_attributs.\4959 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4959 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4959 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\4965 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\4965 ($ge).
+Converting cell ino_attributs.\4965 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\4965 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\4965 ($ge).
+Removed top 1 bits (of 2) from port B of cell ino_attributs.\4975 ($eq).
+Removed top 31 bits (of 32) from port A of cell ino_attributs.\5003 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5003 ($ge).
+Converting cell ino_attributs.\5003 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5003 ($ge).
+Removed top 30 bits (of 32) from port A of cell ino_attributs.\5009 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5009 ($ge).
+Converting cell ino_attributs.\5009 ($ge) from signed to unsigned.
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\5009 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5009 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\5015 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5015 ($ge).
+Converting cell ino_attributs.\5015 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\5015 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5015 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\5021 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5021 ($ge).
+Converting cell ino_attributs.\5021 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\5021 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5021 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5027 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5027 ($ge).
+Converting cell ino_attributs.\5027 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5027 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5027 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5033 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5033 ($ge).
+Converting cell ino_attributs.\5033 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5033 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5033 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5039 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5039 ($ge).
+Converting cell ino_attributs.\5039 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5039 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5039 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5045 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5045 ($ge).
+Converting cell ino_attributs.\5045 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5045 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5045 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5051 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5051 ($ge).
+Converting cell ino_attributs.\5051 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5051 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5051 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5057 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5057 ($ge).
+Converting cell ino_attributs.\5057 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5057 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5057 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5063 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5063 ($ge).
+Converting cell ino_attributs.\5063 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5063 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5063 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5069 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5069 ($ge).
+Converting cell ino_attributs.\5069 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5069 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5069 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5075 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5075 ($ge).
+Converting cell ino_attributs.\5075 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5075 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5075 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5081 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5081 ($ge).
+Converting cell ino_attributs.\5081 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5081 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5081 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5087 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5087 ($ge).
+Converting cell ino_attributs.\5087 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5087 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5087 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5093 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5093 ($ge).
+Converting cell ino_attributs.\5093 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5093 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5093 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5099 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5099 ($ge).
+Converting cell ino_attributs.\5099 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5099 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5099 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5105 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5105 ($ge).
+Converting cell ino_attributs.\5105 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5105 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5105 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5111 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5111 ($ge).
+Converting cell ino_attributs.\5111 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5111 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5111 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5117 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5117 ($ge).
+Converting cell ino_attributs.\5117 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5117 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5117 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5123 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5123 ($ge).
+Converting cell ino_attributs.\5123 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5123 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5123 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5129 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5129 ($ge).
+Converting cell ino_attributs.\5129 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5129 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5129 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5135 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5135 ($ge).
+Converting cell ino_attributs.\5135 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5135 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5135 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5141 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5141 ($ge).
+Converting cell ino_attributs.\5141 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5141 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5141 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5147 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5147 ($ge).
+Converting cell ino_attributs.\5147 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5147 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5147 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5153 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5153 ($ge).
+Converting cell ino_attributs.\5153 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5153 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5153 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5159 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5159 ($ge).
+Converting cell ino_attributs.\5159 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5159 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5159 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5165 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5165 ($ge).
+Converting cell ino_attributs.\5165 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5165 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5165 ($ge).
+Removed top 1 bits (of 2) from port B of cell ino_attributs.\5175 ($eq).
+Removed top 31 bits (of 32) from port A of cell ino_attributs.\5182 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5182 ($ge).
+Converting cell ino_attributs.\5182 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5182 ($ge).
+Removed top 30 bits (of 32) from port A of cell ino_attributs.\5188 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5188 ($ge).
+Converting cell ino_attributs.\5188 ($ge) from signed to unsigned.
+Removed top 1 bits (of 2) from port A of cell ino_attributs.\5188 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5188 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\5194 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5194 ($ge).
+Converting cell ino_attributs.\5194 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\5194 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5194 ($ge).
+Removed top 29 bits (of 32) from port A of cell ino_attributs.\5200 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5200 ($ge).
+Converting cell ino_attributs.\5200 ($ge) from signed to unsigned.
+Removed top 1 bits (of 3) from port A of cell ino_attributs.\5200 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5200 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5206 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5206 ($ge).
+Converting cell ino_attributs.\5206 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5206 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5206 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5212 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5212 ($ge).
+Converting cell ino_attributs.\5212 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5212 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5212 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5218 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5218 ($ge).
+Converting cell ino_attributs.\5218 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5218 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5218 ($ge).
+Removed top 28 bits (of 32) from port A of cell ino_attributs.\5224 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5224 ($ge).
+Converting cell ino_attributs.\5224 ($ge) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell ino_attributs.\5224 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5224 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5230 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5230 ($ge).
+Converting cell ino_attributs.\5230 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5230 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5230 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5236 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5236 ($ge).
+Converting cell ino_attributs.\5236 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5236 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5236 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5242 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5242 ($ge).
+Converting cell ino_attributs.\5242 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5242 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5242 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5248 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5248 ($ge).
+Converting cell ino_attributs.\5248 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5248 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5248 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5254 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5254 ($ge).
+Converting cell ino_attributs.\5254 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5254 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5254 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5260 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5260 ($ge).
+Converting cell ino_attributs.\5260 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5260 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5260 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5266 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5266 ($ge).
+Converting cell ino_attributs.\5266 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5266 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5266 ($ge).
+Removed top 27 bits (of 32) from port A of cell ino_attributs.\5272 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5272 ($ge).
+Converting cell ino_attributs.\5272 ($ge) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell ino_attributs.\5272 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5272 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5278 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5278 ($ge).
+Converting cell ino_attributs.\5278 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5278 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5278 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5284 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5284 ($ge).
+Converting cell ino_attributs.\5284 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5284 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5284 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5290 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5290 ($ge).
+Converting cell ino_attributs.\5290 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5290 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5290 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5296 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5296 ($ge).
+Converting cell ino_attributs.\5296 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5296 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5296 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5302 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5302 ($ge).
+Converting cell ino_attributs.\5302 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5302 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5302 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5308 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5308 ($ge).
+Converting cell ino_attributs.\5308 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5308 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5308 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5314 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5314 ($ge).
+Converting cell ino_attributs.\5314 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5314 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5314 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5320 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5320 ($ge).
+Converting cell ino_attributs.\5320 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5320 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5320 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5326 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5326 ($ge).
+Converting cell ino_attributs.\5326 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5326 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5326 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5332 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5332 ($ge).
+Converting cell ino_attributs.\5332 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5332 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5332 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5338 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5338 ($ge).
+Converting cell ino_attributs.\5338 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5338 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5338 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5344 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5344 ($ge).
+Converting cell ino_attributs.\5344 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5344 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5344 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5350 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5350 ($ge).
+Converting cell ino_attributs.\5350 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5350 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5350 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5356 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5356 ($ge).
+Converting cell ino_attributs.\5356 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5356 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5356 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5362 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5362 ($ge).
+Converting cell ino_attributs.\5362 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5362 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5362 ($ge).
+Removed top 26 bits (of 32) from port A of cell ino_attributs.\5368 ($ge).
+Removed top 26 bits (of 32) from port B of cell ino_attributs.\5368 ($ge).
+Converting cell ino_attributs.\5368 ($ge) from signed to unsigned.
+Removed top 1 bits (of 6) from port A of cell ino_attributs.\5368 ($ge).
+Removed top 1 bits (of 6) from port B of cell ino_attributs.\5368 ($ge).
+Removed top 1 bits (of 2) from port B of cell ino_attributs.\6039 ($eq).
+Removed top 1 bits (of 2) from wire ino_attributs.$auto$ghdl.cc:806:import_module$1007.
+Removed top 1 bits (of 2) from wire ino_attributs.$auto$ghdl.cc:806:import_module$1074.
 
 3.10. Executing PEEPOPT pass (run peephole optimizers).
 
 3.11. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 0 unused cells and 1 unused wires.
+Removed 0 unused cells and 2 unused wires.
 <suppressed ~1 debug messages>
 
 3.12. Executing ALUMACC pass (create $alu and $macc cells).
 Extracting $alu and $macc cells in module ino_attributs:
-  creating $macc model for \4397 ($sub).
-  creating $alu model for $macc \4397.
-  creating $alu model for \4393 ($lt): new $alu
-  creating $alu model for \4429 ($ge): new $alu
-  creating $alu model for \4438 ($ge): new $alu
-  creating $alu model for \4445 ($ge): new $alu
+  creating $alu model for \4398 ($ge): new $alu
+  creating $alu model for \4404 ($ge): new $alu
+  creating $alu model for \4410 ($ge): new $alu
+  creating $alu model for \4416 ($ge): new $alu
+  creating $alu model for \4422 ($ge): new $alu
+  creating $alu model for \4428 ($ge): new $alu
+  creating $alu model for \4434 ($ge): new $alu
+  creating $alu model for \4440 ($ge): new $alu
+  creating $alu model for \4446 ($ge): new $alu
   creating $alu model for \4452 ($ge): new $alu
-  creating $alu model for \4459 ($ge): new $alu
-  creating $alu model for \4466 ($ge): new $alu
-  creating $alu model for \4473 ($ge): new $alu
-  creating $alu model for \4480 ($ge): new $alu
-  creating $alu model for \4487 ($ge): new $alu
+  creating $alu model for \4458 ($ge): new $alu
+  creating $alu model for \4464 ($ge): new $alu
+  creating $alu model for \4470 ($ge): new $alu
+  creating $alu model for \4476 ($ge): new $alu
+  creating $alu model for \4482 ($ge): new $alu
+  creating $alu model for \4488 ($ge): new $alu
   creating $alu model for \4494 ($ge): new $alu
-  creating $alu model for \4501 ($ge): new $alu
-  creating $alu model for \4508 ($ge): new $alu
-  creating $alu model for \4515 ($ge): new $alu
-  creating $alu model for \4522 ($ge): new $alu
-  creating $alu model for \4529 ($ge): new $alu
+  creating $alu model for \4500 ($ge): new $alu
+  creating $alu model for \4506 ($ge): new $alu
+  creating $alu model for \4512 ($ge): new $alu
+  creating $alu model for \4518 ($ge): new $alu
+  creating $alu model for \4524 ($ge): new $alu
+  creating $alu model for \4530 ($ge): new $alu
   creating $alu model for \4536 ($ge): new $alu
-  creating $alu model for \4543 ($ge): new $alu
-  creating $alu model for \4550 ($ge): new $alu
-  creating $alu model for \4557 ($ge): new $alu
-  creating $alu model for \4564 ($ge): new $alu
-  creating $alu model for \4571 ($ge): new $alu
-  creating $alu model for \4578 ($ge): new $alu
-  creating $alu model for \4585 ($ge): new $alu
-  creating $alu model for \4592 ($ge): new $alu
-  creating $alu model for \4599 ($ge): new $alu
-  creating $alu model for \4606 ($ge): new $alu
-  creating $alu model for \4613 ($ge): new $alu
-  creating $alu model for \4620 ($ge): new $alu
+  creating $alu model for \4542 ($ge): new $alu
+  creating $alu model for \4548 ($ge): new $alu
+  creating $alu model for \4554 ($ge): new $alu
+  creating $alu model for \4560 ($ge): new $alu
+  creating $alu model for \4603 ($ge): new $alu
+  creating $alu model for \4609 ($ge): new $alu
+  creating $alu model for \4615 ($ge): new $alu
+  creating $alu model for \4621 ($ge): new $alu
+  creating $alu model for \4627 ($ge): new $alu
   creating $alu model for \4633 ($ge): new $alu
-  creating $alu model for \4642 ($ge): new $alu
-  creating $alu model for \4649 ($ge): new $alu
-  creating $alu model for \4656 ($ge): new $alu
+  creating $alu model for \4639 ($ge): new $alu
+  creating $alu model for \4645 ($ge): new $alu
+  creating $alu model for \4651 ($ge): new $alu
+  creating $alu model for \4657 ($ge): new $alu
   creating $alu model for \4663 ($ge): new $alu
-  creating $alu model for \4670 ($ge): new $alu
-  creating $alu model for \4677 ($ge): new $alu
-  creating $alu model for \4684 ($ge): new $alu
-  creating $alu model for \4691 ($ge): new $alu
-  creating $alu model for \4698 ($ge): new $alu
+  creating $alu model for \4669 ($ge): new $alu
+  creating $alu model for \4675 ($ge): new $alu
+  creating $alu model for \4681 ($ge): new $alu
+  creating $alu model for \4687 ($ge): new $alu
+  creating $alu model for \4693 ($ge): new $alu
+  creating $alu model for \4699 ($ge): new $alu
   creating $alu model for \4705 ($ge): new $alu
-  creating $alu model for \4712 ($ge): new $alu
-  creating $alu model for \4719 ($ge): new $alu
-  creating $alu model for \4726 ($ge): new $alu
-  creating $alu model for \4733 ($ge): new $alu
-  creating $alu model for \4740 ($ge): new $alu
+  creating $alu model for \4711 ($ge): new $alu
+  creating $alu model for \4717 ($ge): new $alu
+  creating $alu model for \4723 ($ge): new $alu
+  creating $alu model for \4729 ($ge): new $alu
+  creating $alu model for \4735 ($ge): new $alu
+  creating $alu model for \4741 ($ge): new $alu
   creating $alu model for \4747 ($ge): new $alu
-  creating $alu model for \4754 ($ge): new $alu
-  creating $alu model for \4761 ($ge): new $alu
-  creating $alu model for \4768 ($ge): new $alu
-  creating $alu model for \4775 ($ge): new $alu
-  creating $alu model for \4782 ($ge): new $alu
-  creating $alu model for \4789 ($ge): new $alu
-  creating $alu model for \4796 ($ge): new $alu
+  creating $alu model for \4753 ($ge): new $alu
+  creating $alu model for \4759 ($ge): new $alu
+  creating $alu model for \4765 ($ge): new $alu
   creating $alu model for \4803 ($ge): new $alu
-  creating $alu model for \4810 ($ge): new $alu
-  creating $alu model for \4817 ($ge): new $alu
-  creating $alu model for \4824 ($ge): new $alu
-  creating $alu model for \4831 ($ge): new $alu
-  creating $alu model for \4838 ($ge): new $alu
+  creating $alu model for \4809 ($ge): new $alu
+  creating $alu model for \4815 ($ge): new $alu
+  creating $alu model for \4821 ($ge): new $alu
+  creating $alu model for \4827 ($ge): new $alu
+  creating $alu model for \4833 ($ge): new $alu
+  creating $alu model for \4839 ($ge): new $alu
   creating $alu model for \4845 ($ge): new $alu
-  creating $alu model for \4852 ($ge): new $alu
-  creating $alu cell for \4852: $auto$alumacc.cc:485:replace_alu$69721
-  creating $alu cell for \4845: $auto$alumacc.cc:485:replace_alu$69734
-  creating $alu cell for \4838: $auto$alumacc.cc:485:replace_alu$69747
-  creating $alu cell for \4831: $auto$alumacc.cc:485:replace_alu$69760
-  creating $alu cell for \4824: $auto$alumacc.cc:485:replace_alu$69773
-  creating $alu cell for \4817: $auto$alumacc.cc:485:replace_alu$69786
-  creating $alu cell for \4810: $auto$alumacc.cc:485:replace_alu$69799
-  creating $alu cell for \4803: $auto$alumacc.cc:485:replace_alu$69812
-  creating $alu cell for \4796: $auto$alumacc.cc:485:replace_alu$69825
-  creating $alu cell for \4789: $auto$alumacc.cc:485:replace_alu$69838
-  creating $alu cell for \4782: $auto$alumacc.cc:485:replace_alu$69851
-  creating $alu cell for \4775: $auto$alumacc.cc:485:replace_alu$69864
-  creating $alu cell for \4768: $auto$alumacc.cc:485:replace_alu$69877
-  creating $alu cell for \4761: $auto$alumacc.cc:485:replace_alu$69890
-  creating $alu cell for \4754: $auto$alumacc.cc:485:replace_alu$69903
-  creating $alu cell for \4747: $auto$alumacc.cc:485:replace_alu$69916
-  creating $alu cell for \4740: $auto$alumacc.cc:485:replace_alu$69929
-  creating $alu cell for \4733: $auto$alumacc.cc:485:replace_alu$69942
-  creating $alu cell for \4726: $auto$alumacc.cc:485:replace_alu$69955
-  creating $alu cell for \4719: $auto$alumacc.cc:485:replace_alu$69968
-  creating $alu cell for \4712: $auto$alumacc.cc:485:replace_alu$69981
-  creating $alu cell for \4705: $auto$alumacc.cc:485:replace_alu$69994
-  creating $alu cell for \4698: $auto$alumacc.cc:485:replace_alu$70007
-  creating $alu cell for \4691: $auto$alumacc.cc:485:replace_alu$70020
-  creating $alu cell for \4684: $auto$alumacc.cc:485:replace_alu$70033
-  creating $alu cell for \4677: $auto$alumacc.cc:485:replace_alu$70046
-  creating $alu cell for \4670: $auto$alumacc.cc:485:replace_alu$70059
-  creating $alu cell for \4663: $auto$alumacc.cc:485:replace_alu$70072
-  creating $alu cell for \4656: $auto$alumacc.cc:485:replace_alu$70085
-  creating $alu cell for \4649: $auto$alumacc.cc:485:replace_alu$70098
-  creating $alu cell for \4642: $auto$alumacc.cc:485:replace_alu$70111
-  creating $alu cell for \4633: $auto$alumacc.cc:485:replace_alu$70124
-  creating $alu cell for \4620: $auto$alumacc.cc:485:replace_alu$70137
-  creating $alu cell for \4613: $auto$alumacc.cc:485:replace_alu$70150
-  creating $alu cell for \4606: $auto$alumacc.cc:485:replace_alu$70163
-  creating $alu cell for \4599: $auto$alumacc.cc:485:replace_alu$70176
-  creating $alu cell for \4592: $auto$alumacc.cc:485:replace_alu$70189
-  creating $alu cell for \4585: $auto$alumacc.cc:485:replace_alu$70202
-  creating $alu cell for \4578: $auto$alumacc.cc:485:replace_alu$70215
-  creating $alu cell for \4571: $auto$alumacc.cc:485:replace_alu$70228
-  creating $alu cell for \4564: $auto$alumacc.cc:485:replace_alu$70241
-  creating $alu cell for \4557: $auto$alumacc.cc:485:replace_alu$70254
-  creating $alu cell for \4550: $auto$alumacc.cc:485:replace_alu$70267
-  creating $alu cell for \4543: $auto$alumacc.cc:485:replace_alu$70280
-  creating $alu cell for \4536: $auto$alumacc.cc:485:replace_alu$70293
-  creating $alu cell for \4529: $auto$alumacc.cc:485:replace_alu$70306
-  creating $alu cell for \4522: $auto$alumacc.cc:485:replace_alu$70319
-  creating $alu cell for \4515: $auto$alumacc.cc:485:replace_alu$70332
-  creating $alu cell for \4508: $auto$alumacc.cc:485:replace_alu$70345
-  creating $alu cell for \4501: $auto$alumacc.cc:485:replace_alu$70358
-  creating $alu cell for \4494: $auto$alumacc.cc:485:replace_alu$70371
-  creating $alu cell for \4487: $auto$alumacc.cc:485:replace_alu$70384
-  creating $alu cell for \4480: $auto$alumacc.cc:485:replace_alu$70397
-  creating $alu cell for \4473: $auto$alumacc.cc:485:replace_alu$70410
-  creating $alu cell for \4466: $auto$alumacc.cc:485:replace_alu$70423
-  creating $alu cell for \4459: $auto$alumacc.cc:485:replace_alu$70436
-  creating $alu cell for \4452: $auto$alumacc.cc:485:replace_alu$70449
-  creating $alu cell for \4445: $auto$alumacc.cc:485:replace_alu$70462
-  creating $alu cell for \4438: $auto$alumacc.cc:485:replace_alu$70475
-  creating $alu cell for \4429: $auto$alumacc.cc:485:replace_alu$70488
-  creating $alu cell for \4393: $auto$alumacc.cc:485:replace_alu$70501
-  creating $alu cell for \4397: $auto$alumacc.cc:485:replace_alu$70512
-  created 62 $alu and 0 $macc cells.
+  creating $alu model for \4851 ($ge): new $alu
+  creating $alu model for \4857 ($ge): new $alu
+  creating $alu model for \4863 ($ge): new $alu
+  creating $alu model for \4869 ($ge): new $alu
+  creating $alu model for \4875 ($ge): new $alu
+  creating $alu model for \4881 ($ge): new $alu
+  creating $alu model for \4887 ($ge): new $alu
+  creating $alu model for \4893 ($ge): new $alu
+  creating $alu model for \4899 ($ge): new $alu
+  creating $alu model for \4905 ($ge): new $alu
+  creating $alu model for \4911 ($ge): new $alu
+  creating $alu model for \4917 ($ge): new $alu
+  creating $alu model for \4923 ($ge): new $alu
+  creating $alu model for \4929 ($ge): new $alu
+  creating $alu model for \4935 ($ge): new $alu
+  creating $alu model for \4941 ($ge): new $alu
+  creating $alu model for \4947 ($ge): new $alu
+  creating $alu model for \4953 ($ge): new $alu
+  creating $alu model for \4959 ($ge): new $alu
+  creating $alu model for \4965 ($ge): new $alu
+  creating $alu model for \5003 ($ge): new $alu
+  creating $alu model for \5009 ($ge): new $alu
+  creating $alu model for \5015 ($ge): new $alu
+  creating $alu model for \5021 ($ge): new $alu
+  creating $alu model for \5027 ($ge): new $alu
+  creating $alu model for \5033 ($ge): new $alu
+  creating $alu model for \5039 ($ge): new $alu
+  creating $alu model for \5045 ($ge): new $alu
+  creating $alu model for \5051 ($ge): new $alu
+  creating $alu model for \5057 ($ge): new $alu
+  creating $alu model for \5063 ($ge): new $alu
+  creating $alu model for \5069 ($ge): new $alu
+  creating $alu model for \5075 ($ge): new $alu
+  creating $alu model for \5081 ($ge): new $alu
+  creating $alu model for \5087 ($ge): new $alu
+  creating $alu model for \5093 ($ge): new $alu
+  creating $alu model for \5099 ($ge): new $alu
+  creating $alu model for \5105 ($ge): new $alu
+  creating $alu model for \5111 ($ge): new $alu
+  creating $alu model for \5117 ($ge): new $alu
+  creating $alu model for \5123 ($ge): new $alu
+  creating $alu model for \5129 ($ge): new $alu
+  creating $alu model for \5135 ($ge): new $alu
+  creating $alu model for \5141 ($ge): new $alu
+  creating $alu model for \5147 ($ge): new $alu
+  creating $alu model for \5153 ($ge): new $alu
+  creating $alu model for \5159 ($ge): new $alu
+  creating $alu model for \5165 ($ge): new $alu
+  creating $alu model for \5182 ($ge): new $alu
+  creating $alu model for \5188 ($ge): new $alu
+  creating $alu model for \5194 ($ge): new $alu
+  creating $alu model for \5200 ($ge): new $alu
+  creating $alu model for \5206 ($ge): new $alu
+  creating $alu model for \5212 ($ge): new $alu
+  creating $alu model for \5218 ($ge): new $alu
+  creating $alu model for \5224 ($ge): new $alu
+  creating $alu model for \5230 ($ge): new $alu
+  creating $alu model for \5236 ($ge): new $alu
+  creating $alu model for \5242 ($ge): new $alu
+  creating $alu model for \5248 ($ge): new $alu
+  creating $alu model for \5254 ($ge): new $alu
+  creating $alu model for \5260 ($ge): new $alu
+  creating $alu model for \5266 ($ge): new $alu
+  creating $alu model for \5272 ($ge): new $alu
+  creating $alu model for \5278 ($ge): new $alu
+  creating $alu model for \5284 ($ge): new $alu
+  creating $alu model for \5290 ($ge): new $alu
+  creating $alu model for \5296 ($ge): new $alu
+  creating $alu model for \5302 ($ge): new $alu
+  creating $alu model for \5308 ($ge): new $alu
+  creating $alu model for \5314 ($ge): new $alu
+  creating $alu model for \5320 ($ge): new $alu
+  creating $alu model for \5326 ($ge): new $alu
+  creating $alu model for \5332 ($ge): new $alu
+  creating $alu model for \5338 ($ge): new $alu
+  creating $alu model for \5344 ($ge): new $alu
+  creating $alu model for \5350 ($ge): new $alu
+  creating $alu model for \5356 ($ge): new $alu
+  creating $alu model for \5362 ($ge): new $alu
+  creating $alu model for \5368 ($ge): new $alu
+  creating $alu cell for \5368: $auto$alumacc.cc:485:replace_alu$70282
+  creating $alu cell for \5362: $auto$alumacc.cc:485:replace_alu$70295
+  creating $alu cell for \5356: $auto$alumacc.cc:485:replace_alu$70308
+  creating $alu cell for \5350: $auto$alumacc.cc:485:replace_alu$70321
+  creating $alu cell for \5344: $auto$alumacc.cc:485:replace_alu$70334
+  creating $alu cell for \5338: $auto$alumacc.cc:485:replace_alu$70347
+  creating $alu cell for \5332: $auto$alumacc.cc:485:replace_alu$70360
+  creating $alu cell for \5326: $auto$alumacc.cc:485:replace_alu$70373
+  creating $alu cell for \5320: $auto$alumacc.cc:485:replace_alu$70386
+  creating $alu cell for \5314: $auto$alumacc.cc:485:replace_alu$70399
+  creating $alu cell for \5308: $auto$alumacc.cc:485:replace_alu$70412
+  creating $alu cell for \5302: $auto$alumacc.cc:485:replace_alu$70425
+  creating $alu cell for \5296: $auto$alumacc.cc:485:replace_alu$70438
+  creating $alu cell for \5290: $auto$alumacc.cc:485:replace_alu$70451
+  creating $alu cell for \5284: $auto$alumacc.cc:485:replace_alu$70464
+  creating $alu cell for \5278: $auto$alumacc.cc:485:replace_alu$70477
+  creating $alu cell for \5272: $auto$alumacc.cc:485:replace_alu$70490
+  creating $alu cell for \5266: $auto$alumacc.cc:485:replace_alu$70503
+  creating $alu cell for \5260: $auto$alumacc.cc:485:replace_alu$70516
+  creating $alu cell for \5254: $auto$alumacc.cc:485:replace_alu$70529
+  creating $alu cell for \5248: $auto$alumacc.cc:485:replace_alu$70542
+  creating $alu cell for \5242: $auto$alumacc.cc:485:replace_alu$70555
+  creating $alu cell for \5236: $auto$alumacc.cc:485:replace_alu$70568
+  creating $alu cell for \5230: $auto$alumacc.cc:485:replace_alu$70581
+  creating $alu cell for \5224: $auto$alumacc.cc:485:replace_alu$70594
+  creating $alu cell for \5218: $auto$alumacc.cc:485:replace_alu$70607
+  creating $alu cell for \5212: $auto$alumacc.cc:485:replace_alu$70620
+  creating $alu cell for \5206: $auto$alumacc.cc:485:replace_alu$70633
+  creating $alu cell for \5200: $auto$alumacc.cc:485:replace_alu$70646
+  creating $alu cell for \5194: $auto$alumacc.cc:485:replace_alu$70659
+  creating $alu cell for \5188: $auto$alumacc.cc:485:replace_alu$70672
+  creating $alu cell for \5182: $auto$alumacc.cc:485:replace_alu$70685
+  creating $alu cell for \5165: $auto$alumacc.cc:485:replace_alu$70698
+  creating $alu cell for \5159: $auto$alumacc.cc:485:replace_alu$70711
+  creating $alu cell for \5153: $auto$alumacc.cc:485:replace_alu$70724
+  creating $alu cell for \5147: $auto$alumacc.cc:485:replace_alu$70737
+  creating $alu cell for \5141: $auto$alumacc.cc:485:replace_alu$70750
+  creating $alu cell for \5135: $auto$alumacc.cc:485:replace_alu$70763
+  creating $alu cell for \5129: $auto$alumacc.cc:485:replace_alu$70776
+  creating $alu cell for \5123: $auto$alumacc.cc:485:replace_alu$70789
+  creating $alu cell for \5117: $auto$alumacc.cc:485:replace_alu$70802
+  creating $alu cell for \5111: $auto$alumacc.cc:485:replace_alu$70815
+  creating $alu cell for \5105: $auto$alumacc.cc:485:replace_alu$70828
+  creating $alu cell for \5099: $auto$alumacc.cc:485:replace_alu$70841
+  creating $alu cell for \5093: $auto$alumacc.cc:485:replace_alu$70854
+  creating $alu cell for \5087: $auto$alumacc.cc:485:replace_alu$70867
+  creating $alu cell for \5081: $auto$alumacc.cc:485:replace_alu$70880
+  creating $alu cell for \5075: $auto$alumacc.cc:485:replace_alu$70893
+  creating $alu cell for \5069: $auto$alumacc.cc:485:replace_alu$70906
+  creating $alu cell for \5063: $auto$alumacc.cc:485:replace_alu$70919
+  creating $alu cell for \5057: $auto$alumacc.cc:485:replace_alu$70932
+  creating $alu cell for \5051: $auto$alumacc.cc:485:replace_alu$70945
+  creating $alu cell for \5045: $auto$alumacc.cc:485:replace_alu$70958
+  creating $alu cell for \5039: $auto$alumacc.cc:485:replace_alu$70971
+  creating $alu cell for \5033: $auto$alumacc.cc:485:replace_alu$70984
+  creating $alu cell for \5027: $auto$alumacc.cc:485:replace_alu$70997
+  creating $alu cell for \5021: $auto$alumacc.cc:485:replace_alu$71010
+  creating $alu cell for \5015: $auto$alumacc.cc:485:replace_alu$71023
+  creating $alu cell for \5009: $auto$alumacc.cc:485:replace_alu$71036
+  creating $alu cell for \5003: $auto$alumacc.cc:485:replace_alu$71049
+  creating $alu cell for \4965: $auto$alumacc.cc:485:replace_alu$71062
+  creating $alu cell for \4959: $auto$alumacc.cc:485:replace_alu$71075
+  creating $alu cell for \4953: $auto$alumacc.cc:485:replace_alu$71088
+  creating $alu cell for \4947: $auto$alumacc.cc:485:replace_alu$71101
+  creating $alu cell for \4941: $auto$alumacc.cc:485:replace_alu$71114
+  creating $alu cell for \4935: $auto$alumacc.cc:485:replace_alu$71127
+  creating $alu cell for \4929: $auto$alumacc.cc:485:replace_alu$71140
+  creating $alu cell for \4923: $auto$alumacc.cc:485:replace_alu$71153
+  creating $alu cell for \4917: $auto$alumacc.cc:485:replace_alu$71166
+  creating $alu cell for \4911: $auto$alumacc.cc:485:replace_alu$71179
+  creating $alu cell for \4905: $auto$alumacc.cc:485:replace_alu$71192
+  creating $alu cell for \4899: $auto$alumacc.cc:485:replace_alu$71205
+  creating $alu cell for \4893: $auto$alumacc.cc:485:replace_alu$71218
+  creating $alu cell for \4887: $auto$alumacc.cc:485:replace_alu$71231
+  creating $alu cell for \4881: $auto$alumacc.cc:485:replace_alu$71244
+  creating $alu cell for \4875: $auto$alumacc.cc:485:replace_alu$71257
+  creating $alu cell for \4869: $auto$alumacc.cc:485:replace_alu$71270
+  creating $alu cell for \4863: $auto$alumacc.cc:485:replace_alu$71283
+  creating $alu cell for \4857: $auto$alumacc.cc:485:replace_alu$71296
+  creating $alu cell for \4851: $auto$alumacc.cc:485:replace_alu$71309
+  creating $alu cell for \4845: $auto$alumacc.cc:485:replace_alu$71322
+  creating $alu cell for \4839: $auto$alumacc.cc:485:replace_alu$71335
+  creating $alu cell for \4833: $auto$alumacc.cc:485:replace_alu$71348
+  creating $alu cell for \4827: $auto$alumacc.cc:485:replace_alu$71361
+  creating $alu cell for \4821: $auto$alumacc.cc:485:replace_alu$71374
+  creating $alu cell for \4815: $auto$alumacc.cc:485:replace_alu$71387
+  creating $alu cell for \4809: $auto$alumacc.cc:485:replace_alu$71400
+  creating $alu cell for \4803: $auto$alumacc.cc:485:replace_alu$71413
+  creating $alu cell for \4765: $auto$alumacc.cc:485:replace_alu$71426
+  creating $alu cell for \4759: $auto$alumacc.cc:485:replace_alu$71439
+  creating $alu cell for \4753: $auto$alumacc.cc:485:replace_alu$71452
+  creating $alu cell for \4747: $auto$alumacc.cc:485:replace_alu$71465
+  creating $alu cell for \4741: $auto$alumacc.cc:485:replace_alu$71478
+  creating $alu cell for \4735: $auto$alumacc.cc:485:replace_alu$71491
+  creating $alu cell for \4729: $auto$alumacc.cc:485:replace_alu$71504
+  creating $alu cell for \4723: $auto$alumacc.cc:485:replace_alu$71517
+  creating $alu cell for \4717: $auto$alumacc.cc:485:replace_alu$71530
+  creating $alu cell for \4711: $auto$alumacc.cc:485:replace_alu$71543
+  creating $alu cell for \4705: $auto$alumacc.cc:485:replace_alu$71556
+  creating $alu cell for \4699: $auto$alumacc.cc:485:replace_alu$71569
+  creating $alu cell for \4693: $auto$alumacc.cc:485:replace_alu$71582
+  creating $alu cell for \4687: $auto$alumacc.cc:485:replace_alu$71595
+  creating $alu cell for \4681: $auto$alumacc.cc:485:replace_alu$71608
+  creating $alu cell for \4675: $auto$alumacc.cc:485:replace_alu$71621
+  creating $alu cell for \4669: $auto$alumacc.cc:485:replace_alu$71634
+  creating $alu cell for \4663: $auto$alumacc.cc:485:replace_alu$71647
+  creating $alu cell for \4657: $auto$alumacc.cc:485:replace_alu$71660
+  creating $alu cell for \4651: $auto$alumacc.cc:485:replace_alu$71673
+  creating $alu cell for \4645: $auto$alumacc.cc:485:replace_alu$71686
+  creating $alu cell for \4639: $auto$alumacc.cc:485:replace_alu$71699
+  creating $alu cell for \4633: $auto$alumacc.cc:485:replace_alu$71712
+  creating $alu cell for \4627: $auto$alumacc.cc:485:replace_alu$71725
+  creating $alu cell for \4621: $auto$alumacc.cc:485:replace_alu$71738
+  creating $alu cell for \4615: $auto$alumacc.cc:485:replace_alu$71751
+  creating $alu cell for \4609: $auto$alumacc.cc:485:replace_alu$71764
+  creating $alu cell for \4603: $auto$alumacc.cc:485:replace_alu$71777
+  creating $alu cell for \4560: $auto$alumacc.cc:485:replace_alu$71790
+  creating $alu cell for \4554: $auto$alumacc.cc:485:replace_alu$71803
+  creating $alu cell for \4548: $auto$alumacc.cc:485:replace_alu$71816
+  creating $alu cell for \4542: $auto$alumacc.cc:485:replace_alu$71829
+  creating $alu cell for \4536: $auto$alumacc.cc:485:replace_alu$71842
+  creating $alu cell for \4530: $auto$alumacc.cc:485:replace_alu$71855
+  creating $alu cell for \4524: $auto$alumacc.cc:485:replace_alu$71868
+  creating $alu cell for \4518: $auto$alumacc.cc:485:replace_alu$71881
+  creating $alu cell for \4512: $auto$alumacc.cc:485:replace_alu$71894
+  creating $alu cell for \4506: $auto$alumacc.cc:485:replace_alu$71907
+  creating $alu cell for \4500: $auto$alumacc.cc:485:replace_alu$71920
+  creating $alu cell for \4494: $auto$alumacc.cc:485:replace_alu$71933
+  creating $alu cell for \4488: $auto$alumacc.cc:485:replace_alu$71946
+  creating $alu cell for \4482: $auto$alumacc.cc:485:replace_alu$71959
+  creating $alu cell for \4476: $auto$alumacc.cc:485:replace_alu$71972
+  creating $alu cell for \4470: $auto$alumacc.cc:485:replace_alu$71985
+  creating $alu cell for \4464: $auto$alumacc.cc:485:replace_alu$71998
+  creating $alu cell for \4458: $auto$alumacc.cc:485:replace_alu$72011
+  creating $alu cell for \4452: $auto$alumacc.cc:485:replace_alu$72024
+  creating $alu cell for \4446: $auto$alumacc.cc:485:replace_alu$72037
+  creating $alu cell for \4440: $auto$alumacc.cc:485:replace_alu$72050
+  creating $alu cell for \4434: $auto$alumacc.cc:485:replace_alu$72063
+  creating $alu cell for \4428: $auto$alumacc.cc:485:replace_alu$72076
+  creating $alu cell for \4422: $auto$alumacc.cc:485:replace_alu$72089
+  creating $alu cell for \4416: $auto$alumacc.cc:485:replace_alu$72102
+  creating $alu cell for \4410: $auto$alumacc.cc:485:replace_alu$72115
+  creating $alu cell for \4404: $auto$alumacc.cc:485:replace_alu$72128
+  creating $alu cell for \4398: $auto$alumacc.cc:485:replace_alu$72141
+  created 144 $alu and 0 $macc cells.
 
 3.13. Executing OPT pass (performing simple optimizations).
 
 3.13.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
+<suppressed ~4 debug messages>
 
 3.13.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\ino_attributs'.
@@ -715,8 +1351,12 @@ Running muxtree optimizer on module \ino_attributs..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
-Removed 0 multiplexer ports.
-<suppressed ~13 debug messages>
+    dead port 3/4 on $pmux \4394.
+    dead port 3/4 on $pmux \4395.
+    dead port 3/4 on $pmux \4599.
+    dead port 3/4 on $pmux \4600.
+Removed 4 multiplexer ports.
+<suppressed ~166 debug messages>
 
 3.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \ino_attributs.
@@ -730,7 +1370,7 @@ Removed a total of 0 cells.
 
 3.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 0 unused cells and 61 unused wires.
+Removed 0 unused cells and 148 unused wires.
 <suppressed ~1 debug messages>
 
 3.13.8. Executing OPT_EXPR pass (perform const folding).
@@ -744,7 +1384,7 @@ Running muxtree optimizer on module \ino_attributs..
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
 Removed 0 multiplexer ports.
-<suppressed ~13 debug messages>
+<suppressed ~166 debug messages>
 
 3.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \ino_attributs.
@@ -798,19 +1438,19 @@ Finding unused cells or wires in module \ino_attributs..
 
 3.16.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
-<suppressed ~76 debug messages>
+<suppressed ~245 debug messages>
 
 3.16.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\ino_attributs'.
-<suppressed ~141 debug messages>
-Removed a total of 47 cells.
+<suppressed ~330 debug messages>
+Removed a total of 110 cells.
 
 3.16.3. Executing OPT_DFF pass (perform DFF optimizations).
 
 3.16.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 11 unused cells and 71 unused wires.
-<suppressed ~12 debug messages>
+Removed 23 unused cells and 300 unused wires.
+<suppressed ~24 debug messages>
 
 3.16.5. Finished fast OPT passes.
 
@@ -820,10 +1460,12 @@ Removed 11 unused cells and 71 unused wires.
 
 3.18.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
+<suppressed ~1 debug messages>
 
 3.18.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\ino_attributs'.
-Removed a total of 0 cells.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
 
 3.18.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \ino_attributs..
@@ -831,7 +1473,7 @@ Running muxtree optimizer on module \ino_attributs..
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
 Removed 0 multiplexer ports.
-<suppressed ~12 debug messages>
+<suppressed ~11 debug messages>
 
 3.18.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \ino_attributs.
@@ -842,16 +1484,87 @@ Finding identical cells in module `\ino_attributs'.
 Removed a total of 0 cells.
 
 3.18.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $pmux \6049 in front of them:
+        \6032
+        \6037
+        \6042
+        \6047
 
 3.18.7. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 1-bit at position 31 on \6182 ($dff) from module ino_attributs.
 
 3.18.8. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
 
 3.18.9. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
+<suppressed ~1 debug messages>
 
-3.18.10. Finished OPT passes. (There is nothing left to do.)
+3.18.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.18.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ino_attributs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+3.18.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ino_attributs.
+    Consolidated identical input bits for $pmux cell \6049:
+      Old ports: A=$auto$opt_share.cc:222:merge_operators$72418, B={ $auto$opt_share.cc:222:merge_operators$72418 $auto$opt_share.cc:222:merge_operators$72418 $auto$opt_share.cc:222:merge_operators$72418 }, Y=$auto$ghdl.cc:806:import_module$1651
+      New connections: $auto$ghdl.cc:806:import_module$1651 = $auto$opt_share.cc:222:merge_operators$72418
+  Optimizing cells in module \ino_attributs.
+Performed a total of 1 changes.
+
+3.18.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ino_attributs'.
+Removed a total of 0 cells.
+
+3.18.14. Executing OPT_SHARE pass.
+
+3.18.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ino_attributs..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ino_attributs.
+
+3.18.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.18.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ino_attributs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~11 debug messages>
+
+3.18.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ino_attributs.
+Performed a total of 0 changes.
+
+3.18.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ino_attributs'.
+Removed a total of 0 cells.
+
+3.18.22. Executing OPT_SHARE pass.
+
+3.18.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ino_attributs..
+
+3.18.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ino_attributs.
+
+3.18.26. Finished OPT passes. (There is nothing left to do.)
 
 3.19. Executing TECHMAP pass (map to technology primitives).
 
@@ -884,20 +1597,17 @@ Generating RTLIL representation for module `\_90_lut'.
 Successfully finished Verilog frontend.
 
 3.19.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
 Using extmapper simplemap for cells of type $not.
 Using extmapper simplemap for cells of type $or.
 Using extmapper simplemap for cells of type $reduce_and.
-Using extmapper simplemap for cells of type $reduce_or.
 Using extmapper simplemap for cells of type $and.
-Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $reduce_bool.
 Using extmapper simplemap for cells of type $mux.
 Using extmapper simplemap for cells of type $logic_not.
-Using extmapper simplemap for cells of type $eq.
-Using extmapper simplemap for cells of type $reduce_bool.
-Using template $paramod$adbaf76fa5a3091a329503792521395f8ff4d1a4\_90_alu for cells of type $alu.
-Using template $paramod$97565c3687be688407d1272a293bd9d0ae6852dc\_90_pmux for cells of type $pmux.
-Using template $paramod$fedb90247e1daaa8b0af86a595f377181f141d27\_90_pmux for cells of type $pmux.
-Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using template $paramod$521ce43182eecb9f60c72393a788160d2c356bf5\_90_pmux for cells of type $pmux.
+Using template $paramod$70d30c21ff772b34d0d1da2801fbd781dc3c70e4\_90_pmux for cells of type $pmux.
 Using template $paramod$672a140277c71df8314410f22acc08d55222c3c7\_90_alu for cells of type $alu.
 Using template $paramod$6b90a16b6f3b57b9c9d958838204f952a01dc262\_90_alu for cells of type $alu.
 Using template $paramod$3ac6e4268d0279df14823f25676acf685165517e\_90_alu for cells of type $alu.
@@ -908,37 +1618,42 @@ Using template $paramod$d1615bf4e5e328245ffd1550e5fe105901cda77b\_90_alu for cel
 Using template $paramod$83dd457849c736323edf2edb15923eb27f99c683\_90_alu for cells of type $alu.
 Using template $paramod$1a3a0c35c4a4896fbfd612699525c057298e72d2\_90_alu for cells of type $alu.
 Using template $paramod$79fc7abbb3333dbd5736999d565fd903198fb1eb\_90_alu for cells of type $alu.
+Using template $paramod$adbaf76fa5a3091a329503792521395f8ff4d1a4\_90_alu for cells of type $alu.
 Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_90_alu for cells of type $alu.
 Using template $paramod$740b056ede97228d3eae64ea2fdc81f0a33e0fe7\_90_alu for cells of type $alu.
 Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$d629d85c8826a74239b9178d1930215a43b0ceb0\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $dff.
 Using extmapper simplemap for cells of type $sdffe.
 Using extmapper simplemap for cells of type $pos.
-Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
-Using extmapper simplemap for cells of type $xor.
-Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
 Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
 Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
 Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
 No more expansions possible.
-<suppressed ~2584 debug messages>
+<suppressed ~4845 debug messages>
 
 3.20. Executing OPT pass (performing simple optimizations).
 
 3.20.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module ino_attributs.
-<suppressed ~1303 debug messages>
+<suppressed ~3101 debug messages>
 
 3.20.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\ino_attributs'.
-<suppressed ~1995 debug messages>
-Removed a total of 665 cells.
+<suppressed ~4722 debug messages>
+Removed a total of 1574 cells.
 
 3.20.3. Executing OPT_DFF pass (perform DFF optimizations).
 
 3.20.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 126 unused cells and 2370 unused wires.
-<suppressed ~127 debug messages>
+Removed 308 unused cells and 5580 unused wires.
+<suppressed ~309 debug messages>
 
 3.20.5. Finished fast OPT passes.
 
@@ -955,20 +1670,20 @@ Removed 0 unused modules.
 
 === ino_attributs ===
 
-   Number of wires:                696
-   Number of wire bits:           1899
-   Number of public wires:          77
-   Number of public wire bits:    1027
+   Number of wires:               1533
+   Number of wire bits:           3276
+   Number of public wires:         106
+   Number of public wire bits:    1229
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:               1072
-     $_AND_                        281
-     $_MUX_                        374
-     $_NOT_                        146
-     $_OR_                         268
-     $_SDFFE_PP0P_                   2
-     $_SDFF_PP0_                     1
+   Number of cells:               2033
+     $_AND_                        706
+     $_DFF_P_                      152
+     $_MUX_                        139
+     $_NOT_                        333
+     $_OR_                         699
+     $_SDFFE_PP0P_                   4
 
 3.23. Executing CHECK pass (checking for obvious problems).
 Checking module ino_attributs...
@@ -1034,12 +1749,12 @@ Warning: Found unsupported expression 'SCE*SCD+!SCE*D' in pin attribute of cell 
 
 4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
 Mapping DFF cells in module `\ino_attributs':
-  mapped 3 $_DFF_PN0_ cells to \sg13g2_dfrbpq_1 cells.
+  mapped 156 $_DFF_PN0_ cells to \sg13g2_dfrbpq_1 cells.
 
 5. Executing ABC pass (technology mapping using ABC).
 
 5.1. Extracting gate netlist of module `\ino_attributs' to `<abc-temp-dir>/input.blif'..
-Extracted 1074 gates and 1483 wires to a netlist network with 407 inputs and 240 outputs.
+Extracted 1885 gates and 2447 wires to a netlist network with 560 inputs and 329 outputs.
 
 5.1.1. Executing ABC.
 Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
@@ -1078,43 +1793,43 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sg13g2_sdfrbpq_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sg13g2_sdfrbpq_2".
 ABC: Scl_LibertyReadGenlib() skipped cell "sg13g2_sighold" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "sg13g2_slgcp_1" due to dont_use attribute.
-ABC: Library "sg13g2_stdcell_typ_1p20V_25C" from "/home/vmo/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib" has 54 cells (20 skipped: 14 seq; 6 tri-state; 0 no func; 10 dont_use).  Time =     0.02 sec
-ABC: Memory =    2.86 MB. Time =     0.02 sec
+ABC: Library "sg13g2_stdcell_typ_1p20V_25C" from "/home/vmo/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib" has 54 cells (20 skipped: 14 seq; 6 tri-state; 0 no func; 10 dont_use).  Time =     0.01 sec
+ABC: Memory =    2.86 MB. Time =     0.01 sec
 ABC: + source /home/vmo/Documents/ada83_git/Ada-83-TLALOC-TAHX/vhdl_InO/../synth_InO/par_module/abc_direct.abc 
 ABC: + write_blif <abc-temp-dir>/output.blif 
 
 5.1.2. Re-integrating ABC results.
-ABC RESULTS:   sg13g2_nand3b_1 cells:        1
-ABC RESULTS:    sg13g2_xnor2_1 cells:        1
-ABC RESULTS:      sg13g2_inv_1 cells:       15
-ABC RESULTS:     sg13g2_mux4_1 cells:        6
-ABC RESULTS:     sg13g2_a21o_1 cells:        3
-ABC RESULTS:    sg13g2_a22oi_1 cells:        9
-ABC RESULTS:     sg13g2_nor3_1 cells:        4
-ABC RESULTS:      sg13g2_or2_1 cells:        5
-ABC RESULTS:   sg13g2_a221oi_1 cells:        6
-ABC RESULTS:    sg13g2_nand3_1 cells:       14
-ABC RESULTS:    sg13g2_nand2_1 cells:       18
-ABC RESULTS:    sg13g2_a21oi_1 cells:       19
-ABC RESULTS:    sg13g2_nand4_1 cells:        7
-ABC RESULTS:     sg13g2_nor4_1 cells:       14
-ABC RESULTS:   sg13g2_nand2b_1 cells:        6
-ABC RESULTS:    sg13g2_o21ai_1 cells:       27
-ABC RESULTS:     sg13g2_mux2_1 cells:      165
-ABC RESULTS:    sg13g2_nor2b_1 cells:       66
-ABC RESULTS:     sg13g2_and2_1 cells:       80
+ABC RESULTS:      sg13g2_inv_1 cells:       12
+ABC RESULTS:      sg13g2_or2_1 cells:       22
+ABC RESULTS:    sg13g2_o21ai_1 cells:       25
+ABC RESULTS:     sg13g2_and3_1 cells:        2
 ABC RESULTS:     sg13g2_and4_1 cells:        2
-ABC RESULTS:     sg13g2_nor2_1 cells:       15
-ABC RESULTS:        internal signals:      836
-ABC RESULTS:           input signals:      407
-ABC RESULTS:          output signals:      240
+ABC RESULTS:   sg13g2_a221oi_1 cells:        2
+ABC RESULTS:      sg13g2_or4_1 cells:        2
+ABC RESULTS:   sg13g2_nand3b_1 cells:       41
+ABC RESULTS:   sg13g2_nand2b_1 cells:       22
+ABC RESULTS:    sg13g2_a21oi_1 cells:       40
+ABC RESULTS:    sg13g2_a22oi_1 cells:       48
+ABC RESULTS:    sg13g2_nand4_1 cells:       26
+ABC RESULTS:     sg13g2_nor4_1 cells:       14
+ABC RESULTS:    sg13g2_nand3_1 cells:       46
+ABC RESULTS:    sg13g2_nand2_1 cells:       28
+ABC RESULTS:     sg13g2_nor3_1 cells:       16
+ABC RESULTS:     sg13g2_nor2_1 cells:       32
+ABC RESULTS:     sg13g2_a21o_1 cells:       96
+ABC RESULTS:     sg13g2_mux2_1 cells:       85
+ABC RESULTS:    sg13g2_nor2b_1 cells:       10
+ABC RESULTS:     sg13g2_and2_1 cells:       64
+ABC RESULTS:        internal signals:     1558
+ABC RESULTS:           input signals:      560
+ABC RESULTS:          output signals:      329
 Removing temp directory.
 
 6. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \ino_attributs..
-Removed 0 unused cells and 1289 unused wires.
-<suppressed ~22 debug messages>
+Removed 0 unused cells and 2202 unused wires.
+<suppressed ~35 debug messages>
 Warnings: 4 unique messages, 36 total
-End of script. Logfile hash: c14dd00bec, CPU: user 1.33s system 0.05s, MEM: 123.40 MB peak
+End of script. Logfile hash: 197bbd53d3, CPU: user 2.08s system 0.04s, MEM: 123.62 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 35% 2x read_rtlil (0 sec), 16% 25x opt_expr (0 sec), ...
+Time spent: 25% 28x opt_expr (0 sec), 22% 2x read_rtlil (0 sec), ...

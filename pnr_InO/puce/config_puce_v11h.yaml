@@ -7,6 +7,7 @@ meta:
     Checker.IllegalOverlap: null
     KLayout.Antenna: null
     Checker.KLayoutAntenna: null
+    "+OpenROAD.CTS": TAHX.ReparerHorloge
 PDK: ihp-sg13cmos5l
 DESIGN_NAME: tahx_puce
 VERILOG_FILES:
@@ -20,7 +21,7 @@ CLOCK_PORT: CLK
 CLOCK_NET: p_clk/p2c
 CLOCK_PERIOD: 31.25
 PNR_SDC_FILE: dir::tahx_puce.sdc
-SIGNOFF_SDC_FILE: dir::tahx_puce.sdc
+SIGNOFF_SDC_FILE: dir::tahx_puce_xspi.sdc
 FALLBACK_SDC: dir::tahx_puce.sdc
 SYNTH_STRATEGY: "DELAY 1"
 SYNTH_CORNER: nom_slow_1p08V_125C
@@ -44,6 +45,8 @@ DESIGN_REPAIR_MAX_SLEW_PCT: 25
 GRT_DESIGN_REPAIR_MAX_SLEW_PCT: 25
 CTS_CLK_MAX_WIRE_LENGTH: 1000
 CTS_DISTANCE_BETWEEN_BUFFERS: 300
+TAHX_HORLOGE_FIL_MAX: 1000
+TAHX_HORLOGE_TOURS: 3
 DIODE_CELL: sg13cmos5l_antennanp/A
 DRT_ANTENNA_REPAIR_ITERS: 2
 RUN_POST_GRT_DESIGN_REPAIR: true

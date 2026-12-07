@@ -4,7 +4,7 @@
 """Configuration LibreLane de la puce TAHX : TAHX_SOC (8 macros + logique du SoC) dans
 sa couronne de plots, flux Chip de LibreLane 3.
 
-Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 28.7] [--anneau 380]
+Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 31.25] [--anneau 380]
                                      [--marge 150] [--marge-haut M] [--lef vues]
                                      [--gds auto|vues|fantome] [--sans ETAPE ...]
                                      [--sans-antennes] [--verif] [--densite 60]
@@ -12,6 +12,7 @@ Usage : pnr_InO/puce/generer_puce.py [plan] [--periode 28.7] [--anneau 380]
                                      [--decale MACRO=dx,dy ...] [--drt-antennes 2]
                                      [--diodes] [--marge-hold 0.2]
                                      [--sans-reparations-grt] [--sdc-xspi] [--var CLE=VALEUR ...]
+                                     [--sans-horloge] [--tours-horloge 3]
                                      [--remplissage dense|pdk] [--ecart-remplissage 0.42]
                                      [--origine-remplissage auto|fixe|multi] [--barres-remplissage 12,8,4]
 Ecrit pnr_InO/puce/config_puce_<plan>.yaml (plan v11h par defaut). Avant :
@@ -56,6 +57,15 @@ Etapes sautees : celles de l'assemblage (sans LVS, sans DRC Magic / KLayout pour
   --drc-dans-flux pour le garder. Le LVS Magic exige Magic >= 8.3.657 (passation § 5.13).
 Antennes (29 novembre) : OpenROAD.RepairAntennas gardee par defaut (--sans-antennes),
   --drt-antennes 2, --marge-hold 0.2 : 971 diodes, 0 violation au controle d'IHP.
+Horloge (6 decembre, passation § 5.18) : etape TAHX.ReparerHorloge (greffon
+  librelane_plugin_tahx de ce dossier) inseree apres OpenROAD.CTS : repair_clock_nets
+  sur les positions legalisees, puis legalisation, --tours-horloge fois. Le cts.tcl de
+  LibreLane coupe les fils d'horloge AVANT la legalisation, qui repousse ensuite les
+  tampons poses en travers des macros (jusqu'a 940 um) : fils de 1 000 a 1 800 um, ecart
+  de 1 ns entre feuilles voisines, hold. LibreLane doit etre lance depuis ce dossier
+  (le greffon est cherche dans sys.path) ; --sans-horloge pour s'en passer.
+Periode (6 decembre) : 31,25 ns (32 MHz), setup +0,46 ns au coin lent avec BSR et xSPI
+  etendu (RUN_2026-12-05_12-31-03).
 """
 import argparse
 import json
@@ -100,9 +110,9 @@ def dimension(minimum, cotes):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("plan", nargs="?", default="v11h")
-    ap.add_argument("--periode", type=float, default=28.7,
-                    help="ns ; 28,7 : puce verifiee du 29 novembre (passation § 5.14) ; "
-                         "le layout final a ete fait a 28,5 puis la STA reprise a 28,7")
+    ap.add_argument("--periode", type=float, default=31.25,
+                    help="ns ; 31,25 (32 MHz) depuis le BSR et le xSPI etendu (6 decembre, "
+                         "passation § 5.18) ; 28,7 : puce du 29 novembre (§ 5.14)")
     ap.add_argument("--anneau", type=float, default=380.0,
                     help="um du bord de la puce au coeur, de chaque cote")
     ap.add_argument("--marge", type=float, default=150.0)
@@ -143,6 +153,11 @@ def main():
     ap.add_argument("--sdc-xspi", action="store_true",
                     help="STA de signature avec tahx_puce_xspi.sdc (budget d'E/S xSPI, "
                          "budget_xspi/budget_xspi.py sdc) ; placement et routage gardent tahx_puce.sdc")
+    ap.add_argument("--sans-horloge", action="store_true",
+                    help="ne pas inserer TAHX.ReparerHorloge apres OpenROAD.CTS (greffon "
+                         "librelane_plugin_tahx : fils d'horloge recoupes apres la legalisation)")
+    ap.add_argument("--tours-horloge", type=int, default=3, metavar="N",
+                    help="TAHX_HORLOGE_TOURS : tours repair_clock_nets puis legalisation")
     ap.add_argument("--var", action="append", default=[], metavar="CLE=VALEUR",
                     help="variable LibreLane ajoutee telle quelle a la fin de la configuration "
                          "(essais : CTS_DELAY_BUFFER_DERATE_PCT=..., CTS_CLK_MAX_WIRE_LENGTH=...) ; "
@@ -236,6 +251,11 @@ def main():
         etapes = ["Checker.IllegalOverlap", "KLayout.Antenna", "Checker.KLayoutAntenna"]
     for s in etapes + [x for x in sans if x not in etapes]:
         w(f"    {s}: null")
+    if not a.sans_horloge:
+        if not os.path.exists(os.path.join(ICI, "librelane_plugin_tahx", "__init__.py")):
+            sys.exit("librelane_plugin_tahx absent de pnr_InO/puce (ou --sans-horloge)")
+        # greffon de ce dossier : fils d'horloge recoupes apres la legalisation de la CTS
+        w('    "+OpenROAD.CTS": TAHX.ReparerHorloge')
     w("PDK: ihp-sg13cmos5l")
     w("DESIGN_NAME: tahx_puce")
     w("VERILOG_FILES:\n  - dir::src/tahx_puce.v\n  - dir::src/tahx_soc_sommet.v")
@@ -280,6 +300,10 @@ def main():
     # longs (0,72 pF) et du hold entre registres. 1000 : 50 tampons, 12 delaybuf vers
     # les macros, hold propre (passation § 5.11).
     w("CTS_CLK_MAX_WIRE_LENGTH: 1000\nCTS_DISTANCE_BETWEEN_BUFFERS: 300")
+    if not a.sans_horloge:
+        # repair_clock_nets de cts.tcl tourne avant la legalisation : TAHX.ReparerHorloge
+        # le relance apres, sur les vraies positions (passation § 5.18)
+        w(f"TAHX_HORLOGE_FIL_MAX: 1000\nTAHX_HORLOGE_TOURS: {a.tours_horloge}")
     w("DIODE_CELL: sg13cmos5l_antennanp/A")
     w(f"DRT_ANTENNA_REPAIR_ITERS: {a.drt_antennes}")
     if not a.sans_reparations_grt:
@@ -382,6 +406,8 @@ def main():
           + (f" ; marge de hold {a.marge_hold:g} ns" if a.marge_hold is not None else "")
           + (" ; SANS reparations apres le routage global" if a.sans_reparations_grt else
              " ; reparations apres le routage global"))
+    print("   horloge : " + ("CTS seule (--sans-horloge)" if a.sans_horloge else
+                             f"CTS puis TAHX.ReparerHorloge, {a.tours_horloge} tours, fils <= 1000 um"))
     print(f"   remplissage : " + (f"dense, ecart au metal {a.ecart_remplissage:g} um, origine "
                                   f"{a.origine_remplissage}, barres {a.barres_remplissage} um, Activ "
                                   + ("partout" if a.activ_partout else "hors du coeur")

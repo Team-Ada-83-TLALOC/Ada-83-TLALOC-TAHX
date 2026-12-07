@@ -1,10 +1,13 @@
-# Passation TAHX_SOC : puce vérifiée à 28,7 ns — DRC, antennes, densité, LVS propres (29 novembre 2026)
+# Passation TAHX_SOC : puce à 31,25 ns vérifiée, BSR et xSPI étendu (7 décembre 2026)
 
 Document pour reprendre dans une nouvelle conversation. Il remplace la passation du
 16 novembre ; le soir du 18, § 5.3 (la puce : `pnr_InO/puce`) ; le 21, § 5.4 (essais de
 la puce chez Vincent), § 5.5 (RWDS, latence variable des PSRAM), § 5.6 à § 5.12 (STA
 de la puce routée) ; du 23 au 29, § 5.13 (vérification finale : Magic, remplissage,
-DRC, antennes) et **§ 5.14 (état final de la puce)**. Références :
+DRC, antennes) et § 5.14 (puce vérifiée du 28 novembre), § 5.15 (budget d'E/S xSPI) ; le 4 décembre,
+§ 5.17 (nouveau dessin : xSPI étendu, BSR) ; le 6 décembre, § 5.18 (31,25 ns, hold et
+arbre d'horloge : étape `TAHX.ReparerHorloge`) ; le 7, **§ 5.19 (puce vérifiée,
+`RUN_2026-12-06_17-49-09`, à déposer)**. Références :
 - architecture : `ARCHI_SOC_TAHX.md` (§ 3-6 SoC, § 8 plan et STA d'assemblage) ;
 - budget de timing à deux niveaux : `synth_InO/sta/assemblage/BUDGET_TIMING.md`
   (aussi `claude/BUDGET_TIMING_TAHX.md` dans le Project) ;
@@ -869,6 +872,199 @@ mémoires, plots) ; délai de garde xSPI ; cellules BSR et BSDL (`plots.py --md`
 § 1) ; correctif durable de la racine de l'arbre des registres (§ 5.12) ; étape après
 routage pour les deux max slew internes, si on veut les supprimer.
 
+### 5.15 Budget d'E/S xSPI (29 novembre ; patch 0042)
+
+Note d'explication des trois points restants avant fabrication (budget xSPI, délai de
+garde, BSR et BSDL) : `NOTE_AVANT_FABRICATION_TAHX.md`, à la racine et dans le Project.
+Mémoires de référence : flash **ISSI IS25LX512M**, et PSRAM **AP Memory
+APS12808L-3OBM**, ou ISSI IS66WVO32M8BLL si le contrôleur reçoit le format d'adresse
+ligne / colonne d'ISSI (note § 1.7). Sur la carte, un tampon rapide est nécessaire sur
+SCLK, pour la pente qu'exige l'IS25LX.
+`pnr_InO/puce/budget_xspi/` : `memoires.json` et `budget_xspi.py`, avec les sous-commandes
+`sdc` (écrit `tahx_puce_xspi.sdc`, SCLK en horloge générée), `pente` et `marges`.
+`generer_puce.py --sdc-xspi` fait la STA de signature avec ce SDC. Le SDC a été essayé
+avec OpenSTA sur une netlist d'essai faite des cellules et des plots d'IHP : l'horloge
+générée est retrouvée à travers `sclk_f`, le multiplexeur et le plot. **Résultat
+(`RUN_2026-11-29_budget_xspi`, STA seule sur le dessin de 28c, 28,7 ns) : le budget
+passe avec SAMPLE = 1**, aux trois coins et sur les deux ports. Entrées : au moins
++7,6 ns d'établissement et +4,1 ns de maintien. Sorties : +0,11 ns au pire, sur
+`XA_CS0_N` au coin lent, avec une contrainte de CS# pessimiste (`tSHCH`) ; ailleurs
++2,6 ns ou plus. SAMPLE = 0 et 2 ne conviennent pas. Tableau et restes : note § 1.6.
+
+### 5.16 Décisions du 29 novembre au soir ; ce qui reste avant la fabrication
+
+- Délai de garde xSPI laissé au logiciel ; BSR et BSDL reportés après le premier
+  silicium. Le GDS de `RUN_2026-11-28c_antennes` reste celui à déposer. ARCHI § 4.4 et
+  § 5.1, et `vhdl_SoC/LISEZMOI.md`, sont mis à jour.
+- Mémoires de référence : flash IS25LX512M et PSRAM **APS12808L-3OBM**. L'OctalRAM ISSI
+  demanderait un format d'adresse, donc un nouveau dessin.
+- Reste avant le dépôt (note § 4) :
+  1. boîtier : réponse d'IHP et schéma de câblage ;
+  2. exigences de dépôt d'IHP, dont le jeu de DRC qui fait foi ;
+  3. GDS réels et LVS des macros ;
+  4. STA de contrôle avec l'APS ;
+  5. bancs avec les vraies mémoires : démarrage IS25LX, APS, écart de CS#, mémoire
+     débranchée ;
+  6. budget du démarrage SPI 1S ;
+  7. souhaitable : simulation de la netlist finale.
+- Point 5, pour la flash (patch 0045) : profil `IS25LX` du modèle de mémoire, banc
+  `S2b_XSPI_IS25LX` (84 vérifications : démarrage, passage en octal, effacement et
+  programmation, mémoire débranchée, CS# haut au moins 114,8 ns), et `S13_TAHX_SOC` qui
+  démarre avec cette flash ; suite complète 61 tests OK, cycles des B_* inchangés. La
+  PSRAM APS attend sa fiche complète (note § 4, point 5).
+
+### 5.17 Nouveau dessin : contrôleur xSPI étendu, BSR (4 décembre ; patch 0046)
+
+Le GDS de `RUN_2026-11-28c_antennes` n'est plus celui à déposer. Les PSRAM de
+référence imposaient un RTL nouveau (note § 4 bis) : on en profite pour le BSR.
+- **xSPI** : CFG2_CS0 / CFG2_CS1 (registres 6, 7), IND_CMD bit 29 ; nuls au RESET.
+  Bancs : `S2c_XSPI_PSRAM` (OctalRAM ISSI et APS12808L), `S2_XSPI` et
+  `S2b_XSPI_IS25LX` inchangés.
+- **BSR** : `vhdl_SoC/S14_SOC_BSR.vhd` ; `S14a_SOC_BSR_TABLE.vhd` et `S15_TAHX_SOC.vhd`
+  sont écrits par `plots.py --bsr` ; l'ancien sommet devient `TAHX_SOC_NOYAU`
+  (`S13_TAHX_SOC.vhd`) ; BSDL `pnr_InO/puce/tahx_puce.bsdl` écrit par `plots.py --bsdl`.
+  Banc `S13_TAHX_SOC` : 140 vérifications.
+- **Instances des macros** : `u_soc.u_noyau.u_tahx_1.*` (`PREFIXE_INST` de
+  `generer_puce.py`). Les états des anciens runs ne sont plus réutilisables.
+- **SDC** : rien à changer. Le BSR est dans le domaine `tck`, asynchrone de `clk` et de
+  `clk_ext` ; la cellule d'observation de CLK prend `p_clk/p2c` comme donnée. Le
+  multiplexeur EXTEST s'ajoute sur les chemins des plots : il faudra refaire le budget xSPI.
+- **Commande** : la même qu'au § 5.14. Il faut relancer `extraire_soc.sh` (sous bash)
+  et `plots.py` avant `generer_puce.py`.
+- Suite complète : 62 tests OK (avec `S2c_XSPI_PSRAM`), cycles des B_* inchangés.
+
+### 5.18 Dessin à 31,25 ns : hold et arbre d'horloge (5-6 décembre ; patch 0047)
+
+**Run `RUN_2026-12-05_12-31-03`** (0046, `--periode 31.25`, 32 MHz) :
+
+| coin | setup | hold |
+|---|---|---|
+| lent | **+0,46 ns** | −0,26 (2 violations) |
+| typique | +0,75 | −0,53 (8) |
+| rapide | +0,86 | **−0,65**, TNS −5,5 (40) |
+
+LVS, densité et routage propres ; IR 4,4 mV ; DRC d'antennes d'IHP : 0 (9 selon
+OpenROAD, 1 101 diodes) ; 273 max fanout (16 de plus qu'avant : commandes du BSR vers
+101 cellules), 14 max slew. Le setup gagne 1,65 ns sur 2,55 d'allongement de période
+(le dessin a changé : BSR, contrôleur étendu).
+- **Hold : 50 violations, toutes `clk` → `clk`** (TCK n'y est pour rien). Départs :
+  `u_i2c.cmdf[*]`, `u_i2c.etape[0]`, `u_xspi_a.ctrl.nrx[1]` ; arrivées :
+  `u_soc._0287_[*]` (vraisemblablement le registre de lecture des périphériques,
+  multiplexeurs en cascade) et `u_xspi_a.ctrl.tampon[*]`. Pire chemin : 0,43 ns de
+  logique ; horloge de départ à 1,92 ns (`clkbuf_leaf_184`), de capture à 2,97 ns : les
+  deux branches sont communes jusqu'à `clkbuf_5_20_0` (1,51 ns), puis
+  `clkbuf_6_41_0` → net de **0,77 pF** (1,77 ns de transition, 0,89 ns de fil) →
+  `wire31152` → `wire31151` → `clkbuf_leaf_187`. Même défaut qu'au § 5.10.
+- **Réparation après le routage global** : 2 312 extrémités sous la marge,
+  « Unable to repair all hold checks within margin » (RSZ-0064), 54 tampons ; le pire
+  reste à −1,909 ns (`_38138_/D`) plus de 1 300 itérations : les tampons qui
+  dégraderaient le setup sont refusés (`-setup_margin`). Runs précédents : 4 décembre
+  2 074 extrémités, RSZ-0064, 15 tampons (hold final propre par chance) ; 28c 1 893,
+  réparation complète, 62 tampons.
+- **Arbre** (`arbre_horloge.py`, ODB de la CTS et final identiques) : racine
+  `clkbuf_regs_0_clk` en (3 499 ; 1 885), sous `data_cache`, nets de tronc de 1 806 et
+  1 746 µm ; une vingtaine de nets de l'arbre entre 1 033 et 1 806 µm malgré
+  `CTS_CLK_MAX_WIRE_LENGTH` = 1000.
+- **Cause** (`cts.tcl` de LibreLane 3.0.17) : `clock_tree_synthesis`, puis
+  `repair_clock_nets -max_wire_length`, **puis** la légalisation (`dpl.tcl`). Journal de
+  la CTS : 64 tampons dans 27 nets (RSZ-0048), légalisation : déplacement maximal
+  **940 µm** (moyenne 0,5). Les tampons de `repair_clock_nets` sont posés sur la ligne
+  droite, en travers des macros, puis repoussés au bord le plus proche : `wire31122` en
+  x = 2 769 (bord gauche de `decode_predict`, 2 780), `wire31123` en x = 3 901 (couloir
+  `decode_predict` / `decode_queue`), la racine en y = 1 885 (bas de `data_cache`,
+  1 897). Plus rien ne recoupe les fils. **Cela remplace le diagnostic du § 5.12**
+  (« la CTS place la racine de façon instable ») : la position finale dépend de la
+  macro sur laquelle tombe le tampon, donc du placement des registres, d'un run à l'autre.
+- `CTS_OBSTRUCTION_AWARE: true` (run `RUN_2026-12-05_18-45-49`) : « CTS-0128
+  -obstruction_aware is obsolete », l'option est déjà toujours active dans OpenROAD
+  (elle ne vaut que pour les tampons de la CTS, pas pour ceux de `repair_clock_nets`) ;
+  `metrics.json` identique au chiffre près. Ne pas réessayer. Les DRC de ce run
+  valent pour le précédent (même dessin) : antennes d'IHP 0.
+
+**0047 : étape `TAHX.ReparerHorloge`** (greffon `pnr_InO/puce/librelane_plugin_tahx/`),
+insérée après `OpenROAD.CTS` par `generer_puce.py` (`meta.substituting_steps`,
+`"+OpenROAD.CTS": TAHX.ReparerHorloge`) : `repair_clock_nets -max_wire_length
+TAHX_HORLOGE_FIL_MAX` (1000 µm) **sur les positions légalisées**, puis `dpl.tcl`,
+`TAHX_HORLOGE_TOURS` fois (3). À chaque tour, le journal de l'étape écrit (lignes
+`[INFO] TAHX`) le nombre de nets de l'arbre de plus de 1 000 µm (demi-périmètre des
+broches), les dix plus longs et la position de `clkbuf_regs_0_clk`. LibreLane charge
+les paquets `librelane_plugin_*` de `sys.path` : lancer `python3 -m librelane` depuis
+`pnr_InO/puce` (`python3 -m librelane --version` affiche le greffon) ;
+`--sans-horloge` pour revenir au flux d'avant, `--tours-horloge N`. Vérifié chez
+Claude avec LibreLane 3.0.17 en Python (greffon trouvé, étape enregistrée et insérée
+dans le flux Chip, variables sans conflit) ; **pas avec OpenROAD**. Aussi :
+`generer_puce.py` à 31,25 ns par défaut, `budget_xspi.py marges --periode` à 31,25.
+- **Essai rapide** sur l'état de la CTS d'un run existant (quelques minutes), avant un
+  run complet :
+  ```
+  python3 generer_puce.py --decale ino_exec_arith=0,-120 \
+     --molle 3730,1609,5231,1897 --molle 5055,1897,5231,2369 --verif
+  python3 -m librelane --manual-pdk --pdk-root $PDK_ROOT config_puce_v11h.yaml \
+     --run-tag essai_horloge --from TAHX.ReparerHorloge --to TAHX.ReparerHorloge \
+     -i $(ls -d runs/RUN_2026-12-05_18-45-49/*-openroad-cts)/state_out.json
+  grep -h "TAHX" runs/essai_horloge/*reparerhorloge*/*.log
+  ```
+  Attendu : les nets de plus de 1 000 µm disparaissent au fil des tours. Limite : un
+  tampon d'un tour peut lui aussi tomber dans une macro et être repoussé ; si des nets
+  longs restent après trois tours, regarder lesquels (`arbre_horloge.py` sur l'ODB de
+  l'étape) avant de lancer le run complet.
+- Après le run complet : `grep -hE "RSZ-0046|RSZ-0064|RSZ-0032"` dans le journal de
+  `ResizerTimingPostGRT` (pas de RSZ-0064 attendu), STA, DRC minimal et d'antennes,
+  budget xSPI (`--sdc-xspi`, STA seule, `marges`).
+- **Essai rapide fait** (`runs/essai_horloge`, état de CTS de `RUN_2026-12-05_18-45-49`,
+  24 s) : nets de l'arbre de plus de 1 000 µm 21 → 13 → 6 → 7 (24, 14 et 5 tampons ;
+  le plus long 1 806 → 1 213 µm) ; la légalisation repousse encore des tampons de
+  ≈ 560 µm, d'où le plateau au troisième tour ; racine inchangée en (3 498 ; 1 882),
+  son tronc tamponné. Résultat du run complet : § 5.19.
+
+### 5.19 Puce vérifiée à 31,25 ns (7 décembre ; patch 0048)
+
+**Run à déposer : `pnr_InO/puce/runs/RUN_2026-12-06_17-49-09`**, GDS
+`final/gds/tahx_puce.gds` (rempli) ; 0046 (BSR, xSPI étendu) et 0047 (étape
+`TAHX.ReparerHorloge`, 31,25 ns), run complet depuis la configuration, sans reprise.
+Réparation du hold après le routage global : 2 298 extrémités sous la marge, **réparation
+complète** (pas de RSZ-0064), 29 tampons.
+
+| contrôle | résultat |
+|---|---|
+| STA (31,25 ns, 32 MHz) | setup **+0,613 ns** (coin lent ; typique +0,97, rapide +1,03), hold **+0,090 ns** (coin rapide ; lent +0,38, typique +0,20), 0 violation |
+| budget xSPI (`RUN_2026-12-06_budget_xspi`, STA seule) | **SAMPLE = 1 sûre** aux trois coins, deux ports ; sorties ≥ +4,23 ns (`XA_CS0_N`, lent), entrées ≥ +9,64 ns d'établissement et +4,23 ns de maintien (note § 1.6) |
+| DRC minimal d'IHP (`drc_puce.sh`) | **0** |
+| antennes (contrôle d'IHP, `drc_puce.sh --antennes`) | **0** (1 128 diodes ; 18 réseaux au-dessus de la règle d'OpenROAD, acceptés par le jeu d'IHP) |
+| densité (`KLayout.Density`) | **0** erreur |
+| LVS (Magic 8.3.706 + Netgen) | propre |
+| routage détaillé | 0 DRC (5 passes) |
+| chute IR | 4,4 mV sur VDD, 3,1 mV sur VSS (coin rapide) |
+
+Max slew acceptés (15, coin lent), comme au § 5.14 : les 12 plots lents à 4 mA sous
+5 pF (GPIO0-7, MEM_RESET_A/B#, TDO, UART_TX : 7,3 à 7,7 ns pour 3,5) ; `p_scl` (1,7 ps
+au-delà) ; un net interne, `_27971_/Y` → `wire33441/A`, 2,96 ns pour 2,51, au coin lent
+seulement, compté par la STA. 271 max fanout : feuilles d'horloge de `clk` et de `tck`
+(13 à 16 pour 8). 4 nets flottants, `magic__illegal_overlap__count` 177 : connus
+(§ 5.13). Le budget xSPI montre 25 max slew : les plots xSPI chargés par les mémoires
+(pente de SCLK, tampon sur la carte, note § 1.7).
+
+Refaire la puce :
+```
+./extraire_soc.sh            # sous bash
+python3 plots.py --bsr --bsdl
+python3 generer_puce.py --decale ino_exec_arith=0,-120 \
+   --molle 3730,1609,5231,1897 --molle 5055,1897,5231,2369 --verif
+export PATH=$HOME/opt/magic-8.3.706/bin:$PATH
+systemd-run --user --scope -p MemoryMax=56G -p MemorySwapMax=0 \
+   python3 -m librelane --manual-pdk --pdk-root $PDK_ROOT config_puce_v11h.yaml
+./drc_puce.sh runs/<run> --mp 8
+./drc_puce.sh runs/<run> --antennes --mp 8
+```
+puis le budget xSPI (note § 1.6). LibreLane est lancé depuis `pnr_InO/puce` (greffon).
+Le flux est déterministe à entrées identiques (deux runs du 5 décembre identiques au
+chiffre près) ; garder ce run et ses entrées (commit de 0046 à 0048).
+
+À garder : `RUN_2026-12-06_17-49-09`, `RUN_2026-12-06_budget_xspi`, et les dossiers
+`drc/` de leurs deux DRC. `RUN_2026-12-05_12-31-03`, `RUN_2026-12-05_18-45-49` et
+`runs/essai_horloge` peuvent partir ; le dessin du 28c (`RUN_2026-11-28c_antennes`)
+n'est plus à déposer (pas de BSR ni de xSPI étendu).
+
 ## 6. Plus tard : au-delà de 36 MHz (option 2)
 
 Couper par des registres : donnée chargée (entier ou sortie de data_cache, +1 cycle de
@@ -907,7 +1103,13 @@ réponse par OU (`INO_ATTRIBUTS`), `arbre_horloge.py` sans `getId`, passation §
 passation § 5.13 ; 0024 remplissage dense, LVS propre (§ 5.13) ;
 0025 réglages du remplissage sans `KLAYOUT_FILLER_DEFINES` ; 0026 barres de remplissage ; 0027 mémoire du remplissage ; 0028 journal du remplissage ; 0029 remplissage Activ en mode hiérarchique ; 0030 Activ / GatPoly hors du cœur ; 0031 barres de plusieurs longueurs ; 0032 origine multiple par défaut ; 0033 `drc_puce.sh`, `resume_lyrdb.py` ; 0034 – 0036 mise au point de `drc_puce.sh` ;
 0037 remplissage sur la grille de 5 nm, `zoom_gds.py` ; 0038 encoches de TopMetal1 comblées ; 0039 origine par îlot seulement dans le cœur ; 0040 `drc_puce.sh` prend un dossier de run ; 0041 défauts finaux de
-`generer_puce.py`, passation § 5.14.
+`generer_puce.py`, passation § 5.14 ; 0042 budget d'E/S xSPI (`budget_xspi/`,
+`--sdc-xspi`), note avant fabrication, passation § 5.15 ; 0043 résultat du budget xSPI ; 0044 décisions (garde logicielle, BSR
+reporté), reste avant fabrication (§ 5.16) ; 0045 profil IS25LX du modèle de mémoire, banc
+`S2b_XSPI_IS25LX`, `S13_TAHX_SOC` avec cette flash ; 0046 CFG2 du contrôleur xSPI (PSRAM ISSI et
+APS), modèle `PSRAM_XSPI_REELLE`, banc `S2c_XSPI_PSRAM`, BSR et BSDL, nouveau dessin (§ 5.17) ; 0047
+étape `TAHX.ReparerHorloge` (greffon `librelane_plugin_tahx`), 31,25 ns par défaut
+(§ 5.18) ; 0048 puce vérifiée à 31,25 ns (§ 5.19).
 
 ## 8. Outils
 
@@ -928,8 +1130,10 @@ passation § 5.13 ; 0024 remplissage dense, LVS propre (§ 5.13) ;
 | `pnr_InO/outils/essai_peigne/` | essai du peigne sans LibreLane (`PDK_ROOT=... ./lancer.sh`) |
 | `pnr_InO/puce/extraire_soc.sh` | sommet `TAHX_SOC` hors macros, contrôle des boîtes noires (§ 5.3) |
 | `pnr_InO/puce/plots.py [--md]` | brochage, `src/tahx_puce.v` (§ 5.3) |
-| `pnr_InO/puce/generer_puce.py` | configuration de la puce, flux Chip : `--anneau`, `--marge`, `--verif`, `--avec-antennes`, `--molle x1,y1,x2,y2`, `--decale M=dx,dy`, `--densite`, `--padding`, `--drt-antennes N`, `--diodes`, `--marge-hold NS`, `--sans-reparations-grt`, `--var CLE=VALEUR`, `--remplissage dense\|pdk`, `--ecart-remplissage`, `--origine-remplissage` |
+| `pnr_InO/puce/generer_puce.py` | configuration de la puce, flux Chip : `--anneau`, `--marge`, `--verif`, `--avec-antennes`, `--molle x1,y1,x2,y2`, `--decale M=dx,dy`, `--densite`, `--padding`, `--drt-antennes N`, `--diodes`, `--marge-hold NS`, `--sans-reparations-grt`, `--var CLE=VALEUR`, `--remplissage dense\|pdk`, `--ecart-remplissage`, `--origine-remplissage`, `--sans-horloge`, `--tours-horloge N` ; 31,25 ns par défaut |
+| `pnr_InO/puce/librelane_plugin_tahx/` | greffon LibreLane : étape `TAHX.ReparerHorloge` après `OpenROAD.CTS` (§ 5.18) ; LibreLane lancé depuis `pnr_InO/puce` |
 | `pnr_InO/puce/remplissage/remplir.py` (KLayout) | remplissage dense de la puce (`KLAYOUT_FILLER_SCRIPT`, § 5.13) |
+| `pnr_InO/puce/budget_xspi/budget_xspi.py sdc\|pente\|marges` | budget d'E/S xSPI : SDC avec horloge générée sur SCLK, pente de SCLK, marges et SAMPLE sûres (§ 5.15) |
 | `pnr_InO/puce/drc_puce.sh GDS [--mp N] [--complet] [--antennes]` | DRC KLayout d'IHP hors flux, minimal par défaut sans la connectivité inutile (§ 5.13) |
 | `pnr_InO/outils/resume_lyrdb.py rapport.lyrdb` | rapport DRC KLayout : violations par règle, exemples, cartes |
 | `klayout -b -r pnr_InO/outils/zoom_gds.py -rd gds=F -rd x=X -rd y=Y [-rd r=6] [-rd couches=126/0,…]` | formes d'un GDS autour d'un point, par couche, avec leur cellule |
@@ -954,6 +1158,11 @@ passation § 5.13 ; 0024 remplissage dense, LVS propre (§ 5.13) ;
   lanceur `librelane` remet les outils nix en tête). Le DRC KLayout de la puce entière
   ne tient pas dans le flux (connectivité sur un cœur) : `RUN_KLAYOUT_DRC` à faux et
   `run_drc.py` d'IHP à part.
+- `cts.tcl` appelle `repair_clock_nets` **avant** la légalisation : ses tampons
+  tombés sur une macro sont repoussés (jusqu'à 940 µm) et les fils d'horloge restent
+  longs (§ 5.18). `CTS_OBSTRUCTION_AWARE` est sans effet (CTS-0128, option obsolète,
+  déjà active). Une étape se greffe par `meta.substituting_steps` (`"+ID"` : après,
+  `"-ID"` : avant) et un paquet `librelane_plugin_*` dans `sys.path`.
 - `RUN_POST_GRT_DESIGN_REPAIR` et `RUN_POST_GRT_RESIZER_TIMING` sont faux par défaut :
   sans eux, les variables `GRT_DESIGN_REPAIR_*` et `GRT_RESIZER_*` n'ont aucun effet.
 - Ne pas reprendre (`--from`) un run d'un dossier de macro renommé (chemins absolus).

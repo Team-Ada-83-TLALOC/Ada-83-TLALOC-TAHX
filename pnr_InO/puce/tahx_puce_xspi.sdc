@@ -83,7 +83,7 @@ set IO     [expr { $IO_FRAC * $PERIODE }]
 set IO_TCK [expr { $IO_FRAC * $PERIODE_TCK }]
 
 # xSPI : budget d'E/S (horloge generee sur SCLK)
-# Genere par budget_xspi/budget_xspi.py le 2026-11-29 depuis budget_xspi/memoires.json.
+# Genere par budget_xspi/budget_xspi.py le 2026-12-06 depuis budget_xspi/memoires.json.
 # SCLK : horloge generee sur le port, CLK / 2 depuis les fronts descendants (bascule
 # sclk_f du PHY, octal DTR) ; sa latence (arbre, bascule, plot sous sa charge) est
 # calculee par la STA. DQ, DQS, CS# : contraints par rapport aux deux fronts de SCLK

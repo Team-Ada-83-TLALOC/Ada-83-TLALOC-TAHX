@@ -9,10 +9,16 @@ densité). Les macros ne changent pas : mêmes vues, GDS et `.lib` que l'assembl
 ```
 pnr_InO/puce/extraire_soc.sh        # src/tahx_soc_sommet.v (GHDL + Yosys, ~5 s)
 pnr_InO/puce/plots.py               # src/tahx_puce.v (plots), brochage
-pnr_InO/puce/generer_puce.py        # config_puce_v11h.yaml (28,7 ns ; état final : PASSATION_SOC_TAHX.md § 5.14)
+pnr_InO/puce/generer_puce.py        # config_puce_v11h.yaml (31,25 ns ; PASSATION_SOC_TAHX.md § 5.18)
 cd pnr_InO/puce
-librelane config_puce_v11h.yaml
+python3 -m librelane config_puce_v11h.yaml   # depuis CE dossier : greffon librelane_plugin_tahx
 ```
+
+La configuration insère l'étape `TAHX.ReparerHorloge` après `OpenROAD.CTS` (fils
+d'horloge recoupés après la légalisation, § 5.18 de la passation). Elle vient du greffon
+`librelane_plugin_tahx/`, que LibreLane cherche dans `sys.path` : lancer LibreLane depuis
+`pnr_InO/puce` (`python3 -m librelane --version` doit afficher le greffon), ou
+`generer_puce.py --sans-horloge`.
 
 ## Fichiers
 
@@ -23,6 +29,7 @@ librelane config_puce_v11h.yaml
 | `generer_puce.py` | configuration LibreLane (flux Chip) ; reprend de `assemblage/generer_config.py` les positions des macros, les LEF à OBS peigne, les GDS et les `.lib` |
 | `tahx_puce.sdc` | SDC de la puce (horloges `clk`, `tck`, E/S) |
 | `ip/bondpad_70x70/` | plot de soudure 70 × 70 µm à 5 couches, du gabarit de puce d'IHP (`PROVENANCE.txt`) |
+| `librelane_plugin_tahx/` | greffon LibreLane : étape `TAHX.ReparerHorloge` (`repair_clock_nets` puis légalisation, après la CTS) |
 | `remplissage/` | remplissage dense (`KLAYOUT_FILLER_SCRIPT`), d'après celui du PDK (Apache-2.0) ; voir ci-dessous |
 
 ## Géométrie

@@ -11,7 +11,7 @@ Usage (depuis pnr_InO/puce) :
   python3 budget_xspi/budget_xspi.py pente [--pdk $PDK_ROOT]
       charges des plots, et pente de SCLK au plot (bibliotheque des plots d'IHP, coin
       lent et typique) comparee a l'exigence des memoires (sans tampon sur la carte).
-  python3 budget_xspi/budget_xspi.py marges runs/<run>/<NN>-openroad-stapostpnr [--periode 28.7]
+  python3 budget_xspi/budget_xspi.py marges runs/<run>/<NN>-openroad-stapostpnr [--periode 31.25]
       lit les rapports report_checks (*.rpt) de chaque coin (STA lancee avec tahx_puce_xspi.sdc) et
       donne, par port et par coin, la pire marge des sorties (vues par la memoire) et
       des entrees (prises au front descendant : SAMPLE = 1 ; au front montant :
@@ -320,7 +320,7 @@ def main():
     q.add_argument("--pdk")
     r = sp.add_parser("marges", parents=[commun])
     r.add_argument("etape")
-    r.add_argument("--periode", type=float, default=28.7)
+    r.add_argument("--periode", type=float, default=31.25)
     a = ap.parse_args()
     {"sdc": cmd_sdc, "pente": cmd_pente, "marges": cmd_marges}[a.cmd](a)
 

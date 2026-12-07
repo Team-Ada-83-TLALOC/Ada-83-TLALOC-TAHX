@@ -1,4 +1,4 @@
-# TAHX_SOC : trois points à régler avant la fabrication (29 novembre 2026 ; révisé le 4 décembre, § 4 bis)
+# TAHX_SOC : trois points à régler avant la fabrication (29 novembre 2026 ; révisé le 4 décembre, § 4 bis, et le 7 décembre)
 
 Note d'explication pour la puce vérifiée du 28-29 novembre (`RUN_2026-11-28c_antennes`,
 PASSATION_SOC_TAHX.md § 5.14). Elle porte sur trois points restés ouverts : le budget
@@ -11,11 +11,13 @@ en-têtes de `S2_XSPI_CONTROLLER.vhd`, `S3_XSPI_PHY.vhd`, `S8_JTAG_TAP.vhd`,
 
 | point | ce que c'est | état | change le silicium ? | avant fabrication |
 |---|---|---|---|---|
-| Budget d'E/S xSPI | prouver par la STA que les mémoires reçoivent DQ et CS# avec les marges de leur fiche technique, et que TAHX reçoit leurs octets dans sa fenêtre d'échantillonnage | **fait : passe à 28,7 ns avec SAMPLE = 1**, aux trois coins (§ 1.6) ; mémoires choisies (§ 1.7) | non pour la flash IS25LX et la PSRAM APS ; oui pour l'OctalRAM ISSI (format d'adresse) | tampon sur SCLK sur la carte ; démarrage SPI 1S et CS# haut au banc |
+| Budget d'E/S xSPI | prouver par la STA que les mémoires reçoivent DQ et CS# avec les marges de leur fiche technique, et que TAHX reçoit leurs octets dans sa fenêtre d'échantillonnage | **fait : passe avec SAMPLE = 1**, aux trois coins, à 28,7 ns puis sur le dessin à déposer (31,25 ns, BSR compris) (§ 1.6) ; mémoires choisies (§ 1.7) | non pour la flash IS25LX et la PSRAM APS ; oui pour l'OctalRAM ISSI (format d'adresse) | tampon sur SCLK sur la carte ; démarrage SPI 1S et CS# haut au banc |
 | Délai de garde xSPI | un compteur qui termine en faute une transaction qui ne finit pas | pas fait ; prévu quand le PHY devait attendre DQS | non, si on retient la recommandation | **décidé (29 nov.) : garde dans le logiciel** ; un banc « mémoire débranchée » |
 | BSR et BSDL | chaîne de balayage IEEE 1149.1 entre le cœur et les plots, et sa description pour les outils de test | TAP fait (instructions décodées) ; **chaîne absente** (`BSR_TDO_i` à 0) | **oui** : nouvelle logique au sommet, donc placement et routage de la puce à refaire | **décidé le 29 nov. (reporté), repris le 4 déc. : fait** (§ 4 bis) ; nouveau dessin |
 
-Seul le BSR obligeait à refaire le dessin ; il est reporté. Ce qui reste : § 4.
+Seul le BSR obligeait à refaire le dessin. Reporté le 29 novembre, il a été fait le
+4 décembre avec le contrôleur étendu ; le dessin vérifié du 7 décembre les contient
+(§ 4 bis). Ce qui reste : § 4 bis et § 4.
 
 ---
 
@@ -197,6 +199,28 @@ IS66WVO32M8BLL. Carte : tampon sur SCLK de 1 à 4 ns, pistes de 0,05 à 0,5 ns.
   nouvelle descente de CS#. La vraie exigence à la descente est `tSLCH` = 4 ns, ce qui
   donnerait environ +2,9 ns. La valeur gardée est pessimiste, et elle passe quand même.
 - La pente de SCLK impose le tampon sur la carte (§ 1.7, point 2).
+
+**Résultat sur le dessin à déposer (7 décembre, `RUN_2026-12-06_budget_xspi`).** Dessin
+de `RUN_2026-12-06_17-49-09` : BSR (multiplexeur sur chaque chemin plot ↔ cœur),
+contrôleur étendu, **31,25 ns**. Mêmes mémoires et même carte que ci-dessus.
+
+| coin | port | sorties (étab. / maint.) | SAMPLE = 1 (étab. / maint.) | SAMPLE = 0 | SAMPLE = 2 |
+|---|---|---|---|---|---|
+| lent | A | **+4,23** / +7,24 | +10,68 / +8,67 | étab. −5,16 | maint. −6,86 |
+| lent | B | +7,29 / +8,10 | **+9,64** / +7,85 | étab. −6,07 | maint. −7,70 |
+| typique | A | +5,64 / +7,78 | +13,95 / +5,89 | étab. −1,85 | maint. −9,65 |
+| typique | B | +8,99 / +8,91 | +13,29 / +5,38 | étab. −2,41 | maint. −10,17 |
+| rapide | A | +6,57 / +8,13 | +15,63 / +4,56 | étab. −0,10 | maint. −11,01 |
+| rapide | B | +10,05 / +9,11 | +15,21 / **+4,23** | étab. −0,46 | maint. −11,34 |
+
+- **Le budget passe avec SAMPLE = 1**, aux trois coins et sur les deux ports, plus
+  largement qu'à 28,7 ns : la pire sortie (`XA_CS0_N`, coin lent, même contrainte
+  pessimiste de CS#) passe de +0,11 à +4,23 ns ; le multiplexeur du BSR ne coûte rien de
+  visible. Les entrées tolèrent 9,6 ns d'allongement et 4,2 ns de raccourcissement de
+  l'aller-retour.
+- SAMPLE = 0 et 2 restent exclus (SAMPLE = 0 presque juste au coin rapide seulement).
+- 25 max slew dans cette STA : les plots xSPI sous la charge des mémoires (pente de
+  SCLK, § 1.7).
 
 Restent :
 - le démarrage en SPI 1S ;
@@ -558,11 +582,19 @@ seconde source. Le délai de garde reste au logiciel.
    le flux complet, puis les vérifications du § 5.14 de la passation (STA, LVS, densité,
    DRC minimal, antennes) et la STA du budget xSPI (§ 1.6). Le multiplexeur du BSR est
    maintenant sur chaque chemin plot ↔ cœur.
+   **Fait (7 décembre, passation § 5.18 et § 5.19)** : période portée à **31,25 ns
+   (32 MHz)** ; un premier dessin avait 50 violations de hold (arbre d'horloge
+   déséquilibré : fils d'horloge recoupés avant la légalisation par LibreLane),
+   corrigées par l'étape `TAHX.ReparerHorloge` (0047). **Dessin à déposer :
+   `RUN_2026-12-06_17-49-09`** : setup +0,61 ns au coin lent, hold +0,09 ns au coin
+   rapide, 0 violation ; DRC minimal d'IHP 0, antennes d'IHP 0, densité 0, LVS propre ;
+   budget xSPI passé avec SAMPLE = 1 (§ 1.6).
 2. **BSDL** : le passer dans un outil BSDL (vérificateur syntaxique et sémantique), et
    reprendre le brochage du boîtier (`plots.py`, `broche()`, hypothèse de câblage direct)
    quand le schéma de câblage d'IHP sera connu. Choisir l'IDCODE.
-3. **Budget xSPI** : `memoires.json` avec l'OctalRAM ISSI (déjà le cas) ; la STA de
-   contrôle avec l'APS se fera sur le nouveau dessin.
+3. **Budget xSPI** : fait avec l'OctalRAM ISSI sur le dessin à déposer (§ 1.6). Reste
+   la STA de contrôle avec l'APS (remplacer la pièce dans `ports` de `memoires.json`,
+   puis `sdc`, STA seule et `marges`).
 4. Le démarrage en SPI 1S (§ 1.6) et, si on le souhaite, la simulation de la netlist
    finale.
 
@@ -660,4 +692,5 @@ seconde source. Le délai de garde reste au logiciel.
   premier silicium.
 - Plus tard, avec un nouveau dessin : BSR et BSDL ; format d'adresse ISSI ; `RESUME_PC_i`
   sur 32 bits (touche `ino_system`) ; correctif de la racine de l'arbre d'horloge des
-  registres ; capture sur DQS.
+  registres ; capture sur DQS. (Le 4 décembre, BSR, BSDL et format ISSI ont été faits ;
+  le 6, le correctif de l'arbre d'horloge, § 4 bis.)
